@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261202205806 +0000">
+<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261202213338 +0000">
   <channel id="Calcio_Atalanta.custom">
     <display-name lang="it">IT| DAZN : SERIE A 8 Atalanta</display-name>
     <display-name lang="it">SERIE A| ATALANTA</display-name>
     <display-name lang="en">Atalanta (Serie A)</display-name>
-    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500/105.png" />
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/105.png" />
   </channel>
   <channel id="Calcio_Bologna.custom">
     <display-name lang="it">IT| DAZN : SERIE A 9 Bologna</display-name>
     <display-name lang="it">SERIE A| BOLOGNa</display-name>
     <display-name lang="en">Bologna (Serie A)</display-name>
-    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500/107.png" />
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/107.png" />
   </channel>
   <channel id="Calcio_Cagliari.custom">
     <display-name lang="it">IT| DAZN : SERIE A 19 Cagliari</display-name>
@@ -45,31 +45,31 @@
     <display-name lang="it">IT| DAZN : SERIE A 2 INTER</display-name>
     <display-name lang="it">SERIE A| INTER MILAN</display-name>
     <display-name lang="en">Inter (Serie A)</display-name>
-    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500/110.png" />
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/110.png" />
   </channel>
   <channel id="Calcio_Juventus.custom">
     <display-name lang="it">IT| DAZN : SERIE A 1 Juventus</display-name>
     <display-name lang="it">SERIE A| JUVENTUS</display-name>
     <display-name lang="en">Juventus (Serie A)</display-name>
-    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500/111.png" />
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/111.png" />
   </channel>
   <channel id="Calcio_Lazio.custom">
     <display-name lang="it">IT| DAZN : SERIE A 6 Lazio</display-name>
     <display-name lang="it">SERIE A| LAZIO</display-name>
     <display-name lang="en">Lazio (Serie A)</display-name>
-    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500/112.png" />
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/112.png" />
   </channel>
   <channel id="Calcio_Lecce.custom">
     <display-name lang="it">IT| DAZN : SERIE A 18 Lecce</display-name>
     <display-name lang="it">SERIE A| LECCE</display-name>
     <display-name lang="en">Lecce (Serie A)</display-name>
-    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500/113.png" />
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/113.png" />
   </channel>
   <channel id="Calcio_Milan.custom">
     <display-name lang="it">IT| DAZN : SERIE A 3 Milan</display-name>
     <display-name lang="it">SERIE A| AC MILAN</display-name>
     <display-name lang="en">Milan (Serie A)</display-name>
-    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500/103.png" />
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/103.png" />
   </channel>
   <channel id="Calcio_Monza.custom">
     <display-name lang="it">IT| DAZN : SERIE A 13 MONZA</display-name>
@@ -92,13 +92,13 @@
     <display-name lang="it">IT| DAZN : SERIE A 5 Roma</display-name>
     <display-name lang="it">SERIE A| ROMA</display-name>
     <display-name lang="en">Roma (Serie A)</display-name>
-    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500/104.png" />
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/104.png" />
   </channel>
   <channel id="Calcio_Sassuolo.custom">
     <display-name lang="it">IT| DAZN : SERIE A 12 SASSUOLO</display-name>
     <display-name lang="it">SERIE A| SASSUOLO</display-name>
     <display-name lang="en">Sassuolo (Serie A)</display-name>
-    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500/3997.png" />
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/3997.png" />
   </channel>
   <channel id="Calcio_Torino.custom">
     <display-name lang="it">IT| DAZN : SERIE A 16 Torino</display-name>
@@ -110,7 +110,7 @@
     <display-name lang="it">IT| DAZN : SERIE A 14 Udinese</display-name>
     <display-name lang="it">SERIE A| UDINESE</display-name>
     <display-name lang="en">Udinese (Serie A)</display-name>
-    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500/118.png" />
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/118.png" />
   </channel>
   <channel id="Calcio_Venezia.custom">
     <display-name lang="it">IT| DAZN : SERIE A 17 VENEZIA</display-name>
@@ -167,7 +167,7 @@
     <display-name lang="it">IT| DAZN : SERIE B 9 VERONA</display-name>
     <display-name lang="it">SERIE A| VERONA</display-name>
     <display-name lang="en">Hellas Verona (Serie B)</display-name>
-    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500/119.png" />
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/119.png" />
   </channel>
   <channel id="Calcio_JuveStabia.custom">
     <display-name lang="it">IT| DAZN : SERIE B 10 Juve Stabia</display-name>
@@ -187,7 +187,7 @@
   <channel id="Calcio_Padova.custom">
     <display-name lang="it">IT| DAZN : SERIE B 16 Padova</display-name>
     <display-name lang="en">Padova (Serie B)</display-name>
-    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500/3952.png" />
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/3952.png" />
   </channel>
   <channel id="Calcio_Palermo.custom">
     <display-name lang="it">IT| DAZN : SERIE B 13 Palermo</display-name>
@@ -202,7 +202,7 @@
   <channel id="Calcio_Sampdoria.custom">
     <display-name lang="it">IT| DAZN : SERIE B 17 Sampdoria</display-name>
     <display-name lang="en">Sampdoria (Serie B)</display-name>
-    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500/2734.png" />
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/2734.png" />
   </channel>
   <channel id="Calcio_Sudtirol.custom">
     <display-name lang="it">IT| DAZN : SERIE B 20 Südtirol</display-name>
