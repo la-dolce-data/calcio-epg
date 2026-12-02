@@ -34,6 +34,9 @@ LEAGUES = {"ita.1": "Serie A", "ita.2": "Serie B"}
 BROADCAST = {"ita.1": "live on DAZN", "ita.2": "live on DAZN"}
 GAME_LEN = timedelta(hours=2)
 LOGO = "https://a.espncdn.com/i/teamlogos/soccer/500/{tid}.png"
+# Teams whose ESPN dark-mode crest reads better on a dark TV guide (checked Dec 2, 2026).
+LOGO_DARK = "https://a.espncdn.com/i/teamlogos/soccer/500-dark/{tid}.png"
+DARK = {"103", "104", "105", "107", "110", "111", "112", "113", "118", "119", "2734", "3952", "3997"}
 
 # ESPN team id -> short name used in titles and in the guide id.
 # Guide id is "Calcio_<Name>.custom" (one dot on purpose). Teams not listed here
@@ -280,7 +283,7 @@ def render(chans, allprogs, now):
         for pn in PROVIDER_NAMES.get(tid, []):
             out.append(f'    <display-name lang="it">{escape(pn)}</display-name>')
         out.append(f'    <display-name lang="en">{escape(short)} ({lname})</display-name>')
-        out.append(f'    <icon src="{LOGO.format(tid=tid)}" />')
+        out.append(f'    <icon src="{(LOGO_DARK if tid in DARK else LOGO).format(tid=tid)}" />')
         out.append("  </channel>")
     for gid, s, t, title, sub, desc, is_game in allprogs:
         out.append(f'  <programme start="{xt(s)}" stop="{xt(t)}" channel={quoteattr(gid)}>')
