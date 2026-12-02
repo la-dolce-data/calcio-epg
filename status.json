@@ -1,0 +1,372 @@
+{
+ "built_utc": "2026-12-02T20:58:06+00:00",
+ "channels": 40,
+ "programmes": 2049,
+ "bytes": 864624,
+ "body_sha256": "7249454511037f45d13fdd6a864d5659f161d553e79ef8b4f14983f03bb2d3f6",
+ "unknown_teams": [],
+ "missing_known_teams": [],
+ "teams_with_no_upcoming": [],
+ "teams": [
+  {
+   "espn_id": "105",
+   "guide_id": "Calcio_Atalanta.custom",
+   "league": "ita.1",
+   "name": "Atalanta",
+   "known": true,
+   "games_in_window": 1,
+   "upcoming_in_season": 25
+  },
+  {
+   "espn_id": "107",
+   "guide_id": "Calcio_Bologna.custom",
+   "league": "ita.1",
+   "name": "Bologna",
+   "known": true,
+   "games_in_window": 2,
+   "upcoming_in_season": 25
+  },
+  {
+   "espn_id": "2925",
+   "guide_id": "Calcio_Cagliari.custom",
+   "league": "ita.1",
+   "name": "Cagliari",
+   "known": true,
+   "games_in_window": 2,
+   "upcoming_in_season": 25
+  },
+  {
+   "espn_id": "2572",
+   "guide_id": "Calcio_Como.custom",
+   "league": "ita.1",
+   "name": "Como",
+   "known": true,
+   "games_in_window": 2,
+   "upcoming_in_season": 25
+  },
+  {
+   "espn_id": "109",
+   "guide_id": "Calcio_Fiorentina.custom",
+   "league": "ita.1",
+   "name": "Fiorentina",
+   "known": true,
+   "games_in_window": 1,
+   "upcoming_in_season": 25
+  },
+  {
+   "espn_id": "4057",
+   "guide_id": "Calcio_Frosinone.custom",
+   "league": "ita.1",
+   "name": "Frosinone",
+   "known": true,
+   "games_in_window": 2,
+   "upcoming_in_season": 25
+  },
+  {
+   "espn_id": "3263",
+   "guide_id": "Calcio_Genoa.custom",
+   "league": "ita.1",
+   "name": "Genoa",
+   "known": true,
+   "games_in_window": 1,
+   "upcoming_in_season": 25
+  },
+  {
+   "espn_id": "110",
+   "guide_id": "Calcio_Inter.custom",
+   "league": "ita.1",
+   "name": "Inter",
+   "known": true,
+   "games_in_window": 1,
+   "upcoming_in_season": 25
+  },
+  {
+   "espn_id": "111",
+   "guide_id": "Calcio_Juventus.custom",
+   "league": "ita.1",
+   "name": "Juventus",
+   "known": true,
+   "games_in_window": 1,
+   "upcoming_in_season": 25
+  },
+  {
+   "espn_id": "112",
+   "guide_id": "Calcio_Lazio.custom",
+   "league": "ita.1",
+   "name": "Lazio",
+   "known": true,
+   "games_in_window": 1,
+   "upcoming_in_season": 25
+  },
+  {
+   "espn_id": "113",
+   "guide_id": "Calcio_Lecce.custom",
+   "league": "ita.1",
+   "name": "Lecce",
+   "known": true,
+   "games_in_window": 2,
+   "upcoming_in_season": 25
+  },
+  {
+   "espn_id": "103",
+   "guide_id": "Calcio_Milan.custom",
+   "league": "ita.1",
+   "name": "Milan",
+   "known": true,
+   "games_in_window": 1,
+   "upcoming_in_season": 25
+  },
+  {
+   "espn_id": "4007",
+   "guide_id": "Calcio_Monza.custom",
+   "league": "ita.1",
+   "name": "Monza",
+   "known": true,
+   "games_in_window": 1,
+   "upcoming_in_season": 25
+  },
+  {
+   "espn_id": "114",
+   "guide_id": "Calcio_Napoli.custom",
+   "league": "ita.1",
+   "name": "Napoli",
+   "known": true,
+   "games_in_window": 1,
+   "upcoming_in_season": 25
+  },
+  {
+   "espn_id": "115",
+   "guide_id": "Calcio_Parma.custom",
+   "league": "ita.1",
+   "name": "Parma",
+   "known": true,
+   "games_in_window": 1,
+   "upcoming_in_season": 25
+  },
+  {
+   "espn_id": "104",
+   "guide_id": "Calcio_Roma.custom",
+   "league": "ita.1",
+   "name": "Roma",
+   "known": true,
+   "games_in_window": 1,
+   "upcoming_in_season": 25
+  },
+  {
+   "espn_id": "3997",
+   "guide_id": "Calcio_Sassuolo.custom",
+   "league": "ita.1",
+   "name": "Sassuolo",
+   "known": true,
+   "games_in_window": 2,
+   "upcoming_in_season": 25
+  },
+  {
+   "espn_id": "239",
+   "guide_id": "Calcio_Torino.custom",
+   "league": "ita.1",
+   "name": "Torino",
+   "known": true,
+   "games_in_window": 1,
+   "upcoming_in_season": 25
+  },
+  {
+   "espn_id": "118",
+   "guide_id": "Calcio_Udinese.custom",
+   "league": "ita.1",
+   "name": "Udinese",
+   "known": true,
+   "games_in_window": 2,
+   "upcoming_in_season": 25
+  },
+  {
+   "espn_id": "17530",
+   "guide_id": "Calcio_Venezia.custom",
+   "league": "ita.1",
+   "name": "Venezia",
+   "known": true,
+   "games_in_window": 2,
+   "upcoming_in_season": 25
+  },
+  {
+   "espn_id": "3345",
+   "guide_id": "Calcio_Arezzo.custom",
+   "league": "ita.2",
+   "name": "Arezzo",
+   "known": true,
+   "games_in_window": 2,
+   "upcoming_in_season": 24
+  },
+  {
+   "espn_id": "3346",
+   "guide_id": "Calcio_Ascoli.custom",
+   "league": "ita.2",
+   "name": "Ascoli",
+   "known": true,
+   "games_in_window": 3,
+   "upcoming_in_season": 24
+  },
+  {
+   "espn_id": "4055",
+   "guide_id": "Calcio_Avellino.custom",
+   "league": "ita.2",
+   "name": "Avellino",
+   "known": true,
+   "games_in_window": 2,
+   "upcoming_in_season": 24
+  },
+  {
+   "espn_id": "4059",
+   "guide_id": "Calcio_Benevento.custom",
+   "league": "ita.2",
+   "name": "Benevento",
+   "known": true,
+   "games_in_window": 3,
+   "upcoming_in_season": 24
+  },
+  {
+   "espn_id": "3988",
+   "guide_id": "Calcio_Carrarese.custom",
+   "league": "ita.2",
+   "name": "Carrarese",
+   "known": true,
+   "games_in_window": 2,
+   "upcoming_in_season": 24
+  },
+  {
+   "espn_id": "3257",
+   "guide_id": "Calcio_Catanzaro.custom",
+   "league": "ita.2",
+   "name": "Catanzaro",
+   "known": true,
+   "games_in_window": 2,
+   "upcoming_in_season": 24
+  },
+  {
+   "espn_id": "3337",
+   "guide_id": "Calcio_Cesena.custom",
+   "league": "ita.2",
+   "name": "Cesena",
+   "known": true,
+   "games_in_window": 3,
+   "upcoming_in_season": 24
+  },
+  {
+   "espn_id": "4050",
+   "guide_id": "Calcio_Cremonese.custom",
+   "league": "ita.2",
+   "name": "Cremonese",
+   "known": true,
+   "games_in_window": 2,
+   "upcoming_in_season": 24
+  },
+  {
+   "espn_id": "2574",
+   "guide_id": "Calcio_Empoli.custom",
+   "league": "ita.2",
+   "name": "Empoli",
+   "known": true,
+   "games_in_window": 2,
+   "upcoming_in_season": 24
+  },
+  {
+   "espn_id": "119",
+   "guide_id": "Calcio_HellasVerona.custom",
+   "league": "ita.2",
+   "name": "Hellas Verona",
+   "known": true,
+   "games_in_window": 2,
+   "upcoming_in_season": 24
+  },
+  {
+   "espn_id": "3975",
+   "guide_id": "Calcio_JuveStabia.custom",
+   "league": "ita.2",
+   "name": "Juve Stabia",
+   "known": true,
+   "games_in_window": 3,
+   "upcoming_in_season": 24
+  },
+  {
+   "espn_id": "3991",
+   "guide_id": "Calcio_Mantova.custom",
+   "league": "ita.2",
+   "name": "Mantova",
+   "known": true,
+   "games_in_window": 3,
+   "upcoming_in_season": 24
+  },
+  {
+   "espn_id": "2573",
+   "guide_id": "Calcio_Modena.custom",
+   "league": "ita.2",
+   "name": "Modena",
+   "known": true,
+   "games_in_window": 2,
+   "upcoming_in_season": 24
+  },
+  {
+   "espn_id": "3952",
+   "guide_id": "Calcio_Padova.custom",
+   "league": "ita.2",
+   "name": "Padova",
+   "known": true,
+   "games_in_window": 3,
+   "upcoming_in_season": 24
+  },
+  {
+   "espn_id": "2923",
+   "guide_id": "Calcio_Palermo.custom",
+   "league": "ita.2",
+   "name": "Palermo",
+   "known": true,
+   "games_in_window": 3,
+   "upcoming_in_season": 24
+  },
+  {
+   "espn_id": "3956",
+   "guide_id": "Calcio_Pisa.custom",
+   "league": "ita.2",
+   "name": "Pisa",
+   "known": true,
+   "games_in_window": 3,
+   "upcoming_in_season": 24
+  },
+  {
+   "espn_id": "2734",
+   "guide_id": "Calcio_Sampdoria.custom",
+   "league": "ita.2",
+   "name": "Sampdoria",
+   "known": true,
+   "games_in_window": 3,
+   "upcoming_in_season": 24
+  },
+  {
+   "espn_id": "11139",
+   "guide_id": "Calcio_Sudtirol.custom",
+   "league": "ita.2",
+   "name": "Südtirol",
+   "known": true,
+   "games_in_window": 2,
+   "upcoming_in_season": 24
+  },
+  {
+   "espn_id": "120",
+   "guide_id": "Calcio_Vicenza.custom",
+   "league": "ita.2",
+   "name": "Vicenza",
+   "known": true,
+   "games_in_window": 3,
+   "upcoming_in_season": 24
+  },
+  {
+   "espn_id": "11137",
+   "guide_id": "Calcio_VirtusEntella.custom",
+   "league": "ita.2",
+   "name": "Virtus Entella",
+   "known": true,
+   "games_in_window": 2,
+   "upcoming_in_season": 24
+  }
+ ]
+}
