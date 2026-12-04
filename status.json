@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-04T14:47:11+00:00",
- "channels": 40,
- "programmes": 2083,
- "bytes": 870685,
- "body_sha256": "727b2fe5c9e8234653f929bdeeaab15be2b072a32682ceae6daf1561d3f10566",
+ "built_utc": "2026-12-04T21:07:39+00:00",
+ "channels": 74,
+ "programmes": 4202,
+ "bytes": 1511634,
+ "body_sha256": "d3b4129ef0299488f981dfd55876af343add0e5cf615428740b42442afd3928b",
  "unknown_teams": [],
  "missing_known_teams": [],
  "teams_with_no_upcoming": [],
@@ -24,7 +24,7 @@
    "name": "Bologna",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 25
+   "upcoming_in_season": 24
   },
   {
    "espn_id": "2925",
@@ -150,7 +150,7 @@
    "name": "Roma",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 25
+   "upcoming_in_season": 24
   },
   {
    "espn_id": "3997",
@@ -330,7 +330,7 @@
    "name": "Pisa",
    "known": true,
    "games_in_window": 3,
-   "upcoming_in_season": 24
+   "upcoming_in_season": 23
   },
   {
    "espn_id": "2734",
@@ -339,7 +339,7 @@
    "name": "Sampdoria",
    "known": true,
    "games_in_window": 3,
-   "upcoming_in_season": 24
+   "upcoming_in_season": 23
   },
   {
    "espn_id": "11139",
@@ -368,5 +368,11 @@
    "games_in_window": 3,
    "upcoming_in_season": 24
   }
- ]
+ ],
+ "included": {
+  "file": "bein.xml",
+  "from_this_run": true,
+  "channels": 34,
+  "programmes": 2119
+ }
 }
