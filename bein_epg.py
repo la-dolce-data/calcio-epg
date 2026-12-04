@@ -49,6 +49,14 @@ ESPN_DAY = "https://site.api.espn.com/apis/site/v2/sports/soccer/all/scoreboard?
 # and these channels already carry the provider's own beIN logos.
 ICON = None
 
+# Placeholder for category divider rows ("##### IT - ITALY #####", "#### GENERALE HEVC ####"). Providers often
+# give those rows a real channel's guide id, so they show up as game channels in TVLok's Sports tab. Pointing a
+# divider's guide id here gives it one neutral block per day that can never match a game.
+DIVIDER_ID = "Divider.custom"
+DIVIDER_NAMES = ["Category divider (not a channel)"]
+DIVIDER_TITLE = "Category divider"
+DIVIDER_DESC = "This row only separates channel groups in the list. It is not a channel and has no programmes."
+
 # France channels: xmltvfr id -> (guide id, names).
 FRANCE = [
     ("beINSPORTS1.fr", "beIN_SPORTS_1_FR.custom", ["beIN SPORTS 1 (France)"]),
@@ -282,7 +290,7 @@ def render(chans, allprogs, now, source_info):
             out.append(f'    <sub-title lang="{lang}">{escape(sub)}</sub-title>')
         if desc:
             out.append(f'    <desc lang="{lang}">{escape(desc)}</desc>')
-        out.append('    <category lang="en">Sports</category>')
+        out.append('    <category lang="en">Other</category>' if gid == DIVIDER_ID else '    <category lang="en">Sports</category>')
         if is_game:
             out.append('    <category lang="en">Soccer</category>')
         out.append("  </programme>")
@@ -332,6 +340,14 @@ def main():
         rows.append({"guide_id": gid, "feed": "France", "programmes": len(built), "live_games": games,
                      "last_stop": xt(max(p[1] for p in built)) if built else None})
 
+    # Divider placeholder: one block per US Central day across the window.
+    chans.append((DIVIDER_ID, DIVIDER_NAMES, None))
+    d = day0 - timedelta(days=a.days_back)
+    while d < day0 + timedelta(days=a.days_ahead + 1):
+        nxt = (d + timedelta(days=1, hours=2)).replace(hour=0)   # next CT midnight, safe across DST changes
+        allprogs.append((DIVIDER_ID, d.astimezone(UTC), nxt.astimezone(UTC), DIVIDER_TITLE, None, DIVIDER_DESC, False, "en"))
+        d = nxt
+
     if not allprogs:
         raise SystemExit("no programmes; not writing")
     data = render(chans, allprogs, now, "xmltvfr.fr (beIN SPORTS France), ESPN fixtures")
@@ -345,7 +361,8 @@ def main():
 
     report = {"built_utc": now.isoformat(timespec="seconds"), "channels": len(chans), "programmes": len(allprogs),
               "bytes": len(data), "body_sha256": body_hash(data), "espn_games": len(fixtures),
-              "live_games_titled": sum(r["live_games"] for r in rows), "channels_detail": rows}
+              "live_games_titled": sum(r["live_games"] for r in rows), "divider_channel": DIVIDER_ID,
+              "channels_detail": rows}
     if a.report:
         with open(a.report, "w", encoding="utf-8") as f:
             json.dump(report, f, indent=1, ensure_ascii=False)

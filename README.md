@@ -32,6 +32,8 @@ Guide URLs:
 - Guide ids: `beIN_SPORTS_1_FR.custom` to `beIN_SPORTS_3_FR.custom`, `beIN_SPORTS_MAX_4_FR.custom` to `beIN_SPORTS_MAX_10_FR.custom`.
 - French listings title these games "Football : Ligue 2 BKT" and put the teams in the sub-title. A programme that is the live airing of a game ESPN lists is retitled `<away> at <home>` with ESPN's team names (for example `Nantes at Montpellier`), the same form as `italy.xml`, so sports apps can pair the game with the channel. Other programmes keep their own titles.
 
+The same file has one more channel, `Divider.custom` ("Category divider"): a neutral block per day for the category divider rows that some channel lists contain (for example `##### IT - ITALY #####`). Pointing a divider row's guide id at it keeps it from borrowing a real channel's guide and showing up as a game channel.
+
 Guide URLs:
 
 - https://raw.githubusercontent.com/la-dolce-data/calcio-epg/main/bein.xml
