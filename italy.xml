@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261203090508 +0000">
+<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261204075239 +0000">
   <channel id="Calcio_Atalanta.custom">
     <display-name lang="it">IT| DAZN : SERIE A 8 Atalanta</display-name>
     <display-name lang="it">SERIE A| ATALANTA</display-name>
@@ -219,26 +219,6 @@
     <display-name lang="en">Virtus Entella (Serie B)</display-name>
     <icon src="https://a.espncdn.com/i/teamlogos/soccer/500/11137.png" />
   </channel>
-  <programme start="20261202060000 +0000" stop="20261202120000 +0000" channel="Calcio_Atalanta.custom">
-    <title lang="en">Next game: Atalanta at Lazio, Sun 12/6 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Lazio on Sunday, December 6, 2026 at 8:00 AM CT (15:00 in Italy). Olimpico, Roma. Last game: Lecce 1-2 Atalanta (Nov 30).</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261202120000 +0000" stop="20261202180000 +0000" channel="Calcio_Atalanta.custom">
-    <title lang="en">Next game: Atalanta at Lazio, Sun 12/6 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Lazio on Sunday, December 6, 2026 at 8:00 AM CT (15:00 in Italy). Olimpico, Roma. Last game: Lecce 1-2 Atalanta (Nov 30).</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261202180000 +0000" stop="20261203000000 +0000" channel="Calcio_Atalanta.custom">
-    <title lang="en">Next game: Atalanta at Lazio, Sun 12/6 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Lazio on Sunday, December 6, 2026 at 8:00 AM CT (15:00 in Italy). Olimpico, Roma. Last game: Lecce 1-2 Atalanta (Nov 30).</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261203000000 +0000" stop="20261203060000 +0000" channel="Calcio_Atalanta.custom">
-    <title lang="en">Next game: Atalanta at Lazio, Sun 12/6 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Lazio on Sunday, December 6, 2026 at 8:00 AM CT (15:00 in Italy). Olimpico, Roma. Last game: Lecce 1-2 Atalanta (Nov 30).</desc>
-    <category lang="en">Sports</category>
-  </programme>
   <programme start="20261203060000 +0000" stop="20261203120000 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Atalanta at Lazio, Sun 12/6 8:00 AM CT</title>
     <desc lang="en">Next Serie A game: Atalanta at Lazio on Sunday, December 6, 2026 at 8:00 AM CT (15:00 in Italy). Olimpico, Roma. Last game: Lecce 1-2 Atalanta (Nov 30).</desc>
@@ -471,24 +451,36 @@
     <desc lang="en">Next Serie A game: Genoa at Atalanta on Monday, December 14, 2026 at 11:30 AM CT (18:30 in Italy). New Balance Arena, Bergamo.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202060000 +0000" stop="20261202120000 +0000" channel="Calcio_Bologna.custom">
-    <title lang="en">Next game: Roma at Bologna, Fri 12/4 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Roma at Bologna on Friday, December 4, 2026 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Venezia 0-0 Bologna (Nov 27).</desc>
+  <programme start="20261214080000 +0000" stop="20261214140000 +0000" channel="Calcio_Atalanta.custom">
+    <title lang="en">Next game: Genoa at Atalanta, Mon 12/14 11:30 AM CT</title>
+    <desc lang="en">Next Serie A game: Genoa at Atalanta on Monday, December 14, 2026 at 11:30 AM CT (18:30 in Italy). New Balance Arena, Bergamo.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202120000 +0000" stop="20261202180000 +0000" channel="Calcio_Bologna.custom">
-    <title lang="en">Next game: Roma at Bologna, Fri 12/4 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Roma at Bologna on Friday, December 4, 2026 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Venezia 0-0 Bologna (Nov 27).</desc>
+  <programme start="20261214140000 +0000" stop="20261214173000 +0000" channel="Calcio_Atalanta.custom">
+    <title lang="en">Next game: Genoa at Atalanta, Mon 12/14 11:30 AM CT</title>
+    <desc lang="en">Next Serie A game: Genoa at Atalanta on Monday, December 14, 2026 at 11:30 AM CT (18:30 in Italy). New Balance Arena, Bergamo.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202180000 +0000" stop="20261203000000 +0000" channel="Calcio_Bologna.custom">
-    <title lang="en">Next game: Roma at Bologna, Fri 12/4 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Roma at Bologna on Friday, December 4, 2026 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Venezia 0-0 Bologna (Nov 27).</desc>
+  <programme start="20261214173000 +0000" stop="20261214193000 +0000" channel="Calcio_Atalanta.custom">
+    <title lang="en">Genoa at Atalanta</title>
+    <sub-title lang="en">Serie A, live on DAZN</sub-title>
+    <desc lang="en">Serie A. Genoa at Atalanta. New Balance Arena, Bergamo. Kickoff 11:30 AM CT (18:30 in Italy).</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Soccer</category>
+  </programme>
+  <programme start="20261214193000 +0000" stop="20261214233000 +0000" channel="Calcio_Atalanta.custom">
+    <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261203000000 +0000" stop="20261203060000 +0000" channel="Calcio_Bologna.custom">
-    <title lang="en">Next game: Roma at Bologna, Fri 12/4 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Roma at Bologna on Friday, December 4, 2026 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Venezia 0-0 Bologna (Nov 27).</desc>
+  <programme start="20261214233000 +0000" stop="20261215053000 +0000" channel="Calcio_Atalanta.custom">
+    <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215053000 +0000" stop="20261215113000 +0000" channel="Calcio_Atalanta.custom">
+    <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203060000 +0000" stop="20261203120000 +0000" channel="Calcio_Bologna.custom">
@@ -730,24 +722,24 @@
     <desc lang="en">Next Serie A game: Bologna at Fiorentina on Sunday, December 20, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Artemio Franchi, Firenze.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202060000 +0000" stop="20261202120000 +0000" channel="Calcio_Cagliari.custom">
-    <title lang="en">Next game: Cagliari at Fiorentina, Mon 12/7 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Cagliari at Fiorentina on Monday, December 7, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Artemio Franchi, Firenze. Last game: Cagliari 0-1 Milan (Nov 30).</desc>
+  <programme start="20261214074500 +0000" stop="20261214134500 +0000" channel="Calcio_Bologna.custom">
+    <title lang="en">Next game: Bologna at Fiorentina, Sun 12/20 5:30 AM CT</title>
+    <desc lang="en">Next Serie A game: Bologna at Fiorentina on Sunday, December 20, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Artemio Franchi, Firenze.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202120000 +0000" stop="20261202180000 +0000" channel="Calcio_Cagliari.custom">
-    <title lang="en">Next game: Cagliari at Fiorentina, Mon 12/7 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Cagliari at Fiorentina on Monday, December 7, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Artemio Franchi, Firenze. Last game: Cagliari 0-1 Milan (Nov 30).</desc>
+  <programme start="20261214134500 +0000" stop="20261214194500 +0000" channel="Calcio_Bologna.custom">
+    <title lang="en">Next game: Bologna at Fiorentina, Sun 12/20 5:30 AM CT</title>
+    <desc lang="en">Next Serie A game: Bologna at Fiorentina on Sunday, December 20, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Artemio Franchi, Firenze.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202180000 +0000" stop="20261203000000 +0000" channel="Calcio_Cagliari.custom">
-    <title lang="en">Next game: Cagliari at Fiorentina, Mon 12/7 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Cagliari at Fiorentina on Monday, December 7, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Artemio Franchi, Firenze. Last game: Cagliari 0-1 Milan (Nov 30).</desc>
+  <programme start="20261214194500 +0000" stop="20261215014500 +0000" channel="Calcio_Bologna.custom">
+    <title lang="en">Next game: Bologna at Fiorentina, Sun 12/20 5:30 AM CT</title>
+    <desc lang="en">Next Serie A game: Bologna at Fiorentina on Sunday, December 20, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Artemio Franchi, Firenze.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261203000000 +0000" stop="20261203060000 +0000" channel="Calcio_Cagliari.custom">
-    <title lang="en">Next game: Cagliari at Fiorentina, Mon 12/7 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Cagliari at Fiorentina on Monday, December 7, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Artemio Franchi, Firenze. Last game: Cagliari 0-1 Milan (Nov 30).</desc>
+  <programme start="20261215014500 +0000" stop="20261215074500 +0000" channel="Calcio_Bologna.custom">
+    <title lang="en">Next game: Bologna at Fiorentina, Sun 12/20 5:30 AM CT</title>
+    <desc lang="en">Next Serie A game: Bologna at Fiorentina on Sunday, December 20, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Artemio Franchi, Firenze.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203060000 +0000" stop="20261203120000 +0000" channel="Calcio_Cagliari.custom">
@@ -994,24 +986,24 @@
     <desc lang="en">Next Serie A game: Cagliari at Torino on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202060000 +0000" stop="20261202120000 +0000" channel="Calcio_Como.custom">
-    <title lang="en">Next game: Como at Monza, Sat 12/5 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Como at Monza on Saturday, December 5, 2026 at 8:00 AM CT (15:00 in Italy). U-Power Stadium, Monza. Last game: Como 3-0 Juventus (Nov 29).</desc>
+  <programme start="20261214080000 +0000" stop="20261214140000 +0000" channel="Calcio_Cagliari.custom">
+    <title lang="en">Next game: Cagliari at Torino, Sun 12/20 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Cagliari at Torino on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202120000 +0000" stop="20261202180000 +0000" channel="Calcio_Como.custom">
-    <title lang="en">Next game: Como at Monza, Sat 12/5 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Como at Monza on Saturday, December 5, 2026 at 8:00 AM CT (15:00 in Italy). U-Power Stadium, Monza. Last game: Como 3-0 Juventus (Nov 29).</desc>
+  <programme start="20261214140000 +0000" stop="20261214200000 +0000" channel="Calcio_Cagliari.custom">
+    <title lang="en">Next game: Cagliari at Torino, Sun 12/20 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Cagliari at Torino on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202180000 +0000" stop="20261203000000 +0000" channel="Calcio_Como.custom">
-    <title lang="en">Next game: Como at Monza, Sat 12/5 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Como at Monza on Saturday, December 5, 2026 at 8:00 AM CT (15:00 in Italy). U-Power Stadium, Monza. Last game: Como 3-0 Juventus (Nov 29).</desc>
+  <programme start="20261214200000 +0000" stop="20261215020000 +0000" channel="Calcio_Cagliari.custom">
+    <title lang="en">Next game: Cagliari at Torino, Sun 12/20 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Cagliari at Torino on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261203000000 +0000" stop="20261203060000 +0000" channel="Calcio_Como.custom">
-    <title lang="en">Next game: Como at Monza, Sat 12/5 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Como at Monza on Saturday, December 5, 2026 at 8:00 AM CT (15:00 in Italy). U-Power Stadium, Monza. Last game: Como 3-0 Juventus (Nov 29).</desc>
+  <programme start="20261215020000 +0000" stop="20261215080000 +0000" channel="Calcio_Cagliari.custom">
+    <title lang="en">Next game: Cagliari at Torino, Sun 12/20 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Cagliari at Torino on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203060000 +0000" stop="20261203120000 +0000" channel="Calcio_Como.custom">
@@ -1253,24 +1245,24 @@
     <desc lang="en">Next Serie A game: Como at Milan on Saturday, December 19, 2026 at 11:00 AM CT (18:00 in Italy). San Siro, Milano.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202060000 +0000" stop="20261202120000 +0000" channel="Calcio_Fiorentina.custom">
-    <title lang="en">Next game: Cagliari at Fiorentina, Mon 12/7 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Cagliari at Fiorentina on Monday, December 7, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Artemio Franchi, Firenze. Last game: Udinese 1-0 Fiorentina (Nov 29).</desc>
+  <programme start="20261214074500 +0000" stop="20261214134500 +0000" channel="Calcio_Como.custom">
+    <title lang="en">Next game: Como at Milan, Sat 12/19 11:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Como at Milan on Saturday, December 19, 2026 at 11:00 AM CT (18:00 in Italy). San Siro, Milano.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202120000 +0000" stop="20261202180000 +0000" channel="Calcio_Fiorentina.custom">
-    <title lang="en">Next game: Cagliari at Fiorentina, Mon 12/7 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Cagliari at Fiorentina on Monday, December 7, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Artemio Franchi, Firenze. Last game: Udinese 1-0 Fiorentina (Nov 29).</desc>
+  <programme start="20261214134500 +0000" stop="20261214194500 +0000" channel="Calcio_Como.custom">
+    <title lang="en">Next game: Como at Milan, Sat 12/19 11:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Como at Milan on Saturday, December 19, 2026 at 11:00 AM CT (18:00 in Italy). San Siro, Milano.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202180000 +0000" stop="20261203000000 +0000" channel="Calcio_Fiorentina.custom">
-    <title lang="en">Next game: Cagliari at Fiorentina, Mon 12/7 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Cagliari at Fiorentina on Monday, December 7, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Artemio Franchi, Firenze. Last game: Udinese 1-0 Fiorentina (Nov 29).</desc>
+  <programme start="20261214194500 +0000" stop="20261215014500 +0000" channel="Calcio_Como.custom">
+    <title lang="en">Next game: Como at Milan, Sat 12/19 11:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Como at Milan on Saturday, December 19, 2026 at 11:00 AM CT (18:00 in Italy). San Siro, Milano.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261203000000 +0000" stop="20261203060000 +0000" channel="Calcio_Fiorentina.custom">
-    <title lang="en">Next game: Cagliari at Fiorentina, Mon 12/7 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Cagliari at Fiorentina on Monday, December 7, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Artemio Franchi, Firenze. Last game: Udinese 1-0 Fiorentina (Nov 29).</desc>
+  <programme start="20261215014500 +0000" stop="20261215074500 +0000" channel="Calcio_Como.custom">
+    <title lang="en">Next game: Como at Milan, Sat 12/19 11:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Como at Milan on Saturday, December 19, 2026 at 11:00 AM CT (18:00 in Italy). San Siro, Milano.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203060000 +0000" stop="20261203120000 +0000" channel="Calcio_Fiorentina.custom">
@@ -1517,24 +1509,24 @@
     <desc lang="en">Next Serie A game: Bologna at Fiorentina on Sunday, December 20, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Artemio Franchi, Firenze.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202060000 +0000" stop="20261202120000 +0000" channel="Calcio_Frosinone.custom">
-    <title lang="en">Next game: Inter at Frosinone, Sat 12/5 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Inter at Frosinone on Saturday, December 5, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Benito Stirpe, Frosinone. Last game: Frosinone 3-0 Parma (Nov 28).</desc>
+  <programme start="20261214110000 +0000" stop="20261214170000 +0000" channel="Calcio_Fiorentina.custom">
+    <title lang="en">Next game: Bologna at Fiorentina, Sun 12/20 5:30 AM CT</title>
+    <desc lang="en">Next Serie A game: Bologna at Fiorentina on Sunday, December 20, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Artemio Franchi, Firenze.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202120000 +0000" stop="20261202180000 +0000" channel="Calcio_Frosinone.custom">
-    <title lang="en">Next game: Inter at Frosinone, Sat 12/5 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Inter at Frosinone on Saturday, December 5, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Benito Stirpe, Frosinone. Last game: Frosinone 3-0 Parma (Nov 28).</desc>
+  <programme start="20261214170000 +0000" stop="20261214230000 +0000" channel="Calcio_Fiorentina.custom">
+    <title lang="en">Next game: Bologna at Fiorentina, Sun 12/20 5:30 AM CT</title>
+    <desc lang="en">Next Serie A game: Bologna at Fiorentina on Sunday, December 20, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Artemio Franchi, Firenze.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202180000 +0000" stop="20261203000000 +0000" channel="Calcio_Frosinone.custom">
-    <title lang="en">Next game: Inter at Frosinone, Sat 12/5 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Inter at Frosinone on Saturday, December 5, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Benito Stirpe, Frosinone. Last game: Frosinone 3-0 Parma (Nov 28).</desc>
+  <programme start="20261214230000 +0000" stop="20261215050000 +0000" channel="Calcio_Fiorentina.custom">
+    <title lang="en">Next game: Bologna at Fiorentina, Sun 12/20 5:30 AM CT</title>
+    <desc lang="en">Next Serie A game: Bologna at Fiorentina on Sunday, December 20, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Artemio Franchi, Firenze.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261203000000 +0000" stop="20261203060000 +0000" channel="Calcio_Frosinone.custom">
-    <title lang="en">Next game: Inter at Frosinone, Sat 12/5 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Inter at Frosinone on Saturday, December 5, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Benito Stirpe, Frosinone. Last game: Frosinone 3-0 Parma (Nov 28).</desc>
+  <programme start="20261215050000 +0000" stop="20261215110000 +0000" channel="Calcio_Fiorentina.custom">
+    <title lang="en">Next game: Bologna at Fiorentina, Sun 12/20 5:30 AM CT</title>
+    <desc lang="en">Next Serie A game: Bologna at Fiorentina on Sunday, December 20, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Artemio Franchi, Firenze.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203060000 +0000" stop="20261203120000 +0000" channel="Calcio_Frosinone.custom">
@@ -1776,24 +1768,24 @@
     <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202060000 +0000" stop="20261202120000 +0000" channel="Calcio_Genoa.custom">
-    <title lang="en">Next game: Torino at Genoa, Sun 12/6 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Torino at Genoa on Sunday, December 6, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Luigi Ferraris, Genova. Last game: Inter 4-0 Genoa (Nov 28).</desc>
+  <programme start="20261214074500 +0000" stop="20261214134500 +0000" channel="Calcio_Frosinone.custom">
+    <title lang="en">Next game: Lazio at Frosinone, Fri 12/18 11:30 AM CT</title>
+    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202120000 +0000" stop="20261202180000 +0000" channel="Calcio_Genoa.custom">
-    <title lang="en">Next game: Torino at Genoa, Sun 12/6 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Torino at Genoa on Sunday, December 6, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Luigi Ferraris, Genova. Last game: Inter 4-0 Genoa (Nov 28).</desc>
+  <programme start="20261214134500 +0000" stop="20261214194500 +0000" channel="Calcio_Frosinone.custom">
+    <title lang="en">Next game: Lazio at Frosinone, Fri 12/18 11:30 AM CT</title>
+    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202180000 +0000" stop="20261203000000 +0000" channel="Calcio_Genoa.custom">
-    <title lang="en">Next game: Torino at Genoa, Sun 12/6 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Torino at Genoa on Sunday, December 6, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Luigi Ferraris, Genova. Last game: Inter 4-0 Genoa (Nov 28).</desc>
+  <programme start="20261214194500 +0000" stop="20261215014500 +0000" channel="Calcio_Frosinone.custom">
+    <title lang="en">Next game: Lazio at Frosinone, Fri 12/18 11:30 AM CT</title>
+    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261203000000 +0000" stop="20261203060000 +0000" channel="Calcio_Genoa.custom">
-    <title lang="en">Next game: Torino at Genoa, Sun 12/6 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Torino at Genoa on Sunday, December 6, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Luigi Ferraris, Genova. Last game: Inter 4-0 Genoa (Nov 28).</desc>
+  <programme start="20261215014500 +0000" stop="20261215074500 +0000" channel="Calcio_Frosinone.custom">
+    <title lang="en">Next game: Lazio at Frosinone, Fri 12/18 11:30 AM CT</title>
+    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203060000 +0000" stop="20261203120000 +0000" channel="Calcio_Genoa.custom">
@@ -2028,24 +2020,31 @@
     <desc lang="en">Next Serie A game: Genoa at Atalanta on Monday, December 14, 2026 at 11:30 AM CT (18:30 in Italy). New Balance Arena, Bergamo.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202060000 +0000" stop="20261202120000 +0000" channel="Calcio_Inter.custom">
-    <title lang="en">Next game: Inter at Frosinone, Sat 12/5 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Inter at Frosinone on Saturday, December 5, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Benito Stirpe, Frosinone. Last game: Inter 4-0 Genoa (Nov 28).</desc>
+  <programme start="20261214113000 +0000" stop="20261214173000 +0000" channel="Calcio_Genoa.custom">
+    <title lang="en">Next game: Genoa at Atalanta, Mon 12/14 11:30 AM CT</title>
+    <desc lang="en">Next Serie A game: Genoa at Atalanta on Monday, December 14, 2026 at 11:30 AM CT (18:30 in Italy). New Balance Arena, Bergamo.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202120000 +0000" stop="20261202180000 +0000" channel="Calcio_Inter.custom">
-    <title lang="en">Next game: Inter at Frosinone, Sat 12/5 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Inter at Frosinone on Saturday, December 5, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Benito Stirpe, Frosinone. Last game: Inter 4-0 Genoa (Nov 28).</desc>
+  <programme start="20261214173000 +0000" stop="20261214193000 +0000" channel="Calcio_Genoa.custom">
+    <title lang="en">Genoa at Atalanta</title>
+    <sub-title lang="en">Serie A, live on DAZN</sub-title>
+    <desc lang="en">Serie A. Genoa at Atalanta. New Balance Arena, Bergamo. Kickoff 11:30 AM CT (18:30 in Italy).</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Soccer</category>
+  </programme>
+  <programme start="20261214193000 +0000" stop="20261214233000 +0000" channel="Calcio_Genoa.custom">
+    <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202180000 +0000" stop="20261203000000 +0000" channel="Calcio_Inter.custom">
-    <title lang="en">Next game: Inter at Frosinone, Sat 12/5 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Inter at Frosinone on Saturday, December 5, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Benito Stirpe, Frosinone. Last game: Inter 4-0 Genoa (Nov 28).</desc>
+  <programme start="20261214233000 +0000" stop="20261215053000 +0000" channel="Calcio_Genoa.custom">
+    <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261203000000 +0000" stop="20261203060000 +0000" channel="Calcio_Inter.custom">
-    <title lang="en">Next game: Inter at Frosinone, Sat 12/5 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Inter at Frosinone on Saturday, December 5, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Benito Stirpe, Frosinone. Last game: Inter 4-0 Genoa (Nov 28).</desc>
+  <programme start="20261215053000 +0000" stop="20261215113000 +0000" channel="Calcio_Genoa.custom">
+    <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203060000 +0000" stop="20261203120000 +0000" channel="Calcio_Inter.custom">
@@ -2287,24 +2286,24 @@
     <desc lang="en">Next Serie A game: Inter at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202060000 +0000" stop="20261202120000 +0000" channel="Calcio_Juventus.custom">
-    <title lang="en">Next game: Udinese at Juventus, Sun 12/6 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Juventus on Sunday, December 6, 2026 at 11:00 AM CT (18:00 in Italy). Allianz Stadium, Torino. Last game: Como 3-0 Juventus (Nov 29).</desc>
+  <programme start="20261214080000 +0000" stop="20261214140000 +0000" channel="Calcio_Inter.custom">
+    <title lang="en">Next game: Inter at Lecce, Fri 12/18 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Inter at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202120000 +0000" stop="20261202180000 +0000" channel="Calcio_Juventus.custom">
-    <title lang="en">Next game: Udinese at Juventus, Sun 12/6 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Juventus on Sunday, December 6, 2026 at 11:00 AM CT (18:00 in Italy). Allianz Stadium, Torino. Last game: Como 3-0 Juventus (Nov 29).</desc>
+  <programme start="20261214140000 +0000" stop="20261214200000 +0000" channel="Calcio_Inter.custom">
+    <title lang="en">Next game: Inter at Lecce, Fri 12/18 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Inter at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202180000 +0000" stop="20261203000000 +0000" channel="Calcio_Juventus.custom">
-    <title lang="en">Next game: Udinese at Juventus, Sun 12/6 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Juventus on Sunday, December 6, 2026 at 11:00 AM CT (18:00 in Italy). Allianz Stadium, Torino. Last game: Como 3-0 Juventus (Nov 29).</desc>
+  <programme start="20261214200000 +0000" stop="20261215020000 +0000" channel="Calcio_Inter.custom">
+    <title lang="en">Next game: Inter at Lecce, Fri 12/18 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Inter at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261203000000 +0000" stop="20261203060000 +0000" channel="Calcio_Juventus.custom">
-    <title lang="en">Next game: Udinese at Juventus, Sun 12/6 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Juventus on Sunday, December 6, 2026 at 11:00 AM CT (18:00 in Italy). Allianz Stadium, Torino. Last game: Como 3-0 Juventus (Nov 29).</desc>
+  <programme start="20261215020000 +0000" stop="20261215080000 +0000" channel="Calcio_Inter.custom">
+    <title lang="en">Next game: Inter at Lecce, Fri 12/18 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Inter at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203060000 +0000" stop="20261203120000 +0000" channel="Calcio_Juventus.custom">
@@ -2539,24 +2538,31 @@
     <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202060000 +0000" stop="20261202120000 +0000" channel="Calcio_Lazio.custom">
-    <title lang="en">Next game: Atalanta at Lazio, Sun 12/6 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Lazio on Sunday, December 6, 2026 at 8:00 AM CT (15:00 in Italy). Olimpico, Roma. Last game: Torino 1-2 Lazio (Nov 28).</desc>
+  <programme start="20261214110000 +0000" stop="20261214170000 +0000" channel="Calcio_Juventus.custom">
+    <title lang="en">Next game: Monza at Juventus, Mon 12/14 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202120000 +0000" stop="20261202180000 +0000" channel="Calcio_Lazio.custom">
-    <title lang="en">Next game: Atalanta at Lazio, Sun 12/6 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Lazio on Sunday, December 6, 2026 at 8:00 AM CT (15:00 in Italy). Olimpico, Roma. Last game: Torino 1-2 Lazio (Nov 28).</desc>
+  <programme start="20261214170000 +0000" stop="20261214194500 +0000" channel="Calcio_Juventus.custom">
+    <title lang="en">Next game: Monza at Juventus, Mon 12/14 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202180000 +0000" stop="20261203000000 +0000" channel="Calcio_Lazio.custom">
-    <title lang="en">Next game: Atalanta at Lazio, Sun 12/6 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Lazio on Sunday, December 6, 2026 at 8:00 AM CT (15:00 in Italy). Olimpico, Roma. Last game: Torino 1-2 Lazio (Nov 28).</desc>
+  <programme start="20261214194500 +0000" stop="20261214214500 +0000" channel="Calcio_Juventus.custom">
+    <title lang="en">Monza at Juventus</title>
+    <sub-title lang="en">Serie A, live on DAZN</sub-title>
+    <desc lang="en">Serie A. Monza at Juventus. Allianz Stadium, Torino. Kickoff 1:45 PM CT (20:45 in Italy).</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Soccer</category>
+  </programme>
+  <programme start="20261214214500 +0000" stop="20261215014500 +0000" channel="Calcio_Juventus.custom">
+    <title lang="en">Next game: Juventus at Roma, Sat 12/19 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Juventus at Roma on Saturday, December 19, 2026 at 1:45 PM CT (20:45 in Italy). Olimpico, Roma.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261203000000 +0000" stop="20261203060000 +0000" channel="Calcio_Lazio.custom">
-    <title lang="en">Next game: Atalanta at Lazio, Sun 12/6 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Lazio on Sunday, December 6, 2026 at 8:00 AM CT (15:00 in Italy). Olimpico, Roma. Last game: Torino 1-2 Lazio (Nov 28).</desc>
+  <programme start="20261215014500 +0000" stop="20261215074500 +0000" channel="Calcio_Juventus.custom">
+    <title lang="en">Next game: Juventus at Roma, Sat 12/19 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Juventus at Roma on Saturday, December 19, 2026 at 1:45 PM CT (20:45 in Italy). Olimpico, Roma.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203060000 +0000" stop="20261203120000 +0000" channel="Calcio_Lazio.custom">
@@ -2803,24 +2809,24 @@
     <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202060000 +0000" stop="20261202120000 +0000" channel="Calcio_Lecce.custom">
-    <title lang="en">Next game: Lecce at Napoli, Sat 12/5 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Lecce at Napoli on Saturday, December 5, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Diego Armando Maradona, Napoli. Last game: Lecce 1-2 Atalanta (Nov 30).</desc>
+  <programme start="20261214113000 +0000" stop="20261214173000 +0000" channel="Calcio_Lazio.custom">
+    <title lang="en">Next game: Lazio at Frosinone, Fri 12/18 11:30 AM CT</title>
+    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202120000 +0000" stop="20261202180000 +0000" channel="Calcio_Lecce.custom">
-    <title lang="en">Next game: Lecce at Napoli, Sat 12/5 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Lecce at Napoli on Saturday, December 5, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Diego Armando Maradona, Napoli. Last game: Lecce 1-2 Atalanta (Nov 30).</desc>
+  <programme start="20261214173000 +0000" stop="20261214233000 +0000" channel="Calcio_Lazio.custom">
+    <title lang="en">Next game: Lazio at Frosinone, Fri 12/18 11:30 AM CT</title>
+    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202180000 +0000" stop="20261203000000 +0000" channel="Calcio_Lecce.custom">
-    <title lang="en">Next game: Lecce at Napoli, Sat 12/5 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Lecce at Napoli on Saturday, December 5, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Diego Armando Maradona, Napoli. Last game: Lecce 1-2 Atalanta (Nov 30).</desc>
+  <programme start="20261214233000 +0000" stop="20261215053000 +0000" channel="Calcio_Lazio.custom">
+    <title lang="en">Next game: Lazio at Frosinone, Fri 12/18 11:30 AM CT</title>
+    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261203000000 +0000" stop="20261203060000 +0000" channel="Calcio_Lecce.custom">
-    <title lang="en">Next game: Lecce at Napoli, Sat 12/5 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Lecce at Napoli on Saturday, December 5, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Diego Armando Maradona, Napoli. Last game: Lecce 1-2 Atalanta (Nov 30).</desc>
+  <programme start="20261215053000 +0000" stop="20261215113000 +0000" channel="Calcio_Lazio.custom">
+    <title lang="en">Next game: Lazio at Frosinone, Fri 12/18 11:30 AM CT</title>
+    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203060000 +0000" stop="20261203120000 +0000" channel="Calcio_Lecce.custom">
@@ -3067,24 +3073,24 @@
     <desc lang="en">Next Serie A game: Inter at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202060000 +0000" stop="20261202120000 +0000" channel="Calcio_Milan.custom">
-    <title lang="en">Next game: Parma at Milan, Sun 12/6 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Parma at Milan on Sunday, December 6, 2026 at 1:45 PM CT (20:45 in Italy). San Siro, Milano. Last game: Cagliari 0-1 Milan (Nov 30).</desc>
+  <programme start="20261214110000 +0000" stop="20261214170000 +0000" channel="Calcio_Lecce.custom">
+    <title lang="en">Next game: Inter at Lecce, Fri 12/18 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Inter at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202120000 +0000" stop="20261202180000 +0000" channel="Calcio_Milan.custom">
-    <title lang="en">Next game: Parma at Milan, Sun 12/6 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Parma at Milan on Sunday, December 6, 2026 at 1:45 PM CT (20:45 in Italy). San Siro, Milano. Last game: Cagliari 0-1 Milan (Nov 30).</desc>
+  <programme start="20261214170000 +0000" stop="20261214230000 +0000" channel="Calcio_Lecce.custom">
+    <title lang="en">Next game: Inter at Lecce, Fri 12/18 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Inter at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202180000 +0000" stop="20261203000000 +0000" channel="Calcio_Milan.custom">
-    <title lang="en">Next game: Parma at Milan, Sun 12/6 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Parma at Milan on Sunday, December 6, 2026 at 1:45 PM CT (20:45 in Italy). San Siro, Milano. Last game: Cagliari 0-1 Milan (Nov 30).</desc>
+  <programme start="20261214230000 +0000" stop="20261215050000 +0000" channel="Calcio_Lecce.custom">
+    <title lang="en">Next game: Inter at Lecce, Fri 12/18 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Inter at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261203000000 +0000" stop="20261203060000 +0000" channel="Calcio_Milan.custom">
-    <title lang="en">Next game: Parma at Milan, Sun 12/6 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Parma at Milan on Sunday, December 6, 2026 at 1:45 PM CT (20:45 in Italy). San Siro, Milano. Last game: Cagliari 0-1 Milan (Nov 30).</desc>
+  <programme start="20261215050000 +0000" stop="20261215110000 +0000" channel="Calcio_Lecce.custom">
+    <title lang="en">Next game: Inter at Lecce, Fri 12/18 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Inter at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203060000 +0000" stop="20261203120000 +0000" channel="Calcio_Milan.custom">
@@ -3326,24 +3332,24 @@
     <desc lang="en">Next Serie A game: Como at Milan on Saturday, December 19, 2026 at 11:00 AM CT (18:00 in Italy). San Siro, Milano.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202060000 +0000" stop="20261202120000 +0000" channel="Calcio_Monza.custom">
-    <title lang="en">Next game: Como at Monza, Sat 12/5 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Como at Monza on Saturday, December 5, 2026 at 8:00 AM CT (15:00 in Italy). U-Power Stadium, Monza. Last game: Roma 4-0 Monza (Nov 29).</desc>
+  <programme start="20261214074500 +0000" stop="20261214134500 +0000" channel="Calcio_Milan.custom">
+    <title lang="en">Next game: Como at Milan, Sat 12/19 11:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Como at Milan on Saturday, December 19, 2026 at 11:00 AM CT (18:00 in Italy). San Siro, Milano.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202120000 +0000" stop="20261202180000 +0000" channel="Calcio_Monza.custom">
-    <title lang="en">Next game: Como at Monza, Sat 12/5 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Como at Monza on Saturday, December 5, 2026 at 8:00 AM CT (15:00 in Italy). U-Power Stadium, Monza. Last game: Roma 4-0 Monza (Nov 29).</desc>
+  <programme start="20261214134500 +0000" stop="20261214194500 +0000" channel="Calcio_Milan.custom">
+    <title lang="en">Next game: Como at Milan, Sat 12/19 11:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Como at Milan on Saturday, December 19, 2026 at 11:00 AM CT (18:00 in Italy). San Siro, Milano.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202180000 +0000" stop="20261203000000 +0000" channel="Calcio_Monza.custom">
-    <title lang="en">Next game: Como at Monza, Sat 12/5 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Como at Monza on Saturday, December 5, 2026 at 8:00 AM CT (15:00 in Italy). U-Power Stadium, Monza. Last game: Roma 4-0 Monza (Nov 29).</desc>
+  <programme start="20261214194500 +0000" stop="20261215014500 +0000" channel="Calcio_Milan.custom">
+    <title lang="en">Next game: Como at Milan, Sat 12/19 11:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Como at Milan on Saturday, December 19, 2026 at 11:00 AM CT (18:00 in Italy). San Siro, Milano.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261203000000 +0000" stop="20261203060000 +0000" channel="Calcio_Monza.custom">
-    <title lang="en">Next game: Como at Monza, Sat 12/5 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Como at Monza on Saturday, December 5, 2026 at 8:00 AM CT (15:00 in Italy). U-Power Stadium, Monza. Last game: Roma 4-0 Monza (Nov 29).</desc>
+  <programme start="20261215014500 +0000" stop="20261215074500 +0000" channel="Calcio_Milan.custom">
+    <title lang="en">Next game: Como at Milan, Sat 12/19 11:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Como at Milan on Saturday, December 19, 2026 at 11:00 AM CT (18:00 in Italy). San Siro, Milano.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203060000 +0000" stop="20261203120000 +0000" channel="Calcio_Monza.custom">
@@ -3578,24 +3584,31 @@
     <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202060000 +0000" stop="20261202120000 +0000" channel="Calcio_Napoli.custom">
-    <title lang="en">Next game: Lecce at Napoli, Sat 12/5 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Lecce at Napoli on Saturday, December 5, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Diego Armando Maradona, Napoli. Last game: Sassuolo 0-0 Napoli (Nov 29).</desc>
+  <programme start="20261214080000 +0000" stop="20261214140000 +0000" channel="Calcio_Monza.custom">
+    <title lang="en">Next game: Monza at Juventus, Mon 12/14 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202120000 +0000" stop="20261202180000 +0000" channel="Calcio_Napoli.custom">
-    <title lang="en">Next game: Lecce at Napoli, Sat 12/5 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Lecce at Napoli on Saturday, December 5, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Diego Armando Maradona, Napoli. Last game: Sassuolo 0-0 Napoli (Nov 29).</desc>
+  <programme start="20261214140000 +0000" stop="20261214194500 +0000" channel="Calcio_Monza.custom">
+    <title lang="en">Next game: Monza at Juventus, Mon 12/14 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202180000 +0000" stop="20261203000000 +0000" channel="Calcio_Napoli.custom">
-    <title lang="en">Next game: Lecce at Napoli, Sat 12/5 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Lecce at Napoli on Saturday, December 5, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Diego Armando Maradona, Napoli. Last game: Sassuolo 0-0 Napoli (Nov 29).</desc>
+  <programme start="20261214194500 +0000" stop="20261214214500 +0000" channel="Calcio_Monza.custom">
+    <title lang="en">Monza at Juventus</title>
+    <sub-title lang="en">Serie A, live on DAZN</sub-title>
+    <desc lang="en">Serie A. Monza at Juventus. Allianz Stadium, Torino. Kickoff 1:45 PM CT (20:45 in Italy).</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Soccer</category>
+  </programme>
+  <programme start="20261214214500 +0000" stop="20261215014500 +0000" channel="Calcio_Monza.custom">
+    <title lang="en">Next game: Monza at Venezia, Sun 12/20 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Monza at Venezia on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Pier Luigi Penzo, Venezia.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261203000000 +0000" stop="20261203060000 +0000" channel="Calcio_Napoli.custom">
-    <title lang="en">Next game: Lecce at Napoli, Sat 12/5 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Lecce at Napoli on Saturday, December 5, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Diego Armando Maradona, Napoli. Last game: Sassuolo 0-0 Napoli (Nov 29).</desc>
+  <programme start="20261215014500 +0000" stop="20261215074500 +0000" channel="Calcio_Monza.custom">
+    <title lang="en">Next game: Monza at Venezia, Sun 12/20 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Monza at Venezia on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Pier Luigi Penzo, Venezia.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203060000 +0000" stop="20261203120000 +0000" channel="Calcio_Napoli.custom">
@@ -3837,24 +3850,24 @@
     <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202060000 +0000" stop="20261202120000 +0000" channel="Calcio_Parma.custom">
-    <title lang="en">Next game: Parma at Milan, Sun 12/6 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Parma at Milan on Sunday, December 6, 2026 at 1:45 PM CT (20:45 in Italy). San Siro, Milano. Last game: Frosinone 3-0 Parma (Nov 28).</desc>
+  <programme start="20261214074500 +0000" stop="20261214134500 +0000" channel="Calcio_Napoli.custom">
+    <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202120000 +0000" stop="20261202180000 +0000" channel="Calcio_Parma.custom">
-    <title lang="en">Next game: Parma at Milan, Sun 12/6 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Parma at Milan on Sunday, December 6, 2026 at 1:45 PM CT (20:45 in Italy). San Siro, Milano. Last game: Frosinone 3-0 Parma (Nov 28).</desc>
+  <programme start="20261214134500 +0000" stop="20261214194500 +0000" channel="Calcio_Napoli.custom">
+    <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202180000 +0000" stop="20261203000000 +0000" channel="Calcio_Parma.custom">
-    <title lang="en">Next game: Parma at Milan, Sun 12/6 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Parma at Milan on Sunday, December 6, 2026 at 1:45 PM CT (20:45 in Italy). San Siro, Milano. Last game: Frosinone 3-0 Parma (Nov 28).</desc>
+  <programme start="20261214194500 +0000" stop="20261215014500 +0000" channel="Calcio_Napoli.custom">
+    <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261203000000 +0000" stop="20261203060000 +0000" channel="Calcio_Parma.custom">
-    <title lang="en">Next game: Parma at Milan, Sun 12/6 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Parma at Milan on Sunday, December 6, 2026 at 1:45 PM CT (20:45 in Italy). San Siro, Milano. Last game: Frosinone 3-0 Parma (Nov 28).</desc>
+  <programme start="20261215014500 +0000" stop="20261215074500 +0000" channel="Calcio_Napoli.custom">
+    <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203060000 +0000" stop="20261203120000 +0000" channel="Calcio_Parma.custom">
@@ -4101,24 +4114,24 @@
     <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202060000 +0000" stop="20261202120000 +0000" channel="Calcio_Roma.custom">
-    <title lang="en">Next game: Roma at Bologna, Fri 12/4 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Roma at Bologna on Friday, December 4, 2026 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Roma 4-0 Monza (Nov 29).</desc>
+  <programme start="20261214110000 +0000" stop="20261214170000 +0000" channel="Calcio_Parma.custom">
+    <title lang="en">Next game: Parma at Sassuolo, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202120000 +0000" stop="20261202180000 +0000" channel="Calcio_Roma.custom">
-    <title lang="en">Next game: Roma at Bologna, Fri 12/4 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Roma at Bologna on Friday, December 4, 2026 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Roma 4-0 Monza (Nov 29).</desc>
+  <programme start="20261214170000 +0000" stop="20261214230000 +0000" channel="Calcio_Parma.custom">
+    <title lang="en">Next game: Parma at Sassuolo, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202180000 +0000" stop="20261203000000 +0000" channel="Calcio_Roma.custom">
-    <title lang="en">Next game: Roma at Bologna, Fri 12/4 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Roma at Bologna on Friday, December 4, 2026 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Roma 4-0 Monza (Nov 29).</desc>
+  <programme start="20261214230000 +0000" stop="20261215050000 +0000" channel="Calcio_Parma.custom">
+    <title lang="en">Next game: Parma at Sassuolo, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261203000000 +0000" stop="20261203060000 +0000" channel="Calcio_Roma.custom">
-    <title lang="en">Next game: Roma at Bologna, Fri 12/4 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Roma at Bologna on Friday, December 4, 2026 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Roma 4-0 Monza (Nov 29).</desc>
+  <programme start="20261215050000 +0000" stop="20261215110000 +0000" channel="Calcio_Parma.custom">
+    <title lang="en">Next game: Parma at Sassuolo, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203060000 +0000" stop="20261203120000 +0000" channel="Calcio_Roma.custom">
@@ -4365,24 +4378,24 @@
     <desc lang="en">Next Serie A game: Juventus at Roma on Saturday, December 19, 2026 at 1:45 PM CT (20:45 in Italy). Olimpico, Roma.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202060000 +0000" stop="20261202120000 +0000" channel="Calcio_Sassuolo.custom">
-    <title lang="en">Next game: Sassuolo at Venezia, Mon 12/7 11:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Sassuolo at Venezia on Monday, December 7, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Pier Luigi Penzo, Venezia. Last game: Sassuolo 0-0 Napoli (Nov 29).</desc>
+  <programme start="20261214113000 +0000" stop="20261214173000 +0000" channel="Calcio_Roma.custom">
+    <title lang="en">Next game: Juventus at Roma, Sat 12/19 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Juventus at Roma on Saturday, December 19, 2026 at 1:45 PM CT (20:45 in Italy). Olimpico, Roma.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202120000 +0000" stop="20261202180000 +0000" channel="Calcio_Sassuolo.custom">
-    <title lang="en">Next game: Sassuolo at Venezia, Mon 12/7 11:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Sassuolo at Venezia on Monday, December 7, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Pier Luigi Penzo, Venezia. Last game: Sassuolo 0-0 Napoli (Nov 29).</desc>
+  <programme start="20261214173000 +0000" stop="20261214233000 +0000" channel="Calcio_Roma.custom">
+    <title lang="en">Next game: Juventus at Roma, Sat 12/19 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Juventus at Roma on Saturday, December 19, 2026 at 1:45 PM CT (20:45 in Italy). Olimpico, Roma.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202180000 +0000" stop="20261203000000 +0000" channel="Calcio_Sassuolo.custom">
-    <title lang="en">Next game: Sassuolo at Venezia, Mon 12/7 11:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Sassuolo at Venezia on Monday, December 7, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Pier Luigi Penzo, Venezia. Last game: Sassuolo 0-0 Napoli (Nov 29).</desc>
+  <programme start="20261214233000 +0000" stop="20261215053000 +0000" channel="Calcio_Roma.custom">
+    <title lang="en">Next game: Juventus at Roma, Sat 12/19 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Juventus at Roma on Saturday, December 19, 2026 at 1:45 PM CT (20:45 in Italy). Olimpico, Roma.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261203000000 +0000" stop="20261203060000 +0000" channel="Calcio_Sassuolo.custom">
-    <title lang="en">Next game: Sassuolo at Venezia, Mon 12/7 11:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Sassuolo at Venezia on Monday, December 7, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Pier Luigi Penzo, Venezia. Last game: Sassuolo 0-0 Napoli (Nov 29).</desc>
+  <programme start="20261215053000 +0000" stop="20261215113000 +0000" channel="Calcio_Roma.custom">
+    <title lang="en">Next game: Juventus at Roma, Sat 12/19 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Juventus at Roma on Saturday, December 19, 2026 at 1:45 PM CT (20:45 in Italy). Olimpico, Roma.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203060000 +0000" stop="20261203120000 +0000" channel="Calcio_Sassuolo.custom">
@@ -4624,24 +4637,24 @@
     <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202060000 +0000" stop="20261202120000 +0000" channel="Calcio_Torino.custom">
-    <title lang="en">Next game: Torino at Genoa, Sun 12/6 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Torino at Genoa on Sunday, December 6, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Luigi Ferraris, Genova. Last game: Torino 1-2 Lazio (Nov 28).</desc>
+  <programme start="20261214110000 +0000" stop="20261214170000 +0000" channel="Calcio_Sassuolo.custom">
+    <title lang="en">Next game: Parma at Sassuolo, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202120000 +0000" stop="20261202180000 +0000" channel="Calcio_Torino.custom">
-    <title lang="en">Next game: Torino at Genoa, Sun 12/6 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Torino at Genoa on Sunday, December 6, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Luigi Ferraris, Genova. Last game: Torino 1-2 Lazio (Nov 28).</desc>
+  <programme start="20261214170000 +0000" stop="20261214230000 +0000" channel="Calcio_Sassuolo.custom">
+    <title lang="en">Next game: Parma at Sassuolo, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202180000 +0000" stop="20261203000000 +0000" channel="Calcio_Torino.custom">
-    <title lang="en">Next game: Torino at Genoa, Sun 12/6 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Torino at Genoa on Sunday, December 6, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Luigi Ferraris, Genova. Last game: Torino 1-2 Lazio (Nov 28).</desc>
+  <programme start="20261214230000 +0000" stop="20261215050000 +0000" channel="Calcio_Sassuolo.custom">
+    <title lang="en">Next game: Parma at Sassuolo, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261203000000 +0000" stop="20261203060000 +0000" channel="Calcio_Torino.custom">
-    <title lang="en">Next game: Torino at Genoa, Sun 12/6 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Torino at Genoa on Sunday, December 6, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Luigi Ferraris, Genova. Last game: Torino 1-2 Lazio (Nov 28).</desc>
+  <programme start="20261215050000 +0000" stop="20261215110000 +0000" channel="Calcio_Sassuolo.custom">
+    <title lang="en">Next game: Parma at Sassuolo, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203060000 +0000" stop="20261203120000 +0000" channel="Calcio_Torino.custom">
@@ -4883,24 +4896,24 @@
     <desc lang="en">Next Serie A game: Cagliari at Torino on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202060000 +0000" stop="20261202120000 +0000" channel="Calcio_Udinese.custom">
-    <title lang="en">Next game: Udinese at Juventus, Sun 12/6 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Juventus on Sunday, December 6, 2026 at 11:00 AM CT (18:00 in Italy). Allianz Stadium, Torino. Last game: Udinese 1-0 Fiorentina (Nov 29).</desc>
+  <programme start="20261214080000 +0000" stop="20261214140000 +0000" channel="Calcio_Torino.custom">
+    <title lang="en">Next game: Cagliari at Torino, Sun 12/20 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Cagliari at Torino on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202120000 +0000" stop="20261202180000 +0000" channel="Calcio_Udinese.custom">
-    <title lang="en">Next game: Udinese at Juventus, Sun 12/6 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Juventus on Sunday, December 6, 2026 at 11:00 AM CT (18:00 in Italy). Allianz Stadium, Torino. Last game: Udinese 1-0 Fiorentina (Nov 29).</desc>
+  <programme start="20261214140000 +0000" stop="20261214200000 +0000" channel="Calcio_Torino.custom">
+    <title lang="en">Next game: Cagliari at Torino, Sun 12/20 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Cagliari at Torino on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202180000 +0000" stop="20261203000000 +0000" channel="Calcio_Udinese.custom">
-    <title lang="en">Next game: Udinese at Juventus, Sun 12/6 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Juventus on Sunday, December 6, 2026 at 11:00 AM CT (18:00 in Italy). Allianz Stadium, Torino. Last game: Udinese 1-0 Fiorentina (Nov 29).</desc>
+  <programme start="20261214200000 +0000" stop="20261215020000 +0000" channel="Calcio_Torino.custom">
+    <title lang="en">Next game: Cagliari at Torino, Sun 12/20 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Cagliari at Torino on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261203000000 +0000" stop="20261203060000 +0000" channel="Calcio_Udinese.custom">
-    <title lang="en">Next game: Udinese at Juventus, Sun 12/6 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Juventus on Sunday, December 6, 2026 at 11:00 AM CT (18:00 in Italy). Allianz Stadium, Torino. Last game: Udinese 1-0 Fiorentina (Nov 29).</desc>
+  <programme start="20261215020000 +0000" stop="20261215080000 +0000" channel="Calcio_Torino.custom">
+    <title lang="en">Next game: Cagliari at Torino, Sun 12/20 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Cagliari at Torino on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203060000 +0000" stop="20261203120000 +0000" channel="Calcio_Udinese.custom">
@@ -5142,24 +5155,24 @@
     <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202060000 +0000" stop="20261202120000 +0000" channel="Calcio_Venezia.custom">
-    <title lang="en">Next game: Sassuolo at Venezia, Mon 12/7 11:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Sassuolo at Venezia on Monday, December 7, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Pier Luigi Penzo, Venezia. Last game: Venezia 0-0 Bologna (Nov 27).</desc>
+  <programme start="20261214074500 +0000" stop="20261214134500 +0000" channel="Calcio_Udinese.custom">
+    <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202120000 +0000" stop="20261202180000 +0000" channel="Calcio_Venezia.custom">
-    <title lang="en">Next game: Sassuolo at Venezia, Mon 12/7 11:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Sassuolo at Venezia on Monday, December 7, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Pier Luigi Penzo, Venezia. Last game: Venezia 0-0 Bologna (Nov 27).</desc>
+  <programme start="20261214134500 +0000" stop="20261214194500 +0000" channel="Calcio_Udinese.custom">
+    <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202180000 +0000" stop="20261203000000 +0000" channel="Calcio_Venezia.custom">
-    <title lang="en">Next game: Sassuolo at Venezia, Mon 12/7 11:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Sassuolo at Venezia on Monday, December 7, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Pier Luigi Penzo, Venezia. Last game: Venezia 0-0 Bologna (Nov 27).</desc>
+  <programme start="20261214194500 +0000" stop="20261215014500 +0000" channel="Calcio_Udinese.custom">
+    <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261203000000 +0000" stop="20261203060000 +0000" channel="Calcio_Venezia.custom">
-    <title lang="en">Next game: Sassuolo at Venezia, Mon 12/7 11:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Sassuolo at Venezia on Monday, December 7, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Pier Luigi Penzo, Venezia. Last game: Venezia 0-0 Bologna (Nov 27).</desc>
+  <programme start="20261215014500 +0000" stop="20261215074500 +0000" channel="Calcio_Udinese.custom">
+    <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203060000 +0000" stop="20261203120000 +0000" channel="Calcio_Venezia.custom">
@@ -5401,24 +5414,24 @@
     <desc lang="en">Next Serie A game: Monza at Venezia on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Pier Luigi Penzo, Venezia.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202060000 +0000" stop="20261202120000 +0000" channel="Calcio_Arezzo.custom">
-    <title lang="en">Next game: Arezzo at Modena, Sat 12/5 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Arezzo at Modena on Saturday, December 5, 2026 at 8:00 AM CT (15:00 in Italy). Alberto Braglia, Modena. Last game: Arezzo 1-0 Pisa (Nov 29).</desc>
+  <programme start="20261214080000 +0000" stop="20261214140000 +0000" channel="Calcio_Venezia.custom">
+    <title lang="en">Next game: Monza at Venezia, Sun 12/20 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Monza at Venezia on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Pier Luigi Penzo, Venezia.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202120000 +0000" stop="20261202180000 +0000" channel="Calcio_Arezzo.custom">
-    <title lang="en">Next game: Arezzo at Modena, Sat 12/5 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Arezzo at Modena on Saturday, December 5, 2026 at 8:00 AM CT (15:00 in Italy). Alberto Braglia, Modena. Last game: Arezzo 1-0 Pisa (Nov 29).</desc>
+  <programme start="20261214140000 +0000" stop="20261214200000 +0000" channel="Calcio_Venezia.custom">
+    <title lang="en">Next game: Monza at Venezia, Sun 12/20 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Monza at Venezia on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Pier Luigi Penzo, Venezia.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202180000 +0000" stop="20261203000000 +0000" channel="Calcio_Arezzo.custom">
-    <title lang="en">Next game: Arezzo at Modena, Sat 12/5 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Arezzo at Modena on Saturday, December 5, 2026 at 8:00 AM CT (15:00 in Italy). Alberto Braglia, Modena. Last game: Arezzo 1-0 Pisa (Nov 29).</desc>
+  <programme start="20261214200000 +0000" stop="20261215020000 +0000" channel="Calcio_Venezia.custom">
+    <title lang="en">Next game: Monza at Venezia, Sun 12/20 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Monza at Venezia on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Pier Luigi Penzo, Venezia.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261203000000 +0000" stop="20261203060000 +0000" channel="Calcio_Arezzo.custom">
-    <title lang="en">Next game: Arezzo at Modena, Sat 12/5 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Arezzo at Modena on Saturday, December 5, 2026 at 8:00 AM CT (15:00 in Italy). Alberto Braglia, Modena. Last game: Arezzo 1-0 Pisa (Nov 29).</desc>
+  <programme start="20261215020000 +0000" stop="20261215080000 +0000" channel="Calcio_Venezia.custom">
+    <title lang="en">Next game: Monza at Venezia, Sun 12/20 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Monza at Venezia on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Pier Luigi Penzo, Venezia.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203060000 +0000" stop="20261203120000 +0000" channel="Calcio_Arezzo.custom">
@@ -5672,24 +5685,24 @@
     <desc lang="en">Next Serie B game: Arezzo at Catanzaro on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Nicola Ceravolo, Catanzaro.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202060000 +0000" stop="20261202120000 +0000" channel="Calcio_Ascoli.custom">
-    <title lang="en">Next game: Ascoli at Mantova, Sat 12/5 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Ascoli at Mantova on Saturday, December 5, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Danilo Martelli, Mantova. Last game: Ascoli 2-0 Virtus Entella (Nov 28).</desc>
+  <programme start="20261214080000 +0000" stop="20261214140000 +0000" channel="Calcio_Arezzo.custom">
+    <title lang="en">Next game: Arezzo at Catanzaro, Sun 12/20 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Arezzo at Catanzaro on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Nicola Ceravolo, Catanzaro.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202120000 +0000" stop="20261202180000 +0000" channel="Calcio_Ascoli.custom">
-    <title lang="en">Next game: Ascoli at Mantova, Sat 12/5 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Ascoli at Mantova on Saturday, December 5, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Danilo Martelli, Mantova. Last game: Ascoli 2-0 Virtus Entella (Nov 28).</desc>
+  <programme start="20261214140000 +0000" stop="20261214200000 +0000" channel="Calcio_Arezzo.custom">
+    <title lang="en">Next game: Arezzo at Catanzaro, Sun 12/20 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Arezzo at Catanzaro on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Nicola Ceravolo, Catanzaro.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202180000 +0000" stop="20261203000000 +0000" channel="Calcio_Ascoli.custom">
-    <title lang="en">Next game: Ascoli at Mantova, Sat 12/5 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Ascoli at Mantova on Saturday, December 5, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Danilo Martelli, Mantova. Last game: Ascoli 2-0 Virtus Entella (Nov 28).</desc>
+  <programme start="20261214200000 +0000" stop="20261215020000 +0000" channel="Calcio_Arezzo.custom">
+    <title lang="en">Next game: Arezzo at Catanzaro, Sun 12/20 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Arezzo at Catanzaro on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Nicola Ceravolo, Catanzaro.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261203000000 +0000" stop="20261203060000 +0000" channel="Calcio_Ascoli.custom">
-    <title lang="en">Next game: Ascoli at Mantova, Sat 12/5 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Ascoli at Mantova on Saturday, December 5, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Danilo Martelli, Mantova. Last game: Ascoli 2-0 Virtus Entella (Nov 28).</desc>
+  <programme start="20261215020000 +0000" stop="20261215080000 +0000" channel="Calcio_Arezzo.custom">
+    <title lang="en">Next game: Arezzo at Catanzaro, Sun 12/20 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Arezzo at Catanzaro on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Nicola Ceravolo, Catanzaro.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203060000 +0000" stop="20261203120000 +0000" channel="Calcio_Ascoli.custom">
@@ -5943,24 +5956,24 @@
     <desc lang="en">Next Serie B game: Modena at Ascoli on Saturday, December 19, 2026 at 12:30 PM CT (19:30 in Italy). Stadio Cino e Lillo Del Duca, Ascoli Piceno.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202060000 +0000" stop="20261202120000 +0000" channel="Calcio_Avellino.custom">
-    <title lang="en">Next game: Südtirol at Avellino, Sun 12/6 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Südtirol at Avellino on Sunday, December 6, 2026 at 8:00 AM CT (15:00 in Italy). Partenio, Avellino. Last game: Catanzaro 2-1 Avellino (Nov 30).</desc>
+  <programme start="20261214080000 +0000" stop="20261214140000 +0000" channel="Calcio_Ascoli.custom">
+    <title lang="en">Next game: Modena at Ascoli, Sat 12/19 12:30 PM CT</title>
+    <desc lang="en">Next Serie B game: Modena at Ascoli on Saturday, December 19, 2026 at 12:30 PM CT (19:30 in Italy). Stadio Cino e Lillo Del Duca, Ascoli Piceno.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202120000 +0000" stop="20261202180000 +0000" channel="Calcio_Avellino.custom">
-    <title lang="en">Next game: Südtirol at Avellino, Sun 12/6 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Südtirol at Avellino on Sunday, December 6, 2026 at 8:00 AM CT (15:00 in Italy). Partenio, Avellino. Last game: Catanzaro 2-1 Avellino (Nov 30).</desc>
+  <programme start="20261214140000 +0000" stop="20261214200000 +0000" channel="Calcio_Ascoli.custom">
+    <title lang="en">Next game: Modena at Ascoli, Sat 12/19 12:30 PM CT</title>
+    <desc lang="en">Next Serie B game: Modena at Ascoli on Saturday, December 19, 2026 at 12:30 PM CT (19:30 in Italy). Stadio Cino e Lillo Del Duca, Ascoli Piceno.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202180000 +0000" stop="20261203000000 +0000" channel="Calcio_Avellino.custom">
-    <title lang="en">Next game: Südtirol at Avellino, Sun 12/6 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Südtirol at Avellino on Sunday, December 6, 2026 at 8:00 AM CT (15:00 in Italy). Partenio, Avellino. Last game: Catanzaro 2-1 Avellino (Nov 30).</desc>
+  <programme start="20261214200000 +0000" stop="20261215020000 +0000" channel="Calcio_Ascoli.custom">
+    <title lang="en">Next game: Modena at Ascoli, Sat 12/19 12:30 PM CT</title>
+    <desc lang="en">Next Serie B game: Modena at Ascoli on Saturday, December 19, 2026 at 12:30 PM CT (19:30 in Italy). Stadio Cino e Lillo Del Duca, Ascoli Piceno.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261203000000 +0000" stop="20261203060000 +0000" channel="Calcio_Avellino.custom">
-    <title lang="en">Next game: Südtirol at Avellino, Sun 12/6 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Südtirol at Avellino on Sunday, December 6, 2026 at 8:00 AM CT (15:00 in Italy). Partenio, Avellino. Last game: Catanzaro 2-1 Avellino (Nov 30).</desc>
+  <programme start="20261215020000 +0000" stop="20261215080000 +0000" channel="Calcio_Ascoli.custom">
+    <title lang="en">Next game: Modena at Ascoli, Sat 12/19 12:30 PM CT</title>
+    <desc lang="en">Next Serie B game: Modena at Ascoli on Saturday, December 19, 2026 at 12:30 PM CT (19:30 in Italy). Stadio Cino e Lillo Del Duca, Ascoli Piceno.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203060000 +0000" stop="20261203120000 +0000" channel="Calcio_Avellino.custom">
@@ -6214,24 +6227,24 @@
     <desc lang="en">Next Serie B game: Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202060000 +0000" stop="20261202120000 +0000" channel="Calcio_Benevento.custom">
-    <title lang="en">Next game: Benevento at Juve Stabia, Sat 12/5 12:30 PM CT</title>
-    <desc lang="en">Next Serie B game: Benevento at Juve Stabia on Saturday, December 5, 2026 at 12:30 PM CT (19:30 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia. Last game: Palermo 3-0 Benevento (Nov 28).</desc>
+  <programme start="20261214101500 +0000" stop="20261214161500 +0000" channel="Calcio_Avellino.custom">
+    <title lang="en">Next game: Avellino at Carrarese, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202120000 +0000" stop="20261202180000 +0000" channel="Calcio_Benevento.custom">
-    <title lang="en">Next game: Benevento at Juve Stabia, Sat 12/5 12:30 PM CT</title>
-    <desc lang="en">Next Serie B game: Benevento at Juve Stabia on Saturday, December 5, 2026 at 12:30 PM CT (19:30 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia. Last game: Palermo 3-0 Benevento (Nov 28).</desc>
+  <programme start="20261214161500 +0000" stop="20261214221500 +0000" channel="Calcio_Avellino.custom">
+    <title lang="en">Next game: Avellino at Carrarese, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202180000 +0000" stop="20261203000000 +0000" channel="Calcio_Benevento.custom">
-    <title lang="en">Next game: Benevento at Juve Stabia, Sat 12/5 12:30 PM CT</title>
-    <desc lang="en">Next Serie B game: Benevento at Juve Stabia on Saturday, December 5, 2026 at 12:30 PM CT (19:30 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia. Last game: Palermo 3-0 Benevento (Nov 28).</desc>
+  <programme start="20261214221500 +0000" stop="20261215041500 +0000" channel="Calcio_Avellino.custom">
+    <title lang="en">Next game: Avellino at Carrarese, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261203000000 +0000" stop="20261203060000 +0000" channel="Calcio_Benevento.custom">
-    <title lang="en">Next game: Benevento at Juve Stabia, Sat 12/5 12:30 PM CT</title>
-    <desc lang="en">Next Serie B game: Benevento at Juve Stabia on Saturday, December 5, 2026 at 12:30 PM CT (19:30 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia. Last game: Palermo 3-0 Benevento (Nov 28).</desc>
+  <programme start="20261215041500 +0000" stop="20261215101500 +0000" channel="Calcio_Avellino.custom">
+    <title lang="en">Next game: Avellino at Carrarese, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203060000 +0000" stop="20261203120000 +0000" channel="Calcio_Benevento.custom">
@@ -6485,24 +6498,24 @@
     <desc lang="en">Next Serie B game: Pisa at Benevento on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Ciro Vigorito, Benevento.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202060000 +0000" stop="20261202120000 +0000" channel="Calcio_Carrarese.custom">
-    <title lang="en">Next game: Carrarese at Cesena, Sat 12/5 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Carrarese at Cesena on Saturday, December 5, 2026 at 8:00 AM CT (15:00 in Italy). Estadio Dino Manuzzi, Cesena. Last game: Carrarese 3-1 Juve Stabia (Nov 28).</desc>
+  <programme start="20261214080000 +0000" stop="20261214140000 +0000" channel="Calcio_Benevento.custom">
+    <title lang="en">Next game: Pisa at Benevento, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Pisa at Benevento on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Ciro Vigorito, Benevento.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202120000 +0000" stop="20261202180000 +0000" channel="Calcio_Carrarese.custom">
-    <title lang="en">Next game: Carrarese at Cesena, Sat 12/5 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Carrarese at Cesena on Saturday, December 5, 2026 at 8:00 AM CT (15:00 in Italy). Estadio Dino Manuzzi, Cesena. Last game: Carrarese 3-1 Juve Stabia (Nov 28).</desc>
+  <programme start="20261214140000 +0000" stop="20261214200000 +0000" channel="Calcio_Benevento.custom">
+    <title lang="en">Next game: Pisa at Benevento, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Pisa at Benevento on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Ciro Vigorito, Benevento.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202180000 +0000" stop="20261203000000 +0000" channel="Calcio_Carrarese.custom">
-    <title lang="en">Next game: Carrarese at Cesena, Sat 12/5 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Carrarese at Cesena on Saturday, December 5, 2026 at 8:00 AM CT (15:00 in Italy). Estadio Dino Manuzzi, Cesena. Last game: Carrarese 3-1 Juve Stabia (Nov 28).</desc>
+  <programme start="20261214200000 +0000" stop="20261215020000 +0000" channel="Calcio_Benevento.custom">
+    <title lang="en">Next game: Pisa at Benevento, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Pisa at Benevento on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Ciro Vigorito, Benevento.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261203000000 +0000" stop="20261203060000 +0000" channel="Calcio_Carrarese.custom">
-    <title lang="en">Next game: Carrarese at Cesena, Sat 12/5 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Carrarese at Cesena on Saturday, December 5, 2026 at 8:00 AM CT (15:00 in Italy). Estadio Dino Manuzzi, Cesena. Last game: Carrarese 3-1 Juve Stabia (Nov 28).</desc>
+  <programme start="20261215020000 +0000" stop="20261215080000 +0000" channel="Calcio_Benevento.custom">
+    <title lang="en">Next game: Pisa at Benevento, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Pisa at Benevento on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Ciro Vigorito, Benevento.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203060000 +0000" stop="20261203120000 +0000" channel="Calcio_Carrarese.custom">
@@ -6751,24 +6764,24 @@
     <desc lang="en">Next Serie B game: Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202060000 +0000" stop="20261202120000 +0000" channel="Calcio_Catanzaro.custom">
-    <title lang="en">Next game: Catanzaro at Cremonese, Sun 12/6 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Catanzaro at Cremonese on Sunday, December 6, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Giovanni Zini, Cremona. Last game: Catanzaro 2-1 Avellino (Nov 30).</desc>
+  <programme start="20261214080000 +0000" stop="20261214140000 +0000" channel="Calcio_Carrarese.custom">
+    <title lang="en">Next game: Avellino at Carrarese, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202120000 +0000" stop="20261202180000 +0000" channel="Calcio_Catanzaro.custom">
-    <title lang="en">Next game: Catanzaro at Cremonese, Sun 12/6 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Catanzaro at Cremonese on Sunday, December 6, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Giovanni Zini, Cremona. Last game: Catanzaro 2-1 Avellino (Nov 30).</desc>
+  <programme start="20261214140000 +0000" stop="20261214200000 +0000" channel="Calcio_Carrarese.custom">
+    <title lang="en">Next game: Avellino at Carrarese, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202180000 +0000" stop="20261203000000 +0000" channel="Calcio_Catanzaro.custom">
-    <title lang="en">Next game: Catanzaro at Cremonese, Sun 12/6 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Catanzaro at Cremonese on Sunday, December 6, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Giovanni Zini, Cremona. Last game: Catanzaro 2-1 Avellino (Nov 30).</desc>
+  <programme start="20261214200000 +0000" stop="20261215020000 +0000" channel="Calcio_Carrarese.custom">
+    <title lang="en">Next game: Avellino at Carrarese, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261203000000 +0000" stop="20261203060000 +0000" channel="Calcio_Catanzaro.custom">
-    <title lang="en">Next game: Catanzaro at Cremonese, Sun 12/6 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Catanzaro at Cremonese on Sunday, December 6, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Giovanni Zini, Cremona. Last game: Catanzaro 2-1 Avellino (Nov 30).</desc>
+  <programme start="20261215020000 +0000" stop="20261215080000 +0000" channel="Calcio_Carrarese.custom">
+    <title lang="en">Next game: Avellino at Carrarese, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203060000 +0000" stop="20261203120000 +0000" channel="Calcio_Catanzaro.custom">
@@ -7017,24 +7030,24 @@
     <desc lang="en">Next Serie B game: Arezzo at Catanzaro on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Nicola Ceravolo, Catanzaro.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202060000 +0000" stop="20261202120000 +0000" channel="Calcio_Cesena.custom">
-    <title lang="en">Next game: Carrarese at Cesena, Sat 12/5 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Carrarese at Cesena on Saturday, December 5, 2026 at 8:00 AM CT (15:00 in Italy). Estadio Dino Manuzzi, Cesena. Last game: Vicenza 1-1 Cesena (Nov 28).</desc>
+  <programme start="20261214063000 +0000" stop="20261214123000 +0000" channel="Calcio_Catanzaro.custom">
+    <title lang="en">Next game: Arezzo at Catanzaro, Sun 12/20 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Arezzo at Catanzaro on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Nicola Ceravolo, Catanzaro.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202120000 +0000" stop="20261202180000 +0000" channel="Calcio_Cesena.custom">
-    <title lang="en">Next game: Carrarese at Cesena, Sat 12/5 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Carrarese at Cesena on Saturday, December 5, 2026 at 8:00 AM CT (15:00 in Italy). Estadio Dino Manuzzi, Cesena. Last game: Vicenza 1-1 Cesena (Nov 28).</desc>
+  <programme start="20261214123000 +0000" stop="20261214183000 +0000" channel="Calcio_Catanzaro.custom">
+    <title lang="en">Next game: Arezzo at Catanzaro, Sun 12/20 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Arezzo at Catanzaro on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Nicola Ceravolo, Catanzaro.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202180000 +0000" stop="20261203000000 +0000" channel="Calcio_Cesena.custom">
-    <title lang="en">Next game: Carrarese at Cesena, Sat 12/5 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Carrarese at Cesena on Saturday, December 5, 2026 at 8:00 AM CT (15:00 in Italy). Estadio Dino Manuzzi, Cesena. Last game: Vicenza 1-1 Cesena (Nov 28).</desc>
+  <programme start="20261214183000 +0000" stop="20261215003000 +0000" channel="Calcio_Catanzaro.custom">
+    <title lang="en">Next game: Arezzo at Catanzaro, Sun 12/20 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Arezzo at Catanzaro on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Nicola Ceravolo, Catanzaro.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261203000000 +0000" stop="20261203060000 +0000" channel="Calcio_Cesena.custom">
-    <title lang="en">Next game: Carrarese at Cesena, Sat 12/5 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Carrarese at Cesena on Saturday, December 5, 2026 at 8:00 AM CT (15:00 in Italy). Estadio Dino Manuzzi, Cesena. Last game: Vicenza 1-1 Cesena (Nov 28).</desc>
+  <programme start="20261215003000 +0000" stop="20261215063000 +0000" channel="Calcio_Catanzaro.custom">
+    <title lang="en">Next game: Arezzo at Catanzaro, Sun 12/20 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Arezzo at Catanzaro on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Nicola Ceravolo, Catanzaro.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203060000 +0000" stop="20261203120000 +0000" channel="Calcio_Cesena.custom">
@@ -7288,24 +7301,24 @@
     <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202060000 +0000" stop="20261202120000 +0000" channel="Calcio_Cremonese.custom">
-    <title lang="en">Next game: Catanzaro at Cremonese, Sun 12/6 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Catanzaro at Cremonese on Sunday, December 6, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Giovanni Zini, Cremona. Last game: Sampdoria 1-2 Cremonese (Nov 29).</desc>
+  <programme start="20261214101500 +0000" stop="20261214161500 +0000" channel="Calcio_Cesena.custom">
+    <title lang="en">Next game: Cesena at Padova, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202120000 +0000" stop="20261202180000 +0000" channel="Calcio_Cremonese.custom">
-    <title lang="en">Next game: Catanzaro at Cremonese, Sun 12/6 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Catanzaro at Cremonese on Sunday, December 6, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Giovanni Zini, Cremona. Last game: Sampdoria 1-2 Cremonese (Nov 29).</desc>
+  <programme start="20261214161500 +0000" stop="20261214221500 +0000" channel="Calcio_Cesena.custom">
+    <title lang="en">Next game: Cesena at Padova, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202180000 +0000" stop="20261203000000 +0000" channel="Calcio_Cremonese.custom">
-    <title lang="en">Next game: Catanzaro at Cremonese, Sun 12/6 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Catanzaro at Cremonese on Sunday, December 6, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Giovanni Zini, Cremona. Last game: Sampdoria 1-2 Cremonese (Nov 29).</desc>
+  <programme start="20261214221500 +0000" stop="20261215041500 +0000" channel="Calcio_Cesena.custom">
+    <title lang="en">Next game: Cesena at Padova, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261203000000 +0000" stop="20261203060000 +0000" channel="Calcio_Cremonese.custom">
-    <title lang="en">Next game: Catanzaro at Cremonese, Sun 12/6 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Catanzaro at Cremonese on Sunday, December 6, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Giovanni Zini, Cremona. Last game: Sampdoria 1-2 Cremonese (Nov 29).</desc>
+  <programme start="20261215041500 +0000" stop="20261215101500 +0000" channel="Calcio_Cesena.custom">
+    <title lang="en">Next game: Cesena at Padova, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203060000 +0000" stop="20261203120000 +0000" channel="Calcio_Cremonese.custom">
@@ -7559,24 +7572,24 @@
     <desc lang="en">Next Serie B game: Cremonese at Hellas Verona on Friday, December 18, 2026 at 1:30 PM CT (20:30 in Italy). Stadio Marcantonio Bentegodi, Verona.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202060000 +0000" stop="20261202120000 +0000" channel="Calcio_Empoli.custom">
-    <title lang="en">Next game: Empoli at Virtus Entella, Sun 12/6 12:30 PM CT</title>
-    <desc lang="en">Next Serie B game: Empoli at Virtus Entella on Sunday, December 6, 2026 at 12:30 PM CT (19:30 in Italy). Comunale Aldo Gastaldi, Chiavari. Last game: Empoli 2-2 Hellas Verona (Nov 28).</desc>
+  <programme start="20261214080000 +0000" stop="20261214140000 +0000" channel="Calcio_Cremonese.custom">
+    <title lang="en">Next game: Cremonese at Hellas Verona, Fri 12/18 1:30 PM CT</title>
+    <desc lang="en">Next Serie B game: Cremonese at Hellas Verona on Friday, December 18, 2026 at 1:30 PM CT (20:30 in Italy). Stadio Marcantonio Bentegodi, Verona.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202120000 +0000" stop="20261202180000 +0000" channel="Calcio_Empoli.custom">
-    <title lang="en">Next game: Empoli at Virtus Entella, Sun 12/6 12:30 PM CT</title>
-    <desc lang="en">Next Serie B game: Empoli at Virtus Entella on Sunday, December 6, 2026 at 12:30 PM CT (19:30 in Italy). Comunale Aldo Gastaldi, Chiavari. Last game: Empoli 2-2 Hellas Verona (Nov 28).</desc>
+  <programme start="20261214140000 +0000" stop="20261214200000 +0000" channel="Calcio_Cremonese.custom">
+    <title lang="en">Next game: Cremonese at Hellas Verona, Fri 12/18 1:30 PM CT</title>
+    <desc lang="en">Next Serie B game: Cremonese at Hellas Verona on Friday, December 18, 2026 at 1:30 PM CT (20:30 in Italy). Stadio Marcantonio Bentegodi, Verona.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202180000 +0000" stop="20261203000000 +0000" channel="Calcio_Empoli.custom">
-    <title lang="en">Next game: Empoli at Virtus Entella, Sun 12/6 12:30 PM CT</title>
-    <desc lang="en">Next Serie B game: Empoli at Virtus Entella on Sunday, December 6, 2026 at 12:30 PM CT (19:30 in Italy). Comunale Aldo Gastaldi, Chiavari. Last game: Empoli 2-2 Hellas Verona (Nov 28).</desc>
+  <programme start="20261214200000 +0000" stop="20261215020000 +0000" channel="Calcio_Cremonese.custom">
+    <title lang="en">Next game: Cremonese at Hellas Verona, Fri 12/18 1:30 PM CT</title>
+    <desc lang="en">Next Serie B game: Cremonese at Hellas Verona on Friday, December 18, 2026 at 1:30 PM CT (20:30 in Italy). Stadio Marcantonio Bentegodi, Verona.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261203000000 +0000" stop="20261203060000 +0000" channel="Calcio_Empoli.custom">
-    <title lang="en">Next game: Empoli at Virtus Entella, Sun 12/6 12:30 PM CT</title>
-    <desc lang="en">Next Serie B game: Empoli at Virtus Entella on Sunday, December 6, 2026 at 12:30 PM CT (19:30 in Italy). Comunale Aldo Gastaldi, Chiavari. Last game: Empoli 2-2 Hellas Verona (Nov 28).</desc>
+  <programme start="20261215020000 +0000" stop="20261215080000 +0000" channel="Calcio_Cremonese.custom">
+    <title lang="en">Next game: Cremonese at Hellas Verona, Fri 12/18 1:30 PM CT</title>
+    <desc lang="en">Next Serie B game: Cremonese at Hellas Verona on Friday, December 18, 2026 at 1:30 PM CT (20:30 in Italy). Stadio Marcantonio Bentegodi, Verona.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203060000 +0000" stop="20261203120000 +0000" channel="Calcio_Empoli.custom">
@@ -7835,24 +7848,24 @@
     <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202060000 +0000" stop="20261202120000 +0000" channel="Calcio_HellasVerona.custom">
-    <title lang="en">Next game: Palermo at Hellas Verona, Sun 12/6 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Palermo at Hellas Verona on Sunday, December 6, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Marcantonio Bentegodi, Verona. Last game: Empoli 2-2 Hellas Verona (Nov 28).</desc>
+  <programme start="20261214101500 +0000" stop="20261214161500 +0000" channel="Calcio_Empoli.custom">
+    <title lang="en">Next game: Sampdoria at Empoli, Sat 12/19 10:15 AM CT</title>
+    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202120000 +0000" stop="20261202180000 +0000" channel="Calcio_HellasVerona.custom">
-    <title lang="en">Next game: Palermo at Hellas Verona, Sun 12/6 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Palermo at Hellas Verona on Sunday, December 6, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Marcantonio Bentegodi, Verona. Last game: Empoli 2-2 Hellas Verona (Nov 28).</desc>
+  <programme start="20261214161500 +0000" stop="20261214221500 +0000" channel="Calcio_Empoli.custom">
+    <title lang="en">Next game: Sampdoria at Empoli, Sat 12/19 10:15 AM CT</title>
+    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202180000 +0000" stop="20261203000000 +0000" channel="Calcio_HellasVerona.custom">
-    <title lang="en">Next game: Palermo at Hellas Verona, Sun 12/6 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Palermo at Hellas Verona on Sunday, December 6, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Marcantonio Bentegodi, Verona. Last game: Empoli 2-2 Hellas Verona (Nov 28).</desc>
+  <programme start="20261214221500 +0000" stop="20261215041500 +0000" channel="Calcio_Empoli.custom">
+    <title lang="en">Next game: Sampdoria at Empoli, Sat 12/19 10:15 AM CT</title>
+    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261203000000 +0000" stop="20261203060000 +0000" channel="Calcio_HellasVerona.custom">
-    <title lang="en">Next game: Palermo at Hellas Verona, Sun 12/6 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Palermo at Hellas Verona on Sunday, December 6, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Marcantonio Bentegodi, Verona. Last game: Empoli 2-2 Hellas Verona (Nov 28).</desc>
+  <programme start="20261215041500 +0000" stop="20261215101500 +0000" channel="Calcio_Empoli.custom">
+    <title lang="en">Next game: Sampdoria at Empoli, Sat 12/19 10:15 AM CT</title>
+    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203060000 +0000" stop="20261203120000 +0000" channel="Calcio_HellasVerona.custom">
@@ -8106,24 +8119,24 @@
     <desc lang="en">Next Serie B game: Cremonese at Hellas Verona on Friday, December 18, 2026 at 1:30 PM CT (20:30 in Italy). Stadio Marcantonio Bentegodi, Verona.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202060000 +0000" stop="20261202120000 +0000" channel="Calcio_JuveStabia.custom">
-    <title lang="en">Next game: Benevento at Juve Stabia, Sat 12/5 12:30 PM CT</title>
-    <desc lang="en">Next Serie B game: Benevento at Juve Stabia on Saturday, December 5, 2026 at 12:30 PM CT (19:30 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia. Last game: Carrarese 3-1 Juve Stabia (Nov 28).</desc>
+  <programme start="20261214080000 +0000" stop="20261214140000 +0000" channel="Calcio_HellasVerona.custom">
+    <title lang="en">Next game: Cremonese at Hellas Verona, Fri 12/18 1:30 PM CT</title>
+    <desc lang="en">Next Serie B game: Cremonese at Hellas Verona on Friday, December 18, 2026 at 1:30 PM CT (20:30 in Italy). Stadio Marcantonio Bentegodi, Verona.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202120000 +0000" stop="20261202180000 +0000" channel="Calcio_JuveStabia.custom">
-    <title lang="en">Next game: Benevento at Juve Stabia, Sat 12/5 12:30 PM CT</title>
-    <desc lang="en">Next Serie B game: Benevento at Juve Stabia on Saturday, December 5, 2026 at 12:30 PM CT (19:30 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia. Last game: Carrarese 3-1 Juve Stabia (Nov 28).</desc>
+  <programme start="20261214140000 +0000" stop="20261214200000 +0000" channel="Calcio_HellasVerona.custom">
+    <title lang="en">Next game: Cremonese at Hellas Verona, Fri 12/18 1:30 PM CT</title>
+    <desc lang="en">Next Serie B game: Cremonese at Hellas Verona on Friday, December 18, 2026 at 1:30 PM CT (20:30 in Italy). Stadio Marcantonio Bentegodi, Verona.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202180000 +0000" stop="20261203000000 +0000" channel="Calcio_JuveStabia.custom">
-    <title lang="en">Next game: Benevento at Juve Stabia, Sat 12/5 12:30 PM CT</title>
-    <desc lang="en">Next Serie B game: Benevento at Juve Stabia on Saturday, December 5, 2026 at 12:30 PM CT (19:30 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia. Last game: Carrarese 3-1 Juve Stabia (Nov 28).</desc>
+  <programme start="20261214200000 +0000" stop="20261215020000 +0000" channel="Calcio_HellasVerona.custom">
+    <title lang="en">Next game: Cremonese at Hellas Verona, Fri 12/18 1:30 PM CT</title>
+    <desc lang="en">Next Serie B game: Cremonese at Hellas Verona on Friday, December 18, 2026 at 1:30 PM CT (20:30 in Italy). Stadio Marcantonio Bentegodi, Verona.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261203000000 +0000" stop="20261203060000 +0000" channel="Calcio_JuveStabia.custom">
-    <title lang="en">Next game: Benevento at Juve Stabia, Sat 12/5 12:30 PM CT</title>
-    <desc lang="en">Next Serie B game: Benevento at Juve Stabia on Saturday, December 5, 2026 at 12:30 PM CT (19:30 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia. Last game: Carrarese 3-1 Juve Stabia (Nov 28).</desc>
+  <programme start="20261215020000 +0000" stop="20261215080000 +0000" channel="Calcio_HellasVerona.custom">
+    <title lang="en">Next game: Cremonese at Hellas Verona, Fri 12/18 1:30 PM CT</title>
+    <desc lang="en">Next Serie B game: Cremonese at Hellas Verona on Friday, December 18, 2026 at 1:30 PM CT (20:30 in Italy). Stadio Marcantonio Bentegodi, Verona.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203060000 +0000" stop="20261203120000 +0000" channel="Calcio_JuveStabia.custom">
@@ -8377,24 +8390,24 @@
     <desc lang="en">Next Serie B game: Mantova at Juve Stabia on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202060000 +0000" stop="20261202120000 +0000" channel="Calcio_Mantova.custom">
-    <title lang="en">Next game: Ascoli at Mantova, Sat 12/5 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Ascoli at Mantova on Saturday, December 5, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Danilo Martelli, Mantova. Last game: Südtirol 0-2 Mantova (Nov 29).</desc>
+  <programme start="20261214080000 +0000" stop="20261214140000 +0000" channel="Calcio_JuveStabia.custom">
+    <title lang="en">Next game: Mantova at Juve Stabia, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Mantova at Juve Stabia on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202120000 +0000" stop="20261202180000 +0000" channel="Calcio_Mantova.custom">
-    <title lang="en">Next game: Ascoli at Mantova, Sat 12/5 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Ascoli at Mantova on Saturday, December 5, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Danilo Martelli, Mantova. Last game: Südtirol 0-2 Mantova (Nov 29).</desc>
+  <programme start="20261214140000 +0000" stop="20261214200000 +0000" channel="Calcio_JuveStabia.custom">
+    <title lang="en">Next game: Mantova at Juve Stabia, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Mantova at Juve Stabia on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202180000 +0000" stop="20261203000000 +0000" channel="Calcio_Mantova.custom">
-    <title lang="en">Next game: Ascoli at Mantova, Sat 12/5 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Ascoli at Mantova on Saturday, December 5, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Danilo Martelli, Mantova. Last game: Südtirol 0-2 Mantova (Nov 29).</desc>
+  <programme start="20261214200000 +0000" stop="20261215020000 +0000" channel="Calcio_JuveStabia.custom">
+    <title lang="en">Next game: Mantova at Juve Stabia, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Mantova at Juve Stabia on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261203000000 +0000" stop="20261203060000 +0000" channel="Calcio_Mantova.custom">
-    <title lang="en">Next game: Ascoli at Mantova, Sat 12/5 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Ascoli at Mantova on Saturday, December 5, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Danilo Martelli, Mantova. Last game: Südtirol 0-2 Mantova (Nov 29).</desc>
+  <programme start="20261215020000 +0000" stop="20261215080000 +0000" channel="Calcio_JuveStabia.custom">
+    <title lang="en">Next game: Mantova at Juve Stabia, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Mantova at Juve Stabia on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203060000 +0000" stop="20261203120000 +0000" channel="Calcio_Mantova.custom">
@@ -8643,24 +8656,24 @@
     <desc lang="en">Next Serie B game: Mantova at Juve Stabia on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202060000 +0000" stop="20261202120000 +0000" channel="Calcio_Modena.custom">
-    <title lang="en">Next game: Arezzo at Modena, Sat 12/5 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Arezzo at Modena on Saturday, December 5, 2026 at 8:00 AM CT (15:00 in Italy). Alberto Braglia, Modena. Last game: Modena 3-0 Padova (Nov 29).</desc>
+  <programme start="20261214080000 +0000" stop="20261214140000 +0000" channel="Calcio_Mantova.custom">
+    <title lang="en">Next game: Mantova at Juve Stabia, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Mantova at Juve Stabia on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202120000 +0000" stop="20261202180000 +0000" channel="Calcio_Modena.custom">
-    <title lang="en">Next game: Arezzo at Modena, Sat 12/5 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Arezzo at Modena on Saturday, December 5, 2026 at 8:00 AM CT (15:00 in Italy). Alberto Braglia, Modena. Last game: Modena 3-0 Padova (Nov 29).</desc>
+  <programme start="20261214140000 +0000" stop="20261214200000 +0000" channel="Calcio_Mantova.custom">
+    <title lang="en">Next game: Mantova at Juve Stabia, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Mantova at Juve Stabia on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202180000 +0000" stop="20261203000000 +0000" channel="Calcio_Modena.custom">
-    <title lang="en">Next game: Arezzo at Modena, Sat 12/5 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Arezzo at Modena on Saturday, December 5, 2026 at 8:00 AM CT (15:00 in Italy). Alberto Braglia, Modena. Last game: Modena 3-0 Padova (Nov 29).</desc>
+  <programme start="20261214200000 +0000" stop="20261215020000 +0000" channel="Calcio_Mantova.custom">
+    <title lang="en">Next game: Mantova at Juve Stabia, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Mantova at Juve Stabia on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261203000000 +0000" stop="20261203060000 +0000" channel="Calcio_Modena.custom">
-    <title lang="en">Next game: Arezzo at Modena, Sat 12/5 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Arezzo at Modena on Saturday, December 5, 2026 at 8:00 AM CT (15:00 in Italy). Alberto Braglia, Modena. Last game: Modena 3-0 Padova (Nov 29).</desc>
+  <programme start="20261215020000 +0000" stop="20261215080000 +0000" channel="Calcio_Mantova.custom">
+    <title lang="en">Next game: Mantova at Juve Stabia, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Mantova at Juve Stabia on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203060000 +0000" stop="20261203120000 +0000" channel="Calcio_Modena.custom">
@@ -8909,24 +8922,24 @@
     <desc lang="en">Next Serie B game: Modena at Ascoli on Saturday, December 19, 2026 at 12:30 PM CT (19:30 in Italy). Stadio Cino e Lillo Del Duca, Ascoli Piceno.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202060000 +0000" stop="20261202120000 +0000" channel="Calcio_Padova.custom">
-    <title lang="en">Next game: Vicenza at Padova, Sat 12/5 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Vicenza at Padova on Saturday, December 5, 2026 at 10:15 AM CT (17:15 in Italy). Euganeo, Padova. Last game: Modena 3-0 Padova (Nov 29).</desc>
+  <programme start="20261214063000 +0000" stop="20261214123000 +0000" channel="Calcio_Modena.custom">
+    <title lang="en">Next game: Modena at Ascoli, Sat 12/19 12:30 PM CT</title>
+    <desc lang="en">Next Serie B game: Modena at Ascoli on Saturday, December 19, 2026 at 12:30 PM CT (19:30 in Italy). Stadio Cino e Lillo Del Duca, Ascoli Piceno.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202120000 +0000" stop="20261202180000 +0000" channel="Calcio_Padova.custom">
-    <title lang="en">Next game: Vicenza at Padova, Sat 12/5 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Vicenza at Padova on Saturday, December 5, 2026 at 10:15 AM CT (17:15 in Italy). Euganeo, Padova. Last game: Modena 3-0 Padova (Nov 29).</desc>
+  <programme start="20261214123000 +0000" stop="20261214183000 +0000" channel="Calcio_Modena.custom">
+    <title lang="en">Next game: Modena at Ascoli, Sat 12/19 12:30 PM CT</title>
+    <desc lang="en">Next Serie B game: Modena at Ascoli on Saturday, December 19, 2026 at 12:30 PM CT (19:30 in Italy). Stadio Cino e Lillo Del Duca, Ascoli Piceno.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202180000 +0000" stop="20261203000000 +0000" channel="Calcio_Padova.custom">
-    <title lang="en">Next game: Vicenza at Padova, Sat 12/5 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Vicenza at Padova on Saturday, December 5, 2026 at 10:15 AM CT (17:15 in Italy). Euganeo, Padova. Last game: Modena 3-0 Padova (Nov 29).</desc>
+  <programme start="20261214183000 +0000" stop="20261215003000 +0000" channel="Calcio_Modena.custom">
+    <title lang="en">Next game: Modena at Ascoli, Sat 12/19 12:30 PM CT</title>
+    <desc lang="en">Next Serie B game: Modena at Ascoli on Saturday, December 19, 2026 at 12:30 PM CT (19:30 in Italy). Stadio Cino e Lillo Del Duca, Ascoli Piceno.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261203000000 +0000" stop="20261203060000 +0000" channel="Calcio_Padova.custom">
-    <title lang="en">Next game: Vicenza at Padova, Sat 12/5 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Vicenza at Padova on Saturday, December 5, 2026 at 10:15 AM CT (17:15 in Italy). Euganeo, Padova. Last game: Modena 3-0 Padova (Nov 29).</desc>
+  <programme start="20261215003000 +0000" stop="20261215063000 +0000" channel="Calcio_Modena.custom">
+    <title lang="en">Next game: Modena at Ascoli, Sat 12/19 12:30 PM CT</title>
+    <desc lang="en">Next Serie B game: Modena at Ascoli on Saturday, December 19, 2026 at 12:30 PM CT (19:30 in Italy). Stadio Cino e Lillo Del Duca, Ascoli Piceno.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203060000 +0000" stop="20261203120000 +0000" channel="Calcio_Padova.custom">
@@ -9180,24 +9193,24 @@
     <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202060000 +0000" stop="20261202120000 +0000" channel="Calcio_Palermo.custom">
-    <title lang="en">Next game: Palermo at Hellas Verona, Sun 12/6 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Palermo at Hellas Verona on Sunday, December 6, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Marcantonio Bentegodi, Verona. Last game: Palermo 3-0 Benevento (Nov 28).</desc>
+  <programme start="20261214080000 +0000" stop="20261214140000 +0000" channel="Calcio_Padova.custom">
+    <title lang="en">Next game: Cesena at Padova, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202120000 +0000" stop="20261202180000 +0000" channel="Calcio_Palermo.custom">
-    <title lang="en">Next game: Palermo at Hellas Verona, Sun 12/6 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Palermo at Hellas Verona on Sunday, December 6, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Marcantonio Bentegodi, Verona. Last game: Palermo 3-0 Benevento (Nov 28).</desc>
+  <programme start="20261214140000 +0000" stop="20261214200000 +0000" channel="Calcio_Padova.custom">
+    <title lang="en">Next game: Cesena at Padova, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202180000 +0000" stop="20261203000000 +0000" channel="Calcio_Palermo.custom">
-    <title lang="en">Next game: Palermo at Hellas Verona, Sun 12/6 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Palermo at Hellas Verona on Sunday, December 6, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Marcantonio Bentegodi, Verona. Last game: Palermo 3-0 Benevento (Nov 28).</desc>
+  <programme start="20261214200000 +0000" stop="20261215020000 +0000" channel="Calcio_Padova.custom">
+    <title lang="en">Next game: Cesena at Padova, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261203000000 +0000" stop="20261203060000 +0000" channel="Calcio_Palermo.custom">
-    <title lang="en">Next game: Palermo at Hellas Verona, Sun 12/6 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Palermo at Hellas Verona on Sunday, December 6, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Marcantonio Bentegodi, Verona. Last game: Palermo 3-0 Benevento (Nov 28).</desc>
+  <programme start="20261215020000 +0000" stop="20261215080000 +0000" channel="Calcio_Padova.custom">
+    <title lang="en">Next game: Cesena at Padova, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203060000 +0000" stop="20261203120000 +0000" channel="Calcio_Palermo.custom">
@@ -9451,24 +9464,24 @@
     <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202060000 +0000" stop="20261202120000 +0000" channel="Calcio_Pisa.custom">
-    <title lang="en">Next game: Sampdoria at Pisa, Fri 12/4 1:30 PM CT</title>
-    <desc lang="en">Next Serie B game: Sampdoria at Pisa on Friday, December 4, 2026 at 1:30 PM CT (20:30 in Italy). Arena Garibaldi - Stadio Romeo Anconetani, Pisa. Last game: Arezzo 1-0 Pisa (Nov 29).</desc>
+  <programme start="20261214101500 +0000" stop="20261214161500 +0000" channel="Calcio_Palermo.custom">
+    <title lang="en">Next game: Virtus Entella at Palermo, Sun 12/20 10:15 AM CT</title>
+    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202120000 +0000" stop="20261202180000 +0000" channel="Calcio_Pisa.custom">
-    <title lang="en">Next game: Sampdoria at Pisa, Fri 12/4 1:30 PM CT</title>
-    <desc lang="en">Next Serie B game: Sampdoria at Pisa on Friday, December 4, 2026 at 1:30 PM CT (20:30 in Italy). Arena Garibaldi - Stadio Romeo Anconetani, Pisa. Last game: Arezzo 1-0 Pisa (Nov 29).</desc>
+  <programme start="20261214161500 +0000" stop="20261214221500 +0000" channel="Calcio_Palermo.custom">
+    <title lang="en">Next game: Virtus Entella at Palermo, Sun 12/20 10:15 AM CT</title>
+    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202180000 +0000" stop="20261203000000 +0000" channel="Calcio_Pisa.custom">
-    <title lang="en">Next game: Sampdoria at Pisa, Fri 12/4 1:30 PM CT</title>
-    <desc lang="en">Next Serie B game: Sampdoria at Pisa on Friday, December 4, 2026 at 1:30 PM CT (20:30 in Italy). Arena Garibaldi - Stadio Romeo Anconetani, Pisa. Last game: Arezzo 1-0 Pisa (Nov 29).</desc>
+  <programme start="20261214221500 +0000" stop="20261215041500 +0000" channel="Calcio_Palermo.custom">
+    <title lang="en">Next game: Virtus Entella at Palermo, Sun 12/20 10:15 AM CT</title>
+    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261203000000 +0000" stop="20261203060000 +0000" channel="Calcio_Pisa.custom">
-    <title lang="en">Next game: Sampdoria at Pisa, Fri 12/4 1:30 PM CT</title>
-    <desc lang="en">Next Serie B game: Sampdoria at Pisa on Friday, December 4, 2026 at 1:30 PM CT (20:30 in Italy). Arena Garibaldi - Stadio Romeo Anconetani, Pisa. Last game: Arezzo 1-0 Pisa (Nov 29).</desc>
+  <programme start="20261215041500 +0000" stop="20261215101500 +0000" channel="Calcio_Palermo.custom">
+    <title lang="en">Next game: Virtus Entella at Palermo, Sun 12/20 10:15 AM CT</title>
+    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203060000 +0000" stop="20261203120000 +0000" channel="Calcio_Pisa.custom">
@@ -9722,24 +9735,24 @@
     <desc lang="en">Next Serie B game: Pisa at Benevento on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Ciro Vigorito, Benevento.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202060000 +0000" stop="20261202120000 +0000" channel="Calcio_Sampdoria.custom">
-    <title lang="en">Next game: Sampdoria at Pisa, Fri 12/4 1:30 PM CT</title>
-    <desc lang="en">Next Serie B game: Sampdoria at Pisa on Friday, December 4, 2026 at 1:30 PM CT (20:30 in Italy). Arena Garibaldi - Stadio Romeo Anconetani, Pisa. Last game: Sampdoria 1-2 Cremonese (Nov 29).</desc>
+  <programme start="20261214080000 +0000" stop="20261214140000 +0000" channel="Calcio_Pisa.custom">
+    <title lang="en">Next game: Pisa at Benevento, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Pisa at Benevento on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Ciro Vigorito, Benevento.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202120000 +0000" stop="20261202180000 +0000" channel="Calcio_Sampdoria.custom">
-    <title lang="en">Next game: Sampdoria at Pisa, Fri 12/4 1:30 PM CT</title>
-    <desc lang="en">Next Serie B game: Sampdoria at Pisa on Friday, December 4, 2026 at 1:30 PM CT (20:30 in Italy). Arena Garibaldi - Stadio Romeo Anconetani, Pisa. Last game: Sampdoria 1-2 Cremonese (Nov 29).</desc>
+  <programme start="20261214140000 +0000" stop="20261214200000 +0000" channel="Calcio_Pisa.custom">
+    <title lang="en">Next game: Pisa at Benevento, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Pisa at Benevento on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Ciro Vigorito, Benevento.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202180000 +0000" stop="20261203000000 +0000" channel="Calcio_Sampdoria.custom">
-    <title lang="en">Next game: Sampdoria at Pisa, Fri 12/4 1:30 PM CT</title>
-    <desc lang="en">Next Serie B game: Sampdoria at Pisa on Friday, December 4, 2026 at 1:30 PM CT (20:30 in Italy). Arena Garibaldi - Stadio Romeo Anconetani, Pisa. Last game: Sampdoria 1-2 Cremonese (Nov 29).</desc>
+  <programme start="20261214200000 +0000" stop="20261215020000 +0000" channel="Calcio_Pisa.custom">
+    <title lang="en">Next game: Pisa at Benevento, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Pisa at Benevento on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Ciro Vigorito, Benevento.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261203000000 +0000" stop="20261203060000 +0000" channel="Calcio_Sampdoria.custom">
-    <title lang="en">Next game: Sampdoria at Pisa, Fri 12/4 1:30 PM CT</title>
-    <desc lang="en">Next Serie B game: Sampdoria at Pisa on Friday, December 4, 2026 at 1:30 PM CT (20:30 in Italy). Arena Garibaldi - Stadio Romeo Anconetani, Pisa. Last game: Sampdoria 1-2 Cremonese (Nov 29).</desc>
+  <programme start="20261215020000 +0000" stop="20261215080000 +0000" channel="Calcio_Pisa.custom">
+    <title lang="en">Next game: Pisa at Benevento, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Pisa at Benevento on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Ciro Vigorito, Benevento.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203060000 +0000" stop="20261203120000 +0000" channel="Calcio_Sampdoria.custom">
@@ -9988,24 +10001,24 @@
     <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202060000 +0000" stop="20261202120000 +0000" channel="Calcio_Sudtirol.custom">
-    <title lang="en">Next game: Südtirol at Avellino, Sun 12/6 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Südtirol at Avellino on Sunday, December 6, 2026 at 8:00 AM CT (15:00 in Italy). Partenio, Avellino. Last game: Südtirol 0-2 Mantova (Nov 29).</desc>
+  <programme start="20261214063000 +0000" stop="20261214123000 +0000" channel="Calcio_Sampdoria.custom">
+    <title lang="en">Next game: Sampdoria at Empoli, Sat 12/19 10:15 AM CT</title>
+    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202120000 +0000" stop="20261202180000 +0000" channel="Calcio_Sudtirol.custom">
-    <title lang="en">Next game: Südtirol at Avellino, Sun 12/6 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Südtirol at Avellino on Sunday, December 6, 2026 at 8:00 AM CT (15:00 in Italy). Partenio, Avellino. Last game: Südtirol 0-2 Mantova (Nov 29).</desc>
+  <programme start="20261214123000 +0000" stop="20261214183000 +0000" channel="Calcio_Sampdoria.custom">
+    <title lang="en">Next game: Sampdoria at Empoli, Sat 12/19 10:15 AM CT</title>
+    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202180000 +0000" stop="20261203000000 +0000" channel="Calcio_Sudtirol.custom">
-    <title lang="en">Next game: Südtirol at Avellino, Sun 12/6 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Südtirol at Avellino on Sunday, December 6, 2026 at 8:00 AM CT (15:00 in Italy). Partenio, Avellino. Last game: Südtirol 0-2 Mantova (Nov 29).</desc>
+  <programme start="20261214183000 +0000" stop="20261215003000 +0000" channel="Calcio_Sampdoria.custom">
+    <title lang="en">Next game: Sampdoria at Empoli, Sat 12/19 10:15 AM CT</title>
+    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261203000000 +0000" stop="20261203060000 +0000" channel="Calcio_Sudtirol.custom">
-    <title lang="en">Next game: Südtirol at Avellino, Sun 12/6 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Südtirol at Avellino on Sunday, December 6, 2026 at 8:00 AM CT (15:00 in Italy). Partenio, Avellino. Last game: Südtirol 0-2 Mantova (Nov 29).</desc>
+  <programme start="20261215003000 +0000" stop="20261215063000 +0000" channel="Calcio_Sampdoria.custom">
+    <title lang="en">Next game: Sampdoria at Empoli, Sat 12/19 10:15 AM CT</title>
+    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203060000 +0000" stop="20261203120000 +0000" channel="Calcio_Sudtirol.custom">
@@ -10259,24 +10272,24 @@
     <desc lang="en">Next Serie B game: Südtirol at Vicenza on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Vicenza, Vicenza.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202060000 +0000" stop="20261202120000 +0000" channel="Calcio_Vicenza.custom">
-    <title lang="en">Next game: Vicenza at Padova, Sat 12/5 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Vicenza at Padova on Saturday, December 5, 2026 at 10:15 AM CT (17:15 in Italy). Euganeo, Padova. Last game: Vicenza 1-1 Cesena (Nov 28).</desc>
+  <programme start="20261214080000 +0000" stop="20261214140000 +0000" channel="Calcio_Sudtirol.custom">
+    <title lang="en">Next game: Südtirol at Vicenza, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Südtirol at Vicenza on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Vicenza, Vicenza.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202120000 +0000" stop="20261202180000 +0000" channel="Calcio_Vicenza.custom">
-    <title lang="en">Next game: Vicenza at Padova, Sat 12/5 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Vicenza at Padova on Saturday, December 5, 2026 at 10:15 AM CT (17:15 in Italy). Euganeo, Padova. Last game: Vicenza 1-1 Cesena (Nov 28).</desc>
+  <programme start="20261214140000 +0000" stop="20261214200000 +0000" channel="Calcio_Sudtirol.custom">
+    <title lang="en">Next game: Südtirol at Vicenza, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Südtirol at Vicenza on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Vicenza, Vicenza.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202180000 +0000" stop="20261203000000 +0000" channel="Calcio_Vicenza.custom">
-    <title lang="en">Next game: Vicenza at Padova, Sat 12/5 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Vicenza at Padova on Saturday, December 5, 2026 at 10:15 AM CT (17:15 in Italy). Euganeo, Padova. Last game: Vicenza 1-1 Cesena (Nov 28).</desc>
+  <programme start="20261214200000 +0000" stop="20261215020000 +0000" channel="Calcio_Sudtirol.custom">
+    <title lang="en">Next game: Südtirol at Vicenza, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Südtirol at Vicenza on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Vicenza, Vicenza.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261203000000 +0000" stop="20261203060000 +0000" channel="Calcio_Vicenza.custom">
-    <title lang="en">Next game: Vicenza at Padova, Sat 12/5 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Vicenza at Padova on Saturday, December 5, 2026 at 10:15 AM CT (17:15 in Italy). Euganeo, Padova. Last game: Vicenza 1-1 Cesena (Nov 28).</desc>
+  <programme start="20261215020000 +0000" stop="20261215080000 +0000" channel="Calcio_Sudtirol.custom">
+    <title lang="en">Next game: Südtirol at Vicenza, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Südtirol at Vicenza on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Vicenza, Vicenza.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203060000 +0000" stop="20261203120000 +0000" channel="Calcio_Vicenza.custom">
@@ -10525,24 +10538,24 @@
     <desc lang="en">Next Serie B game: Südtirol at Vicenza on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Vicenza, Vicenza.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202060000 +0000" stop="20261202120000 +0000" channel="Calcio_VirtusEntella.custom">
-    <title lang="en">Next game: Empoli at Virtus Entella, Sun 12/6 12:30 PM CT</title>
-    <desc lang="en">Next Serie B game: Empoli at Virtus Entella on Sunday, December 6, 2026 at 12:30 PM CT (19:30 in Italy). Comunale Aldo Gastaldi, Chiavari. Last game: Ascoli 2-0 Virtus Entella (Nov 28).</desc>
+  <programme start="20261214063000 +0000" stop="20261214123000 +0000" channel="Calcio_Vicenza.custom">
+    <title lang="en">Next game: Südtirol at Vicenza, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Südtirol at Vicenza on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Vicenza, Vicenza.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202120000 +0000" stop="20261202180000 +0000" channel="Calcio_VirtusEntella.custom">
-    <title lang="en">Next game: Empoli at Virtus Entella, Sun 12/6 12:30 PM CT</title>
-    <desc lang="en">Next Serie B game: Empoli at Virtus Entella on Sunday, December 6, 2026 at 12:30 PM CT (19:30 in Italy). Comunale Aldo Gastaldi, Chiavari. Last game: Ascoli 2-0 Virtus Entella (Nov 28).</desc>
+  <programme start="20261214123000 +0000" stop="20261214183000 +0000" channel="Calcio_Vicenza.custom">
+    <title lang="en">Next game: Südtirol at Vicenza, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Südtirol at Vicenza on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Vicenza, Vicenza.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202180000 +0000" stop="20261203000000 +0000" channel="Calcio_VirtusEntella.custom">
-    <title lang="en">Next game: Empoli at Virtus Entella, Sun 12/6 12:30 PM CT</title>
-    <desc lang="en">Next Serie B game: Empoli at Virtus Entella on Sunday, December 6, 2026 at 12:30 PM CT (19:30 in Italy). Comunale Aldo Gastaldi, Chiavari. Last game: Ascoli 2-0 Virtus Entella (Nov 28).</desc>
+  <programme start="20261214183000 +0000" stop="20261215003000 +0000" channel="Calcio_Vicenza.custom">
+    <title lang="en">Next game: Südtirol at Vicenza, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Südtirol at Vicenza on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Vicenza, Vicenza.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261203000000 +0000" stop="20261203060000 +0000" channel="Calcio_VirtusEntella.custom">
-    <title lang="en">Next game: Empoli at Virtus Entella, Sun 12/6 12:30 PM CT</title>
-    <desc lang="en">Next Serie B game: Empoli at Virtus Entella on Sunday, December 6, 2026 at 12:30 PM CT (19:30 in Italy). Comunale Aldo Gastaldi, Chiavari. Last game: Ascoli 2-0 Virtus Entella (Nov 28).</desc>
+  <programme start="20261215003000 +0000" stop="20261215063000 +0000" channel="Calcio_Vicenza.custom">
+    <title lang="en">Next game: Südtirol at Vicenza, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Südtirol at Vicenza on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Vicenza, Vicenza.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203060000 +0000" stop="20261203120000 +0000" channel="Calcio_VirtusEntella.custom">
@@ -10797,6 +10810,26 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214020000 +0000" stop="20261214080000 +0000" channel="Calcio_VirtusEntella.custom">
+    <title lang="en">Next game: Virtus Entella at Palermo, Sun 12/20 10:15 AM CT</title>
+    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214080000 +0000" stop="20261214140000 +0000" channel="Calcio_VirtusEntella.custom">
+    <title lang="en">Next game: Virtus Entella at Palermo, Sun 12/20 10:15 AM CT</title>
+    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214140000 +0000" stop="20261214200000 +0000" channel="Calcio_VirtusEntella.custom">
+    <title lang="en">Next game: Virtus Entella at Palermo, Sun 12/20 10:15 AM CT</title>
+    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214200000 +0000" stop="20261215020000 +0000" channel="Calcio_VirtusEntella.custom">
+    <title lang="en">Next game: Virtus Entella at Palermo, Sun 12/20 10:15 AM CT</title>
+    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215020000 +0000" stop="20261215080000 +0000" channel="Calcio_VirtusEntella.custom">
     <title lang="en">Next game: Virtus Entella at Palermo, Sun 12/20 10:15 AM CT</title>
     <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo.</desc>
     <category lang="en">Sports</category>
