@@ -38,8 +38,10 @@ LOGO = "https://a.espncdn.com/i/teamlogos/soccer/500/{tid}.png"
 LOGO_DARK = "https://a.espncdn.com/i/teamlogos/soccer/500-dark/{tid}.png"
 DARK = {"103", "104", "105", "107", "110", "111", "112", "113", "118", "119", "2734", "3952", "3997"}
 
-# ESPN team id -> short name used in titles and in the guide id.
-# Guide id is "Calcio_<Name>.custom" (one dot on purpose). Teams not listed here
+# ESPN team id -> short name used in the guide id and the channel's English
+# display-name. NOT used in programme titles (see nm() below).
+# Guide id is "Calcio_<Name>.custom" (one dot on purpose); never change a team's
+# entry, because TVLok channels are mapped to these ids. Teams not listed here
 # still get a channel, named from ESPN's short name.
 NAMES = {
     # Serie A 2026-27
@@ -99,7 +101,8 @@ PROVIDER_NAMES = {
     "4059": ["IT| DAZN : SERIE B 19 Benevento"],
     "11139": ["IT| DAZN : SERIE B 20 Südtirol"],
 }
-# ESPN display names that read better another way in titles (opponents not in NAMES).
+# Short names for the guide id and channel display-name of teams not in NAMES.
+# Not used in programme titles.
 NAME_FIX = {"US Avellino": "Avellino", "Sudtirol": "Südtirol", "Inter Milan": "Inter",
             "Internazionale": "Inter", "AC Milan": "Milan", "AS Roma": "Roma", "Verona": "Hellas Verona"}
 
@@ -146,10 +149,16 @@ def short_name(tid, espn_team=None):
 
 
 def nm(team):
-    if team.get("id") in NAMES:
-        return NAMES[team["id"]]
-    n = team.get("shortDisplayName") or team.get("displayName") or "?"
-    return NAME_FIX.get(n, NAME_FIX.get(team.get("displayName", ""), n))
+    """Team name for programme titles and descriptions: ESPN's displayName, unchanged.
+
+    TVLok's Sports tab names teams exactly as ESPN's displayName ("AS Roma",
+    "Internazionale", "AC Milan", "US Avellino", "Sudtirol") and matches a
+    channel's guide listing to a game by those names ("In your guide now").
+    On Dec 4, 2026 "Sampdoria at Pisa" matched Pisa vs Sampdoria, but
+    "Roma at Bologna" did not match Bologna vs AS Roma. Do not shorten or
+    restyle these names.
+    """
+    return team.get("displayName") or team.get("shortDisplayName") or "?"
 
 
 def score_of(c):
