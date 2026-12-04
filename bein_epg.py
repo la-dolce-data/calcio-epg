@@ -1,29 +1,22 @@
 #!/usr/bin/env python3
-"""XMLTV guide for beIN SPORTS channels, with correct times and match titles
-that TVLok's Sports tab can pair with the game.
+"""XMLTV guide for beIN SPORTS France channels, with match titles that TVLok's
+Sports tab can pair with the game.
 
 Why it exists (Dec 4, 2026): Montpellier vs Nantes (French Ligue 2) was live on
-beIN SPORTS 5 (Middle East and North Africa feed), yet TVLok's Sports tab listed
-no channel for it. The public beIN MENA guide writes Doha local time (UTC+3)
-but labels it +0100, so every programme shows two hours late: at kickoff the
-guide still had an Asian replay on. French guides have their own problem: the
-title is only "Football : Ligue 2 BKT" and the teams sit in the sub-title.
+beIN SPORTS 1 in France, and the other five Friday games on beIN SPORTS MAX 4 to 8,
+yet TVLok's Sports tab listed none of those channels. French guides title these
+"Football : Ligue 2 BKT" and put the teams only in the sub-title.
 
 What this builds
-  * MENA feed: beIN SPORTS 1-9, MAX 1-6, XTRA 1-2, 1/2 ENGLISH, 1/2 FRENCH, 4K,
-    NEWS and the free channel, from epgshare01's beIN file. Its Arabic-labelled
-    channel set is used: the English-labelled copies repeat day one and drift
-    a day late after it. The time error is measured on every run against ESPN
-    kickoffs and removed (it was exactly two hours on Dec 4, 2026).
-  * France feed: beIN SPORTS 1-3 and MAX 4-10 from xmltvfr.fr (times correct).
+  * beIN SPORTS 1-3 and MAX 4-10 (France) from xmltvfr.fr, whose times are right.
   * Match titles: a programme that is the live airing of a game ESPN lists
     (both teams named in it, starting 40 minutes before to 20 minutes after
     kickoff, at least 75 minutes long) is titled "<away> at <home>" with ESPN's
     team names, the same form as italy.xml. Every other programme keeps its own
-    title, except that a French "Football : X" + "A / B" becomes "A vs B" so
-    the teams are always in the title.
+    title, except that "Football : X" + "A / B" becomes "A vs B" so the teams are
+    always in the title.
 
-Guide ids look like beIN_SPORTS_5_MENA.custom and beIN_SPORTS_MAX_5_FR.custom.
+Guide ids look like beIN_SPORTS_1_FR.custom and beIN_SPORTS_MAX_5_FR.custom.
 Times in the file are UTC.
 
 Standard library only (Python 3.9+). Writes nothing if a source fails or comes
@@ -49,44 +42,12 @@ UTC = timezone.utc
 CT = ZoneInfo("America/Chicago")
 UA = "calcio-epg-bein/1.0 (+https://github.com/la-dolce-data/calcio-epg)"
 
-MENA_URL = "https://epgshare01.online/epgshare01/epg_ripper_BEIN1.xml.gz"
 FR_URL = "https://xmltvfr.fr/xmltv/xmltv.xml.gz"
 ESPN_DAY = "https://site.api.espn.com/apis/site/v2/sports/soccer/all/scoreboard?dates={d}&limit=500"
 
 # No channel icons on purpose: TVLok copies a guide's icon onto the matched channel,
 # and these channels already carry the provider's own beIN logos.
 ICON = None
-
-# MENA channels: source channel id stem (before _AR.bein / _EN.bein) -> (guide id, names).
-# Names are what IPTV lists tend to call them; the first is the main name.
-MENA = [
-    ("beIN_SPORTS1_DIGITAL_Mono", "beIN_SPORTS_1_MENA.custom", ["beIN SPORTS 1 HD (MENA)", "beIN SPORTS 1 HD AR"]),
-    ("beIN_SPORTS2_DIGITAL_Mono", "beIN_SPORTS_2_MENA.custom", ["beIN SPORTS 2 HD (MENA)", "beIN SPORTS 2 HD AR"]),
-    ("beIN_SPORTS3_DIGITAL_Mono", "beIN_SPORTS_3_MENA.custom", ["beIN SPORTS 3 HD (MENA)", "beIN SPORTS 3 HD AR"]),
-    ("beIN_SPORTS4_DIGITAL_Mono", "beIN_SPORTS_4_MENA.custom", ["beIN SPORTS 4 HD (MENA)", "beIN SPORTS 4 HD AR"]),
-    ("beIN_SPORTS5_DIGITAL_Mono", "beIN_SPORTS_5_MENA.custom", ["beIN SPORTS 5 HD (MENA)", "beIN SPORTS 5 HD AR"]),
-    ("beIN_SPORTS6_DIGITAL_Mono-d-1", "beIN_SPORTS_6_MENA.custom", ["beIN SPORTS 6 HD (MENA)", "beIN SPORTS 6 HD AR"]),
-    ("beIN_SPORTS7_DIGITAL_Mono", "beIN_SPORTS_7_MENA.custom", ["beIN SPORTS 7 HD (MENA)", "beIN SPORTS 7 HD AR"]),
-    ("logos-_beINSPORTS8", "beIN_SPORTS_8_MENA.custom", ["beIN SPORTS 8 HD (MENA)", "beIN SPORTS 8 HD AR"]),
-    ("logos-_beINSPORTS9", "beIN_SPORTS_9_MENA.custom", ["beIN SPORTS 9 HD (MENA)", "beIN SPORTS 9 HD AR"]),
-    ("beIN_SPORTS_MAX1_DIGITAL_Mono", "beIN_SPORTS_MAX_1_MENA.custom", ["beIN SPORTS MAX 1 (MENA)"]),
-    ("beIN_SPORTS_MAX2_DIGITAL_Mono", "beIN_SPORTS_MAX_2_MENA.custom", ["beIN SPORTS MAX 2 (MENA)"]),
-    ("beIN_SPORTS_MAX3_DIGITAL_Mono", "beIN_SPORTS_MAX_3_MENA.custom", ["beIN SPORTS MAX 3 (MENA)"]),
-    ("beIN_SPORTS_MAX4_DIGITAL_Mono", "beIN_SPORTS_MAX_4_MENA.custom", ["beIN SPORTS MAX 4 (MENA)"]),
-    ("NEW_beIN-SPORTS-MAX-05", "beIN_SPORTS_MAX_5_MENA.custom", ["beIN SPORTS MAX 5 (MENA)"]),
-    ("NEW_beIN-SPORTS-MAX-06", "beIN_SPORTS_MAX_6_MENA.custom", ["beIN SPORTS MAX 6 (MENA)"]),
-    ("beIN_SPORTS_XTRA1_Digital_Mono", "beIN_SPORTS_XTRA_1_MENA.custom", ["beIN SPORTS XTRA 1 (MENA)"]),
-    ("beIN_SPORTS_XTRA2_Digital_Mono", "beIN_SPORTS_XTRA_2_MENA.custom", ["beIN SPORTS XTRA 2 (MENA)"]),
-    ("beIN_SPORTS1_ENGLISH_Digital_Mono", "beIN_SPORTS_1_ENGLISH_MENA.custom", ["beIN SPORTS 1 ENGLISH (MENA)"]),
-    ("beIN_SPORTS2_ENGLISH_Digital_Mono", "beIN_SPORTS_2_ENGLISH_MENA.custom", ["beIN SPORTS 2 ENGLISH (MENA)"]),
-    ("beIN_SPORTS1_FRENCH_Digital_Mono", "beIN_SPORTS_1_FRENCH_MENA.custom", ["beIN SPORTS 1 FRENCH (MENA)"]),
-    ("beIN_SPORTS2_FRENCH_Digital_Mono", "beIN_SPORTS_2_FRENCH_MENA.custom", ["beIN SPORTS 2 FRENCH (MENA)"]),
-    ("4k_DIGITAL_Mono", "beIN_SPORTS_4K_MENA.custom", ["beIN SPORTS 4K (MENA)"]),
-    ("NEWS_DIGITAL_Mono", "beIN_SPORTS_NEWS_MENA.custom", ["beIN SPORTS NEWS (MENA)"]),
-    ("bein_SPORTS_FTA_DIGITAL_Mono", "beIN_SPORTS_FTA_MENA.custom", ["beIN SPORTS (free to air, MENA)"]),
-]
-# Fallback stems when a channel has no Arabic-labelled copy in the source.
-MENA_ALT = {"beIN_SPORTS6_DIGITAL_Mono-d-1": ["beIN_SPORTS66_DIGITAL_Mono-01"]}
 
 # France channels: xmltvfr id -> (guide id, names).
 FRANCE = [
@@ -119,7 +80,6 @@ dinamo vs v and of 1 2 3 38 93 04 05 07 09 1899 1900 1904 1907 1909 1910 1913 18
 NOT_LIVE = re.compile(r"\b(avant|apres|après|pre[- ]?match|post[- ]?match|build[- ]?up|studio|magazine|resume|résumé|"
                       r"highlights|replay|rediffusion|multiplex|multiligue|goals?|buts|extended|review|preview|stories)\b", re.I)
 SPLIT = re.compile(r"\s+(?:vs\.?|v\.?|x|×|-|–|/)\s+", re.I)
-ARABIC = re.compile(r"[؀-ۿ]")
 
 
 def get(url, timeout=120):
@@ -304,22 +264,6 @@ def build_channel(progs, feed_name, fixtures, keep_from, keep_to, lang):
     return out, games
 
 
-def measure_mena_shift(raw_progs, fixtures):
-    """Whole-hour correction that lines the MENA listings up with ESPN kickoffs."""
-    votes = {}
-    for h in range(-4, 5):
-        shift = timedelta(hours=h)
-        n = 0
-        for progs in raw_progs.values():
-            for start, stop, title, sub, _ in progs:
-                s = start + shift
-                if match_fixture(s, stop + shift, title, sub, fixtures_near(fixtures, s)):
-                    n += 1
-        votes[h] = n
-    best = max(votes, key=lambda h: (votes[h], -abs(h + 2)))
-    return best, votes
-
-
 def render(chans, allprogs, now, source_info):
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
            f'<tv generator-info-name="bein-epg" source-info-name={quoteattr(source_info)} '
@@ -358,7 +302,6 @@ def main():
     ap.add_argument("--days-back", type=int, default=1)
     ap.add_argument("--out", required=True, help="output path for the plain .xml; a .xml.gz is written next to it")
     ap.add_argument("--report", help="optional JSON status file")
-    ap.add_argument("--mena-file", help="local copy of the MENA source (testing)")
     ap.add_argument("--fr-file", help="local copy of the France source (testing)")
     a = ap.parse_args()
 
@@ -372,47 +315,6 @@ def main():
     if len(fixtures) < 20:
         raise SystemExit(f"ESPN returned only {len(fixtures)} soccer games; not writing")
 
-    # MENA
-    mena_raw = open(a.mena_file, "rb").read() if a.mena_file else get(MENA_URL)
-    if mena_raw[:2] == b"\x1f\x8b":
-        mena_raw = gzip.decompress(mena_raw)
-    stems = {}
-    for stem, gid, names in MENA:
-        stems[stem + "_AR.bein"] = stem
-        for alt in MENA_ALT.get(stem, []):
-            stems[alt + "_AR.bein"] = stem
-            stems[alt + "_EN.bein"] = stem
-        stems[stem + "_EN.bein"] = stem
-    mprogs, _ = parse_xmltv(mena_raw, set(stems))
-    by_stem = {}
-    for src_id, progs in mprogs.items():
-        stem = stems[src_id]
-        # Arabic-labelled copy first; English-labelled only when the Arabic one is missing.
-        if src_id.endswith("_AR.bein") and progs:
-            by_stem[stem] = progs
-        else:
-            by_stem.setdefault(stem + "#fallback", []).extend(progs)
-    for stem, _, _ in MENA:
-        if stem not in by_stem and by_stem.get(stem + "#fallback"):
-            by_stem[stem] = by_stem[stem + "#fallback"]
-    by_stem = {k: v for k, v in by_stem.items() if not k.endswith("#fallback")}
-    # English title for rows whose Arabic-labelled title is in Arabic script (same start, day one only).
-    en_titles = {}
-    for src_id, progs in mprogs.items():
-        if src_id.endswith("_EN.bein"):
-            for s, _, t, _, _ in progs:
-                en_titles[(stems[src_id], s)] = t
-    for stem, progs in by_stem.items():
-        by_stem[stem] = [(s, e, en_titles.get((stem, s), t) if ARABIC.search(t) and not ARABIC.search(en_titles.get((stem, s), "x")) else t, sub, d)
-                         for s, e, t, sub, d in progs]
-    shift_h, votes = measure_mena_shift(by_stem, fixtures)
-    if max(votes.values()) < 3:
-        shift_h = -2  # no games to measure against (quiet week): use the error seen on Dec 4, 2026
-    shift = timedelta(hours=shift_h)
-    mena_count = sum(len(v) for v in by_stem.values())
-    if mena_count < 300:
-        raise SystemExit(f"MENA source has only {mena_count} programmes for the mapped channels; not writing")
-
     # France
     fr_raw = open(a.fr_file, "rb").read() if a.fr_file else get(FR_URL, timeout=300)
     if fr_raw[:2] == b"\x1f\x8b":
@@ -423,13 +325,6 @@ def main():
         raise SystemExit(f"France source has only {fr_count} programmes for beIN; not writing")
 
     chans, allprogs, rows = [], [], []
-    for stem, gid, names in MENA:
-        progs = [(s + shift, e + shift, t, sub, d) for s, e, t, sub, d in by_stem.get(stem, [])]
-        built, games = build_channel(progs, names[0].replace(" (MENA)", ""), fixtures, keep_from, keep_to, "en")
-        chans.append((gid, names, ICON))
-        allprogs += [(gid,) + p for p in built]
-        rows.append({"guide_id": gid, "feed": "MENA", "programmes": len(built), "live_games": games,
-                     "last_stop": xt(max(p[1] for p in built)) if built else None})
     for src, gid, names in FRANCE:
         built, games = build_channel(fprogs.get(src, []), names[0].replace(" (France)", ""), fixtures, keep_from, keep_to, "fr")
         chans.append((gid, names, ICON))
@@ -439,7 +334,7 @@ def main():
 
     if not allprogs:
         raise SystemExit("no programmes; not writing")
-    data = render(chans, allprogs, now, "epgshare01 beIN (MENA, times corrected), xmltvfr.fr (France), ESPN fixtures")
+    data = render(chans, allprogs, now, "xmltvfr.fr (beIN SPORTS France), ESPN fixtures")
     tmp = a.out + ".tmp"
     with open(tmp, "wb") as f:
         f.write(data)
@@ -450,13 +345,12 @@ def main():
 
     report = {"built_utc": now.isoformat(timespec="seconds"), "channels": len(chans), "programmes": len(allprogs),
               "bytes": len(data), "body_sha256": body_hash(data), "espn_games": len(fixtures),
-              "mena_shift_hours": shift_h, "mena_shift_votes": votes,
               "live_games_titled": sum(r["live_games"] for r in rows), "channels_detail": rows}
     if a.report:
         with open(a.report, "w", encoding="utf-8") as f:
             json.dump(report, f, indent=1, ensure_ascii=False)
     print(f"wrote {a.out}: {len(chans)} channels, {len(allprogs)} programmes, {len(data)} bytes; "
-          f"MENA shift {shift_h:+d} h (votes {votes}); live games titled {report['live_games_titled']}", file=sys.stderr)
+          f"live games titled {report['live_games_titled']}", file=sys.stderr)
 
 
 if __name__ == "__main__":

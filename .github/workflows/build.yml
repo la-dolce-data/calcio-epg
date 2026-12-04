@@ -28,10 +28,10 @@ jobs:
           mkdir -p build
           python italy_epg.py --days-ahead 10 --days-back 1 --out build/italy.xml --report build/status.json
 
-      # beIN SPORTS channels (bein.xml), built before the Italian guide is published so
+      # beIN SPORTS France channels (bein.xml), built before the Italian guide is published so
       # they can ride inside italy.xml. Never fails the run: if this step fails, the merge
       # below falls back to the last published bein.xml, or leaves italy.xml as is.
-      - name: Build beIN guide (MENA and France)
+      - name: Build beIN guide (France)
         if: always()
         continue-on-error: true
         run: |
