@@ -28,6 +28,23 @@ jobs:
           mkdir -p build
           python italy_epg.py --days-ahead 10 --days-back 1 --out build/italy.xml --report build/status.json
 
+      # beIN SPORTS channels (bein.xml), built before the Italian guide is published so
+      # they can ride inside italy.xml. Never fails the run: if this step fails, the merge
+      # below falls back to the last published bein.xml, or leaves italy.xml as is.
+      - name: Build beIN guide (MENA and France)
+        if: always()
+        continue-on-error: true
+        run: |
+          mkdir -p build
+          python bein_epg.py --out build/bein.xml --report build/bein_status.json
+
+      - name: Add beIN channels to the Italian guide
+        if: always()
+        continue-on-error: true
+        run: |
+          [ -f build/italy.xml ] || { echo "No Italian guide built; nothing to merge into."; exit 0; }
+          python merge_guides.py --base build/italy.xml --add build/bein.xml --fallback bein.xml --report build/status.json
+
       - name: Publish if the guide changed
         run: |
           new=$(python -c "import json;print(json.load(open('build/status.json'))['body_sha256'])")
@@ -72,5 +89,27 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add fast.xml fast.xml.gz fast_status.json
           git commit -m "Update FAST guide $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase origin main
+          git push
+
+      # Standalone copy of the beIN guide for players that don't load italy.xml.
+      - name: Publish beIN guide if it changed
+        if: always()
+        continue-on-error: true
+        run: |
+          [ -f build/bein_status.json ] || { echo "No beIN guide built."; exit 0; }
+          new=$(python -c "import json;print(json.load(open('build/bein_status.json'))['body_sha256'])")
+          old=$(python -c "import json;print(json.load(open('bein_status.json'))['body_sha256'])" 2>/dev/null || echo none)
+          if [ "$new" = "$old" ]; then
+            echo "beIN guide unchanged; nothing to publish."
+            exit 0
+          fi
+          cp build/bein.xml bein.xml
+          cp build/bein.xml.gz bein.xml.gz
+          cp build/bein_status.json bein_status.json
+          git config user.name "guide-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add bein.xml bein.xml.gz bein_status.json
+          git commit -m "Update beIN guide $(date -u +%Y-%m-%dT%H:%MZ)"
           git pull --rebase origin main
           git push
