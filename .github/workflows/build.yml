@@ -44,3 +44,33 @@ jobs:
           git add italy.xml italy.xml.gz status.json
           git commit -m "Update guide $(date -u +%Y-%m-%dT%H:%MZ)"
           git push
+
+      # FAST channel guide (fast.xml). Runs even if the Italian guide step failed,
+      # and a failure here never marks the Italian guide run as failed.
+      - name: Build FAST guide from Gracenote
+        if: always()
+        continue-on-error: true
+        run: |
+          mkdir -p build
+          python fast_epg.py --out build/fast.xml --report build/fast_status.json
+
+      - name: Publish FAST guide if it changed
+        if: always()
+        continue-on-error: true
+        run: |
+          [ -f build/fast_status.json ] || { echo "No FAST guide built."; exit 0; }
+          new=$(python -c "import json;print(json.load(open('build/fast_status.json'))['body_sha256'])")
+          old=$(python -c "import json;print(json.load(open('fast_status.json'))['body_sha256'])" 2>/dev/null || echo none)
+          if [ "$new" = "$old" ]; then
+            echo "FAST guide unchanged; nothing to publish."
+            exit 0
+          fi
+          cp build/fast.xml fast.xml
+          cp build/fast.xml.gz fast.xml.gz
+          cp build/fast_status.json fast_status.json
+          git config user.name "guide-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add fast.xml fast.xml.gz fast_status.json
+          git commit -m "Update FAST guide $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase origin main
+          git push
