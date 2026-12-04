@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="bein-epg" source-info-name="xmltvfr.fr (beIN SPORTS France), ESPN fixtures" date="20261204211136 +0000">
+<tv generator-info-name="bein-epg" source-info-name="xmltvfr.fr (beIN SPORTS France), ESPN fixtures" date="20261204222321 +0000">
   <channel id="beIN_SPORTS_1_FR.custom">
     <display-name lang="en">beIN SPORTS 1 (France)</display-name>
   </channel>
@@ -29,6 +29,9 @@
   </channel>
   <channel id="beIN_SPORTS_MAX_10_FR.custom">
     <display-name lang="en">beIN SPORTS MAX 10 (France)</display-name>
+  </channel>
+  <channel id="Divider.custom">
+    <display-name lang="en">Category divider (not a channel)</display-name>
   </channel>
   <programme start="20261203050000 +0000" stop="20261203070000 +0000" channel="beIN_SPORTS_1_FR.custom">
     <title lang="fr">Football : Coupe d'Allemagne | Eintracht Francfort / Borussia Dortmund</title>
@@ -4372,5 +4375,50 @@
     <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
     <desc lang="fr">Profitez des grands championnats et les meilleurs événements sportifs sur beIN Sports, la chaîne qui couvre toutes sortes de disciplines avec un accent particulier sur les sports d'équipe.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261203060000 +0000" stop="20261204060000 +0000" channel="Divider.custom">
+    <title lang="en">Category divider</title>
+    <desc lang="en">This row only separates channel groups in the list. It is not a channel and has no programmes.</desc>
+    <category lang="en">Other</category>
+  </programme>
+  <programme start="20261204060000 +0000" stop="20261205060000 +0000" channel="Divider.custom">
+    <title lang="en">Category divider</title>
+    <desc lang="en">This row only separates channel groups in the list. It is not a channel and has no programmes.</desc>
+    <category lang="en">Other</category>
+  </programme>
+  <programme start="20261205060000 +0000" stop="20261206060000 +0000" channel="Divider.custom">
+    <title lang="en">Category divider</title>
+    <desc lang="en">This row only separates channel groups in the list. It is not a channel and has no programmes.</desc>
+    <category lang="en">Other</category>
+  </programme>
+  <programme start="20261206060000 +0000" stop="20261207060000 +0000" channel="Divider.custom">
+    <title lang="en">Category divider</title>
+    <desc lang="en">This row only separates channel groups in the list. It is not a channel and has no programmes.</desc>
+    <category lang="en">Other</category>
+  </programme>
+  <programme start="20261207060000 +0000" stop="20261208060000 +0000" channel="Divider.custom">
+    <title lang="en">Category divider</title>
+    <desc lang="en">This row only separates channel groups in the list. It is not a channel and has no programmes.</desc>
+    <category lang="en">Other</category>
+  </programme>
+  <programme start="20261208060000 +0000" stop="20261209060000 +0000" channel="Divider.custom">
+    <title lang="en">Category divider</title>
+    <desc lang="en">This row only separates channel groups in the list. It is not a channel and has no programmes.</desc>
+    <category lang="en">Other</category>
+  </programme>
+  <programme start="20261209060000 +0000" stop="20261210060000 +0000" channel="Divider.custom">
+    <title lang="en">Category divider</title>
+    <desc lang="en">This row only separates channel groups in the list. It is not a channel and has no programmes.</desc>
+    <category lang="en">Other</category>
+  </programme>
+  <programme start="20261210060000 +0000" stop="20261211060000 +0000" channel="Divider.custom">
+    <title lang="en">Category divider</title>
+    <desc lang="en">This row only separates channel groups in the list. It is not a channel and has no programmes.</desc>
+    <category lang="en">Other</category>
+  </programme>
+  <programme start="20261211060000 +0000" stop="20261212060000 +0000" channel="Divider.custom">
+    <title lang="en">Category divider</title>
+    <desc lang="en">This row only separates channel groups in the list. It is not a channel and has no programmes.</desc>
+    <category lang="en">Other</category>
   </programme>
 </tv>
