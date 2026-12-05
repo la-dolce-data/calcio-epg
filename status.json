@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-05T16:09:57+00:00",
+ "built_utc": "2026-12-05T19:22:27+00:00",
  "channels": 52,
- "programmes": 3530,
- "bytes": 1428003,
- "body_sha256": "cb4150f8b250ff9deba23734ad5ec5a001d8e7db3dd4aa7e59820d51326d7e42",
+ "programmes": 3531,
+ "bytes": 1432112,
+ "body_sha256": "b0d51156d11c41e52a09cae7107317351c68b68778792e362662f3f1f93ccd3d",
  "unknown_teams": [],
  "missing_known_teams": [],
  "teams_with_no_upcoming": [],
@@ -41,7 +41,7 @@
    "league": "ita.1",
    "name": "Como",
    "known": true,
-   "games_in_window": 1,
+   "games_in_window": 2,
    "upcoming_in_season": 24
   },
   {
@@ -60,7 +60,7 @@
    "name": "Frosinone",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 25
+   "upcoming_in_season": 24
   },
   {
    "espn_id": "3263",
@@ -78,7 +78,7 @@
    "name": "Inter",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 25
+   "upcoming_in_season": 24
   },
   {
    "espn_id": "111",
@@ -222,7 +222,7 @@
    "name": "Benevento",
    "known": true,
    "games_in_window": 3,
-   "upcoming_in_season": 24
+   "upcoming_in_season": 23
   },
   {
    "espn_id": "3988",
@@ -285,7 +285,7 @@
    "name": "Juve Stabia",
    "known": true,
    "games_in_window": 3,
-   "upcoming_in_season": 24
+   "upcoming_in_season": 23
   },
   {
    "espn_id": "3991",
@@ -312,7 +312,7 @@
    "name": "Padova",
    "known": true,
    "games_in_window": 3,
-   "upcoming_in_season": 24
+   "upcoming_in_season": 23
   },
   {
    "espn_id": "2923",
@@ -357,7 +357,7 @@
    "name": "Vicenza",
    "known": true,
    "games_in_window": 3,
-   "upcoming_in_season": 24
+   "upcoming_in_season": 23
   },
   {
    "espn_id": "11137",
