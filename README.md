@@ -30,6 +30,7 @@ Guide URLs:
 `bein.xml` is a guide for the ten beIN SPORTS France channels (1, 2, 3 and MAX 4 to 10), which carry every French Ligue 2 game. It is built by `bein_epg.py` from xmltvfr.fr in the same scheduled run, and the same channels are also added to `italy.xml` (by `merge_guides.py`), so a player that already loads `italy.xml` needs no extra guide source. If the beIN build fails, `italy.xml` keeps the last published beIN data, or none; the Italian channels are never affected.
 
 - Guide ids: `beIN_SPORTS_1_FR.custom` to `beIN_SPORTS_3_FR.custom`, `beIN_SPORTS_MAX_4_FR.custom` to `beIN_SPORTS_MAX_10_FR.custom`.
+- Also copied as they are, so a player doesn't need the whole 130 MB xmltvfr.fr file for one channel: B Smart (business news), guide id `BSmartTV.fr` (xmltvfr's own id). Add more in `EXTRA` in `bein_epg.py`.
 - French listings title these games "Football : Ligue 2 BKT" and put the teams in the sub-title. A programme that is the live airing of a game ESPN lists is retitled `<away> at <home>` with ESPN's team names (for example `Nantes at Montpellier`), the same form as `italy.xml`, so sports apps can pair the game with the channel. Other programmes keep their own titles.
 
 The same file has one more channel, `Divider.custom` ("Category divider"): a neutral block per day for the category divider rows that some channel lists contain (for example `##### IT - ITALY #####`). Pointing a divider row's guide id at it keeps it from borrowing a real channel's guide and showing up as a game channel.

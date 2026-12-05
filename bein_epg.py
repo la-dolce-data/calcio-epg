@@ -9,6 +9,8 @@ yet TVLok's Sports tab listed none of those channels. French guides title these
 
 What this builds
   * beIN SPORTS 1-3 and MAX 4-10 (France) from xmltvfr.fr, whose times are right.
+  * A few other French channels copied as they are (EXTRA below), so a playlist that
+    needs one of them doesn't have to load the whole 130 MB xmltvfr.fr file.
   * Match titles: a programme that is the live airing of a game ESPN lists
     (both teams named in it, starting 40 minutes before to 20 minutes after
     kickoff, at least 75 minutes long) is titled "<away> at <home>" with ESPN's
@@ -64,6 +66,13 @@ FRANCE = [
     ("beINSPORTS3.fr", "beIN_SPORTS_3_FR.custom", ["beIN SPORTS 3 (France)"]),
 ] + [(f"beINSPORTSMAX{n}.fr", f"beIN_SPORTS_MAX_{n}_FR.custom", [f"beIN SPORTS MAX {n} (France)"])
      for n in range(4, 11)]
+
+# Other French channels copied as they are (no match titles): xmltvfr id -> (guide id, names, category).
+# The guide id is xmltvfr's own id, so guide ids already set in TVLok keep working. Added Dec 4, 2026.
+EXTRA = [
+    ("BSmartTV.fr", "BSmartTV.fr", ["B Smart (France)", "B SMART"], "News"),
+]
+CATEGORY = {gid: cat for _, gid, _, cat in EXTRA}
 
 # ESPN league ids -> names (the all-soccer scoreboard gives only an id and a season slug).
 LEAGUES = {
@@ -272,6 +281,17 @@ def build_channel(progs, feed_name, fixtures, keep_from, keep_to, lang):
     return out, games
 
 
+def copy_channel(progs, name, keep_from, keep_to):
+    """Copy one channel's programmes as they are, trimmed to the window, overlaps dropped, in French."""
+    out, last_stop = [], None
+    for start, stop, title, sub, desc in sorted(p for p in progs if p[1] > keep_from and p[0] < keep_to and p[1] > p[0]):
+        if last_stop and start < last_stop:
+            continue
+        out.append((start, stop, title or name, sub, desc, False, "fr"))
+        last_stop = stop
+    return out
+
+
 def render(chans, allprogs, now, source_info):
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
            f'<tv generator-info-name="bein-epg" source-info-name={quoteattr(source_info)} '
@@ -290,7 +310,8 @@ def render(chans, allprogs, now, source_info):
             out.append(f'    <sub-title lang="{lang}">{escape(sub)}</sub-title>')
         if desc:
             out.append(f'    <desc lang="{lang}">{escape(desc)}</desc>')
-        out.append('    <category lang="en">Other</category>' if gid == DIVIDER_ID else '    <category lang="en">Sports</category>')
+        cat = "Other" if gid == DIVIDER_ID else CATEGORY.get(gid, "Sports")
+        out.append(f'    <category lang="en">{cat}</category>')
         if is_game:
             out.append('    <category lang="en">Soccer</category>')
         out.append("  </programme>")
@@ -327,8 +348,8 @@ def main():
     fr_raw = open(a.fr_file, "rb").read() if a.fr_file else get(FR_URL, timeout=300)
     if fr_raw[:2] == b"\x1f\x8b":
         fr_raw = gzip.decompress(fr_raw)
-    fprogs, ficons = parse_xmltv(fr_raw, {src for src, _, _ in FRANCE})
-    fr_count = sum(len(v) for v in fprogs.values())
+    fprogs, ficons = parse_xmltv(fr_raw, {src for src, _, _ in FRANCE} | {src for src, _, _, _ in EXTRA})
+    fr_count = sum(len(fprogs.get(src, [])) for src, _, _ in FRANCE)
     if fr_count < 300:
         raise SystemExit(f"France source has only {fr_count} programmes for beIN; not writing")
 
@@ -339,6 +360,17 @@ def main():
         allprogs += [(gid,) + p for p in built]
         rows.append({"guide_id": gid, "feed": "France", "programmes": len(built), "live_games": games,
                      "last_stop": xt(max(p[1] for p in built)) if built else None})
+
+    # Other French channels, copied as they are. A missing one is left out; it never stops the build.
+    for src, gid, names, cat in EXTRA:
+        built = copy_channel(fprogs.get(src, []), names[0], keep_from, keep_to)
+        if not built:
+            print(f"note: no programmes for {src}; left out", file=sys.stderr)
+            continue
+        chans.append((gid, names, None))
+        allprogs += [(gid,) + p for p in built]
+        rows.append({"guide_id": gid, "feed": "France", "programmes": len(built), "live_games": 0,
+                     "last_stop": xt(max(p[1] for p in built))})
 
     # Divider placeholder: one block per US Central day across the window.
     chans.append((DIVIDER_ID, DIVIDER_NAMES, None))
