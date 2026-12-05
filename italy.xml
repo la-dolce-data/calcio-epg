@@ -1,20 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261205192227 +0000">
+<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261205211421 +0000">
   <channel id="Calcio_Atalanta.custom">
     <display-name lang="it">IT| DAZN : SERIE A 8 Atalanta</display-name>
-    <display-name lang="it">SERIE A| ATALANTA</display-name>
     <display-name lang="en">Atalanta (Serie A)</display-name>
     <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/105.png" />
   </channel>
   <channel id="Calcio_Bologna.custom">
     <display-name lang="it">IT| DAZN : SERIE A 9 Bologna</display-name>
-    <display-name lang="it">SERIE A| BOLOGNa</display-name>
     <display-name lang="en">Bologna (Serie A)</display-name>
     <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/107.png" />
   </channel>
   <channel id="Calcio_Cagliari.custom">
     <display-name lang="it">IT| DAZN : SERIE A 19 Cagliari</display-name>
-    <display-name lang="it">SERIE A| CAGLIARI</display-name>
     <display-name lang="en">Cagliari (Serie A)</display-name>
     <icon src="https://a.espncdn.com/i/teamlogos/soccer/500/2925.png" />
   </channel>
@@ -25,61 +22,51 @@
   </channel>
   <channel id="Calcio_Fiorentina.custom">
     <display-name lang="it">IT| DAZN : SERIE A 11 Fiorentina</display-name>
-    <display-name lang="it">SERIE A| FIORENTINA</display-name>
     <display-name lang="en">Fiorentina (Serie A)</display-name>
     <icon src="https://a.espncdn.com/i/teamlogos/soccer/500/109.png" />
   </channel>
   <channel id="Calcio_Frosinone.custom">
     <display-name lang="it">IT| DAZN : SERIE A 15 FROSINONE</display-name>
-    <display-name lang="it">SERIE A| FROSINONE</display-name>
     <display-name lang="en">Frosinone (Serie A)</display-name>
     <icon src="https://a.espncdn.com/i/teamlogos/soccer/500/4057.png" />
   </channel>
   <channel id="Calcio_Genoa.custom">
     <display-name lang="it">IT| DAZN : SERIE A 10 Genoa</display-name>
-    <display-name lang="it">SERIE A| GENOA</display-name>
     <display-name lang="en">Genoa (Serie A)</display-name>
     <icon src="https://a.espncdn.com/i/teamlogos/soccer/500/3263.png" />
   </channel>
   <channel id="Calcio_Inter.custom">
     <display-name lang="it">IT| DAZN : SERIE A 2 INTER</display-name>
-    <display-name lang="it">SERIE A| INTER MILAN</display-name>
     <display-name lang="en">Inter (Serie A)</display-name>
     <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/110.png" />
   </channel>
   <channel id="Calcio_Juventus.custom">
     <display-name lang="it">IT| DAZN : SERIE A 1 Juventus</display-name>
-    <display-name lang="it">SERIE A| JUVENTUS</display-name>
     <display-name lang="en">Juventus (Serie A)</display-name>
     <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/111.png" />
   </channel>
   <channel id="Calcio_Lazio.custom">
     <display-name lang="it">IT| DAZN : SERIE A 6 Lazio</display-name>
-    <display-name lang="it">SERIE A| LAZIO</display-name>
     <display-name lang="en">Lazio (Serie A)</display-name>
     <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/112.png" />
   </channel>
   <channel id="Calcio_Lecce.custom">
     <display-name lang="it">IT| DAZN : SERIE A 18 Lecce</display-name>
-    <display-name lang="it">SERIE A| LECCE</display-name>
     <display-name lang="en">Lecce (Serie A)</display-name>
     <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/113.png" />
   </channel>
   <channel id="Calcio_Milan.custom">
     <display-name lang="it">IT| DAZN : SERIE A 3 Milan</display-name>
-    <display-name lang="it">SERIE A| AC MILAN</display-name>
     <display-name lang="en">Milan (Serie A)</display-name>
     <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/103.png" />
   </channel>
   <channel id="Calcio_Monza.custom">
     <display-name lang="it">IT| DAZN : SERIE A 13 MONZA</display-name>
-    <display-name lang="it">SERIE A| MONZA</display-name>
     <display-name lang="en">Monza (Serie A)</display-name>
     <icon src="https://a.espncdn.com/i/teamlogos/soccer/500/4007.png" />
   </channel>
   <channel id="Calcio_Napoli.custom">
     <display-name lang="it">IT| DAZN : SERIE A 4 Napoli</display-name>
-    <display-name lang="it">SERIE A| NAPOLI</display-name>
     <display-name lang="en">Napoli (Serie A)</display-name>
     <icon src="https://a.espncdn.com/i/teamlogos/soccer/500/114.png" />
   </channel>
@@ -90,25 +77,21 @@
   </channel>
   <channel id="Calcio_Roma.custom">
     <display-name lang="it">IT| DAZN : SERIE A 5 Roma</display-name>
-    <display-name lang="it">SERIE A| ROMA</display-name>
     <display-name lang="en">Roma (Serie A)</display-name>
     <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/104.png" />
   </channel>
   <channel id="Calcio_Sassuolo.custom">
     <display-name lang="it">IT| DAZN : SERIE A 12 SASSUOLO</display-name>
-    <display-name lang="it">SERIE A| SASSUOLO</display-name>
     <display-name lang="en">Sassuolo (Serie A)</display-name>
     <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/3997.png" />
   </channel>
   <channel id="Calcio_Torino.custom">
     <display-name lang="it">IT| DAZN : SERIE A 16 Torino</display-name>
-    <display-name lang="it">SERIE A| TORINO</display-name>
     <display-name lang="en">Torino (Serie A)</display-name>
     <icon src="https://a.espncdn.com/i/teamlogos/soccer/500/239.png" />
   </channel>
   <channel id="Calcio_Udinese.custom">
     <display-name lang="it">IT| DAZN : SERIE A 14 Udinese</display-name>
-    <display-name lang="it">SERIE A| UDINESE</display-name>
     <display-name lang="en">Udinese (Serie A)</display-name>
     <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/118.png" />
   </channel>
@@ -159,13 +142,11 @@
   </channel>
   <channel id="Calcio_Empoli.custom">
     <display-name lang="it">IT| DAZN : SERIE B 14 Empoli</display-name>
-    <display-name lang="it">SERIE A| EMPOLI</display-name>
     <display-name lang="en">Empoli (Serie B)</display-name>
     <icon src="https://a.espncdn.com/i/teamlogos/soccer/500/2574.png" />
   </channel>
   <channel id="Calcio_HellasVerona.custom">
     <display-name lang="it">IT| DAZN : SERIE B 9 VERONA</display-name>
-    <display-name lang="it">SERIE A| VERONA</display-name>
     <display-name lang="en">Hellas Verona (Serie B)</display-name>
     <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/119.png" />
   </channel>
@@ -6285,100 +6266,100 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261204060000 +0000" stop="20261204120000 +0000" channel="Calcio_Benevento.custom">
-    <title lang="en">Next game: Benevento at Juve Stabia, Sat 12/5 12:30 PM CT</title>
-    <desc lang="en">Next Serie B game: Benevento at Juve Stabia on Saturday, December 5, 2026 at 12:30 PM CT (19:30 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia. Last game: Palermo 3-0 Benevento (Nov 28).</desc>
+    <title lang="en">Next game: Padova at Benevento, Tue 12/8 5:30 AM CT</title>
+    <desc lang="en">Next Serie B game: Padova at Benevento on Tuesday, December 8, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Ciro Vigorito, Benevento. Last game: Palermo 3-0 Benevento (Nov 28).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261204120000 +0000" stop="20261204180000 +0000" channel="Calcio_Benevento.custom">
-    <title lang="en">Next game: Benevento at Juve Stabia, Sat 12/5 12:30 PM CT</title>
-    <desc lang="en">Next Serie B game: Benevento at Juve Stabia on Saturday, December 5, 2026 at 12:30 PM CT (19:30 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia. Last game: Palermo 3-0 Benevento (Nov 28).</desc>
+    <title lang="en">Next game: Padova at Benevento, Tue 12/8 5:30 AM CT</title>
+    <desc lang="en">Next Serie B game: Padova at Benevento on Tuesday, December 8, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Ciro Vigorito, Benevento. Last game: Palermo 3-0 Benevento (Nov 28).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261204180000 +0000" stop="20261205000000 +0000" channel="Calcio_Benevento.custom">
-    <title lang="en">Next game: Benevento at Juve Stabia, Sat 12/5 12:30 PM CT</title>
-    <desc lang="en">Next Serie B game: Benevento at Juve Stabia on Saturday, December 5, 2026 at 12:30 PM CT (19:30 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia. Last game: Palermo 3-0 Benevento (Nov 28).</desc>
+    <title lang="en">Next game: Padova at Benevento, Tue 12/8 5:30 AM CT</title>
+    <desc lang="en">Next Serie B game: Padova at Benevento on Tuesday, December 8, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Ciro Vigorito, Benevento. Last game: Palermo 3-0 Benevento (Nov 28).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261205000000 +0000" stop="20261205060000 +0000" channel="Calcio_Benevento.custom">
-    <title lang="en">Next game: Benevento at Juve Stabia, Sat 12/5 12:30 PM CT</title>
-    <desc lang="en">Next Serie B game: Benevento at Juve Stabia on Saturday, December 5, 2026 at 12:30 PM CT (19:30 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia. Last game: Palermo 3-0 Benevento (Nov 28).</desc>
+    <title lang="en">Next game: Padova at Benevento, Tue 12/8 5:30 AM CT</title>
+    <desc lang="en">Next Serie B game: Padova at Benevento on Tuesday, December 8, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Ciro Vigorito, Benevento. Last game: Palermo 3-0 Benevento (Nov 28).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261205060000 +0000" stop="20261205120000 +0000" channel="Calcio_Benevento.custom">
-    <title lang="en">Next game: Benevento at Juve Stabia, Sat 12/5 12:30 PM CT</title>
-    <desc lang="en">Next Serie B game: Benevento at Juve Stabia on Saturday, December 5, 2026 at 12:30 PM CT (19:30 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia. Last game: Palermo 3-0 Benevento (Nov 28).</desc>
+    <title lang="en">Next game: Padova at Benevento, Tue 12/8 5:30 AM CT</title>
+    <desc lang="en">Next Serie B game: Padova at Benevento on Tuesday, December 8, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Ciro Vigorito, Benevento. Last game: Palermo 3-0 Benevento (Nov 28).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261205120000 +0000" stop="20261205180000 +0000" channel="Calcio_Benevento.custom">
-    <title lang="en">Next game: Benevento at Juve Stabia, Sat 12/5 12:30 PM CT</title>
-    <desc lang="en">Next Serie B game: Benevento at Juve Stabia on Saturday, December 5, 2026 at 12:30 PM CT (19:30 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia. Last game: Palermo 3-0 Benevento (Nov 28).</desc>
+    <title lang="en">Next game: Padova at Benevento, Tue 12/8 5:30 AM CT</title>
+    <desc lang="en">Next Serie B game: Padova at Benevento on Tuesday, December 8, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Ciro Vigorito, Benevento. Last game: Palermo 3-0 Benevento (Nov 28).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261205180000 +0000" stop="20261205183000 +0000" channel="Calcio_Benevento.custom">
-    <title lang="en">Next game: Benevento at Juve Stabia, Sat 12/5 12:30 PM CT</title>
-    <desc lang="en">Next Serie B game: Benevento at Juve Stabia on Saturday, December 5, 2026 at 12:30 PM CT (19:30 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia. Last game: Palermo 3-0 Benevento (Nov 28).</desc>
+    <title lang="en">Next game: Padova at Benevento, Tue 12/8 5:30 AM CT</title>
+    <desc lang="en">Next Serie B game: Padova at Benevento on Tuesday, December 8, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Ciro Vigorito, Benevento. Last game: Palermo 3-0 Benevento (Nov 28).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261205183000 +0000" stop="20261205203000 +0000" channel="Calcio_Benevento.custom">
     <title lang="en">Benevento at Juve Stabia</title>
     <sub-title lang="en">Serie B, live on DAZN</sub-title>
-    <desc lang="en">Serie B. Benevento at Juve Stabia. Romeo Menti di Castellammare, Castellammare di Stabia. Kickoff 12:30 PM CT (19:30 in Italy).</desc>
+    <desc lang="en">Serie B. Benevento at Juve Stabia. Romeo Menti di Castellammare, Castellammare di Stabia. Kickoff 12:30 PM CT (19:30 in Italy). Final: Juve Stabia 2-1 Benevento (Dec 5).</desc>
     <category lang="en">Sports</category>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261205203000 +0000" stop="20261206003000 +0000" channel="Calcio_Benevento.custom">
     <title lang="en">Next game: Padova at Benevento, Tue 12/8 5:30 AM CT</title>
-    <desc lang="en">Next Serie B game: Padova at Benevento on Tuesday, December 8, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Ciro Vigorito, Benevento.</desc>
+    <desc lang="en">Next Serie B game: Padova at Benevento on Tuesday, December 8, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Ciro Vigorito, Benevento. Last game: Juve Stabia 2-1 Benevento (Dec 5).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261206003000 +0000" stop="20261206063000 +0000" channel="Calcio_Benevento.custom">
     <title lang="en">Next game: Padova at Benevento, Tue 12/8 5:30 AM CT</title>
-    <desc lang="en">Next Serie B game: Padova at Benevento on Tuesday, December 8, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Ciro Vigorito, Benevento.</desc>
+    <desc lang="en">Next Serie B game: Padova at Benevento on Tuesday, December 8, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Ciro Vigorito, Benevento. Last game: Juve Stabia 2-1 Benevento (Dec 5).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261206063000 +0000" stop="20261206123000 +0000" channel="Calcio_Benevento.custom">
     <title lang="en">Next game: Padova at Benevento, Tue 12/8 5:30 AM CT</title>
-    <desc lang="en">Next Serie B game: Padova at Benevento on Tuesday, December 8, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Ciro Vigorito, Benevento.</desc>
+    <desc lang="en">Next Serie B game: Padova at Benevento on Tuesday, December 8, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Ciro Vigorito, Benevento. Last game: Juve Stabia 2-1 Benevento (Dec 5).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261206123000 +0000" stop="20261206183000 +0000" channel="Calcio_Benevento.custom">
     <title lang="en">Next game: Padova at Benevento, Tue 12/8 5:30 AM CT</title>
-    <desc lang="en">Next Serie B game: Padova at Benevento on Tuesday, December 8, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Ciro Vigorito, Benevento.</desc>
+    <desc lang="en">Next Serie B game: Padova at Benevento on Tuesday, December 8, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Ciro Vigorito, Benevento. Last game: Juve Stabia 2-1 Benevento (Dec 5).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261206183000 +0000" stop="20261207003000 +0000" channel="Calcio_Benevento.custom">
     <title lang="en">Next game: Padova at Benevento, Tue 12/8 5:30 AM CT</title>
-    <desc lang="en">Next Serie B game: Padova at Benevento on Tuesday, December 8, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Ciro Vigorito, Benevento.</desc>
+    <desc lang="en">Next Serie B game: Padova at Benevento on Tuesday, December 8, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Ciro Vigorito, Benevento. Last game: Juve Stabia 2-1 Benevento (Dec 5).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261207003000 +0000" stop="20261207063000 +0000" channel="Calcio_Benevento.custom">
     <title lang="en">Next game: Padova at Benevento, Tue 12/8 5:30 AM CT</title>
-    <desc lang="en">Next Serie B game: Padova at Benevento on Tuesday, December 8, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Ciro Vigorito, Benevento.</desc>
+    <desc lang="en">Next Serie B game: Padova at Benevento on Tuesday, December 8, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Ciro Vigorito, Benevento. Last game: Juve Stabia 2-1 Benevento (Dec 5).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261207063000 +0000" stop="20261207123000 +0000" channel="Calcio_Benevento.custom">
     <title lang="en">Next game: Padova at Benevento, Tue 12/8 5:30 AM CT</title>
-    <desc lang="en">Next Serie B game: Padova at Benevento on Tuesday, December 8, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Ciro Vigorito, Benevento.</desc>
+    <desc lang="en">Next Serie B game: Padova at Benevento on Tuesday, December 8, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Ciro Vigorito, Benevento. Last game: Juve Stabia 2-1 Benevento (Dec 5).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261207123000 +0000" stop="20261207183000 +0000" channel="Calcio_Benevento.custom">
     <title lang="en">Next game: Padova at Benevento, Tue 12/8 5:30 AM CT</title>
-    <desc lang="en">Next Serie B game: Padova at Benevento on Tuesday, December 8, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Ciro Vigorito, Benevento.</desc>
+    <desc lang="en">Next Serie B game: Padova at Benevento on Tuesday, December 8, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Ciro Vigorito, Benevento. Last game: Juve Stabia 2-1 Benevento (Dec 5).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261207183000 +0000" stop="20261208003000 +0000" channel="Calcio_Benevento.custom">
     <title lang="en">Next game: Padova at Benevento, Tue 12/8 5:30 AM CT</title>
-    <desc lang="en">Next Serie B game: Padova at Benevento on Tuesday, December 8, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Ciro Vigorito, Benevento.</desc>
+    <desc lang="en">Next Serie B game: Padova at Benevento on Tuesday, December 8, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Ciro Vigorito, Benevento. Last game: Juve Stabia 2-1 Benevento (Dec 5).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261208003000 +0000" stop="20261208063000 +0000" channel="Calcio_Benevento.custom">
     <title lang="en">Next game: Padova at Benevento, Tue 12/8 5:30 AM CT</title>
-    <desc lang="en">Next Serie B game: Padova at Benevento on Tuesday, December 8, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Ciro Vigorito, Benevento.</desc>
+    <desc lang="en">Next Serie B game: Padova at Benevento on Tuesday, December 8, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Ciro Vigorito, Benevento. Last game: Juve Stabia 2-1 Benevento (Dec 5).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261208063000 +0000" stop="20261208113000 +0000" channel="Calcio_Benevento.custom">
     <title lang="en">Next game: Padova at Benevento, Tue 12/8 5:30 AM CT</title>
-    <desc lang="en">Next Serie B game: Padova at Benevento on Tuesday, December 8, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Ciro Vigorito, Benevento.</desc>
+    <desc lang="en">Next Serie B game: Padova at Benevento on Tuesday, December 8, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Ciro Vigorito, Benevento. Last game: Juve Stabia 2-1 Benevento (Dec 5).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261208113000 +0000" stop="20261208133000 +0000" channel="Calcio_Benevento.custom">
@@ -8177,105 +8158,105 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261204060000 +0000" stop="20261204120000 +0000" channel="Calcio_JuveStabia.custom">
-    <title lang="en">Next game: Benevento at Juve Stabia, Sat 12/5 12:30 PM CT</title>
-    <desc lang="en">Next Serie B game: Benevento at Juve Stabia on Saturday, December 5, 2026 at 12:30 PM CT (19:30 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia. Last game: Carrarese 3-1 Juve Stabia (Nov 28).</desc>
+    <title lang="en">Next game: Juve Stabia at Ascoli, Tue 12/8 10:15 AM CT</title>
+    <desc lang="en">Next Serie B game: Juve Stabia at Ascoli on Tuesday, December 8, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Cino e Lillo Del Duca, Ascoli Piceno. Last game: Carrarese 3-1 Juve Stabia (Nov 28).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261204120000 +0000" stop="20261204180000 +0000" channel="Calcio_JuveStabia.custom">
-    <title lang="en">Next game: Benevento at Juve Stabia, Sat 12/5 12:30 PM CT</title>
-    <desc lang="en">Next Serie B game: Benevento at Juve Stabia on Saturday, December 5, 2026 at 12:30 PM CT (19:30 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia. Last game: Carrarese 3-1 Juve Stabia (Nov 28).</desc>
+    <title lang="en">Next game: Juve Stabia at Ascoli, Tue 12/8 10:15 AM CT</title>
+    <desc lang="en">Next Serie B game: Juve Stabia at Ascoli on Tuesday, December 8, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Cino e Lillo Del Duca, Ascoli Piceno. Last game: Carrarese 3-1 Juve Stabia (Nov 28).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261204180000 +0000" stop="20261205000000 +0000" channel="Calcio_JuveStabia.custom">
-    <title lang="en">Next game: Benevento at Juve Stabia, Sat 12/5 12:30 PM CT</title>
-    <desc lang="en">Next Serie B game: Benevento at Juve Stabia on Saturday, December 5, 2026 at 12:30 PM CT (19:30 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia. Last game: Carrarese 3-1 Juve Stabia (Nov 28).</desc>
+    <title lang="en">Next game: Juve Stabia at Ascoli, Tue 12/8 10:15 AM CT</title>
+    <desc lang="en">Next Serie B game: Juve Stabia at Ascoli on Tuesday, December 8, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Cino e Lillo Del Duca, Ascoli Piceno. Last game: Carrarese 3-1 Juve Stabia (Nov 28).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261205000000 +0000" stop="20261205060000 +0000" channel="Calcio_JuveStabia.custom">
-    <title lang="en">Next game: Benevento at Juve Stabia, Sat 12/5 12:30 PM CT</title>
-    <desc lang="en">Next Serie B game: Benevento at Juve Stabia on Saturday, December 5, 2026 at 12:30 PM CT (19:30 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia. Last game: Carrarese 3-1 Juve Stabia (Nov 28).</desc>
+    <title lang="en">Next game: Juve Stabia at Ascoli, Tue 12/8 10:15 AM CT</title>
+    <desc lang="en">Next Serie B game: Juve Stabia at Ascoli on Tuesday, December 8, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Cino e Lillo Del Duca, Ascoli Piceno. Last game: Carrarese 3-1 Juve Stabia (Nov 28).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261205060000 +0000" stop="20261205120000 +0000" channel="Calcio_JuveStabia.custom">
-    <title lang="en">Next game: Benevento at Juve Stabia, Sat 12/5 12:30 PM CT</title>
-    <desc lang="en">Next Serie B game: Benevento at Juve Stabia on Saturday, December 5, 2026 at 12:30 PM CT (19:30 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia. Last game: Carrarese 3-1 Juve Stabia (Nov 28).</desc>
+    <title lang="en">Next game: Juve Stabia at Ascoli, Tue 12/8 10:15 AM CT</title>
+    <desc lang="en">Next Serie B game: Juve Stabia at Ascoli on Tuesday, December 8, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Cino e Lillo Del Duca, Ascoli Piceno. Last game: Carrarese 3-1 Juve Stabia (Nov 28).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261205120000 +0000" stop="20261205180000 +0000" channel="Calcio_JuveStabia.custom">
-    <title lang="en">Next game: Benevento at Juve Stabia, Sat 12/5 12:30 PM CT</title>
-    <desc lang="en">Next Serie B game: Benevento at Juve Stabia on Saturday, December 5, 2026 at 12:30 PM CT (19:30 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia. Last game: Carrarese 3-1 Juve Stabia (Nov 28).</desc>
+    <title lang="en">Next game: Juve Stabia at Ascoli, Tue 12/8 10:15 AM CT</title>
+    <desc lang="en">Next Serie B game: Juve Stabia at Ascoli on Tuesday, December 8, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Cino e Lillo Del Duca, Ascoli Piceno. Last game: Carrarese 3-1 Juve Stabia (Nov 28).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261205180000 +0000" stop="20261205183000 +0000" channel="Calcio_JuveStabia.custom">
-    <title lang="en">Next game: Benevento at Juve Stabia, Sat 12/5 12:30 PM CT</title>
-    <desc lang="en">Next Serie B game: Benevento at Juve Stabia on Saturday, December 5, 2026 at 12:30 PM CT (19:30 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia. Last game: Carrarese 3-1 Juve Stabia (Nov 28).</desc>
+    <title lang="en">Next game: Juve Stabia at Ascoli, Tue 12/8 10:15 AM CT</title>
+    <desc lang="en">Next Serie B game: Juve Stabia at Ascoli on Tuesday, December 8, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Cino e Lillo Del Duca, Ascoli Piceno. Last game: Carrarese 3-1 Juve Stabia (Nov 28).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261205183000 +0000" stop="20261205203000 +0000" channel="Calcio_JuveStabia.custom">
     <title lang="en">Benevento at Juve Stabia</title>
     <sub-title lang="en">Serie B, live on DAZN</sub-title>
-    <desc lang="en">Serie B. Benevento at Juve Stabia. Romeo Menti di Castellammare, Castellammare di Stabia. Kickoff 12:30 PM CT (19:30 in Italy).</desc>
+    <desc lang="en">Serie B. Benevento at Juve Stabia. Romeo Menti di Castellammare, Castellammare di Stabia. Kickoff 12:30 PM CT (19:30 in Italy). Final: Juve Stabia 2-1 Benevento (Dec 5).</desc>
     <category lang="en">Sports</category>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261205203000 +0000" stop="20261206003000 +0000" channel="Calcio_JuveStabia.custom">
     <title lang="en">Next game: Juve Stabia at Ascoli, Tue 12/8 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Juve Stabia at Ascoli on Tuesday, December 8, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Cino e Lillo Del Duca, Ascoli Piceno.</desc>
+    <desc lang="en">Next Serie B game: Juve Stabia at Ascoli on Tuesday, December 8, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Cino e Lillo Del Duca, Ascoli Piceno. Last game: Juve Stabia 2-1 Benevento (Dec 5).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261206003000 +0000" stop="20261206063000 +0000" channel="Calcio_JuveStabia.custom">
     <title lang="en">Next game: Juve Stabia at Ascoli, Tue 12/8 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Juve Stabia at Ascoli on Tuesday, December 8, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Cino e Lillo Del Duca, Ascoli Piceno.</desc>
+    <desc lang="en">Next Serie B game: Juve Stabia at Ascoli on Tuesday, December 8, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Cino e Lillo Del Duca, Ascoli Piceno. Last game: Juve Stabia 2-1 Benevento (Dec 5).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261206063000 +0000" stop="20261206123000 +0000" channel="Calcio_JuveStabia.custom">
     <title lang="en">Next game: Juve Stabia at Ascoli, Tue 12/8 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Juve Stabia at Ascoli on Tuesday, December 8, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Cino e Lillo Del Duca, Ascoli Piceno.</desc>
+    <desc lang="en">Next Serie B game: Juve Stabia at Ascoli on Tuesday, December 8, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Cino e Lillo Del Duca, Ascoli Piceno. Last game: Juve Stabia 2-1 Benevento (Dec 5).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261206123000 +0000" stop="20261206183000 +0000" channel="Calcio_JuveStabia.custom">
     <title lang="en">Next game: Juve Stabia at Ascoli, Tue 12/8 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Juve Stabia at Ascoli on Tuesday, December 8, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Cino e Lillo Del Duca, Ascoli Piceno.</desc>
+    <desc lang="en">Next Serie B game: Juve Stabia at Ascoli on Tuesday, December 8, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Cino e Lillo Del Duca, Ascoli Piceno. Last game: Juve Stabia 2-1 Benevento (Dec 5).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261206183000 +0000" stop="20261207003000 +0000" channel="Calcio_JuveStabia.custom">
     <title lang="en">Next game: Juve Stabia at Ascoli, Tue 12/8 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Juve Stabia at Ascoli on Tuesday, December 8, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Cino e Lillo Del Duca, Ascoli Piceno.</desc>
+    <desc lang="en">Next Serie B game: Juve Stabia at Ascoli on Tuesday, December 8, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Cino e Lillo Del Duca, Ascoli Piceno. Last game: Juve Stabia 2-1 Benevento (Dec 5).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261207003000 +0000" stop="20261207063000 +0000" channel="Calcio_JuveStabia.custom">
     <title lang="en">Next game: Juve Stabia at Ascoli, Tue 12/8 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Juve Stabia at Ascoli on Tuesday, December 8, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Cino e Lillo Del Duca, Ascoli Piceno.</desc>
+    <desc lang="en">Next Serie B game: Juve Stabia at Ascoli on Tuesday, December 8, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Cino e Lillo Del Duca, Ascoli Piceno. Last game: Juve Stabia 2-1 Benevento (Dec 5).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261207063000 +0000" stop="20261207123000 +0000" channel="Calcio_JuveStabia.custom">
     <title lang="en">Next game: Juve Stabia at Ascoli, Tue 12/8 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Juve Stabia at Ascoli on Tuesday, December 8, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Cino e Lillo Del Duca, Ascoli Piceno.</desc>
+    <desc lang="en">Next Serie B game: Juve Stabia at Ascoli on Tuesday, December 8, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Cino e Lillo Del Duca, Ascoli Piceno. Last game: Juve Stabia 2-1 Benevento (Dec 5).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261207123000 +0000" stop="20261207183000 +0000" channel="Calcio_JuveStabia.custom">
     <title lang="en">Next game: Juve Stabia at Ascoli, Tue 12/8 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Juve Stabia at Ascoli on Tuesday, December 8, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Cino e Lillo Del Duca, Ascoli Piceno.</desc>
+    <desc lang="en">Next Serie B game: Juve Stabia at Ascoli on Tuesday, December 8, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Cino e Lillo Del Duca, Ascoli Piceno. Last game: Juve Stabia 2-1 Benevento (Dec 5).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261207183000 +0000" stop="20261208003000 +0000" channel="Calcio_JuveStabia.custom">
     <title lang="en">Next game: Juve Stabia at Ascoli, Tue 12/8 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Juve Stabia at Ascoli on Tuesday, December 8, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Cino e Lillo Del Duca, Ascoli Piceno.</desc>
+    <desc lang="en">Next Serie B game: Juve Stabia at Ascoli on Tuesday, December 8, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Cino e Lillo Del Duca, Ascoli Piceno. Last game: Juve Stabia 2-1 Benevento (Dec 5).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261208003000 +0000" stop="20261208063000 +0000" channel="Calcio_JuveStabia.custom">
     <title lang="en">Next game: Juve Stabia at Ascoli, Tue 12/8 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Juve Stabia at Ascoli on Tuesday, December 8, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Cino e Lillo Del Duca, Ascoli Piceno.</desc>
+    <desc lang="en">Next Serie B game: Juve Stabia at Ascoli on Tuesday, December 8, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Cino e Lillo Del Duca, Ascoli Piceno. Last game: Juve Stabia 2-1 Benevento (Dec 5).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261208063000 +0000" stop="20261208123000 +0000" channel="Calcio_JuveStabia.custom">
     <title lang="en">Next game: Juve Stabia at Ascoli, Tue 12/8 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Juve Stabia at Ascoli on Tuesday, December 8, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Cino e Lillo Del Duca, Ascoli Piceno.</desc>
+    <desc lang="en">Next Serie B game: Juve Stabia at Ascoli on Tuesday, December 8, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Cino e Lillo Del Duca, Ascoli Piceno. Last game: Juve Stabia 2-1 Benevento (Dec 5).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261208123000 +0000" stop="20261208161500 +0000" channel="Calcio_JuveStabia.custom">
     <title lang="en">Next game: Juve Stabia at Ascoli, Tue 12/8 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Juve Stabia at Ascoli on Tuesday, December 8, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Cino e Lillo Del Duca, Ascoli Piceno.</desc>
+    <desc lang="en">Next Serie B game: Juve Stabia at Ascoli on Tuesday, December 8, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Cino e Lillo Del Duca, Ascoli Piceno. Last game: Juve Stabia 2-1 Benevento (Dec 5).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261208161500 +0000" stop="20261208181500 +0000" channel="Calcio_JuveStabia.custom">

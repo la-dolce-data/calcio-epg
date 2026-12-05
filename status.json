@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-05T19:22:27+00:00",
+ "built_utc": "2026-12-05T21:14:21+00:00",
  "channels": 52,
  "programmes": 3531,
- "bytes": 1432112,
- "body_sha256": "b0d51156d11c41e52a09cae7107317351c68b68778792e362662f3f1f93ccd3d",
+ "bytes": 1431751,
+ "body_sha256": "ac3c81d2997c7ec72da898df9e6de2c487c7b630d200ce8e55a7e17ac29abced",
  "unknown_teams": [],
  "missing_known_teams": [],
  "teams_with_no_upcoming": [],
@@ -105,7 +105,7 @@
    "name": "Lecce",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 25
+   "upcoming_in_season": 24
   },
   {
    "espn_id": "103",
@@ -132,7 +132,7 @@
    "name": "Napoli",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 25
+   "upcoming_in_season": 24
   },
   {
    "espn_id": "115",
