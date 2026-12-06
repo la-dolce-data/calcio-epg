@@ -332,7 +332,7 @@ def nice_title(t):
     t = re.sub(r"\s+", " ", t).strip()
     roman = {"II", "III", "IV", "VI", "VII", "VIII", "IX", "XI", "XII", "XIII"}
     word = lambda m: m.group(0) if m.group(0) in roman else m.group(0)[0].upper() + m.group(0)[1:].lower()
-    return re.sub(r"[^\W\d_]+", word, t) if t.isupper() else t
+    return re.sub(r"[^\W\d_]+(?:'[^\W\d_]+)?", word, t) if t.isupper() else t
 
 
 def mymovies_day(raw, day):
