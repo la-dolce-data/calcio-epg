@@ -1,12 +1,15 @@
 {
- "built_utc": "2026-12-05T07:41:42+00:00",
- "channels": 12,
- "programmes": 1448,
- "bytes": 553893,
- "body_sha256": "e989067ae8d66d4084c8f9a2a3e4cc02e26e61f6ef802ffcbe4dcf881fd5cdfa",
- "espn_games": 858,
+ "built_utc": "2026-12-06T03:46:41+00:00",
+ "channels": 13,
+ "programmes": 1664,
+ "bytes": 611092,
+ "body_sha256": "2b3b5d4602ba0f56fd8bf9bcf56a9b9155eee129b7566db2c9855e1ce22026eb",
+ "espn_games": 863,
  "live_games_titled": 33,
  "divider_channel": "Divider.custom",
+ "filler_channels": [
+  "KissKissTV.custom"
+ ],
  "channels_detail": [
   {
    "guide_id": "beIN_SPORTS_1_FR.custom",
