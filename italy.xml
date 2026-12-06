@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261206161114 +0000">
+<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261206192228 +0000">
   <channel id="Calcio_Atalanta.custom">
     <display-name lang="it">IT| DAZN : SERIE A 8 Atalanta</display-name>
     <display-name lang="en">Atalanta (Serie A)</display-name>
@@ -2330,205 +2330,205 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261205060000 +0000" stop="20261205120000 +0000" channel="Calcio_Juventus.custom">
-    <title lang="en">Next game: Udinese at Juventus, Sun 12/6 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Juventus on Sunday, December 6, 2026 at 11:00 AM CT (18:00 in Italy). Allianz Stadium, Torino. Last game: Como 3-0 Juventus (Nov 29).</desc>
+    <title lang="en">Next game: Monza at Juventus, Mon 12/14 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino. Last game: Como 3-0 Juventus (Nov 29).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261205120000 +0000" stop="20261205180000 +0000" channel="Calcio_Juventus.custom">
-    <title lang="en">Next game: Udinese at Juventus, Sun 12/6 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Juventus on Sunday, December 6, 2026 at 11:00 AM CT (18:00 in Italy). Allianz Stadium, Torino. Last game: Como 3-0 Juventus (Nov 29).</desc>
+    <title lang="en">Next game: Monza at Juventus, Mon 12/14 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino. Last game: Como 3-0 Juventus (Nov 29).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261205180000 +0000" stop="20261206000000 +0000" channel="Calcio_Juventus.custom">
-    <title lang="en">Next game: Udinese at Juventus, Sun 12/6 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Juventus on Sunday, December 6, 2026 at 11:00 AM CT (18:00 in Italy). Allianz Stadium, Torino. Last game: Como 3-0 Juventus (Nov 29).</desc>
+    <title lang="en">Next game: Monza at Juventus, Mon 12/14 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino. Last game: Como 3-0 Juventus (Nov 29).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261206000000 +0000" stop="20261206060000 +0000" channel="Calcio_Juventus.custom">
-    <title lang="en">Next game: Udinese at Juventus, Sun 12/6 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Juventus on Sunday, December 6, 2026 at 11:00 AM CT (18:00 in Italy). Allianz Stadium, Torino. Last game: Como 3-0 Juventus (Nov 29).</desc>
+    <title lang="en">Next game: Monza at Juventus, Mon 12/14 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino. Last game: Como 3-0 Juventus (Nov 29).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261206060000 +0000" stop="20261206120000 +0000" channel="Calcio_Juventus.custom">
-    <title lang="en">Next game: Udinese at Juventus, Sun 12/6 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Juventus on Sunday, December 6, 2026 at 11:00 AM CT (18:00 in Italy). Allianz Stadium, Torino. Last game: Como 3-0 Juventus (Nov 29).</desc>
+    <title lang="en">Next game: Monza at Juventus, Mon 12/14 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino. Last game: Como 3-0 Juventus (Nov 29).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261206120000 +0000" stop="20261206170000 +0000" channel="Calcio_Juventus.custom">
-    <title lang="en">Next game: Udinese at Juventus, Sun 12/6 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Juventus on Sunday, December 6, 2026 at 11:00 AM CT (18:00 in Italy). Allianz Stadium, Torino. Last game: Como 3-0 Juventus (Nov 29).</desc>
+    <title lang="en">Next game: Monza at Juventus, Mon 12/14 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino. Last game: Como 3-0 Juventus (Nov 29).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261206170000 +0000" stop="20261206190000 +0000" channel="Calcio_Juventus.custom">
     <title lang="en">Udinese at Juventus</title>
     <sub-title lang="en">Serie A, live on DAZN</sub-title>
-    <desc lang="en">Serie A. Udinese at Juventus. Allianz Stadium, Torino. Kickoff 11:00 AM CT (18:00 in Italy).</desc>
+    <desc lang="en">Serie A. Udinese at Juventus. Allianz Stadium, Torino. Kickoff 11:00 AM CT (18:00 in Italy). Final: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261206190000 +0000" stop="20261206230000 +0000" channel="Calcio_Juventus.custom">
     <title lang="en">Next game: Monza at Juventus, Mon 12/14 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino.</desc>
+    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261206230000 +0000" stop="20261207050000 +0000" channel="Calcio_Juventus.custom">
     <title lang="en">Next game: Monza at Juventus, Mon 12/14 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino.</desc>
+    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261207050000 +0000" stop="20261207110000 +0000" channel="Calcio_Juventus.custom">
     <title lang="en">Next game: Monza at Juventus, Mon 12/14 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino.</desc>
+    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261207110000 +0000" stop="20261207170000 +0000" channel="Calcio_Juventus.custom">
     <title lang="en">Next game: Monza at Juventus, Mon 12/14 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino.</desc>
+    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261207170000 +0000" stop="20261207230000 +0000" channel="Calcio_Juventus.custom">
     <title lang="en">Next game: Monza at Juventus, Mon 12/14 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino.</desc>
+    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261207230000 +0000" stop="20261208050000 +0000" channel="Calcio_Juventus.custom">
     <title lang="en">Next game: Monza at Juventus, Mon 12/14 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino.</desc>
+    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261208050000 +0000" stop="20261208110000 +0000" channel="Calcio_Juventus.custom">
     <title lang="en">Next game: Monza at Juventus, Mon 12/14 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino.</desc>
+    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261208110000 +0000" stop="20261208170000 +0000" channel="Calcio_Juventus.custom">
     <title lang="en">Next game: Monza at Juventus, Mon 12/14 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino.</desc>
+    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261208170000 +0000" stop="20261208230000 +0000" channel="Calcio_Juventus.custom">
     <title lang="en">Next game: Monza at Juventus, Mon 12/14 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino.</desc>
+    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261208230000 +0000" stop="20261209050000 +0000" channel="Calcio_Juventus.custom">
     <title lang="en">Next game: Monza at Juventus, Mon 12/14 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino.</desc>
+    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261209050000 +0000" stop="20261209110000 +0000" channel="Calcio_Juventus.custom">
     <title lang="en">Next game: Monza at Juventus, Mon 12/14 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino.</desc>
+    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261209110000 +0000" stop="20261209170000 +0000" channel="Calcio_Juventus.custom">
     <title lang="en">Next game: Monza at Juventus, Mon 12/14 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino.</desc>
+    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261209170000 +0000" stop="20261209230000 +0000" channel="Calcio_Juventus.custom">
     <title lang="en">Next game: Monza at Juventus, Mon 12/14 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino.</desc>
+    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261209230000 +0000" stop="20261210050000 +0000" channel="Calcio_Juventus.custom">
     <title lang="en">Next game: Monza at Juventus, Mon 12/14 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino.</desc>
+    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261210050000 +0000" stop="20261210110000 +0000" channel="Calcio_Juventus.custom">
     <title lang="en">Next game: Monza at Juventus, Mon 12/14 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino.</desc>
+    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261210110000 +0000" stop="20261210170000 +0000" channel="Calcio_Juventus.custom">
     <title lang="en">Next game: Monza at Juventus, Mon 12/14 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino.</desc>
+    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261210170000 +0000" stop="20261210230000 +0000" channel="Calcio_Juventus.custom">
     <title lang="en">Next game: Monza at Juventus, Mon 12/14 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino.</desc>
+    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261210230000 +0000" stop="20261211050000 +0000" channel="Calcio_Juventus.custom">
     <title lang="en">Next game: Monza at Juventus, Mon 12/14 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino.</desc>
+    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211050000 +0000" stop="20261211110000 +0000" channel="Calcio_Juventus.custom">
     <title lang="en">Next game: Monza at Juventus, Mon 12/14 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino.</desc>
+    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211110000 +0000" stop="20261211170000 +0000" channel="Calcio_Juventus.custom">
     <title lang="en">Next game: Monza at Juventus, Mon 12/14 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino.</desc>
+    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211170000 +0000" stop="20261211230000 +0000" channel="Calcio_Juventus.custom">
     <title lang="en">Next game: Monza at Juventus, Mon 12/14 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino.</desc>
+    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211230000 +0000" stop="20261212050000 +0000" channel="Calcio_Juventus.custom">
     <title lang="en">Next game: Monza at Juventus, Mon 12/14 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino.</desc>
+    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212050000 +0000" stop="20261212110000 +0000" channel="Calcio_Juventus.custom">
     <title lang="en">Next game: Monza at Juventus, Mon 12/14 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino.</desc>
+    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212110000 +0000" stop="20261212170000 +0000" channel="Calcio_Juventus.custom">
     <title lang="en">Next game: Monza at Juventus, Mon 12/14 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino.</desc>
+    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212170000 +0000" stop="20261212230000 +0000" channel="Calcio_Juventus.custom">
     <title lang="en">Next game: Monza at Juventus, Mon 12/14 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino.</desc>
+    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212230000 +0000" stop="20261213050000 +0000" channel="Calcio_Juventus.custom">
     <title lang="en">Next game: Monza at Juventus, Mon 12/14 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino.</desc>
+    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213050000 +0000" stop="20261213110000 +0000" channel="Calcio_Juventus.custom">
     <title lang="en">Next game: Monza at Juventus, Mon 12/14 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino.</desc>
+    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213110000 +0000" stop="20261213170000 +0000" channel="Calcio_Juventus.custom">
     <title lang="en">Next game: Monza at Juventus, Mon 12/14 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino.</desc>
+    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213170000 +0000" stop="20261213230000 +0000" channel="Calcio_Juventus.custom">
     <title lang="en">Next game: Monza at Juventus, Mon 12/14 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino.</desc>
+    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213230000 +0000" stop="20261214050000 +0000" channel="Calcio_Juventus.custom">
     <title lang="en">Next game: Monza at Juventus, Mon 12/14 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino.</desc>
+    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214050000 +0000" stop="20261214110000 +0000" channel="Calcio_Juventus.custom">
     <title lang="en">Next game: Monza at Juventus, Mon 12/14 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino.</desc>
+    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214110000 +0000" stop="20261214170000 +0000" channel="Calcio_Juventus.custom">
     <title lang="en">Next game: Monza at Juventus, Mon 12/14 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino.</desc>
+    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214170000 +0000" stop="20261214194500 +0000" channel="Calcio_Juventus.custom">
     <title lang="en">Next game: Monza at Juventus, Mon 12/14 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino.</desc>
+    <desc lang="en">Next Serie A game: Monza at Juventus on Monday, December 14, 2026 at 1:45 PM CT (20:45 in Italy). Allianz Stadium, Torino. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214194500 +0000" stop="20261214214500 +0000" channel="Calcio_Juventus.custom">
@@ -4928,145 +4928,145 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261205060000 +0000" stop="20261205120000 +0000" channel="Calcio_Udinese.custom">
-    <title lang="en">Next game: Udinese at Juventus, Sun 12/6 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Juventus on Sunday, December 6, 2026 at 11:00 AM CT (18:00 in Italy). Allianz Stadium, Torino. Last game: Udinese 1-0 Fiorentina (Nov 29).</desc>
+    <title lang="en">Next game: Frosinone at Udinese, Fri 12/11 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine. Last game: Udinese 1-0 Fiorentina (Nov 29).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261205120000 +0000" stop="20261205180000 +0000" channel="Calcio_Udinese.custom">
-    <title lang="en">Next game: Udinese at Juventus, Sun 12/6 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Juventus on Sunday, December 6, 2026 at 11:00 AM CT (18:00 in Italy). Allianz Stadium, Torino. Last game: Udinese 1-0 Fiorentina (Nov 29).</desc>
+    <title lang="en">Next game: Frosinone at Udinese, Fri 12/11 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine. Last game: Udinese 1-0 Fiorentina (Nov 29).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261205180000 +0000" stop="20261206000000 +0000" channel="Calcio_Udinese.custom">
-    <title lang="en">Next game: Udinese at Juventus, Sun 12/6 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Juventus on Sunday, December 6, 2026 at 11:00 AM CT (18:00 in Italy). Allianz Stadium, Torino. Last game: Udinese 1-0 Fiorentina (Nov 29).</desc>
+    <title lang="en">Next game: Frosinone at Udinese, Fri 12/11 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine. Last game: Udinese 1-0 Fiorentina (Nov 29).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261206000000 +0000" stop="20261206060000 +0000" channel="Calcio_Udinese.custom">
-    <title lang="en">Next game: Udinese at Juventus, Sun 12/6 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Juventus on Sunday, December 6, 2026 at 11:00 AM CT (18:00 in Italy). Allianz Stadium, Torino. Last game: Udinese 1-0 Fiorentina (Nov 29).</desc>
+    <title lang="en">Next game: Frosinone at Udinese, Fri 12/11 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine. Last game: Udinese 1-0 Fiorentina (Nov 29).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261206060000 +0000" stop="20261206120000 +0000" channel="Calcio_Udinese.custom">
-    <title lang="en">Next game: Udinese at Juventus, Sun 12/6 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Juventus on Sunday, December 6, 2026 at 11:00 AM CT (18:00 in Italy). Allianz Stadium, Torino. Last game: Udinese 1-0 Fiorentina (Nov 29).</desc>
+    <title lang="en">Next game: Frosinone at Udinese, Fri 12/11 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine. Last game: Udinese 1-0 Fiorentina (Nov 29).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261206120000 +0000" stop="20261206170000 +0000" channel="Calcio_Udinese.custom">
-    <title lang="en">Next game: Udinese at Juventus, Sun 12/6 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Juventus on Sunday, December 6, 2026 at 11:00 AM CT (18:00 in Italy). Allianz Stadium, Torino. Last game: Udinese 1-0 Fiorentina (Nov 29).</desc>
+    <title lang="en">Next game: Frosinone at Udinese, Fri 12/11 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine. Last game: Udinese 1-0 Fiorentina (Nov 29).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261206170000 +0000" stop="20261206190000 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Udinese at Juventus</title>
     <sub-title lang="en">Serie A, live on DAZN</sub-title>
-    <desc lang="en">Serie A. Udinese at Juventus. Allianz Stadium, Torino. Kickoff 11:00 AM CT (18:00 in Italy).</desc>
+    <desc lang="en">Serie A. Udinese at Juventus. Allianz Stadium, Torino. Kickoff 11:00 AM CT (18:00 in Italy). Final: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261206190000 +0000" stop="20261206230000 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Frosinone at Udinese, Fri 12/11 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261206230000 +0000" stop="20261207050000 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Frosinone at Udinese, Fri 12/11 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261207050000 +0000" stop="20261207110000 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Frosinone at Udinese, Fri 12/11 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261207110000 +0000" stop="20261207170000 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Frosinone at Udinese, Fri 12/11 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261207170000 +0000" stop="20261207230000 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Frosinone at Udinese, Fri 12/11 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261207230000 +0000" stop="20261208050000 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Frosinone at Udinese, Fri 12/11 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261208050000 +0000" stop="20261208110000 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Frosinone at Udinese, Fri 12/11 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261208110000 +0000" stop="20261208170000 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Frosinone at Udinese, Fri 12/11 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261208170000 +0000" stop="20261208230000 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Frosinone at Udinese, Fri 12/11 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261208230000 +0000" stop="20261209050000 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Frosinone at Udinese, Fri 12/11 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261209050000 +0000" stop="20261209110000 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Frosinone at Udinese, Fri 12/11 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261209110000 +0000" stop="20261209170000 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Frosinone at Udinese, Fri 12/11 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261209170000 +0000" stop="20261209230000 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Frosinone at Udinese, Fri 12/11 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261209230000 +0000" stop="20261210050000 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Frosinone at Udinese, Fri 12/11 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261210050000 +0000" stop="20261210110000 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Frosinone at Udinese, Fri 12/11 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261210110000 +0000" stop="20261210170000 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Frosinone at Udinese, Fri 12/11 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261210170000 +0000" stop="20261210230000 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Frosinone at Udinese, Fri 12/11 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261210230000 +0000" stop="20261211050000 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Frosinone at Udinese, Fri 12/11 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211050000 +0000" stop="20261211110000 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Frosinone at Udinese, Fri 12/11 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211110000 +0000" stop="20261211170000 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Frosinone at Udinese, Fri 12/11 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211170000 +0000" stop="20261211194500 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Frosinone at Udinese, Fri 12/11 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211194500 +0000" stop="20261211214500 +0000" channel="Calcio_Udinese.custom">
@@ -7880,105 +7880,105 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261205060000 +0000" stop="20261205120000 +0000" channel="Calcio_HellasVerona.custom">
-    <title lang="en">Next game: Palermo at Hellas Verona, Sun 12/6 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Palermo at Hellas Verona on Sunday, December 6, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Marcantonio Bentegodi, Verona. Last game: Empoli 2-2 Hellas Verona (Nov 28).</desc>
+    <title lang="en">Next game: US Avellino at Hellas Verona, Wed 12/9 12:00 PM CT</title>
+    <desc lang="en">Next Serie B game: US Avellino at Hellas Verona on Wednesday, December 9, 2026 at 12:00 PM CT (19:00 in Italy). Stadio Marcantonio Bentegodi, Verona. Last game: Empoli 2-2 Hellas Verona (Nov 28).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261205120000 +0000" stop="20261205180000 +0000" channel="Calcio_HellasVerona.custom">
-    <title lang="en">Next game: Palermo at Hellas Verona, Sun 12/6 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Palermo at Hellas Verona on Sunday, December 6, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Marcantonio Bentegodi, Verona. Last game: Empoli 2-2 Hellas Verona (Nov 28).</desc>
+    <title lang="en">Next game: US Avellino at Hellas Verona, Wed 12/9 12:00 PM CT</title>
+    <desc lang="en">Next Serie B game: US Avellino at Hellas Verona on Wednesday, December 9, 2026 at 12:00 PM CT (19:00 in Italy). Stadio Marcantonio Bentegodi, Verona. Last game: Empoli 2-2 Hellas Verona (Nov 28).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261205180000 +0000" stop="20261206000000 +0000" channel="Calcio_HellasVerona.custom">
-    <title lang="en">Next game: Palermo at Hellas Verona, Sun 12/6 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Palermo at Hellas Verona on Sunday, December 6, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Marcantonio Bentegodi, Verona. Last game: Empoli 2-2 Hellas Verona (Nov 28).</desc>
+    <title lang="en">Next game: US Avellino at Hellas Verona, Wed 12/9 12:00 PM CT</title>
+    <desc lang="en">Next Serie B game: US Avellino at Hellas Verona on Wednesday, December 9, 2026 at 12:00 PM CT (19:00 in Italy). Stadio Marcantonio Bentegodi, Verona. Last game: Empoli 2-2 Hellas Verona (Nov 28).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261206000000 +0000" stop="20261206060000 +0000" channel="Calcio_HellasVerona.custom">
-    <title lang="en">Next game: Palermo at Hellas Verona, Sun 12/6 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Palermo at Hellas Verona on Sunday, December 6, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Marcantonio Bentegodi, Verona. Last game: Empoli 2-2 Hellas Verona (Nov 28).</desc>
+    <title lang="en">Next game: US Avellino at Hellas Verona, Wed 12/9 12:00 PM CT</title>
+    <desc lang="en">Next Serie B game: US Avellino at Hellas Verona on Wednesday, December 9, 2026 at 12:00 PM CT (19:00 in Italy). Stadio Marcantonio Bentegodi, Verona. Last game: Empoli 2-2 Hellas Verona (Nov 28).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261206060000 +0000" stop="20261206120000 +0000" channel="Calcio_HellasVerona.custom">
-    <title lang="en">Next game: Palermo at Hellas Verona, Sun 12/6 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Palermo at Hellas Verona on Sunday, December 6, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Marcantonio Bentegodi, Verona. Last game: Empoli 2-2 Hellas Verona (Nov 28).</desc>
+    <title lang="en">Next game: US Avellino at Hellas Verona, Wed 12/9 12:00 PM CT</title>
+    <desc lang="en">Next Serie B game: US Avellino at Hellas Verona on Wednesday, December 9, 2026 at 12:00 PM CT (19:00 in Italy). Stadio Marcantonio Bentegodi, Verona. Last game: Empoli 2-2 Hellas Verona (Nov 28).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261206120000 +0000" stop="20261206161500 +0000" channel="Calcio_HellasVerona.custom">
-    <title lang="en">Next game: Palermo at Hellas Verona, Sun 12/6 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Palermo at Hellas Verona on Sunday, December 6, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Marcantonio Bentegodi, Verona. Last game: Empoli 2-2 Hellas Verona (Nov 28).</desc>
+    <title lang="en">Next game: US Avellino at Hellas Verona, Wed 12/9 12:00 PM CT</title>
+    <desc lang="en">Next Serie B game: US Avellino at Hellas Verona on Wednesday, December 9, 2026 at 12:00 PM CT (19:00 in Italy). Stadio Marcantonio Bentegodi, Verona. Last game: Empoli 2-2 Hellas Verona (Nov 28).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261206161500 +0000" stop="20261206181500 +0000" channel="Calcio_HellasVerona.custom">
     <title lang="en">Palermo at Hellas Verona</title>
     <sub-title lang="en">Serie B, live on DAZN</sub-title>
-    <desc lang="en">Serie B. Palermo at Hellas Verona. Stadio Marcantonio Bentegodi, Verona. Kickoff 10:15 AM CT (17:15 in Italy).</desc>
+    <desc lang="en">Serie B. Palermo at Hellas Verona. Stadio Marcantonio Bentegodi, Verona. Kickoff 10:15 AM CT (17:15 in Italy). Final: Hellas Verona 2-2 Palermo (Dec 6).</desc>
     <category lang="en">Sports</category>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261206181500 +0000" stop="20261206221500 +0000" channel="Calcio_HellasVerona.custom">
     <title lang="en">Next game: US Avellino at Hellas Verona, Wed 12/9 12:00 PM CT</title>
-    <desc lang="en">Next Serie B game: US Avellino at Hellas Verona on Wednesday, December 9, 2026 at 12:00 PM CT (19:00 in Italy). Stadio Marcantonio Bentegodi, Verona.</desc>
+    <desc lang="en">Next Serie B game: US Avellino at Hellas Verona on Wednesday, December 9, 2026 at 12:00 PM CT (19:00 in Italy). Stadio Marcantonio Bentegodi, Verona. Last game: Hellas Verona 2-2 Palermo (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261206221500 +0000" stop="20261207041500 +0000" channel="Calcio_HellasVerona.custom">
     <title lang="en">Next game: US Avellino at Hellas Verona, Wed 12/9 12:00 PM CT</title>
-    <desc lang="en">Next Serie B game: US Avellino at Hellas Verona on Wednesday, December 9, 2026 at 12:00 PM CT (19:00 in Italy). Stadio Marcantonio Bentegodi, Verona.</desc>
+    <desc lang="en">Next Serie B game: US Avellino at Hellas Verona on Wednesday, December 9, 2026 at 12:00 PM CT (19:00 in Italy). Stadio Marcantonio Bentegodi, Verona. Last game: Hellas Verona 2-2 Palermo (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261207041500 +0000" stop="20261207101500 +0000" channel="Calcio_HellasVerona.custom">
     <title lang="en">Next game: US Avellino at Hellas Verona, Wed 12/9 12:00 PM CT</title>
-    <desc lang="en">Next Serie B game: US Avellino at Hellas Verona on Wednesday, December 9, 2026 at 12:00 PM CT (19:00 in Italy). Stadio Marcantonio Bentegodi, Verona.</desc>
+    <desc lang="en">Next Serie B game: US Avellino at Hellas Verona on Wednesday, December 9, 2026 at 12:00 PM CT (19:00 in Italy). Stadio Marcantonio Bentegodi, Verona. Last game: Hellas Verona 2-2 Palermo (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261207101500 +0000" stop="20261207161500 +0000" channel="Calcio_HellasVerona.custom">
     <title lang="en">Next game: US Avellino at Hellas Verona, Wed 12/9 12:00 PM CT</title>
-    <desc lang="en">Next Serie B game: US Avellino at Hellas Verona on Wednesday, December 9, 2026 at 12:00 PM CT (19:00 in Italy). Stadio Marcantonio Bentegodi, Verona.</desc>
+    <desc lang="en">Next Serie B game: US Avellino at Hellas Verona on Wednesday, December 9, 2026 at 12:00 PM CT (19:00 in Italy). Stadio Marcantonio Bentegodi, Verona. Last game: Hellas Verona 2-2 Palermo (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261207161500 +0000" stop="20261207221500 +0000" channel="Calcio_HellasVerona.custom">
     <title lang="en">Next game: US Avellino at Hellas Verona, Wed 12/9 12:00 PM CT</title>
-    <desc lang="en">Next Serie B game: US Avellino at Hellas Verona on Wednesday, December 9, 2026 at 12:00 PM CT (19:00 in Italy). Stadio Marcantonio Bentegodi, Verona.</desc>
+    <desc lang="en">Next Serie B game: US Avellino at Hellas Verona on Wednesday, December 9, 2026 at 12:00 PM CT (19:00 in Italy). Stadio Marcantonio Bentegodi, Verona. Last game: Hellas Verona 2-2 Palermo (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261207221500 +0000" stop="20261208041500 +0000" channel="Calcio_HellasVerona.custom">
     <title lang="en">Next game: US Avellino at Hellas Verona, Wed 12/9 12:00 PM CT</title>
-    <desc lang="en">Next Serie B game: US Avellino at Hellas Verona on Wednesday, December 9, 2026 at 12:00 PM CT (19:00 in Italy). Stadio Marcantonio Bentegodi, Verona.</desc>
+    <desc lang="en">Next Serie B game: US Avellino at Hellas Verona on Wednesday, December 9, 2026 at 12:00 PM CT (19:00 in Italy). Stadio Marcantonio Bentegodi, Verona. Last game: Hellas Verona 2-2 Palermo (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261208041500 +0000" stop="20261208101500 +0000" channel="Calcio_HellasVerona.custom">
     <title lang="en">Next game: US Avellino at Hellas Verona, Wed 12/9 12:00 PM CT</title>
-    <desc lang="en">Next Serie B game: US Avellino at Hellas Verona on Wednesday, December 9, 2026 at 12:00 PM CT (19:00 in Italy). Stadio Marcantonio Bentegodi, Verona.</desc>
+    <desc lang="en">Next Serie B game: US Avellino at Hellas Verona on Wednesday, December 9, 2026 at 12:00 PM CT (19:00 in Italy). Stadio Marcantonio Bentegodi, Verona. Last game: Hellas Verona 2-2 Palermo (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261208101500 +0000" stop="20261208161500 +0000" channel="Calcio_HellasVerona.custom">
     <title lang="en">Next game: US Avellino at Hellas Verona, Wed 12/9 12:00 PM CT</title>
-    <desc lang="en">Next Serie B game: US Avellino at Hellas Verona on Wednesday, December 9, 2026 at 12:00 PM CT (19:00 in Italy). Stadio Marcantonio Bentegodi, Verona.</desc>
+    <desc lang="en">Next Serie B game: US Avellino at Hellas Verona on Wednesday, December 9, 2026 at 12:00 PM CT (19:00 in Italy). Stadio Marcantonio Bentegodi, Verona. Last game: Hellas Verona 2-2 Palermo (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261208161500 +0000" stop="20261208221500 +0000" channel="Calcio_HellasVerona.custom">
     <title lang="en">Next game: US Avellino at Hellas Verona, Wed 12/9 12:00 PM CT</title>
-    <desc lang="en">Next Serie B game: US Avellino at Hellas Verona on Wednesday, December 9, 2026 at 12:00 PM CT (19:00 in Italy). Stadio Marcantonio Bentegodi, Verona.</desc>
+    <desc lang="en">Next Serie B game: US Avellino at Hellas Verona on Wednesday, December 9, 2026 at 12:00 PM CT (19:00 in Italy). Stadio Marcantonio Bentegodi, Verona. Last game: Hellas Verona 2-2 Palermo (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261208221500 +0000" stop="20261209041500 +0000" channel="Calcio_HellasVerona.custom">
     <title lang="en">Next game: US Avellino at Hellas Verona, Wed 12/9 12:00 PM CT</title>
-    <desc lang="en">Next Serie B game: US Avellino at Hellas Verona on Wednesday, December 9, 2026 at 12:00 PM CT (19:00 in Italy). Stadio Marcantonio Bentegodi, Verona.</desc>
+    <desc lang="en">Next Serie B game: US Avellino at Hellas Verona on Wednesday, December 9, 2026 at 12:00 PM CT (19:00 in Italy). Stadio Marcantonio Bentegodi, Verona. Last game: Hellas Verona 2-2 Palermo (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261209041500 +0000" stop="20261209101500 +0000" channel="Calcio_HellasVerona.custom">
     <title lang="en">Next game: US Avellino at Hellas Verona, Wed 12/9 12:00 PM CT</title>
-    <desc lang="en">Next Serie B game: US Avellino at Hellas Verona on Wednesday, December 9, 2026 at 12:00 PM CT (19:00 in Italy). Stadio Marcantonio Bentegodi, Verona.</desc>
+    <desc lang="en">Next Serie B game: US Avellino at Hellas Verona on Wednesday, December 9, 2026 at 12:00 PM CT (19:00 in Italy). Stadio Marcantonio Bentegodi, Verona. Last game: Hellas Verona 2-2 Palermo (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261209101500 +0000" stop="20261209161500 +0000" channel="Calcio_HellasVerona.custom">
     <title lang="en">Next game: US Avellino at Hellas Verona, Wed 12/9 12:00 PM CT</title>
-    <desc lang="en">Next Serie B game: US Avellino at Hellas Verona on Wednesday, December 9, 2026 at 12:00 PM CT (19:00 in Italy). Stadio Marcantonio Bentegodi, Verona.</desc>
+    <desc lang="en">Next Serie B game: US Avellino at Hellas Verona on Wednesday, December 9, 2026 at 12:00 PM CT (19:00 in Italy). Stadio Marcantonio Bentegodi, Verona. Last game: Hellas Verona 2-2 Palermo (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261209161500 +0000" stop="20261209180000 +0000" channel="Calcio_HellasVerona.custom">
     <title lang="en">Next game: US Avellino at Hellas Verona, Wed 12/9 12:00 PM CT</title>
-    <desc lang="en">Next Serie B game: US Avellino at Hellas Verona on Wednesday, December 9, 2026 at 12:00 PM CT (19:00 in Italy). Stadio Marcantonio Bentegodi, Verona.</desc>
+    <desc lang="en">Next Serie B game: US Avellino at Hellas Verona on Wednesday, December 9, 2026 at 12:00 PM CT (19:00 in Italy). Stadio Marcantonio Bentegodi, Verona. Last game: Hellas Verona 2-2 Palermo (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261209180000 +0000" stop="20261209200000 +0000" channel="Calcio_HellasVerona.custom">
@@ -9225,105 +9225,105 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261205060000 +0000" stop="20261205120000 +0000" channel="Calcio_Palermo.custom">
-    <title lang="en">Next game: Palermo at Hellas Verona, Sun 12/6 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Palermo at Hellas Verona on Sunday, December 6, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Marcantonio Bentegodi, Verona. Last game: Palermo 3-0 Benevento (Nov 28).</desc>
+    <title lang="en">Next game: Cremonese at Palermo, Wed 12/9 1:00 PM CT</title>
+    <desc lang="en">Next Serie B game: Cremonese at Palermo on Wednesday, December 9, 2026 at 1:00 PM CT (20:00 in Italy). Stadio Renzo Barbera, Palermo. Last game: Palermo 3-0 Benevento (Nov 28).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261205120000 +0000" stop="20261205180000 +0000" channel="Calcio_Palermo.custom">
-    <title lang="en">Next game: Palermo at Hellas Verona, Sun 12/6 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Palermo at Hellas Verona on Sunday, December 6, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Marcantonio Bentegodi, Verona. Last game: Palermo 3-0 Benevento (Nov 28).</desc>
+    <title lang="en">Next game: Cremonese at Palermo, Wed 12/9 1:00 PM CT</title>
+    <desc lang="en">Next Serie B game: Cremonese at Palermo on Wednesday, December 9, 2026 at 1:00 PM CT (20:00 in Italy). Stadio Renzo Barbera, Palermo. Last game: Palermo 3-0 Benevento (Nov 28).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261205180000 +0000" stop="20261206000000 +0000" channel="Calcio_Palermo.custom">
-    <title lang="en">Next game: Palermo at Hellas Verona, Sun 12/6 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Palermo at Hellas Verona on Sunday, December 6, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Marcantonio Bentegodi, Verona. Last game: Palermo 3-0 Benevento (Nov 28).</desc>
+    <title lang="en">Next game: Cremonese at Palermo, Wed 12/9 1:00 PM CT</title>
+    <desc lang="en">Next Serie B game: Cremonese at Palermo on Wednesday, December 9, 2026 at 1:00 PM CT (20:00 in Italy). Stadio Renzo Barbera, Palermo. Last game: Palermo 3-0 Benevento (Nov 28).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261206000000 +0000" stop="20261206060000 +0000" channel="Calcio_Palermo.custom">
-    <title lang="en">Next game: Palermo at Hellas Verona, Sun 12/6 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Palermo at Hellas Verona on Sunday, December 6, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Marcantonio Bentegodi, Verona. Last game: Palermo 3-0 Benevento (Nov 28).</desc>
+    <title lang="en">Next game: Cremonese at Palermo, Wed 12/9 1:00 PM CT</title>
+    <desc lang="en">Next Serie B game: Cremonese at Palermo on Wednesday, December 9, 2026 at 1:00 PM CT (20:00 in Italy). Stadio Renzo Barbera, Palermo. Last game: Palermo 3-0 Benevento (Nov 28).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261206060000 +0000" stop="20261206120000 +0000" channel="Calcio_Palermo.custom">
-    <title lang="en">Next game: Palermo at Hellas Verona, Sun 12/6 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Palermo at Hellas Verona on Sunday, December 6, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Marcantonio Bentegodi, Verona. Last game: Palermo 3-0 Benevento (Nov 28).</desc>
+    <title lang="en">Next game: Cremonese at Palermo, Wed 12/9 1:00 PM CT</title>
+    <desc lang="en">Next Serie B game: Cremonese at Palermo on Wednesday, December 9, 2026 at 1:00 PM CT (20:00 in Italy). Stadio Renzo Barbera, Palermo. Last game: Palermo 3-0 Benevento (Nov 28).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261206120000 +0000" stop="20261206161500 +0000" channel="Calcio_Palermo.custom">
-    <title lang="en">Next game: Palermo at Hellas Verona, Sun 12/6 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Palermo at Hellas Verona on Sunday, December 6, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Marcantonio Bentegodi, Verona. Last game: Palermo 3-0 Benevento (Nov 28).</desc>
+    <title lang="en">Next game: Cremonese at Palermo, Wed 12/9 1:00 PM CT</title>
+    <desc lang="en">Next Serie B game: Cremonese at Palermo on Wednesday, December 9, 2026 at 1:00 PM CT (20:00 in Italy). Stadio Renzo Barbera, Palermo. Last game: Palermo 3-0 Benevento (Nov 28).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261206161500 +0000" stop="20261206181500 +0000" channel="Calcio_Palermo.custom">
     <title lang="en">Palermo at Hellas Verona</title>
     <sub-title lang="en">Serie B, live on DAZN</sub-title>
-    <desc lang="en">Serie B. Palermo at Hellas Verona. Stadio Marcantonio Bentegodi, Verona. Kickoff 10:15 AM CT (17:15 in Italy).</desc>
+    <desc lang="en">Serie B. Palermo at Hellas Verona. Stadio Marcantonio Bentegodi, Verona. Kickoff 10:15 AM CT (17:15 in Italy). Final: Hellas Verona 2-2 Palermo (Dec 6).</desc>
     <category lang="en">Sports</category>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261206181500 +0000" stop="20261206221500 +0000" channel="Calcio_Palermo.custom">
     <title lang="en">Next game: Cremonese at Palermo, Wed 12/9 1:00 PM CT</title>
-    <desc lang="en">Next Serie B game: Cremonese at Palermo on Wednesday, December 9, 2026 at 1:00 PM CT (20:00 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <desc lang="en">Next Serie B game: Cremonese at Palermo on Wednesday, December 9, 2026 at 1:00 PM CT (20:00 in Italy). Stadio Renzo Barbera, Palermo. Last game: Hellas Verona 2-2 Palermo (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261206221500 +0000" stop="20261207041500 +0000" channel="Calcio_Palermo.custom">
     <title lang="en">Next game: Cremonese at Palermo, Wed 12/9 1:00 PM CT</title>
-    <desc lang="en">Next Serie B game: Cremonese at Palermo on Wednesday, December 9, 2026 at 1:00 PM CT (20:00 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <desc lang="en">Next Serie B game: Cremonese at Palermo on Wednesday, December 9, 2026 at 1:00 PM CT (20:00 in Italy). Stadio Renzo Barbera, Palermo. Last game: Hellas Verona 2-2 Palermo (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261207041500 +0000" stop="20261207101500 +0000" channel="Calcio_Palermo.custom">
     <title lang="en">Next game: Cremonese at Palermo, Wed 12/9 1:00 PM CT</title>
-    <desc lang="en">Next Serie B game: Cremonese at Palermo on Wednesday, December 9, 2026 at 1:00 PM CT (20:00 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <desc lang="en">Next Serie B game: Cremonese at Palermo on Wednesday, December 9, 2026 at 1:00 PM CT (20:00 in Italy). Stadio Renzo Barbera, Palermo. Last game: Hellas Verona 2-2 Palermo (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261207101500 +0000" stop="20261207161500 +0000" channel="Calcio_Palermo.custom">
     <title lang="en">Next game: Cremonese at Palermo, Wed 12/9 1:00 PM CT</title>
-    <desc lang="en">Next Serie B game: Cremonese at Palermo on Wednesday, December 9, 2026 at 1:00 PM CT (20:00 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <desc lang="en">Next Serie B game: Cremonese at Palermo on Wednesday, December 9, 2026 at 1:00 PM CT (20:00 in Italy). Stadio Renzo Barbera, Palermo. Last game: Hellas Verona 2-2 Palermo (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261207161500 +0000" stop="20261207221500 +0000" channel="Calcio_Palermo.custom">
     <title lang="en">Next game: Cremonese at Palermo, Wed 12/9 1:00 PM CT</title>
-    <desc lang="en">Next Serie B game: Cremonese at Palermo on Wednesday, December 9, 2026 at 1:00 PM CT (20:00 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <desc lang="en">Next Serie B game: Cremonese at Palermo on Wednesday, December 9, 2026 at 1:00 PM CT (20:00 in Italy). Stadio Renzo Barbera, Palermo. Last game: Hellas Verona 2-2 Palermo (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261207221500 +0000" stop="20261208041500 +0000" channel="Calcio_Palermo.custom">
     <title lang="en">Next game: Cremonese at Palermo, Wed 12/9 1:00 PM CT</title>
-    <desc lang="en">Next Serie B game: Cremonese at Palermo on Wednesday, December 9, 2026 at 1:00 PM CT (20:00 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <desc lang="en">Next Serie B game: Cremonese at Palermo on Wednesday, December 9, 2026 at 1:00 PM CT (20:00 in Italy). Stadio Renzo Barbera, Palermo. Last game: Hellas Verona 2-2 Palermo (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261208041500 +0000" stop="20261208101500 +0000" channel="Calcio_Palermo.custom">
     <title lang="en">Next game: Cremonese at Palermo, Wed 12/9 1:00 PM CT</title>
-    <desc lang="en">Next Serie B game: Cremonese at Palermo on Wednesday, December 9, 2026 at 1:00 PM CT (20:00 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <desc lang="en">Next Serie B game: Cremonese at Palermo on Wednesday, December 9, 2026 at 1:00 PM CT (20:00 in Italy). Stadio Renzo Barbera, Palermo. Last game: Hellas Verona 2-2 Palermo (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261208101500 +0000" stop="20261208161500 +0000" channel="Calcio_Palermo.custom">
     <title lang="en">Next game: Cremonese at Palermo, Wed 12/9 1:00 PM CT</title>
-    <desc lang="en">Next Serie B game: Cremonese at Palermo on Wednesday, December 9, 2026 at 1:00 PM CT (20:00 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <desc lang="en">Next Serie B game: Cremonese at Palermo on Wednesday, December 9, 2026 at 1:00 PM CT (20:00 in Italy). Stadio Renzo Barbera, Palermo. Last game: Hellas Verona 2-2 Palermo (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261208161500 +0000" stop="20261208221500 +0000" channel="Calcio_Palermo.custom">
     <title lang="en">Next game: Cremonese at Palermo, Wed 12/9 1:00 PM CT</title>
-    <desc lang="en">Next Serie B game: Cremonese at Palermo on Wednesday, December 9, 2026 at 1:00 PM CT (20:00 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <desc lang="en">Next Serie B game: Cremonese at Palermo on Wednesday, December 9, 2026 at 1:00 PM CT (20:00 in Italy). Stadio Renzo Barbera, Palermo. Last game: Hellas Verona 2-2 Palermo (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261208221500 +0000" stop="20261209041500 +0000" channel="Calcio_Palermo.custom">
     <title lang="en">Next game: Cremonese at Palermo, Wed 12/9 1:00 PM CT</title>
-    <desc lang="en">Next Serie B game: Cremonese at Palermo on Wednesday, December 9, 2026 at 1:00 PM CT (20:00 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <desc lang="en">Next Serie B game: Cremonese at Palermo on Wednesday, December 9, 2026 at 1:00 PM CT (20:00 in Italy). Stadio Renzo Barbera, Palermo. Last game: Hellas Verona 2-2 Palermo (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261209041500 +0000" stop="20261209101500 +0000" channel="Calcio_Palermo.custom">
     <title lang="en">Next game: Cremonese at Palermo, Wed 12/9 1:00 PM CT</title>
-    <desc lang="en">Next Serie B game: Cremonese at Palermo on Wednesday, December 9, 2026 at 1:00 PM CT (20:00 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <desc lang="en">Next Serie B game: Cremonese at Palermo on Wednesday, December 9, 2026 at 1:00 PM CT (20:00 in Italy). Stadio Renzo Barbera, Palermo. Last game: Hellas Verona 2-2 Palermo (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261209101500 +0000" stop="20261209161500 +0000" channel="Calcio_Palermo.custom">
     <title lang="en">Next game: Cremonese at Palermo, Wed 12/9 1:00 PM CT</title>
-    <desc lang="en">Next Serie B game: Cremonese at Palermo on Wednesday, December 9, 2026 at 1:00 PM CT (20:00 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <desc lang="en">Next Serie B game: Cremonese at Palermo on Wednesday, December 9, 2026 at 1:00 PM CT (20:00 in Italy). Stadio Renzo Barbera, Palermo. Last game: Hellas Verona 2-2 Palermo (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261209161500 +0000" stop="20261209190000 +0000" channel="Calcio_Palermo.custom">
     <title lang="en">Next game: Cremonese at Palermo, Wed 12/9 1:00 PM CT</title>
-    <desc lang="en">Next Serie B game: Cremonese at Palermo on Wednesday, December 9, 2026 at 1:00 PM CT (20:00 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <desc lang="en">Next Serie B game: Cremonese at Palermo on Wednesday, December 9, 2026 at 1:00 PM CT (20:00 in Italy). Stadio Renzo Barbera, Palermo. Last game: Hellas Verona 2-2 Palermo (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261209190000 +0000" stop="20261209210000 +0000" channel="Calcio_Palermo.custom">

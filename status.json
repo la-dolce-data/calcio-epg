@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-06T16:11:14+00:00",
+ "built_utc": "2026-12-06T19:22:28+00:00",
  "channels": 55,
  "programmes": 3807,
- "bytes": 1524033,
- "body_sha256": "9365cbc0315586cad28587cb77941affa53106fec6e4bf32c6c3328757064a07",
+ "bytes": 1527553,
+ "body_sha256": "7fff95fe517957dfd092b69fa7eaea842039c5479b4ce6da298e41109ce2e364",
  "unknown_teams": [],
  "missing_known_teams": [],
  "teams_with_no_upcoming": [],
@@ -87,7 +87,7 @@
    "name": "Juventus",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 25
+   "upcoming_in_season": 24
   },
   {
    "espn_id": "112",
@@ -177,7 +177,7 @@
    "name": "Udinese",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 25
+   "upcoming_in_season": 24
   },
   {
    "espn_id": "17530",
@@ -267,7 +267,7 @@
    "name": "Empoli",
    "known": true,
    "games_in_window": 3,
-   "upcoming_in_season": 24
+   "upcoming_in_season": 23
   },
   {
    "espn_id": "119",
@@ -276,7 +276,7 @@
    "name": "Hellas Verona",
    "known": true,
    "games_in_window": 3,
-   "upcoming_in_season": 24
+   "upcoming_in_season": 23
   },
   {
    "espn_id": "3975",
@@ -321,7 +321,7 @@
    "name": "Palermo",
    "known": true,
    "games_in_window": 3,
-   "upcoming_in_season": 24
+   "upcoming_in_season": 23
   },
   {
    "espn_id": "3956",
@@ -366,7 +366,7 @@
    "name": "Virtus Entella",
    "known": true,
    "games_in_window": 3,
-   "upcoming_in_season": 24
+   "upcoming_in_season": 23
   }
  ],
  "included": {
