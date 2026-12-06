@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-06T06:26:57+00:00",
+ "built_utc": "2026-12-06T13:27:23+00:00",
  "channels": 55,
- "programmes": 3807,
- "bytes": 1516124,
- "body_sha256": "fcfa36efb59e83358ce46f0726dc407b881e0b45858d96472e054c62b6ae42f8",
+ "programmes": 3806,
+ "bytes": 1518383,
+ "body_sha256": "66c9798a1edd7ec113a9dcc5f49a145d320c73e3d2fb7d5f8cfc848f77332d11",
  "unknown_teams": [],
  "missing_known_teams": [],
  "teams_with_no_upcoming": [],
@@ -68,8 +68,8 @@
    "league": "ita.1",
    "name": "Genoa",
    "known": true,
-   "games_in_window": 2,
-   "upcoming_in_season": 25
+   "games_in_window": 1,
+   "upcoming_in_season": 24
   },
   {
    "espn_id": "110",
@@ -168,7 +168,7 @@
    "name": "Torino",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 25
+   "upcoming_in_season": 24
   },
   {
    "espn_id": "118",
