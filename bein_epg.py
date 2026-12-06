@@ -59,6 +59,14 @@ DIVIDER_NAMES = ["Category divider (not a channel)"]
 DIVIDER_TITLE = "Category divider"
 DIVIDER_DESC = "This row only separates channel groups in the list. It is not a channel and has no programmes."
 
+# Channels with no listing anywhere, given a plain repeating block so the guide row isn't empty.
+# (guide id, names, block hours, title, description, category). Kiss Kiss TV (Italian music videos)
+# added Dec 5, 2026: no Italian Kiss Kiss listing exists in any guide source.
+FILLERS = [
+    ("KissKissTV.custom", ["IT| KISS KISS TV HD", "Kiss Kiss TV (Italy)"], 1, "Music Videos",
+     "Italian and international music videos.", "Music"),
+]
+
 # France channels: xmltvfr id -> (guide id, names).
 FRANCE = [
     ("beINSPORTS1.fr", "beIN_SPORTS_1_FR.custom", ["beIN SPORTS 1 (France)"]),
@@ -73,6 +81,7 @@ EXTRA = [
     ("BSmartTV.fr", "BSmartTV.fr", ["B Smart (France)", "B SMART"], "News"),
 ]
 CATEGORY = {gid: cat for _, gid, _, cat in EXTRA}
+CATEGORY.update({f[0]: f[5] for f in FILLERS})
 
 # ESPN league ids -> names (the all-soccer scoreboard gives only an id and a season slug).
 LEAGUES = {
@@ -380,6 +389,16 @@ def main():
         allprogs.append((DIVIDER_ID, d.astimezone(UTC), nxt.astimezone(UTC), DIVIDER_TITLE, None, DIVIDER_DESC, False, "en"))
         d = nxt
 
+    # Filler channels: fixed blocks on the US Central clock across the window.
+    for gid, names, hours, title, desc, _ in FILLERS:
+        chans.append((gid, names, None))
+        d = day0 - timedelta(days=a.days_back)
+        end = day0 + timedelta(days=a.days_ahead + 1)
+        while d < end:
+            nxt = (d.astimezone(UTC) + timedelta(hours=hours)).astimezone(CT)   # real hours, safe across DST
+            allprogs.append((gid, d.astimezone(UTC), nxt.astimezone(UTC), title, None, desc, False, "en"))
+            d = nxt
+
     if not allprogs:
         raise SystemExit("no programmes; not writing")
     data = render(chans, allprogs, now, "xmltvfr.fr (beIN SPORTS France), ESPN fixtures")
@@ -393,7 +412,7 @@ def main():
 
     report = {"built_utc": now.isoformat(timespec="seconds"), "channels": len(chans), "programmes": len(allprogs),
               "bytes": len(data), "body_sha256": body_hash(data), "espn_games": len(fixtures),
-              "live_games_titled": sum(r["live_games"] for r in rows), "divider_channel": DIVIDER_ID,
+              "live_games_titled": sum(r["live_games"] for r in rows), "divider_channel": DIVIDER_ID, "filler_channels": [f[0] for f in FILLERS],
               "channels_detail": rows}
     if a.report:
         with open(a.report, "w", encoding="utf-8") as f:
