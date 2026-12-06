@@ -30,6 +30,7 @@ import hashlib
 import io
 import json
 import os
+import html
 import re
 import sys
 import time
@@ -67,6 +68,29 @@ FILLERS = [
      "Italian and international music videos.", "Music"),
 ]
 
+# Channels with a fixed weekly schedule (US Central clock) and a plain title between the live shows.
+# (guide id, names, category, [(weekdays Mon=0, "HH:MM" start, "HH:MM" end, title, description)], (gap title, gap description)).
+# The Alex Jones Network added Dec 6, 2026: no guide source lists it; the provider sends only a placeholder.
+# Live hours from the show's own published schedule (weekdays 11 AM to 3 PM, Sundays 4 to 6 PM Central),
+# which match the show's recorded episode lengths through Nov 2026 (about 4 hours on weekdays, 2 on Sundays).
+WEEKLY = [
+    ("AlexJonesNetwork.custom", ["The Alex Jones Network", "Alex Jones Network"], "News",
+     [((0, 1, 2, 3, 4), "11:00", "15:00", "The Alex Jones Show", "Live, weekdays 11 AM to 3 PM Central."),
+      ((6,), "16:00", "18:00", "The Alex Jones Show", "Live Sunday edition, 4 to 6 PM Central.")],
+     ("The Alex Jones Network", "Rebroadcasts and news reports between the live shows.")),
+]
+
+# Channels whose daily schedule is read from a public TV listings page (Italian TV day, Rome time).
+# La7 Cinema added Dec 6, 2026 (replaced La7d on Oct 1, 2025): film and series titles with start times from
+# MYmovies' La7 Cinema pages (yesterday, today, tomorrow, the day after); each programme runs to the next start.
+# Only titles and times are used. If the pages can't be read, the channel gets plain "Film" blocks instead.
+WEB = [
+    ("La7Cinema.custom", ["La7 Cinema", "LA7 CINEMA HD"], "Movie",
+     "https://www.mymovies.it/tv/la7cinema/{day}", ["ieri/", "", "domani/", "dopodomani/"]),
+]
+ROME = ZoneInfo("Europe/Rome")
+BROWSER_UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+
 # France channels: xmltvfr id -> (guide id, names).
 FRANCE = [
     ("beINSPORTS1.fr", "beIN_SPORTS_1_FR.custom", ["beIN SPORTS 1 (France)"]),
@@ -82,6 +106,8 @@ EXTRA = [
 ]
 CATEGORY = {gid: cat for _, gid, _, cat in EXTRA}
 CATEGORY.update({f[0]: f[5] for f in FILLERS})
+CATEGORY.update({w[0]: w[2] for w in WEEKLY})
+CATEGORY.update({w[0]: w[2] for w in WEB})
 
 # ESPN league ids -> names (the all-soccer scoreboard gives only an id and a season slug).
 LEAGUES = {
@@ -108,11 +134,11 @@ NOT_LIVE = re.compile(r"\b(avant|apres|après|pre[- ]?match|post[- ]?match|build
 SPLIT = re.compile(r"\s+(?:vs\.?|v\.?|x|×|-|–|/)\s+", re.I)
 
 
-def get(url, timeout=120):
+def get(url, timeout=120, ua=None):
     last = None
     for attempt in range(4):
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Encoding": "gzip"})
+            req = urllib.request.Request(url, headers={"User-Agent": ua or UA, "Accept-Encoding": "gzip"})
             with urllib.request.urlopen(req, timeout=timeout) as r:
                 raw = r.read()
             if raw[:2] == b"\x1f\x8b":
@@ -301,6 +327,53 @@ def copy_channel(progs, name, keep_from, keep_to):
     return out
 
 
+def nice_title(t):
+    """MYmovies titles are upper case: "L'OMBRA DEL DIAVOLO" -> "L'Ombra Del Diavolo"."""
+    t = re.sub(r"\s+", " ", t).strip()
+    roman = {"II", "III", "IV", "VI", "VII", "VIII", "IX", "XI", "XII", "XIII"}
+    word = lambda m: m.group(0) if m.group(0) in roman else m.group(0)[0].upper() + m.group(0)[1:].lower()
+    return re.sub(r"[^\W\d_]+", word, t) if t.isupper() else t
+
+
+def mymovies_day(raw, day):
+    """[(start Rome datetime, title)] from one MYmovies channel-day page; times after midnight roll to the next day."""
+    t = raw.decode("utf-8", "ignore")
+    out, prev = [], None
+    d = day
+    for blk in t.split('class="schedine-titolo">')[1:]:
+        title = html.unescape(re.sub(r"<[^>]+>", "", blk.split("</div>", 1)[0]))
+        det = blk.split("orari-dettaglio", 1)[1] if "orari-dettaglio" in blk else ""
+        det = det.split("LA7CINEMA", 1)[0] if "LA7CINEMA" in det else det.split('class="clear10"', 1)[0]
+        for hm in re.findall(r">\s*(\d{1,2}):(\d{2})\s*<", det):
+            hh, mm = int(hm[0]), int(hm[1])
+            if prev is not None and (hh, mm) < prev:
+                d = d + timedelta(days=1)
+            prev = (hh, mm)
+            out.append((datetime(d.year, d.month, d.day, hh, mm, tzinfo=ROME), nice_title(title)))
+    return out
+
+
+def web_channel(gid, url, days, now):
+    """Programmes for a WEB channel: [(gid, start UTC, stop UTC, title, None, None, False, "it")], or [] if unreadable."""
+    today = now.astimezone(ROME).date()
+    starts = {}
+    for k, day in zip(range(-1, len(days) - 1), days):
+        try:
+            items = mymovies_day(get(url.format(day=day), timeout=60, ua=BROWSER_UA), today + timedelta(days=k))
+        except Exception as e:
+            print(f"WARN {gid}: {url.format(day=day)}: {e}")
+            continue
+        for st, title in items:
+            starts.setdefault(st.astimezone(UTC), title)
+    seq = sorted(starts.items())
+    progs = []
+    for i, (st, title) in enumerate(seq):
+        nxt = seq[i + 1][0] if i + 1 < len(seq) else st + timedelta(hours=2)
+        if timedelta(minutes=1) <= nxt - st <= timedelta(hours=6):
+            progs.append((gid, st, nxt, title, None, None, False, "it"))
+    return progs
+
+
 def render(chans, allprogs, now, source_info):
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
            f'<tv generator-info-name="bein-epg" source-info-name={quoteattr(source_info)} '
@@ -399,9 +472,45 @@ def main():
             allprogs.append((gid, d.astimezone(UTC), nxt.astimezone(UTC), title, None, desc, False, "en"))
             d = nxt
 
+    # Weekly-schedule channels: live shows at fixed Central times, a plain title in between.
+    for gid, names, _, shows, (gap_title, gap_desc) in WEEKLY:
+        chans.append((gid, names, None))
+        d = day0 - timedelta(days=a.days_back)
+        end = day0 + timedelta(days=a.days_ahead + 1)
+        while d < end:
+            nxt_day = (d + timedelta(days=1, hours=2)).replace(hour=0)     # next CT midnight, safe across DST
+            blocks = []
+            for wd, s0, s1, title, desc in shows:
+                if d.weekday() in wd:
+                    h0, m0 = map(int, s0.split(":")); h1, m1 = map(int, s1.split(":"))
+                    blocks.append((d.replace(hour=h0, minute=m0), d.replace(hour=h1, minute=m1), title, desc))
+            cur = d
+            for b0, b1, title, desc in sorted(blocks):
+                if b0 > cur:
+                    allprogs.append((gid, cur.astimezone(UTC), b0.astimezone(UTC), gap_title, None, gap_desc, False, "en"))
+                allprogs.append((gid, b0.astimezone(UTC), b1.astimezone(UTC), title, None, desc, False, "en"))
+                cur = b1
+            if cur < nxt_day:
+                allprogs.append((gid, cur.astimezone(UTC), nxt_day.astimezone(UTC), gap_title, None, gap_desc, False, "en"))
+            d = nxt_day
+
+    # Web-listing channels (Italian TV day from a public listings page); plain "Film" blocks if unreadable.
+    web_counts = {}
+    for gid, names, _, url, days in WEB:
+        chans.append((gid, names, None))
+        progs = [p for p in web_channel(gid, url, days, now) if p[2] > keep_from and p[1] < keep_to]
+        web_counts[gid] = len(progs)
+        if not progs:
+            d = day0 - timedelta(days=a.days_back)
+            while d < keep_to:
+                nxt = (d.astimezone(UTC) + timedelta(hours=2)).astimezone(CT)
+                progs.append((gid, d.astimezone(UTC), nxt.astimezone(UTC), "Film", None, None, False, "it"))
+                d = nxt
+        allprogs.extend(progs)
+
     if not allprogs:
         raise SystemExit("no programmes; not writing")
-    data = render(chans, allprogs, now, "xmltvfr.fr (beIN SPORTS France), ESPN fixtures")
+    data = render(chans, allprogs, now, "xmltvfr.fr (beIN SPORTS France), ESPN fixtures, MYmovies (La7 Cinema)")
     tmp = a.out + ".tmp"
     with open(tmp, "wb") as f:
         f.write(data)
@@ -413,6 +522,7 @@ def main():
     report = {"built_utc": now.isoformat(timespec="seconds"), "channels": len(chans), "programmes": len(allprogs),
               "bytes": len(data), "body_sha256": body_hash(data), "espn_games": len(fixtures),
               "live_games_titled": sum(r["live_games"] for r in rows), "divider_channel": DIVIDER_ID, "filler_channels": [f[0] for f in FILLERS],
+              "weekly_channels": [w[0] for w in WEEKLY], "web_channels": web_counts,
               "channels_detail": rows}
     if a.report:
         with open(a.report, "w", encoding="utf-8") as f:
