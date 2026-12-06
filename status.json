@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-06T19:22:28+00:00",
+ "built_utc": "2026-12-06T22:11:30+00:00",
  "channels": 55,
  "programmes": 3807,
- "bytes": 1527553,
- "body_sha256": "7fff95fe517957dfd092b69fa7eaea842039c5479b4ce6da298e41109ce2e364",
+ "bytes": 1531479,
+ "body_sha256": "c67747ecabba91a8a8750476d2fcec1edc72e510022d40312eb4d1320ff0eeb2",
  "unknown_teams": [],
  "missing_known_teams": [],
  "teams_with_no_upcoming": [],
@@ -114,7 +114,7 @@
    "name": "Milan",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 25
+   "upcoming_in_season": 24
   },
   {
    "espn_id": "4007",
@@ -141,7 +141,7 @@
    "name": "Parma",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 25
+   "upcoming_in_season": 24
   },
   {
    "espn_id": "104",
