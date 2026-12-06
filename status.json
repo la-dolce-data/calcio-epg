@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-06T04:25:25+00:00",
- "channels": 53,
- "programmes": 3617,
- "bytes": 1443746,
- "body_sha256": "cf7e100f6829666f647540861ecfa55c99ce4b47382e4fb08e458198fee7e025",
+ "built_utc": "2026-12-06T06:25:59+00:00",
+ "channels": 55,
+ "programmes": 3807,
+ "bytes": 1516124,
+ "body_sha256": "4e5a07f9c966feaef10daf5a09e62200e5da9bc7ab5b41d5bab3d9f0a6926388",
  "unknown_teams": [],
  "missing_known_teams": [],
  "teams_with_no_upcoming": [],
@@ -23,7 +23,7 @@
    "league": "ita.1",
    "name": "Bologna",
    "known": true,
-   "games_in_window": 2,
+   "games_in_window": 1,
    "upcoming_in_season": 24
   },
   {
@@ -149,7 +149,7 @@
    "league": "ita.1",
    "name": "Roma",
    "known": true,
-   "games_in_window": 2,
+   "games_in_window": 1,
    "upcoming_in_season": 24
   },
   {
@@ -329,7 +329,7 @@
    "league": "ita.2",
    "name": "Pisa",
    "known": true,
-   "games_in_window": 3,
+   "games_in_window": 2,
    "upcoming_in_season": 23
   },
   {
@@ -338,7 +338,7 @@
    "league": "ita.2",
    "name": "Sampdoria",
    "known": true,
-   "games_in_window": 3,
+   "games_in_window": 2,
    "upcoming_in_season": 23
   },
   {
@@ -372,7 +372,7 @@
  "included": {
   "file": "bein.xml",
   "from_this_run": true,
-  "channels": 13,
-  "programmes": 1534
+  "channels": 15,
+  "programmes": 1730
  }
 }
