@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-06T13:27:23+00:00",
+ "built_utc": "2026-12-06T16:11:14+00:00",
  "channels": 55,
- "programmes": 3806,
- "bytes": 1518383,
- "body_sha256": "66c9798a1edd7ec113a9dcc5f49a145d320c73e3d2fb7d5f8cfc848f77332d11",
+ "programmes": 3807,
+ "bytes": 1524033,
+ "body_sha256": "9365cbc0315586cad28587cb77941affa53106fec6e4bf32c6c3328757064a07",
  "unknown_teams": [],
  "missing_known_teams": [],
  "teams_with_no_upcoming": [],
@@ -15,7 +15,7 @@
    "name": "Atalanta",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 25
+   "upcoming_in_season": 24
   },
   {
    "espn_id": "107",
@@ -68,7 +68,7 @@
    "league": "ita.1",
    "name": "Genoa",
    "known": true,
-   "games_in_window": 1,
+   "games_in_window": 2,
    "upcoming_in_season": 24
   },
   {
@@ -96,7 +96,7 @@
    "name": "Lazio",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 25
+   "upcoming_in_season": 24
   },
   {
    "espn_id": "113",
@@ -213,7 +213,7 @@
    "name": "Avellino",
    "known": true,
    "games_in_window": 3,
-   "upcoming_in_season": 24
+   "upcoming_in_season": 23
   },
   {
    "espn_id": "4059",
@@ -240,7 +240,7 @@
    "name": "Catanzaro",
    "known": true,
    "games_in_window": 3,
-   "upcoming_in_season": 24
+   "upcoming_in_season": 23
   },
   {
    "espn_id": "3337",
@@ -258,7 +258,7 @@
    "name": "Cremonese",
    "known": true,
    "games_in_window": 3,
-   "upcoming_in_season": 24
+   "upcoming_in_season": 23
   },
   {
    "espn_id": "2574",
@@ -348,7 +348,7 @@
    "name": "Südtirol",
    "known": true,
    "games_in_window": 3,
-   "upcoming_in_season": 24
+   "upcoming_in_season": 23
   },
   {
    "espn_id": "120",
