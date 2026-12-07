@@ -78,6 +78,36 @@ WEEKLY = [
      [((0, 1, 2, 3, 4), "11:00", "15:00", "The Alex Jones Show", "Live, weekdays 11 AM to 3 PM Central."),
       ((6,), "16:00", "18:00", "The Alex Jones Show", "Live Sunday edition, 4 to 6 PM Central.")],
      ("The Alex Jones Network", "Rebroadcasts and news reports between the live shows.")),
+    # Salem News Channel added Dec 7, 2026. The listings feeds (Pluto, Gracenote: what the playlists' guides and
+    # TV listings sites carry) still show the pre-2026 radio grid (Dennis Prager 12 to 3 PM ET), which Salem
+    # replaced on Jan 5, 2026. Weekday grid from Salem's own program guide (salemnewschannel.com/watch-live),
+    # read Dec 7, 2026. That page labels its times ET but runs 3 hours late (it shows Hugh Hewitt at 6 PM ET while
+    # his host page says 3 PM ET, Larry Elder at 9 PM while his says 6 PM, and The Scott Jennings Show at 3 PM
+    # while it was on air at 1:15 PM ET), so its times are shifted back 3 hours here. Weekend grid not verified.
+    ("SalemNewsChannel.custom", ["Salem News Channel", "US: Salem News Channel"], "News",
+     [((1, 2, 3, 4, 5), "00:00", "01:00", "The Larry Elder Show", "Weekdays 5 PM Central; repeat."),
+      ((1, 2, 3, 4, 5), "01:00", "02:00", "The Alex Marlow Show", "Weekdays 6 PM Central; repeat."),
+      ((0, 1, 2, 3, 4), "02:00", "05:00", "The Scott Jennings Show", "Weekdays 11 AM to 2 PM Central; repeat."),
+      ((0, 1, 2, 3, 4), "05:00", "08:00", "O'Connor & Company", "Larry O'Connor, weekday mornings."),
+      ((0, 1, 2, 3, 4), "08:00", "09:00", "The Mike Gallagher Show", "Weekdays 8 AM Central."),
+      ((0, 1, 2, 3, 4), "09:00", "11:00", "Sekulow", "Jay Sekulow, weekdays 9 to 11 AM Central."),
+      ((0, 1, 2, 3, 4), "11:00", "14:00", "The Scott Jennings Show", "Weekdays 11 AM to 2 PM Central."),
+      ((0, 1, 2, 3, 4), "14:00", "17:00", "The Hugh Hewitt Show", "Weekdays 2 to 5 PM Central."),
+      ((0, 1, 2, 3, 4), "17:00", "18:00", "The Larry Elder Show", "Weekdays 5 PM Central."),
+      ((0, 1, 2, 3, 4), "18:00", "18:30", "The Alex Marlow Show", "Weekdays 6 PM Central."),
+      ((0, 1, 2, 3, 4), "18:30", "19:00", "The Right View With Lara Trump", "Weekdays 6:30 PM Central."),
+      ((0, 1, 2, 3, 4), "19:00", "21:00", "O'Connor Tonight", "Weekdays 7 to 9 PM Central."),
+      ((0, 1, 2, 3, 4), "21:00", "24:00", "The Scott Jennings Show", "Weekdays 11 AM to 2 PM Central; repeat.")],
+     ("Salem News Channel", "Weekend and overnight programming.")),
+]
+
+# Channels copied as they are from a public guide whose own channel id collides (case-insensitively) with a
+# thinner listing in a playlist's top guide source, so the playlist would take the thin one.
+# (source url, [(source channel id, guide id, names, category, language)]). Nove added Dec 7, 2026: Mega's
+# premium guide lists nove.it with a 2 h 20 min hole at midday, and TVLok matched Nove.it to it.
+COPIES = [
+    ("https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
+     [("Nove.it", "Nove.custom", ["Nove (Italy)", "IT| NOVE HD"], "Entertainment", "it")]),
 ]
 
 # Channels whose daily schedule is read from a public TV listings page (Italian TV day, Rome time).
@@ -108,6 +138,7 @@ CATEGORY = {gid: cat for _, gid, _, cat in EXTRA}
 CATEGORY.update({f[0]: f[5] for f in FILLERS})
 CATEGORY.update({w[0]: w[2] for w in WEEKLY})
 CATEGORY.update({w[0]: w[2] for w in WEB})
+CATEGORY.update({c[1]: c[3] for _, cl in COPIES for c in cl})
 
 # ESPN league ids -> names (the all-soccer scoreboard gives only an id and a season slug).
 LEAGUES = {
@@ -316,13 +347,13 @@ def build_channel(progs, feed_name, fixtures, keep_from, keep_to, lang):
     return out, games
 
 
-def copy_channel(progs, name, keep_from, keep_to):
-    """Copy one channel's programmes as they are, trimmed to the window, overlaps dropped, in French."""
+def copy_channel(progs, name, keep_from, keep_to, lang="fr"):
+    """Copy one channel's programmes as they are, trimmed to the window, overlaps dropped (French by default)."""
     out, last_stop = [], None
     for start, stop, title, sub, desc in sorted(p for p in progs if p[1] > keep_from and p[0] < keep_to and p[1] > p[0]):
         if last_stop and start < last_stop:
             continue
-        out.append((start, stop, title or name, sub, desc, False, "fr"))
+        out.append((start, stop, title or name, sub, desc, False, lang))
         last_stop = stop
     return out
 
@@ -483,7 +514,8 @@ def main():
             for wd, s0, s1, title, desc in shows:
                 if d.weekday() in wd:
                     h0, m0 = map(int, s0.split(":")); h1, m1 = map(int, s1.split(":"))
-                    blocks.append((d.replace(hour=h0, minute=m0), d.replace(hour=h1, minute=m1), title, desc))
+                    b1 = nxt_day if (h1, m1) == (24, 0) else d.replace(hour=h1, minute=m1)   # "24:00" = midnight
+                    blocks.append((d.replace(hour=h0, minute=m0), b1, title, desc))
             cur = d
             for b0, b1, title, desc in sorted(blocks):
                 if b0 > cur:
@@ -493,6 +525,26 @@ def main():
             if cur < nxt_day:
                 allprogs.append((gid, cur.astimezone(UTC), nxt_day.astimezone(UTC), gap_title, None, gap_desc, False, "en"))
             d = nxt_day
+
+    # Copied channels from other public guides. A source that fails or lacks a channel never stops the build.
+    copy_counts = {}
+    for url, clist in COPIES:
+        try:
+            raw = get(url, timeout=120)
+            if raw[:2] == b"\x1f\x8b":
+                raw = gzip.decompress(raw)
+            cprogs, _ = parse_xmltv(raw, {c[0] for c in clist})
+        except Exception as e:
+            print(f"note: {url} unreadable ({e}); its channels left out", file=sys.stderr)
+            cprogs = {}
+        for src, gid, names, _, lang in clist:
+            built = copy_channel(cprogs.get(src, []), names[0], keep_from, keep_to, lang)
+            copy_counts[gid] = len(built)
+            if not built:
+                print(f"note: no programmes for {src}; left out", file=sys.stderr)
+                continue
+            chans.append((gid, names, None))
+            allprogs += [(gid,) + p for p in built]
 
     # Web-listing channels (Italian TV day from a public listings page); plain "Film" blocks if unreadable.
     web_counts = {}
@@ -510,7 +562,7 @@ def main():
 
     if not allprogs:
         raise SystemExit("no programmes; not writing")
-    data = render(chans, allprogs, now, "xmltvfr.fr (beIN SPORTS France), ESPN fixtures, MYmovies (La7 Cinema)")
+    data = render(chans, allprogs, now, "xmltvfr.fr (beIN SPORTS France), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove), Salem News Channel program guide")
     tmp = a.out + ".tmp"
     with open(tmp, "wb") as f:
         f.write(data)
@@ -522,7 +574,7 @@ def main():
     report = {"built_utc": now.isoformat(timespec="seconds"), "channels": len(chans), "programmes": len(allprogs),
               "bytes": len(data), "body_sha256": body_hash(data), "espn_games": len(fixtures),
               "live_games_titled": sum(r["live_games"] for r in rows), "divider_channel": DIVIDER_ID, "filler_channels": [f[0] for f in FILLERS],
-              "weekly_channels": [w[0] for w in WEEKLY], "web_channels": web_counts,
+              "weekly_channels": [w[0] for w in WEEKLY], "web_channels": web_counts, "copied_channels": copy_counts,
               "channels_detail": rows}
     if a.report:
         with open(a.report, "w", encoding="utf-8") as f:
