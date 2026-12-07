@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261207202608 +0000">
+<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261207222610 +0000">
   <channel id="Calcio_Atalanta.custom">
     <display-name lang="it">IT| DAZN : SERIE A 8 Atalanta</display-name>
     <display-name lang="en">Atalanta (Serie A)</display-name>
@@ -790,145 +790,145 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261206060000 +0000" stop="20261206120000 +0000" channel="Calcio_Cagliari.custom">
-    <title lang="en">Next game: Cagliari at Fiorentina, Mon 12/7 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Cagliari at Fiorentina on Monday, December 7, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Artemio Franchi, Firenze. Last game: Cagliari 0-1 AC Milan (Nov 30).</desc>
+    <title lang="en">Next game: Venezia at Cagliari, Sat 12/12 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Venezia at Cagliari on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Unipol Domus, Cagliari. Last game: Cagliari 0-1 AC Milan (Nov 30).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261206120000 +0000" stop="20261206180000 +0000" channel="Calcio_Cagliari.custom">
-    <title lang="en">Next game: Cagliari at Fiorentina, Mon 12/7 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Cagliari at Fiorentina on Monday, December 7, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Artemio Franchi, Firenze. Last game: Cagliari 0-1 AC Milan (Nov 30).</desc>
+    <title lang="en">Next game: Venezia at Cagliari, Sat 12/12 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Venezia at Cagliari on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Unipol Domus, Cagliari. Last game: Cagliari 0-1 AC Milan (Nov 30).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261206180000 +0000" stop="20261207000000 +0000" channel="Calcio_Cagliari.custom">
-    <title lang="en">Next game: Cagliari at Fiorentina, Mon 12/7 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Cagliari at Fiorentina on Monday, December 7, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Artemio Franchi, Firenze. Last game: Cagliari 0-1 AC Milan (Nov 30).</desc>
+    <title lang="en">Next game: Venezia at Cagliari, Sat 12/12 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Venezia at Cagliari on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Unipol Domus, Cagliari. Last game: Cagliari 0-1 AC Milan (Nov 30).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261207000000 +0000" stop="20261207060000 +0000" channel="Calcio_Cagliari.custom">
-    <title lang="en">Next game: Cagliari at Fiorentina, Mon 12/7 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Cagliari at Fiorentina on Monday, December 7, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Artemio Franchi, Firenze. Last game: Cagliari 0-1 AC Milan (Nov 30).</desc>
+    <title lang="en">Next game: Venezia at Cagliari, Sat 12/12 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Venezia at Cagliari on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Unipol Domus, Cagliari. Last game: Cagliari 0-1 AC Milan (Nov 30).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261207060000 +0000" stop="20261207120000 +0000" channel="Calcio_Cagliari.custom">
-    <title lang="en">Next game: Cagliari at Fiorentina, Mon 12/7 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Cagliari at Fiorentina on Monday, December 7, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Artemio Franchi, Firenze. Last game: Cagliari 0-1 AC Milan (Nov 30).</desc>
+    <title lang="en">Next game: Venezia at Cagliari, Sat 12/12 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Venezia at Cagliari on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Unipol Domus, Cagliari. Last game: Cagliari 0-1 AC Milan (Nov 30).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261207120000 +0000" stop="20261207180000 +0000" channel="Calcio_Cagliari.custom">
-    <title lang="en">Next game: Cagliari at Fiorentina, Mon 12/7 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Cagliari at Fiorentina on Monday, December 7, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Artemio Franchi, Firenze. Last game: Cagliari 0-1 AC Milan (Nov 30).</desc>
+    <title lang="en">Next game: Venezia at Cagliari, Sat 12/12 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Venezia at Cagliari on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Unipol Domus, Cagliari. Last game: Cagliari 0-1 AC Milan (Nov 30).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261207180000 +0000" stop="20261207194500 +0000" channel="Calcio_Cagliari.custom">
-    <title lang="en">Next game: Cagliari at Fiorentina, Mon 12/7 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Cagliari at Fiorentina on Monday, December 7, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Artemio Franchi, Firenze. Last game: Cagliari 0-1 AC Milan (Nov 30).</desc>
+    <title lang="en">Next game: Venezia at Cagliari, Sat 12/12 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Venezia at Cagliari on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Unipol Domus, Cagliari. Last game: Cagliari 0-1 AC Milan (Nov 30).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261207194500 +0000" stop="20261207214500 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Cagliari at Fiorentina</title>
     <sub-title lang="en">Serie A, live on DAZN</sub-title>
-    <desc lang="en">Serie A. Cagliari at Fiorentina. Stadio Artemio Franchi, Firenze. Kickoff 1:45 PM CT (20:45 in Italy).</desc>
+    <desc lang="en">Serie A. Cagliari at Fiorentina. Stadio Artemio Franchi, Firenze. Kickoff 1:45 PM CT (20:45 in Italy). Final: Fiorentina 3-1 Cagliari (Dec 7).</desc>
     <category lang="en">Sports</category>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261207214500 +0000" stop="20261208014500 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Venezia at Cagliari, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Cagliari on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Cagliari on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Unipol Domus, Cagliari. Last game: Fiorentina 3-1 Cagliari (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261208014500 +0000" stop="20261208074500 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Venezia at Cagliari, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Cagliari on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Cagliari on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Unipol Domus, Cagliari. Last game: Fiorentina 3-1 Cagliari (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261208074500 +0000" stop="20261208134500 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Venezia at Cagliari, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Cagliari on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Cagliari on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Unipol Domus, Cagliari. Last game: Fiorentina 3-1 Cagliari (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261208134500 +0000" stop="20261208194500 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Venezia at Cagliari, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Cagliari on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Cagliari on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Unipol Domus, Cagliari. Last game: Fiorentina 3-1 Cagliari (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261208194500 +0000" stop="20261209014500 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Venezia at Cagliari, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Cagliari on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Cagliari on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Unipol Domus, Cagliari. Last game: Fiorentina 3-1 Cagliari (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261209014500 +0000" stop="20261209074500 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Venezia at Cagliari, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Cagliari on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Cagliari on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Unipol Domus, Cagliari. Last game: Fiorentina 3-1 Cagliari (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261209074500 +0000" stop="20261209134500 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Venezia at Cagliari, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Cagliari on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Cagliari on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Unipol Domus, Cagliari. Last game: Fiorentina 3-1 Cagliari (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261209134500 +0000" stop="20261209194500 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Venezia at Cagliari, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Cagliari on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Cagliari on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Unipol Domus, Cagliari. Last game: Fiorentina 3-1 Cagliari (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261209194500 +0000" stop="20261210014500 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Venezia at Cagliari, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Cagliari on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Cagliari on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Unipol Domus, Cagliari. Last game: Fiorentina 3-1 Cagliari (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261210014500 +0000" stop="20261210074500 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Venezia at Cagliari, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Cagliari on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Cagliari on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Unipol Domus, Cagliari. Last game: Fiorentina 3-1 Cagliari (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261210074500 +0000" stop="20261210134500 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Venezia at Cagliari, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Cagliari on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Cagliari on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Unipol Domus, Cagliari. Last game: Fiorentina 3-1 Cagliari (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261210134500 +0000" stop="20261210194500 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Venezia at Cagliari, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Cagliari on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Cagliari on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Unipol Domus, Cagliari. Last game: Fiorentina 3-1 Cagliari (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261210194500 +0000" stop="20261211014500 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Venezia at Cagliari, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Cagliari on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Cagliari on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Unipol Domus, Cagliari. Last game: Fiorentina 3-1 Cagliari (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211014500 +0000" stop="20261211074500 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Venezia at Cagliari, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Cagliari on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Cagliari on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Unipol Domus, Cagliari. Last game: Fiorentina 3-1 Cagliari (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211074500 +0000" stop="20261211134500 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Venezia at Cagliari, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Cagliari on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Cagliari on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Unipol Domus, Cagliari. Last game: Fiorentina 3-1 Cagliari (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211134500 +0000" stop="20261211194500 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Venezia at Cagliari, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Cagliari on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Cagliari on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Unipol Domus, Cagliari. Last game: Fiorentina 3-1 Cagliari (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211194500 +0000" stop="20261212014500 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Venezia at Cagliari, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Cagliari on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Cagliari on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Unipol Domus, Cagliari. Last game: Fiorentina 3-1 Cagliari (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212014500 +0000" stop="20261212074500 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Venezia at Cagliari, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Cagliari on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Cagliari on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Unipol Domus, Cagliari. Last game: Fiorentina 3-1 Cagliari (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212074500 +0000" stop="20261212134500 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Venezia at Cagliari, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Cagliari on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Cagliari on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Unipol Domus, Cagliari. Last game: Fiorentina 3-1 Cagliari (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212134500 +0000" stop="20261212140000 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Venezia at Cagliari, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Cagliari on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Cagliari on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Unipol Domus, Cagliari. Last game: Fiorentina 3-1 Cagliari (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212140000 +0000" stop="20261212160000 +0000" channel="Calcio_Cagliari.custom">
@@ -1306,165 +1306,165 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261206060000 +0000" stop="20261206120000 +0000" channel="Calcio_Fiorentina.custom">
-    <title lang="en">Next game: Cagliari at Fiorentina, Mon 12/7 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Cagliari at Fiorentina on Monday, December 7, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Artemio Franchi, Firenze. Last game: Udinese 1-0 Fiorentina (Nov 29).</desc>
+    <title lang="en">Next game: Fiorentina at Parma, Sun 12/13 11:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Udinese 1-0 Fiorentina (Nov 29).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261206120000 +0000" stop="20261206180000 +0000" channel="Calcio_Fiorentina.custom">
-    <title lang="en">Next game: Cagliari at Fiorentina, Mon 12/7 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Cagliari at Fiorentina on Monday, December 7, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Artemio Franchi, Firenze. Last game: Udinese 1-0 Fiorentina (Nov 29).</desc>
+    <title lang="en">Next game: Fiorentina at Parma, Sun 12/13 11:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Udinese 1-0 Fiorentina (Nov 29).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261206180000 +0000" stop="20261207000000 +0000" channel="Calcio_Fiorentina.custom">
-    <title lang="en">Next game: Cagliari at Fiorentina, Mon 12/7 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Cagliari at Fiorentina on Monday, December 7, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Artemio Franchi, Firenze. Last game: Udinese 1-0 Fiorentina (Nov 29).</desc>
+    <title lang="en">Next game: Fiorentina at Parma, Sun 12/13 11:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Udinese 1-0 Fiorentina (Nov 29).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261207000000 +0000" stop="20261207060000 +0000" channel="Calcio_Fiorentina.custom">
-    <title lang="en">Next game: Cagliari at Fiorentina, Mon 12/7 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Cagliari at Fiorentina on Monday, December 7, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Artemio Franchi, Firenze. Last game: Udinese 1-0 Fiorentina (Nov 29).</desc>
+    <title lang="en">Next game: Fiorentina at Parma, Sun 12/13 11:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Udinese 1-0 Fiorentina (Nov 29).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261207060000 +0000" stop="20261207120000 +0000" channel="Calcio_Fiorentina.custom">
-    <title lang="en">Next game: Cagliari at Fiorentina, Mon 12/7 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Cagliari at Fiorentina on Monday, December 7, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Artemio Franchi, Firenze. Last game: Udinese 1-0 Fiorentina (Nov 29).</desc>
+    <title lang="en">Next game: Fiorentina at Parma, Sun 12/13 11:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Udinese 1-0 Fiorentina (Nov 29).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261207120000 +0000" stop="20261207180000 +0000" channel="Calcio_Fiorentina.custom">
-    <title lang="en">Next game: Cagliari at Fiorentina, Mon 12/7 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Cagliari at Fiorentina on Monday, December 7, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Artemio Franchi, Firenze. Last game: Udinese 1-0 Fiorentina (Nov 29).</desc>
+    <title lang="en">Next game: Fiorentina at Parma, Sun 12/13 11:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Udinese 1-0 Fiorentina (Nov 29).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261207180000 +0000" stop="20261207194500 +0000" channel="Calcio_Fiorentina.custom">
-    <title lang="en">Next game: Cagliari at Fiorentina, Mon 12/7 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Cagliari at Fiorentina on Monday, December 7, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Artemio Franchi, Firenze. Last game: Udinese 1-0 Fiorentina (Nov 29).</desc>
+    <title lang="en">Next game: Fiorentina at Parma, Sun 12/13 11:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Udinese 1-0 Fiorentina (Nov 29).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261207194500 +0000" stop="20261207214500 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Cagliari at Fiorentina</title>
     <sub-title lang="en">Serie A, live on DAZN</sub-title>
-    <desc lang="en">Serie A. Cagliari at Fiorentina. Stadio Artemio Franchi, Firenze. Kickoff 1:45 PM CT (20:45 in Italy).</desc>
+    <desc lang="en">Serie A. Cagliari at Fiorentina. Stadio Artemio Franchi, Firenze. Kickoff 1:45 PM CT (20:45 in Italy). Final: Fiorentina 3-1 Cagliari (Dec 7).</desc>
     <category lang="en">Sports</category>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261207214500 +0000" stop="20261208014500 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Fiorentina at Parma, Sun 12/13 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Fiorentina 3-1 Cagliari (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261208014500 +0000" stop="20261208074500 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Fiorentina at Parma, Sun 12/13 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Fiorentina 3-1 Cagliari (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261208074500 +0000" stop="20261208134500 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Fiorentina at Parma, Sun 12/13 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Fiorentina 3-1 Cagliari (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261208134500 +0000" stop="20261208194500 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Fiorentina at Parma, Sun 12/13 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Fiorentina 3-1 Cagliari (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261208194500 +0000" stop="20261209014500 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Fiorentina at Parma, Sun 12/13 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Fiorentina 3-1 Cagliari (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261209014500 +0000" stop="20261209074500 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Fiorentina at Parma, Sun 12/13 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Fiorentina 3-1 Cagliari (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261209074500 +0000" stop="20261209134500 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Fiorentina at Parma, Sun 12/13 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Fiorentina 3-1 Cagliari (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261209134500 +0000" stop="20261209194500 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Fiorentina at Parma, Sun 12/13 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Fiorentina 3-1 Cagliari (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261209194500 +0000" stop="20261210014500 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Fiorentina at Parma, Sun 12/13 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Fiorentina 3-1 Cagliari (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261210014500 +0000" stop="20261210074500 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Fiorentina at Parma, Sun 12/13 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Fiorentina 3-1 Cagliari (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261210074500 +0000" stop="20261210134500 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Fiorentina at Parma, Sun 12/13 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Fiorentina 3-1 Cagliari (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261210134500 +0000" stop="20261210194500 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Fiorentina at Parma, Sun 12/13 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Fiorentina 3-1 Cagliari (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261210194500 +0000" stop="20261211014500 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Fiorentina at Parma, Sun 12/13 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Fiorentina 3-1 Cagliari (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211014500 +0000" stop="20261211074500 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Fiorentina at Parma, Sun 12/13 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Fiorentina 3-1 Cagliari (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211074500 +0000" stop="20261211134500 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Fiorentina at Parma, Sun 12/13 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Fiorentina 3-1 Cagliari (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211134500 +0000" stop="20261211194500 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Fiorentina at Parma, Sun 12/13 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Fiorentina 3-1 Cagliari (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211194500 +0000" stop="20261212014500 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Fiorentina at Parma, Sun 12/13 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Fiorentina 3-1 Cagliari (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212014500 +0000" stop="20261212074500 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Fiorentina at Parma, Sun 12/13 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Fiorentina 3-1 Cagliari (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212074500 +0000" stop="20261212134500 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Fiorentina at Parma, Sun 12/13 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Fiorentina 3-1 Cagliari (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212134500 +0000" stop="20261212194500 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Fiorentina at Parma, Sun 12/13 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Fiorentina 3-1 Cagliari (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212194500 +0000" stop="20261213014500 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Fiorentina at Parma, Sun 12/13 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Fiorentina 3-1 Cagliari (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213014500 +0000" stop="20261213074500 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Fiorentina at Parma, Sun 12/13 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Fiorentina 3-1 Cagliari (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213074500 +0000" stop="20261213134500 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Fiorentina at Parma, Sun 12/13 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Fiorentina 3-1 Cagliari (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213134500 +0000" stop="20261213170000 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Fiorentina at Parma, Sun 12/13 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Fiorentina at Parma on Sunday, December 13, 2026 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Fiorentina 3-1 Cagliari (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213170000 +0000" stop="20261213190000 +0000" channel="Calcio_Fiorentina.custom">
