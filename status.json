@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-07T18:23:15+00:00",
+ "built_utc": "2026-12-07T19:53:29+00:00",
  "channels": 59,
  "programmes": 4142,
- "bytes": 1715133,
- "body_sha256": "9e4e8f79174f18dbc6c3fd334d9d37be330f36f305983315875a7b122dc7b212",
+ "bytes": 1716721,
+ "body_sha256": "cd601866dada205d5c35c27bd9dea9dd68c91c2c85c9513d80461be7f849c6b9",
  "unknown_teams": [],
  "missing_known_teams": [],
  "teams_with_no_upcoming": [],
@@ -33,7 +33,7 @@
    "name": "Cagliari",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 25
+   "upcoming_in_season": 24
   },
   {
    "espn_id": "2572",
@@ -51,7 +51,7 @@
    "name": "Fiorentina",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 25
+   "upcoming_in_season": 24
   },
   {
    "espn_id": "4057",
