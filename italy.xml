@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261207080603 +0000">
+<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261207182110 +0000">
   <channel id="Calcio_Atalanta.custom">
     <display-name lang="it">IT| DAZN : SERIE A 8 Atalanta</display-name>
     <display-name lang="en">Atalanta (Serie A)</display-name>
@@ -244,6 +244,14 @@
   <channel id="AlexJonesNetwork.custom">
     <display-name lang="en">The Alex Jones Network</display-name>
     <display-name lang="en">Alex Jones Network</display-name>
+  </channel>
+  <channel id="SalemNewsChannel.custom">
+    <display-name lang="en">Salem News Channel</display-name>
+    <display-name lang="en">US: Salem News Channel</display-name>
+  </channel>
+  <channel id="Nove.custom">
+    <display-name lang="en">Nove (Italy)</display-name>
+    <display-name lang="en">IT| NOVE HD</display-name>
   </channel>
   <channel id="La7Cinema.custom">
     <display-name lang="en">La7 Cinema</display-name>
@@ -18649,6 +18657,867 @@
     <title lang="en">The Alex Jones Network</title>
     <desc lang="en">Rebroadcasts and news reports between the live shows.</desc>
     <category lang="en">News</category>
+  </programme>
+  <programme start="20261206060000 +0000" stop="20261207060000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">Salem News Channel</title>
+    <desc lang="en">Weekend and overnight programming.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261207060000 +0000" stop="20261207080000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">Salem News Channel</title>
+    <desc lang="en">Weekend and overnight programming.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261207080000 +0000" stop="20261207110000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Scott Jennings Show</title>
+    <desc lang="en">Weekdays 11 AM to 2 PM Central; repeat.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261207110000 +0000" stop="20261207140000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">O'Connor &amp; Company</title>
+    <desc lang="en">Larry O'Connor, weekday mornings.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261207140000 +0000" stop="20261207150000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Mike Gallagher Show</title>
+    <desc lang="en">Weekdays 8 AM Central.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261207150000 +0000" stop="20261207170000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">Sekulow</title>
+    <desc lang="en">Jay Sekulow, weekdays 9 to 11 AM Central.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261207170000 +0000" stop="20261207200000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Scott Jennings Show</title>
+    <desc lang="en">Weekdays 11 AM to 2 PM Central.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261207200000 +0000" stop="20261207230000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Hugh Hewitt Show</title>
+    <desc lang="en">Weekdays 2 to 5 PM Central.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261207230000 +0000" stop="20261208000000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Larry Elder Show</title>
+    <desc lang="en">Weekdays 5 PM Central.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261208000000 +0000" stop="20261208003000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Alex Marlow Show</title>
+    <desc lang="en">Weekdays 6 PM Central.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261208003000 +0000" stop="20261208010000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Right View With Lara Trump</title>
+    <desc lang="en">Weekdays 6:30 PM Central.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261208010000 +0000" stop="20261208030000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">O'Connor Tonight</title>
+    <desc lang="en">Weekdays 7 to 9 PM Central.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261208030000 +0000" stop="20261208060000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Scott Jennings Show</title>
+    <desc lang="en">Weekdays 11 AM to 2 PM Central; repeat.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261208060000 +0000" stop="20261208070000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Larry Elder Show</title>
+    <desc lang="en">Weekdays 5 PM Central; repeat.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261208070000 +0000" stop="20261208080000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Alex Marlow Show</title>
+    <desc lang="en">Weekdays 6 PM Central; repeat.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261208080000 +0000" stop="20261208110000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Scott Jennings Show</title>
+    <desc lang="en">Weekdays 11 AM to 2 PM Central; repeat.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261208110000 +0000" stop="20261208140000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">O'Connor &amp; Company</title>
+    <desc lang="en">Larry O'Connor, weekday mornings.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261208140000 +0000" stop="20261208150000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Mike Gallagher Show</title>
+    <desc lang="en">Weekdays 8 AM Central.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261208150000 +0000" stop="20261208170000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">Sekulow</title>
+    <desc lang="en">Jay Sekulow, weekdays 9 to 11 AM Central.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261208170000 +0000" stop="20261208200000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Scott Jennings Show</title>
+    <desc lang="en">Weekdays 11 AM to 2 PM Central.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261208200000 +0000" stop="20261208230000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Hugh Hewitt Show</title>
+    <desc lang="en">Weekdays 2 to 5 PM Central.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261208230000 +0000" stop="20261209000000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Larry Elder Show</title>
+    <desc lang="en">Weekdays 5 PM Central.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261209000000 +0000" stop="20261209003000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Alex Marlow Show</title>
+    <desc lang="en">Weekdays 6 PM Central.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261209003000 +0000" stop="20261209010000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Right View With Lara Trump</title>
+    <desc lang="en">Weekdays 6:30 PM Central.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261209010000 +0000" stop="20261209030000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">O'Connor Tonight</title>
+    <desc lang="en">Weekdays 7 to 9 PM Central.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261209030000 +0000" stop="20261209060000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Scott Jennings Show</title>
+    <desc lang="en">Weekdays 11 AM to 2 PM Central; repeat.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261209060000 +0000" stop="20261209070000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Larry Elder Show</title>
+    <desc lang="en">Weekdays 5 PM Central; repeat.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261209070000 +0000" stop="20261209080000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Alex Marlow Show</title>
+    <desc lang="en">Weekdays 6 PM Central; repeat.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261209080000 +0000" stop="20261209110000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Scott Jennings Show</title>
+    <desc lang="en">Weekdays 11 AM to 2 PM Central; repeat.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261209110000 +0000" stop="20261209140000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">O'Connor &amp; Company</title>
+    <desc lang="en">Larry O'Connor, weekday mornings.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261209140000 +0000" stop="20261209150000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Mike Gallagher Show</title>
+    <desc lang="en">Weekdays 8 AM Central.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261209150000 +0000" stop="20261209170000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">Sekulow</title>
+    <desc lang="en">Jay Sekulow, weekdays 9 to 11 AM Central.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261209170000 +0000" stop="20261209200000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Scott Jennings Show</title>
+    <desc lang="en">Weekdays 11 AM to 2 PM Central.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261209200000 +0000" stop="20261209230000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Hugh Hewitt Show</title>
+    <desc lang="en">Weekdays 2 to 5 PM Central.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261209230000 +0000" stop="20261210000000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Larry Elder Show</title>
+    <desc lang="en">Weekdays 5 PM Central.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261210000000 +0000" stop="20261210003000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Alex Marlow Show</title>
+    <desc lang="en">Weekdays 6 PM Central.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261210003000 +0000" stop="20261210010000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Right View With Lara Trump</title>
+    <desc lang="en">Weekdays 6:30 PM Central.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261210010000 +0000" stop="20261210030000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">O'Connor Tonight</title>
+    <desc lang="en">Weekdays 7 to 9 PM Central.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261210030000 +0000" stop="20261210060000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Scott Jennings Show</title>
+    <desc lang="en">Weekdays 11 AM to 2 PM Central; repeat.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261210060000 +0000" stop="20261210070000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Larry Elder Show</title>
+    <desc lang="en">Weekdays 5 PM Central; repeat.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261210070000 +0000" stop="20261210080000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Alex Marlow Show</title>
+    <desc lang="en">Weekdays 6 PM Central; repeat.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261210080000 +0000" stop="20261210110000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Scott Jennings Show</title>
+    <desc lang="en">Weekdays 11 AM to 2 PM Central; repeat.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261210110000 +0000" stop="20261210140000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">O'Connor &amp; Company</title>
+    <desc lang="en">Larry O'Connor, weekday mornings.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261210140000 +0000" stop="20261210150000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Mike Gallagher Show</title>
+    <desc lang="en">Weekdays 8 AM Central.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261210150000 +0000" stop="20261210170000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">Sekulow</title>
+    <desc lang="en">Jay Sekulow, weekdays 9 to 11 AM Central.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261210170000 +0000" stop="20261210200000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Scott Jennings Show</title>
+    <desc lang="en">Weekdays 11 AM to 2 PM Central.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261210200000 +0000" stop="20261210230000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Hugh Hewitt Show</title>
+    <desc lang="en">Weekdays 2 to 5 PM Central.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261210230000 +0000" stop="20261211000000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Larry Elder Show</title>
+    <desc lang="en">Weekdays 5 PM Central.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261211000000 +0000" stop="20261211003000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Alex Marlow Show</title>
+    <desc lang="en">Weekdays 6 PM Central.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261211003000 +0000" stop="20261211010000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Right View With Lara Trump</title>
+    <desc lang="en">Weekdays 6:30 PM Central.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261211010000 +0000" stop="20261211030000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">O'Connor Tonight</title>
+    <desc lang="en">Weekdays 7 to 9 PM Central.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261211030000 +0000" stop="20261211060000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Scott Jennings Show</title>
+    <desc lang="en">Weekdays 11 AM to 2 PM Central; repeat.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261211060000 +0000" stop="20261211070000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Larry Elder Show</title>
+    <desc lang="en">Weekdays 5 PM Central; repeat.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261211070000 +0000" stop="20261211080000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Alex Marlow Show</title>
+    <desc lang="en">Weekdays 6 PM Central; repeat.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261211080000 +0000" stop="20261211110000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Scott Jennings Show</title>
+    <desc lang="en">Weekdays 11 AM to 2 PM Central; repeat.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261211110000 +0000" stop="20261211140000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">O'Connor &amp; Company</title>
+    <desc lang="en">Larry O'Connor, weekday mornings.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261211140000 +0000" stop="20261211150000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Mike Gallagher Show</title>
+    <desc lang="en">Weekdays 8 AM Central.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261211150000 +0000" stop="20261211170000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">Sekulow</title>
+    <desc lang="en">Jay Sekulow, weekdays 9 to 11 AM Central.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261211170000 +0000" stop="20261211200000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Scott Jennings Show</title>
+    <desc lang="en">Weekdays 11 AM to 2 PM Central.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261211200000 +0000" stop="20261211230000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Hugh Hewitt Show</title>
+    <desc lang="en">Weekdays 2 to 5 PM Central.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261211230000 +0000" stop="20261212000000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Larry Elder Show</title>
+    <desc lang="en">Weekdays 5 PM Central.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261212000000 +0000" stop="20261212003000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Alex Marlow Show</title>
+    <desc lang="en">Weekdays 6 PM Central.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261212003000 +0000" stop="20261212010000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Right View With Lara Trump</title>
+    <desc lang="en">Weekdays 6:30 PM Central.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261212010000 +0000" stop="20261212030000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">O'Connor Tonight</title>
+    <desc lang="en">Weekdays 7 to 9 PM Central.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261212030000 +0000" stop="20261212060000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Scott Jennings Show</title>
+    <desc lang="en">Weekdays 11 AM to 2 PM Central; repeat.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261212060000 +0000" stop="20261212070000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Larry Elder Show</title>
+    <desc lang="en">Weekdays 5 PM Central; repeat.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261212070000 +0000" stop="20261212080000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Alex Marlow Show</title>
+    <desc lang="en">Weekdays 6 PM Central; repeat.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261212080000 +0000" stop="20261213060000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">Salem News Channel</title>
+    <desc lang="en">Weekend and overnight programming.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261213060000 +0000" stop="20261214060000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">Salem News Channel</title>
+    <desc lang="en">Weekend and overnight programming.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261214060000 +0000" stop="20261214080000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">Salem News Channel</title>
+    <desc lang="en">Weekend and overnight programming.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261214080000 +0000" stop="20261214110000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Scott Jennings Show</title>
+    <desc lang="en">Weekdays 11 AM to 2 PM Central; repeat.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261214110000 +0000" stop="20261214140000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">O'Connor &amp; Company</title>
+    <desc lang="en">Larry O'Connor, weekday mornings.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261214140000 +0000" stop="20261214150000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Mike Gallagher Show</title>
+    <desc lang="en">Weekdays 8 AM Central.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261214150000 +0000" stop="20261214170000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">Sekulow</title>
+    <desc lang="en">Jay Sekulow, weekdays 9 to 11 AM Central.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261214170000 +0000" stop="20261214200000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Scott Jennings Show</title>
+    <desc lang="en">Weekdays 11 AM to 2 PM Central.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261214200000 +0000" stop="20261214230000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Hugh Hewitt Show</title>
+    <desc lang="en">Weekdays 2 to 5 PM Central.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261214230000 +0000" stop="20261215000000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Larry Elder Show</title>
+    <desc lang="en">Weekdays 5 PM Central.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261215000000 +0000" stop="20261215003000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Alex Marlow Show</title>
+    <desc lang="en">Weekdays 6 PM Central.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261215003000 +0000" stop="20261215010000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Right View With Lara Trump</title>
+    <desc lang="en">Weekdays 6:30 PM Central.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261215010000 +0000" stop="20261215030000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">O'Connor Tonight</title>
+    <desc lang="en">Weekdays 7 to 9 PM Central.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261215030000 +0000" stop="20261215060000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Scott Jennings Show</title>
+    <desc lang="en">Weekdays 11 AM to 2 PM Central; repeat.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261206052500 +0000" stop="20261206062500 +0000" channel="Nove.custom">
+    <title lang="it">Il pianeta blu</title>
+    <sub-title lang="it">Il verde degli oceani</sub-title>
+    <desc lang="it">Il verde degli oceani - Nelle acque di tutto il mondo, i raggi del Sole sono fondamentali per la nascita e la crescita della flora marina.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261206062500 +0000" stop="20261206072500 +0000" channel="Nove.custom">
+    <title lang="it">Il pianeta blu</title>
+    <sub-title lang="it">Coste</sub-title>
+    <desc lang="it">Coste - Un affascinante viaggio nelle profondita' degli oceani e lungo le coste ricche di creature uniche nel loro genere.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261206072500 +0000" stop="20261206083000 +0000" channel="Nove.custom">
+    <title lang="it">Il pianeta blu</title>
+    <sub-title lang="it">Il nostro pianeta blu</sub-title>
+    <desc lang="it">Il nostro pianeta blu - Un'analisi sul ruolo dell'uomo e il suo impatto sui grandi oceani del pianeta, messi in pericolo a causa dell'inquinamento.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261206083000 +0000" stop="20261206093500 +0000" channel="Nove.custom">
+    <title lang="it">I grandi fiumi della Terra</title>
+    <sub-title lang="it">Rio delle Amazzoni</sub-title>
+    <desc lang="it">Rio delle Amazzoni - Alla scoperta dei fiumi piu' celebri del mondo, tra cui il Nilo, il Mississippi e il Rio delle Amazzoni, e della loro fauna selvatica, dei paesaggi sorprendenti e delle persone straordinarie che vivono lungo le loro sponde.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261206093500 +0000" stop="20261206104000 +0000" channel="Nove.custom">
+    <title lang="it">I grandi fiumi della Terra</title>
+    <sub-title lang="it">St.1 Ep.2</sub-title>
+    <desc lang="it">St.1 Ep.2 - Alla scoperta dei fiumi piu' celebri del mondo, tra cui il Nilo, il Mississippi e il Rio delle Amazzoni, e della loro fauna selvatica, dei paesaggi sorprendenti e delle persone straordinarie che vivono lungo le loro sponde.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261206104000 +0000" stop="20261206115000 +0000" channel="Nove.custom">
+    <title lang="it">I grandi fiumi della Terra</title>
+    <sub-title lang="it">St.1 Ep.3</sub-title>
+    <desc lang="it">St.1 Ep.3 - Alla scoperta dei fiumi piu' celebri del mondo, tra cui il Nilo, il Mississippi e il Rio delle Amazzoni, e della loro fauna selvatica, dei paesaggi sorprendenti e delle persone straordinarie che vivono lungo le loro sponde.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261206115000 +0000" stop="20261206125500 +0000" channel="Nove.custom">
+    <title lang="it">The Cage - Prendi e scappa</title>
+    <sub-title lang="it">St.1 Ep.41</sub-title>
+    <desc lang="it">St.1 Ep.41 - Due coppie di concorrenti si sfidano in una gara a tempo per aggiudicarsi i premi di diverso valore racchiusi dentro una enorme gabbia trasparente. Conduce Amadeus con Giulia Salemi.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261206125500 +0000" stop="20261206150000 +0000" channel="Nove.custom">
+    <title lang="it">Comedy Match</title>
+    <sub-title lang="it">St.4 Ep.4</sub-title>
+    <desc lang="it">St.4 Ep.4 - Alcuni comedians si sfidano a colpi di risate!</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261206150000 +0000" stop="20261206164000 +0000" channel="Nove.custom">
+    <title lang="it">Little Big Italy</title>
+    <sub-title lang="it">Casablanca</sub-title>
+    <desc lang="it">Casablanca - Francesco Panella scopre i migliori ristoranti italiani all'estero.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261206164000 +0000" stop="20261206183000 +0000" channel="Nove.custom">
+    <title lang="it">Little Big Italy</title>
+    <sub-title lang="it">Glasgow</sub-title>
+    <desc lang="it">Glasgow - Francesco Panella scopre i migliori ristoranti italiani all'estero.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261206183000 +0000" stop="20261206190000 +0000" channel="Nove.custom">
+    <title lang="it">Che tempo che fara' - 1^TV</title>
+    <sub-title lang="it">St.4 Ep.9</sub-title>
+    <desc lang="it">St.4 Ep.9 - Fabio Fazio presenta interviste dal mondo della cultura e dell'arte.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261206190000 +0000" stop="20261206220500 +0000" channel="Nove.custom">
+    <title lang="it">Che tempo che fa - 1^TV</title>
+    <sub-title lang="it">St.4 Ep.9</sub-title>
+    <desc lang="it">St.4 Ep.9 - Fabio Fazio, con Luciana Littizzetto, torna con le sue grandi interviste.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261206220500 +0000" stop="20261206223500 +0000" channel="Nove.custom">
+    <title lang="it">Che fuori tempo che fa - 1^TV</title>
+    <sub-title lang="it">St.4 Ep.9</sub-title>
+    <desc lang="it">St.4 Ep.9 - Fabio Fazio presenta interviste dal mondo della cultura e dell'arte.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261206223500 +0000" stop="20261206230000 +0000" channel="Nove.custom">
+    <title lang="it">Fratelli di Crozza</title>
+    <sub-title lang="it">St.20 Ep.10</sub-title>
+    <desc lang="it">St.20 Ep.10 - Una satira unica: Maurizio Crozza torna sul Nove con il suo show.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261206230000 +0000" stop="20261207000500 +0000" channel="Nove.custom">
+    <title lang="it">Fratelli di Crozza</title>
+    <sub-title lang="it">St.20 Ep.10</sub-title>
+    <desc lang="it">St.20 Ep.10 - Una satira unica: Maurizio Crozza torna sul Nove con il suo show.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207000500 +0000" stop="20261207002000 +0000" channel="Nove.custom">
+    <title lang="it">Motors</title>
+    <sub-title lang="it">Korus Tatuus</sub-title>
+    <desc lang="it">Korus Tatuus - L'ecosistema italiano della velocita': eccellenza, passione, motori e futuro.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207002000 +0000" stop="20261207012500 +0000" channel="Nove.custom">
+    <title lang="it">Nudi e crudi</title>
+    <sub-title lang="it">In Sudafrica</sub-title>
+    <desc lang="it">In Sudafrica - Due newyorkesi tentano di sopravvivere in zone remote del Sudafrica.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207012500 +0000" stop="20261207023000 +0000" channel="Nove.custom">
+    <title lang="it">Nudi e crudi</title>
+    <sub-title lang="it">St.9 Ep.3</sub-title>
+    <desc lang="it">St.9 Ep.3 - Due survivalisti tentano di resistere 21 giorni nel Canyon del Diablo in Messico.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207023000 +0000" stop="20261207033500 +0000" channel="Nove.custom">
+    <title lang="it">Nudi e crudi</title>
+    <sub-title lang="it">St.9 Ep.4</sub-title>
+    <desc lang="it">St.9 Ep.4 - Due sconosciuti devono sopravvivere in un luogo ostile.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207033500 +0000" stop="20261207040000 +0000" channel="Nove.custom">
+    <title lang="it">Appuntamenti da incubo</title>
+    <sub-title lang="it">Proposta insanguinata</sub-title>
+    <desc lang="it">Proposta insanguinata - Debra e Alfonso escono insieme da qualche settimana, ma solo come amici. Alfonso ha qualcosa da dire a Debra: si tratta di una proposta, che pero' e' alquanto insolita...</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207040000 +0000" stop="20261207043000 +0000" channel="Nove.custom">
+    <title lang="it">Appuntamenti da incubo</title>
+    <sub-title lang="it">Il killer</sub-title>
+    <desc lang="it">Il killer - Due innamorati al college abbandonano la festa di una confraternita per passare un po' di tempo da soli sotto le stelle, ma il loro appuntamento romantico prende una piega inaspettata.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207043000 +0000" stop="20261207050000 +0000" channel="Nove.custom">
+    <title lang="it">Appuntamenti da incubo</title>
+    <sub-title lang="it">Primo appuntamento, ultima notte</sub-title>
+    <desc lang="it">Primo appuntamento, ultima notte - Dopo anni alla ricerca della donna dei suoi sogni, Alan, un romantico senza speranza, finisce per avere un appuntamento improvvisato con Christine. Ma una discussione rovina tutto.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207050000 +0000" stop="20261207065500 +0000" channel="Nove.custom">
+    <title lang="it">La magia della natura: Italia</title>
+    <sub-title lang="it">St. Ep</sub-title>
+    <desc lang="it">St. Ep. - Una serie di documentari realizzati con le tecniche digitali piu' avanzate da Francesco Petretti, che descrive \.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207065500 +0000" stop="20261207071500 +0000" channel="Nove.custom">
+    <title lang="it">Borneo: paradiso da proteggere</title>
+    <sub-title lang="it">Mazlan e il coccodrillo</sub-title>
+    <desc lang="it">Mazlan e il coccodrillo - Quando un pescatore locale sparisce, si sospetta inizialmente di un coccodrillo che si aggirava per i corsi d'acqua. Il cacciatore Mazlan prova a seguire l'alligatore.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207071500 +0000" stop="20261207102000 +0000" channel="Nove.custom">
+    <title lang="it">Montagne segrete</title>
+    <sub-title lang="it">St.1 Ep</sub-title>
+    <desc lang="it">St.1 Ep. - Esploriamo le vette piu' alte del mondo e scopriamo le creature che vivono in questi luoghi unici.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207102000 +0000" stop="20261207114500 +0000" channel="Nove.custom">
+    <title lang="it">Cash or Trash - Chi offre di piu'?</title>
+    <sub-title lang="it">St.7 Ep.64</sub-title>
+    <desc lang="it">St.7 Ep.64 - Alcuni mercanti cercano di aggiudicarsi preziosi oggetti.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207114500 +0000" stop="20261207131000 +0000" channel="Nove.custom">
+    <title lang="it">Cash or Trash - Chi offre di piu'?</title>
+    <sub-title lang="it">St.7 Ep.70</sub-title>
+    <desc lang="it">St.7 Ep.70 - Alcuni mercanti cercano di aggiudicarsi preziosi oggetti.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207131000 +0000" stop="20261207141500 +0000" channel="Nove.custom">
+    <title lang="it">The Cage - Prendi e scappa</title>
+    <sub-title lang="it">St.1 Ep.41</sub-title>
+    <desc lang="it">St.1 Ep.41 - Due coppie di concorrenti si sfidano in una gara a tempo per aggiudicarsi i premi di diverso valore racchiusi dentro una enorme gabbia trasparente. Conduce Amadeus con Giulia Salemi.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207141500 +0000" stop="20261207152000 +0000" channel="Nove.custom">
+    <title lang="it">The Cage - Prendi e scappa</title>
+    <sub-title lang="it">St.1 Ep.42</sub-title>
+    <desc lang="it">St.1 Ep.42 - Due coppie di concorrenti si sfidano in una gara a tempo per aggiudicarsi i premi di diverso valore racchiusi dentro una enorme gabbia trasparente. Conduce Amadeus con Giulia Salemi.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207152000 +0000" stop="20261207162500 +0000" channel="Nove.custom">
+    <title lang="it">The Cage - Prendi e scappa</title>
+    <sub-title lang="it">St.1 Ep.43</sub-title>
+    <desc lang="it">St.1 Ep.43 - Due coppie di concorrenti si sfidano in una gara a tempo per aggiudicarsi i premi di diverso valore racchiusi dentro una enorme gabbia trasparente. Conduce Amadeus con Giulia Salemi.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207162500 +0000" stop="20261207181000 +0000" channel="Nove.custom">
+    <title lang="it">Little Big Italy</title>
+    <sub-title lang="it">Ibiza</sub-title>
+    <desc lang="it">Ibiza - Francesco Panella riparte alla scoperta dei migliori ristoranti italiani all'estero incontrando 3 ristoratori che lo porteranno a mangiare nel loro ristorante del cuore.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207181000 +0000" stop="20261207203000 +0000" channel="Nove.custom">
+    <title lang="it">Cash or Trash - Chi offre di piu'?</title>
+    <sub-title lang="it">St.8 Ep.105</sub-title>
+    <desc lang="it">St.8 Ep.105 - Alcuni mercanti cercano di aggiudicarsi preziosi oggetti.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207203000 +0000" stop="20261207222000 +0000" channel="Nove.custom">
+    <title lang="it">Little Big Italy</title>
+    <sub-title lang="it">Malta</sub-title>
+    <desc lang="it">Malta - Francesco Panella scopre i migliori ristoranti italiani all'estero.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207222000 +0000" stop="20261207230000 +0000" channel="Nove.custom">
+    <title lang="it">Little Big Italy</title>
+    <sub-title lang="it">Glasgow</sub-title>
+    <desc lang="it">Glasgow - Francesco Panella scopre i migliori ristoranti italiani all'estero.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207230000 +0000" stop="20261208000500 +0000" channel="Nove.custom">
+    <title lang="it">Little Big Italy</title>
+    <sub-title lang="it">Glasgow</sub-title>
+    <desc lang="it">Glasgow - Francesco Panella scopre i migliori ristoranti italiani all'estero.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208000500 +0000" stop="20261208020000 +0000" channel="Nove.custom">
+    <title lang="it">Nudi e crudi</title>
+    <sub-title lang="it">Battaglia dei sessi</sub-title>
+    <desc lang="it">Battaglia dei sessi - Due squadre di uomini e donne tentano di sopravvivere nel Vhembe Bush in Africa. Chi vincera' in questa battaglia dei sessi di 21 giorni?</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208020000 +0000" stop="20261208033000 +0000" channel="Nove.custom">
+    <title lang="it">Nudi e crudi</title>
+    <sub-title lang="it">Lost in Translation</sub-title>
+    <desc lang="it">Lost in Translation - Due persone, una di nazionalita' americana e l'altra brasiliana, vengono abbandonati in Sudafrica. Ma scopriranno ben presto le difficolta' di comunicazione.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208033000 +0000" stop="20261208043000 +0000" channel="Nove.custom">
+    <title lang="it">Nudi e crudi</title>
+    <sub-title lang="it">Problemi in Paradiso</sub-title>
+    <desc lang="it">Problemi in Paradiso - Riley e Kyle si avventurano nella giungla dell'Honduras. Affrontano piogge torrenziali, tempeste di vento e temperature fredde. Sopravvivranno per 21 giorni?</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208043000 +0000" stop="20261208050000 +0000" channel="Nove.custom">
+    <title lang="it">Appuntamenti da incubo</title>
+    <sub-title lang="it">Rose rosso sangue</sub-title>
+    <desc lang="it">Rose rosso sangue - I genitori di Larry sono fuori citta' e l'uomo invita Martilynn per un appuntamento romantico. Ma l'incontro segreto dei due amanti diventa fatale coinvolgendo la spada di un Samurai.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208050000 +0000" stop="20261208052500 +0000" channel="Nove.custom">
+    <title lang="it">Borneo: paradiso da proteggere</title>
+    <sub-title lang="it">Il coccodrillo</sub-title>
+    <desc lang="it">Il coccodrillo - Gli abitanti del villaggio di Sarawak sono minacciati da un coccodrillo, che ha trovato dimora nei pressi di un parco giochi per bambini. Il Ranger Christopher Kri deve catturare l'alligatore.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208052500 +0000" stop="20261208062000 +0000" channel="Nove.custom">
+    <title lang="it">Montagne segrete</title>
+    <sub-title lang="it">St.1 Ep.1</sub-title>
+    <desc lang="it">St.1 Ep.1 - Esploriamo le vette piu' alte del mondo e scopriamo le creature che vivono in questi luoghi unici.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208062000 +0000" stop="20261208072500 +0000" channel="Nove.custom">
+    <title lang="it">Montagne segrete</title>
+    <sub-title lang="it">St.1 Ep.2</sub-title>
+    <desc lang="it">St.1 Ep.2 - Esploriamo le vette piu' alte del mondo e scopriamo le creature che vivono in questi luoghi unici.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208072500 +0000" stop="20261208102500 +0000" channel="Nove.custom">
+    <title lang="it">Un pianeta perfetto</title>
+    <sub-title lang="it">St.1 Ep.1</sub-title>
+    <desc lang="it">St.1 Ep.1 - Affascinanti immagini ci mostrano le meraviglie del nostro pianeta.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208102500 +0000" stop="20261208115000 +0000" channel="Nove.custom">
+    <title lang="it">Cash or Trash - Chi offre di piu'?</title>
+    <sub-title lang="it">St.7 Ep.65</sub-title>
+    <desc lang="it">St.7 Ep.65 - Alcuni mercanti cercano di aggiudicarsi preziosi oggetti.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208115000 +0000" stop="20261208131000 +0000" channel="Nove.custom">
+    <title lang="it">Cash or Trash - Chi offre di piu'?</title>
+    <sub-title lang="it">St.7 Ep.71</sub-title>
+    <desc lang="it">St.7 Ep.71 - Alcuni mercanti cercano di aggiudicarsi preziosi oggetti.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208131000 +0000" stop="20261208142000 +0000" channel="Nove.custom">
+    <title lang="it">The Cage - Prendi e scappa</title>
+    <sub-title lang="it">St.1 Ep.44</sub-title>
+    <desc lang="it">St.1 Ep.44 - Due coppie di concorrenti si sfidano in una gara a tempo per aggiudicarsi i premi di diverso valore racchiusi dentro una enorme gabbia trasparente. Conduce Amadeus con Giulia Salemi.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208142000 +0000" stop="20261208152000 +0000" channel="Nove.custom">
+    <title lang="it">The Cage - Prendi e scappa</title>
+    <sub-title lang="it">St.1 Ep.45</sub-title>
+    <desc lang="it">St.1 Ep.45 - Due coppie di concorrenti si sfidano in una gara a tempo per aggiudicarsi i premi di diverso valore racchiusi dentro una enorme gabbia trasparente. Conduce Amadeus con Giulia Salemi.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208152000 +0000" stop="20261208162500 +0000" channel="Nove.custom">
+    <title lang="it">The Cage - Prendi e scappa</title>
+    <sub-title lang="it">St.1 Ep.46</sub-title>
+    <desc lang="it">St.1 Ep.46 - Due coppie di concorrenti si sfidano in una gara a tempo per aggiudicarsi i premi di diverso valore racchiusi dentro una enorme gabbia trasparente. Conduce Amadeus con Giulia Salemi.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208162500 +0000" stop="20261208181000 +0000" channel="Nove.custom">
+    <title lang="it">Little Big Italy</title>
+    <sub-title lang="it">Copenhagen</sub-title>
+    <desc lang="it">Copenhagen - Francesco Panella riparte alla scoperta dei migliori ristoranti italiani all'estero incontrando 3 ristoratori che lo porteranno a mangiare nel loro ristorante del cuore.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208181000 +0000" stop="20261208193500 +0000" channel="Nove.custom">
+    <title lang="it">Cash or Trash - Chi offre di piu'?</title>
+    <sub-title lang="it">St.9 Ep.25</sub-title>
+    <desc lang="it">St.9 Ep.25 - Alcuni mercanti cercano di aggiudicarsi preziosi oggetti.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208193500 +0000" stop="20261208203000 +0000" channel="Nove.custom">
+    <title lang="it">Cash or Trash - Chi offre di piu'?</title>
+    <sub-title lang="it">St.8 Ep.2</sub-title>
+    <desc lang="it">St.8 Ep.2 - Alcuni mercanti cercano di aggiudicarsi preziosi oggetti.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208203000 +0000" stop="20261208224000 +0000" channel="Nove.custom">
+    <title lang="it">Comedy Match - 1^TV</title>
+    <sub-title lang="it">St.4 Ep.5</sub-title>
+    <desc lang="it">St.4 Ep.5 - Alcuni comedians si sfidano a colpi di risate!</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208224000 +0000" stop="20261208230000 +0000" channel="Nove.custom">
+    <title lang="it">Only Fun - Comico Show</title>
+    <sub-title lang="it">St.6 Ep.4</sub-title>
+    <desc lang="it">St.6 Ep.4 - Belen e i PanPers conducono la nuova stagione di Only Fun tra comicita' e risate.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208230000 +0000" stop="20261209010500 +0000" channel="Nove.custom">
+    <title lang="it">Only Fun - Comico Show</title>
+    <sub-title lang="it">St.6 Ep.4</sub-title>
+    <desc lang="it">St.6 Ep.4 - Belen e i PanPers conducono la nuova stagione di Only Fun tra comicita' e risate.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209010500 +0000" stop="20261209030000 +0000" channel="Nove.custom">
+    <title lang="it">Nudi e crudi</title>
+    <sub-title lang="it">Niente paura</sub-title>
+    <desc lang="it">Niente paura - Due persone devono sopravvivere per 21 giorni nei remoti territori argentini.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209030000 +0000" stop="20261209043500 +0000" channel="Nove.custom">
+    <title lang="it">Nudi e crudi</title>
+    <sub-title lang="it">Guyana</sub-title>
+    <desc lang="it">Guyana - Due persone devono sopravvivere per 21 giorni nella giungla della Guyana.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209043500 +0000" stop="20261209050000 +0000" channel="Nove.custom">
+    <title lang="it">Appuntamenti da incubo</title>
+    <sub-title lang="it">Posto segreto</sub-title>
+    <desc lang="it">Posto segreto - I piccioncini Eddie e Melinda hanno un posto segreto, una grotta sotto un ponte abbandonato. Ma durante una terribile notte, il nido d'amore dei due amanti si trasforma in una trappola fatale.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209050000 +0000" stop="20261209060000 +0000" channel="Nove.custom">
+    <title lang="it">Il delitto della porta accanto</title>
+    <sub-title lang="it">Delitto a Omaha</sub-title>
+    <desc lang="it">Delitto a Omaha - Quando la starlet Pasinetta Price viene trovata uccisa in casa sua, la compatta comunita' di Omaha viene sconvolta. L'indagine sulla vita della vittima riservera' delle sorprese.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209060000 +0000" stop="20261209063500 +0000" channel="Nove.custom">
+    <title lang="it">Alta infedelta'</title>
+    <sub-title lang="it">Scherzi del destino</sub-title>
+    <desc lang="it">Scherzi del destino - Dario e Francesca sono felicemente innamorati e pronti per avere un bambino. Ma Francesca non e' l'unica donna della vita di Dario a dover armeggiare con un test di gravidanza...</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209063500 +0000" stop="20261209071000 +0000" channel="Nove.custom">
+    <title lang="it">Alta infedelta'</title>
+    <sub-title lang="it">Coworking</sub-title>
+    <desc lang="it">Coworking - Ruggero e Adele stanno insieme da anni ma la donna si innamora di Alberto. Scoperta la relazione extraconiugale, Ruggero avverte la moglie di Alberto del tradimento del marito.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209071000 +0000" stop="20261209074500 +0000" channel="Nove.custom">
+    <title lang="it">Alta infedelta'</title>
+    <sub-title lang="it">Addio al celibato</sub-title>
+    <desc lang="it">Addio al celibato - Bruno e Michela sono felici, ma durante un addio al celibato lui va a letto con Antonella. Scoprira' in seguito che Antonella e' una cliente di sua moglie. Michela tentera' di vendicarsi.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209074500 +0000" stop="20261209081500 +0000" channel="Nove.custom">
+    <title lang="it">Alta infedelta'</title>
+    <sub-title lang="it">Lezioni di guida</sub-title>
+    <desc lang="it">Lezioni di guida - Fabio e Milena vogliono convolare a nozze. Per aiutarla a distendere i nervi e occuparsi di altro, Fabio le suggerisce di iscriversi a scuola guida. Qui che Milena incontra David.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209081500 +0000" stop="20261209084500 +0000" channel="Nove.custom">
+    <title lang="it">Alta infedelta'</title>
+    <sub-title lang="it">La crisi dei quaranta</sub-title>
+    <desc lang="it">La crisi dei quaranta - La gran differenza d'eta' tra Jerry e Raffaella sembra non essere un problema. Finche', a una rimpatriata tra compagni di classe, l'uomo non incontra dopo tanti anni il suo primo amore, Marta.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209084500 +0000" stop="20261209091500 +0000" channel="Nove.custom">
+    <title lang="it">Alta infedelta'</title>
+    <sub-title lang="it">Spose e motori</sub-title>
+    <desc lang="it">Spose e motori - Isabella disegna abiti da sposa, ma mai per lei. La relazione con Enzo risente molto del desiderio irrealizzato di Isabella, ed e' proprio il compagno a complicare le cose assumendo l'aitante Arturo.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209091500 +0000" stop="20261209094500 +0000" channel="Nove.custom">
+    <title lang="it">Alta infedelta'</title>
+    <sub-title lang="it">Quella casa nel bosco</sub-title>
+    <desc lang="it">Quella casa nel bosco - Luigia e' fidanzata con un ruvido e solitario guardaboschi, Adamo, ma ha sempre avuto un'attrazione per i ricchi. Per il giovane e facoltoso Augusto non sara' difficile conquistare la donna insoddisfatta.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209094500 +0000" stop="20261209101500 +0000" channel="Nove.custom">
+    <title lang="it">Alta infedelta'</title>
+    <sub-title lang="it">St.5 Ep.13</sub-title>
+    <desc lang="it">St.5 Ep.13 - Come si reagisce quando si scopre un tradimento? Grazie alle testimonianze, tentiamo di ricostruire queste storie di bugie e inganni.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209101500 +0000" stop="20261209105000 +0000" channel="Nove.custom">
+    <title lang="it">Alta infedelta'</title>
+    <sub-title lang="it">St.5 Ep.14</sub-title>
+    <desc lang="it">St.5 Ep.14 - Come si reagisce quando si scopre un tradimento? Grazie alle testimonianze, tentiamo di ricostruire queste storie di bugie e inganni.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209105000 +0000" stop="20261209120500 +0000" channel="Nove.custom">
+    <title lang="it">Cash or Trash - Chi offre di piu'?</title>
+    <sub-title lang="it">St.7 Ep.66</sub-title>
+    <desc lang="it">St.7 Ep.66 - Alcuni mercanti cercano di aggiudicarsi preziosi oggetti.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209120500 +0000" stop="20261209132500 +0000" channel="Nove.custom">
+    <title lang="it">Cash or Trash - Chi offre di piu'?</title>
+    <sub-title lang="it">St.7 Ep.72</sub-title>
+    <desc lang="it">St.7 Ep.72 - Alcuni mercanti cercano di aggiudicarsi preziosi oggetti.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209132500 +0000" stop="20261209143500 +0000" channel="Nove.custom">
+    <title lang="it">The Cage - Prendi e scappa</title>
+    <sub-title lang="it">St.1 Ep.47</sub-title>
+    <desc lang="it">St.1 Ep.47 - Due coppie di concorrenti si sfidano in una gara a tempo per aggiudicarsi i premi di diverso valore racchiusi dentro una enorme gabbia trasparente. Conduce Amadeus con Giulia Salemi.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209143500 +0000" stop="20261209154000 +0000" channel="Nove.custom">
+    <title lang="it">The Cage - Prendi e scappa</title>
+    <sub-title lang="it">St.1 Ep.48</sub-title>
+    <desc lang="it">St.1 Ep.48 - Due coppie di concorrenti si sfidano in una gara a tempo per aggiudicarsi i premi di diverso valore racchiusi dentro una enorme gabbia trasparente. Conduce Amadeus con Giulia Salemi.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209154000 +0000" stop="20261209164000 +0000" channel="Nove.custom">
+    <title lang="it">The Cage - Prendi e scappa</title>
+    <sub-title lang="it">St.1 Ep.49</sub-title>
+    <desc lang="it">St.1 Ep.49 - Due coppie di concorrenti si sfidano in una gara a tempo per aggiudicarsi i premi di diverso valore racchiusi dentro una enorme gabbia trasparente. Conduce Amadeus con Giulia Salemi.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209164000 +0000" stop="20261209182000 +0000" channel="Nove.custom">
+    <title lang="it">Little Big Italy</title>
+    <sub-title lang="it">Lione</sub-title>
+    <desc lang="it">Lione - Francesco Panella riparte alla scoperta dei migliori ristoranti italiani all'estero incontrando 3 ristoratori che lo porteranno a mangiare nel loro ristorante del cuore.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209182000 +0000" stop="20261209193500 +0000" channel="Nove.custom">
+    <title lang="it">Cash or Trash - Chi offre di piu'?</title>
+    <sub-title lang="it">St.8 Ep.66</sub-title>
+    <desc lang="it">St.8 Ep.66 - Puntata a tema con carte geografiche, portagioie, cucu' e sgabelli siciliani. Episodio artigianale e tradizionale.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209193500 +0000" stop="20261209201500 +0000" channel="Nove.custom">
+    <title lang="it">Cash or Trash - Chi offre di piu'?</title>
+    <sub-title lang="it">St.8 Ep.3</sub-title>
+    <desc lang="it">St.8 Ep.3 - Alcuni mercanti cercano di aggiudicarsi preziosi oggetti.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209201500 +0000" stop="20261209230000 +0000" channel="Nove.custom">
+    <title lang="it">Il tavolo di Che tempo che fa - 1^TV</title>
+    <sub-title lang="it">St.4 Ep.9</sub-title>
+    <desc lang="it">St.4 Ep.9 - Torna \.</desc>
+    <category lang="en">Entertainment</category>
   </programme>
   <programme start="20261206051500 +0000" stop="20261206070500 +0000" channel="La7Cinema.custom">
     <title lang="it">Joséphine, Ange Gardien</title>

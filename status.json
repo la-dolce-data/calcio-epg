@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-07T08:06:03+00:00",
- "channels": 55,
- "programmes": 3755,
- "bytes": 1502837,
- "body_sha256": "8a362dabd66205a3b19003b8a7aa648377263ff0b613aa64bd9850948c7d90aa",
+ "built_utc": "2026-12-07T18:21:10+00:00",
+ "channels": 57,
+ "programmes": 3912,
+ "bytes": 1557130,
+ "body_sha256": "ea30274e3393022f09c2026f68200a447020a7b79832cb85ae92477bf32eb222",
  "unknown_teams": [],
  "missing_known_teams": [],
  "teams_with_no_upcoming": [],
@@ -159,7 +159,7 @@
    "name": "Sassuolo",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 25
+   "upcoming_in_season": 24
   },
   {
    "espn_id": "239",
@@ -186,7 +186,7 @@
    "name": "Venezia",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 25
+   "upcoming_in_season": 24
   },
   {
    "espn_id": "3345",
@@ -372,7 +372,7 @@
  "included": {
   "file": "bein.xml",
   "from_this_run": true,
-  "channels": 15,
-  "programmes": 1699
+  "channels": 17,
+  "programmes": 1856
  }
 }
