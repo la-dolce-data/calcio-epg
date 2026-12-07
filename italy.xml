@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261206221130 +0000">
+<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261207014723 +0000">
   <channel id="Calcio_Atalanta.custom">
     <display-name lang="it">IT| DAZN : SERIE A 8 Atalanta</display-name>
     <display-name lang="en">Atalanta (Serie A)</display-name>
@@ -18868,54 +18868,6 @@
     <title lang="en">The Alex Jones Network</title>
     <desc lang="en">Rebroadcasts and news reports between the live shows.</desc>
     <category lang="en">News</category>
-  </programme>
-  <programme start="20261205052500 +0000" stop="20261205070500 +0000" channel="La7Cinema.custom">
-    <title lang="it">Joséphine, Ange Gardien</title>
-    <category lang="en">Movie</category>
-  </programme>
-  <programme start="20261205070500 +0000" stop="20261205091500 +0000" channel="La7Cinema.custom">
-    <title lang="it">Gli Stagisti</title>
-    <category lang="en">Movie</category>
-  </programme>
-  <programme start="20261205091500 +0000" stop="20261205114000 +0000" channel="La7Cinema.custom">
-    <title lang="it">The Butler - Un Maggiordomo Alla Casa Bianca</title>
-    <category lang="en">Movie</category>
-  </programme>
-  <programme start="20261205114000 +0000" stop="20261205134000 +0000" channel="La7Cinema.custom">
-    <title lang="it">La Notte Non Aspetta</title>
-    <category lang="en">Movie</category>
-  </programme>
-  <programme start="20261205134000 +0000" stop="20261205160000 +0000" channel="La7Cinema.custom">
-    <title lang="it">Le Regole Della Casa Del Sidro</title>
-    <category lang="en">Movie</category>
-  </programme>
-  <programme start="20261205160000 +0000" stop="20261205181000 +0000" channel="La7Cinema.custom">
-    <title lang="it">Un Colpo Perfetto</title>
-    <category lang="en">Movie</category>
-  </programme>
-  <programme start="20261205181000 +0000" stop="20261205201500 +0000" channel="La7Cinema.custom">
-    <title lang="it">La Terrazza Sul Lago</title>
-    <category lang="en">Movie</category>
-  </programme>
-  <programme start="20261205201500 +0000" stop="20261205223500 +0000" channel="La7Cinema.custom">
-    <title lang="it">Rocky II</title>
-    <category lang="en">Movie</category>
-  </programme>
-  <programme start="20261205223500 +0000" stop="20261206003500 +0000" channel="La7Cinema.custom">
-    <title lang="it">Chi Protegge Il Testimone</title>
-    <category lang="en">Movie</category>
-  </programme>
-  <programme start="20261206003500 +0000" stop="20261206023500 +0000" channel="La7Cinema.custom">
-    <title lang="it">The Village</title>
-    <category lang="en">Movie</category>
-  </programme>
-  <programme start="20261206023500 +0000" stop="20261206040000 +0000" channel="La7Cinema.custom">
-    <title lang="it">Virna Lisi - La Donna Che Rinunciò A Hollywood</title>
-    <category lang="en">Movie</category>
-  </programme>
-  <programme start="20261206040000 +0000" stop="20261206050000 +0000" channel="La7Cinema.custom">
-    <title lang="it">Uozzap Cinema</title>
-    <category lang="en">Movie</category>
   </programme>
   <programme start="20261206050000 +0000" stop="20261206051000 +0000" channel="La7Cinema.custom">
     <title lang="it">Meteo - Oroscopo</title>
