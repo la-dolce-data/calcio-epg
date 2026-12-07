@@ -1,10 +1,10 @@
 {
- "built_utc": "2026-12-07T18:23:30+00:00",
- "channels": 19,
- "programmes": 2086,
- "bytes": 844476,
- "body_sha256": "3d5d643f62e28014d8690cd90aa70bbb4f93af64bc6fbba9ab5433e5934f9ff3",
- "espn_games": 817,
+ "built_utc": "2026-12-07T20:26:16+00:00",
+ "channels": 21,
+ "programmes": 2438,
+ "bytes": 958609,
+ "body_sha256": "a860f47e53ddc621a98dbac4c5c43fcf1ef8f5c2ab37f68781980c6fc50e8c67",
+ "espn_games": 819,
  "live_games_titled": 17,
  "divider_channel": "Divider.custom",
  "filler_channels": [
@@ -20,7 +20,9 @@
  "copied_channels": {
   "Nove.custom": 76,
   "RaiPremium.custom": 89,
-  "RaiStoria.custom": 141
+  "RaiStoria.custom": 141,
+  "Sky.TG24.it": 244,
+  "Class.CNBC.it": 108
  },
  "channels_detail": [
   {
