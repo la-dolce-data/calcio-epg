@@ -1,20 +1,24 @@
 {
- "built_utc": "2026-12-07T08:06:09+00:00",
- "channels": 15,
- "programmes": 1699,
- "bytes": 632102,
- "body_sha256": "4040b1ffe1b8b90cc2e99b89313274aad7cf14bf4d5a797b4991344f4ab67bf1",
- "espn_games": 810,
+ "built_utc": "2026-12-07T18:21:18+00:00",
+ "channels": 17,
+ "programmes": 1856,
+ "bytes": 686448,
+ "body_sha256": "f3a8f69d63fc52d326ca35a3c85bd29ddac2f5107d051a18cb6d892352deae20",
+ "espn_games": 817,
  "live_games_titled": 17,
  "divider_channel": "Divider.custom",
  "filler_channels": [
   "KissKissTV.custom"
  ],
  "weekly_channels": [
-  "AlexJonesNetwork.custom"
+  "AlexJonesNetwork.custom",
+  "SalemNewsChannel.custom"
  ],
  "web_channels": {
   "La7Cinema.custom": 36
+ },
+ "copied_channels": {
+  "Nove.custom": 76
  },
  "channels_detail": [
   {
