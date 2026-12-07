@@ -111,7 +111,12 @@ COPIES = [
      [("Nove.it", "Nove.custom", ["Nove (Italy)", "IT| NOVE HD"], "Entertainment", "it"),
       # Rai Premium and Rai Storia added Dec 7, 2026: same problem (holes at midday and evening).
       ("RaiPremium.it", "RaiPremium.custom", ["Rai Premium (Italy)", "IT| RAI PREMIUM HD"], "Entertainment", "it"),
-      ("RaiStoria.it", "RaiStoria.custom", ["Rai Storia (Italy)", "IT| RAI STORIA HD"], "Entertainment", "it")]),
+      ("RaiStoria.it", "RaiStoria.custom", ["Rai Storia (Italy)", "IT| RAI STORIA HD"], "Entertainment", "it"),
+      # Sky TG24 and Class CNBC added Dec 7, 2026, under their own ids: no premium guide lists them, so this copy
+      # sits above TVLok's own guides, and it tags them "News" (the source tags them in Italian, "Informazione",
+      # which TVLok does not color).
+      ("Sky.TG24.it", "Sky.TG24.it", ["Sky TG24 (Italy)", "IT| SKY TG 24 HD"], "News", "it"),
+      ("Class.CNBC.it", "Class.CNBC.it", ["Class CNBC (Italy)", "Class CNBC"], "News", "it")]),
 ]
 
 # Channels whose daily schedule is read from a public TV listings page (Italian TV day, Rome time).
@@ -566,7 +571,7 @@ def main():
 
     if not allprogs:
         raise SystemExit("no programmes; not writing")
-    data = render(chans, allprogs, now, "xmltvfr.fr (beIN SPORTS France), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove, Rai Premium, Rai Storia), Salem News Channel program guide")
+    data = render(chans, allprogs, now, "xmltvfr.fr (beIN SPORTS France), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove, Rai Premium, Rai Storia, Sky TG24, Class CNBC), Salem News Channel program guide")
     tmp = a.out + ".tmp"
     with open(tmp, "wb") as f:
         f.write(data)
