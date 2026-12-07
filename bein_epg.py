@@ -104,10 +104,14 @@ WEEKLY = [
 # Channels copied as they are from a public guide whose own channel id collides (case-insensitively) with a
 # thinner listing in a playlist's top guide source, so the playlist would take the thin one.
 # (source url, [(source channel id, guide id, names, category, language)]). Nove added Dec 7, 2026: Mega's
-# premium guide lists nove.it with a 2 h 20 min hole at midday, and TVLok matched Nove.it to it.
+# premium guide lists nove.it with a 2 h 20 min hole at midday, and TVLok matched Nove.it to it. A custom id
+# (Nove.custom) is in no premium guide, so the playlist takes it from this file whole.
 COPIES = [
     ("https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
-     [("Nove.it", "Nove.custom", ["Nove (Italy)", "IT| NOVE HD"], "Entertainment", "it")]),
+     [("Nove.it", "Nove.custom", ["Nove (Italy)", "IT| NOVE HD"], "Entertainment", "it"),
+      # Rai Premium and Rai Storia added Dec 7, 2026: same problem (holes at midday and evening).
+      ("RaiPremium.it", "RaiPremium.custom", ["Rai Premium (Italy)", "IT| RAI PREMIUM HD"], "Entertainment", "it"),
+      ("RaiStoria.it", "RaiStoria.custom", ["Rai Storia (Italy)", "IT| RAI STORIA HD"], "Entertainment", "it")]),
 ]
 
 # Channels whose daily schedule is read from a public TV listings page (Italian TV day, Rome time).
@@ -562,7 +566,7 @@ def main():
 
     if not allprogs:
         raise SystemExit("no programmes; not writing")
-    data = render(chans, allprogs, now, "xmltvfr.fr (beIN SPORTS France), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove), Salem News Channel program guide")
+    data = render(chans, allprogs, now, "xmltvfr.fr (beIN SPORTS France), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove, Rai Premium, Rai Storia), Salem News Channel program guide")
     tmp = a.out + ".tmp"
     with open(tmp, "wb") as f:
         f.write(data)
