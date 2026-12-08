@@ -1,10 +1,10 @@
 {
- "built_utc": "2026-12-07T20:26:16+00:00",
+ "built_utc": "2026-12-08T01:46:59+00:00",
  "channels": 21,
- "programmes": 2438,
- "bytes": 958609,
- "body_sha256": "a860f47e53ddc621a98dbac4c5c43fcf1ef8f5c2ab37f68781980c6fc50e8c67",
- "espn_games": 819,
+ "programmes": 2433,
+ "bytes": 988999,
+ "body_sha256": "e63ef93373fea689c91100cd52830f048872a1a9f7c646882b484cdcf343a348",
+ "espn_games": 821,
  "live_games_titled": 17,
  "divider_channel": "Divider.custom",
  "filler_channels": [
@@ -15,14 +15,14 @@
   "SalemNewsChannel.custom"
  ],
  "web_channels": {
-  "La7Cinema.custom": 36
+  "La7Cinema.custom": 25
  },
  "copied_channels": {
-  "Nove.custom": 76,
-  "RaiPremium.custom": 89,
-  "RaiStoria.custom": 141,
-  "Sky.TG24.it": 244,
-  "Class.CNBC.it": 108
+  "Nove.custom": 86,
+  "RaiPremium.custom": 98,
+  "RaiStoria.custom": 152,
+  "Sky.TG24.it": 248,
+  "Class.CNBC.it": 80
  },
  "channels_detail": [
   {
