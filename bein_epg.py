@@ -116,7 +116,11 @@ COPIES = [
       # sits above TVLok's own guides, and it tags them "News" (the source tags them in Italian, "Informazione",
       # which TVLok does not color).
       ("Sky.TG24.it", "Sky.TG24.it", ["Sky TG24 (Italy)", "IT| SKY TG 24 HD"], "News", "it"),
-      ("Class.CNBC.it", "Class.CNBC.it", ["Class CNBC (Italy)", "Class CNBC"], "News", "it")]),
+      ("Class.CNBC.it", "Class.CNBC.it", ["Class CNBC (Italy)", "Class CNBC"], "News", "it"),
+      # Rai 2, Rai 5 and Rai Movie added Dec 8, 2026: same problem as Nove (holes at midday and evening).
+      ("Rai2.it", "Rai2.custom", ["Rai 2 (Italy)", "IT| RAI 2 HD"], "Entertainment", "it"),
+      ("Rai5.it", "Rai5.custom", ["Rai 5 (Italy)", "IT| RAI 5 HD"], "Entertainment", "it"),
+      ("RaiMovie.it", "RaiMovie.custom", ["Rai Movie (Italy)", "IT| RAI MOVIE HD"], "Movie", "it")]),
 ]
 
 # Channels whose daily schedule is read from a public TV listings page (Italian TV day, Rome time).
@@ -571,7 +575,7 @@ def main():
 
     if not allprogs:
         raise SystemExit("no programmes; not writing")
-    data = render(chans, allprogs, now, "xmltvfr.fr (beIN SPORTS France), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove, Rai Premium, Rai Storia, Sky TG24, Class CNBC), Salem News Channel program guide")
+    data = render(chans, allprogs, now, "xmltvfr.fr (beIN SPORTS France), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove, Rai Premium, Rai Storia, Rai 2, Rai 5, Rai Movie, Sky TG24, Class CNBC), Salem News Channel program guide")
     tmp = a.out + ".tmp"
     with open(tmp, "wb") as f:
         f.write(data)
