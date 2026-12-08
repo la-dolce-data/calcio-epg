@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-08T18:14:30+00:00",
+ "built_utc": "2026-12-08T22:20:41+00:00",
  "channels": 64,
- "programmes": 4737,
- "bytes": 2050324,
- "body_sha256": "dd391cc26f4c7c1f3de8d8bd9d4e9ae3cdc28eff6a2bdb3247460e1962e3805c",
+ "programmes": 4764,
+ "bytes": 2057391,
+ "body_sha256": "0e955ab16e0252531a78ac1caa484f0e4412d472fc671ad15c07d4ccc107fe3a",
  "unknown_teams": [],
  "missing_known_teams": [],
  "teams_with_no_upcoming": [],
@@ -303,7 +303,7 @@
    "name": "Modena",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 23
+   "upcoming_in_season": 22
   },
   {
    "espn_id": "3952",
@@ -339,7 +339,7 @@
    "name": "Sampdoria",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 23
+   "upcoming_in_season": 22
   },
   {
    "espn_id": "11139",
@@ -373,6 +373,6 @@
   "file": "bein.xml",
   "from_this_run": true,
   "channels": 24,
-  "programmes": 2697
+  "programmes": 2724
  }
 }
