@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="bein-epg" source-info-name="xmltvfr.fr (beIN SPORTS France), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove, Rai Premium, Rai Storia, Sky TG24, Class CNBC), Salem News Channel program guide" date="20261208074918 +0000">
+<tv generator-info-name="bein-epg" source-info-name="xmltvfr.fr (beIN SPORTS France), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove, Rai Premium, Rai Storia, Rai 2, Rai 5, Rai Movie, Sky TG24, Class CNBC), Salem News Channel program guide" date="20261208181440 +0000">
   <channel id="beIN_SPORTS_1_FR.custom">
     <display-name lang="en">beIN SPORTS 1 (France)</display-name>
   </channel>
@@ -68,6 +68,18 @@
   <channel id="Class.CNBC.it">
     <display-name lang="en">Class CNBC (Italy)</display-name>
     <display-name lang="en">Class CNBC</display-name>
+  </channel>
+  <channel id="Rai2.custom">
+    <display-name lang="en">Rai 2 (Italy)</display-name>
+    <display-name lang="en">IT| RAI 2 HD</display-name>
+  </channel>
+  <channel id="Rai5.custom">
+    <display-name lang="en">Rai 5 (Italy)</display-name>
+    <display-name lang="en">IT| RAI 5 HD</display-name>
+  </channel>
+  <channel id="RaiMovie.custom">
+    <display-name lang="en">Rai Movie (Italy)</display-name>
+    <display-name lang="en">IT| RAI MOVIE HD</display-name>
   </channel>
   <channel id="La7Cinema.custom">
     <display-name lang="en">La7 Cinema</display-name>
@@ -11963,6 +11975,1585 @@
     <title lang="it">Report</title>
     <desc lang="it">Il Tg della finanza - Notize e avvenimenti di giornata analizzati con ospiti in studio.</desc>
     <category lang="en">News</category>
+  </programme>
+  <programme start="20261207050000 +0000" stop="20261207060500 +0000" channel="Rai2.custom">
+    <title lang="it">Radio2 Social Club</title>
+    <sub-title lang="it">Puntata del 04/12/2026</sub-title>
+    <desc lang="it">Luca Barbarossa ed Ema Stokholma aprono le porte di via Asiago a Roma ad importanti ospiti musicali della scena nazionale ed internazionale che si esibiscono dal vivo accompagnati dalla Social Band e dalla voce di Frances Alina Ascione. Luca Barbarossa ed Ema Stokholma aprono le porte di via Asiago a Roma ad importanti ospiti musicali della scena nazionale ed internazionale che si esibiscono dal vivo accompagnati dalla Social Band e dalla voce di Frances Alina Ascione.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207060500 +0000" stop="20261207064500 +0000" channel="Rai2.custom">
+    <title lang="it">Baywatch</title>
+    <sub-title lang="it">Icaro da spiaggia</sub-title>
+    <desc lang="it">Rimasto solo a casa per un turno di 24 ore di Mitch, il quattordicenne Hobie organizza una festa di nascosto per fare colpo su una ragazza più grande. Rimasto solo a casa per un turno di 24 ore di Mitch, il quattordicenne Hobie organizza una festa di nascosto per fare colpo su una ragazza più grande.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207064500 +0000" stop="20261207073000 +0000" channel="Rai2.custom">
+    <title lang="it">Baywatch</title>
+    <sub-title lang="it">Un padre speciale</sub-title>
+    <desc lang="it">Mitch e Hobie cercano di far riavvicinare il nuovo amico Carter McKay e suo padre, dopo che il ragazzo ammette di vergognarsi di lui in occasione della gara annuale di salvataggio padri-figli. Mitch e Hobie cercano di far riavvicinare il nuovo amico Carter McKay e suo padre, dopo che il ragazzo ammette di vergognarsi di lui in occasione della gara annuale di salvataggio padri-figli.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207073000 +0000" stop="20261207074500 +0000" channel="Rai2.custom">
+    <title lang="it">Tg2</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207074500 +0000" stop="20261207085800 +0000" channel="Rai2.custom">
+    <title lang="it">Radio2 Social Club</title>
+    <sub-title lang="it">Puntata del 07/12/2026</sub-title>
+    <desc lang="it">Luca Barbarossa ed Ema Stokholma aprono le porte di via Asiago a Roma ad importanti ospiti musicali della scena nazionale ed internazionale che si esibiscono dal vivo accompagnati dalla Social Band e dalla voce di Frances Alina Ascione. Luca Barbarossa ed Ema Stokholma aprono le porte di via Asiago a Roma ad importanti ospiti musicali della scena nazionale ed internazionale che si esibiscono dal vivo accompagnati dalla Social Band e dalla voce di Frances Alina Ascione.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207085800 +0000" stop="20261207090000 +0000" channel="Rai2.custom">
+    <title lang="it">Meteo 2</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207090000 +0000" stop="20261207095500 +0000" channel="Rai2.custom">
+    <title lang="it">TG2 Italia Europa</title>
+    <desc lang="it">Direttore Antonio Preziosi. Direttore Antonio Preziosi.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207095500 +0000" stop="20261207100000 +0000" channel="Rai2.custom">
+    <title lang="it">Tg2 Flash</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207100000 +0000" stop="20261207101000 +0000" channel="Rai2.custom">
+    <title lang="it">Tg Sport</title>
+    <desc lang="it">A cura di Rai Sport. A cura di Rai Sport.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207101000 +0000" stop="20261207120000 +0000" channel="Rai2.custom">
+    <title lang="it">I Fatti Vostri</title>
+    <sub-title lang="it">Puntata del 07/12/2026</sub-title>
+    <desc lang="it">Dalla Piazza più famosa della TV, musica dal vivo con il Maestro Stefano Palatresi e la sua Orchestra, l'oroscopo di Paolo Fox e tanti ospiti e rubriche ricche di curiosità e consigli pratici per la vita quotidiana. Dalla Piazza più famosa della TV, musica dal vivo con il Maestro Stefano Palatresi e la sua Orchestra, l'oroscopo di Paolo Fox e tanti ospiti e rubriche ricche di curiosità e consigli pratici per la vita quotidiana.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207120000 +0000" stop="20261207123000 +0000" channel="Rai2.custom">
+    <title lang="it">Tg2</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207123000 +0000" stop="20261207125000 +0000" channel="Rai2.custom">
+    <title lang="it">Tg2 Costume &amp; Società</title>
+    <desc lang="it">Direttore Antonio Preziosi Di Francesco Paolo Cozza. Direttore Antonio Preziosi Di Francesco Paolo Cozza.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207125000 +0000" stop="20261207130000 +0000" channel="Rai2.custom">
+    <title lang="it">Tg2 Medicina 33</title>
+    <desc lang="it">Direttore Antonio Preziosi A cura di Laura Berti. Direttore Antonio Preziosi A cura di Laura Berti.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207130000 +0000" stop="20261207130500 +0000" channel="Rai2.custom">
+    <title lang="it">2 di picche</title>
+    <sub-title lang="it">Onda bianca - 07/12/2026</sub-title>
+    <desc lang="it">Una lettura critica delle notizie di attualità, della politica, dell'economia, della società e dei fenomeni culturali e sociali che incidono sul dibattito pubblico. Una lettura critica delle notizie di attualità, della politica, dell'economia, della società e dei fenomeni culturali e sociali che incidono sul dibattito pubblico.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207130500 +0000" stop="20261207143000 +0000" channel="Rai2.custom">
+    <title lang="it">Ore 14</title>
+    <sub-title lang="it">Puntata del 07/12/2026</sub-title>
+    <desc lang="it">Un faro acceso sui principali avvenimenti del giorno di cronaca ed attualità, raccontati con collegamenti in diretta dai luoghi dove i fatti sono avvenuti e commentati da autorevoli opinionisti. Un faro acceso sui principali avvenimenti del giorno di cronaca ed attualità, raccontati con collegamenti in diretta dai luoghi dove i fatti sono avvenuti e commentati da autorevoli opinionisti.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207143000 +0000" stop="20261207160000 +0000" channel="Rai2.custom">
+    <title lang="it">BellaMa</title>
+    <sub-title lang="it">Puntata del 07/12/2026</sub-title>
+    <desc lang="it">20 concorrenti, equamente divisi tra Generazione Z (18 - 25 anni) e Boomer (oltre i 55 anni) intervistano gli ospiti, animano i talk sull'attualità e si confrontano a colpi di reel e gare di ballo e canto. 20 concorrenti, equamente divisi tra Generazione Z (18 - 25 anni) e Boomer (oltre i 55 anni) intervistano gli ospiti, animano i talk sull'attualità e si confrontano a colpi di reel e gare di ballo e canto.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207160000 +0000" stop="20261207170000 +0000" channel="Rai2.custom">
+    <title lang="it">La Porta Magica</title>
+    <sub-title lang="it">Puntata del 07/12/2026</sub-title>
+    <desc lang="it">Simona ha raggiunto lo studio de La Porta Magica per cercare di realizzare il suo sogno e trovare l'abito perfetto per il gioco più magico: il matrimonio. Il suo aiuto la mamma e la nostra speciale Pinella Passaro. Rosanna Fratello, invece, oltre ad aver festeggiato i suoi 60 anni di carriera, ad Andrea Delogu lancia un appello: fare pace con la conduttrice Serena Bortone. Si sarà realizzato il suo desiderio. Simona ha raggiunto lo studio de La Porta Magica per cercare di realizzare il suo sogno e trovare l'abito perfetto per il gioco più magico: il matrimonio. Il suo aiuto la mamma e la nostra speciale Pinella Passaro. Rosanna Fratello, invece, oltre ad aver festeggiato i suoi 60 anni di carriera, ad Andrea Delogu lancia un appello: fare pace con la conduttrice Serena Bortone. Si sarà realizzato il suo desiderio?</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207170000 +0000" stop="20261207171000 +0000" channel="Rai2.custom">
+    <title lang="it">Tg Parlamento</title>
+    <desc lang="it">Direttrice Francesca De Martino. Direttrice Francesca De Martino.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207171000 +0000" stop="20261207171500 +0000" channel="Rai2.custom">
+    <title lang="it">TG2 LIS</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207171500 +0000" stop="20261207173500 +0000" channel="Rai2.custom">
+    <title lang="it">Tg2</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207173500 +0000" stop="20261207175800 +0000" channel="Rai2.custom">
+    <title lang="it">Tg Sport</title>
+    <desc lang="it">A cura di Rai Sport. A cura di Rai Sport.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207175800 +0000" stop="20261207180000 +0000" channel="Rai2.custom">
+    <title lang="it">Meteo 2</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207180000 +0000" stop="20261207184500 +0000" channel="Rai2.custom">
+    <title lang="it">Blue Bloods</title>
+    <sub-title lang="it">A casa nostra</sub-title>
+    <desc lang="it">Un malvivente che deruba le vecchiette viene scagionato, ma Anthony non si dà pace finché non lo coglie sul fatto. Jamie cerca d'impedire che un agente venga deriso dai colleghi per le sue origini filippine.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207184500 +0000" stop="20261207193000 +0000" channel="Rai2.custom">
+    <title lang="it">Blue Bloods</title>
+    <sub-title lang="it">Sapersi perdonare</sub-title>
+    <desc lang="it">Eddie interviene per l'ennesima volta per sedare una rissa tra vicini. Quando, poche ore dopo, uno di loro viene ucciso, Eddie affianca Danny nelle indagini.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207193000 +0000" stop="20261207200000 +0000" channel="Rai2.custom">
+    <title lang="it">Tg2</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207200000 +0000" stop="20261207202000 +0000" channel="Rai2.custom">
+    <title lang="it">TG2 Post</title>
+    <desc lang="it">Rubrica informativa del TG2. Direttore Antonio Preziosi.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207202000 +0000" stop="20261207223000 +0000" channel="Rai2.custom">
+    <title lang="it">Uno Rosso</title>
+    <desc lang="it">Al Polo Nord, Babbo Natale viene rapito. Il capo della sicurezza Callum Drift deve trovarlo per salvare il Natale, ma è costretto ad allearsi con Jack O'Malley, un cinico cacciatore di taglie che non crede nei miti. Insieme affronteranno una missione adrenalinica per salvare la festività più amata al mondo. Disponibile anche in lingua orginale.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207223000 +0000" stop="20261208001000 +0000" channel="Rai2.custom">
+    <title lang="it">Il Processo del Lunedì</title>
+    <sub-title lang="it">Puntata del 07/12/2026</sub-title>
+    <desc lang="it">A partire dal posticipo, giornalisti, ex calciatori e tifosi si confrontano sugli episodi più controversi e sulle polemiche più accese del weekend di Campionato.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208014000 +0000" stop="20261208014500 +0000" channel="Rai2.custom">
+    <title lang="it">Meteo 2</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208014500 +0000" stop="20261208020500 +0000" channel="Rai2.custom">
+    <title lang="it">Skam Italia</title>
+    <sub-title lang="it">Sembri una pu...na</sub-title>
+    <desc lang="it">Eva e Giovanni sono fidanzati e si sono trasferiti dalla succursale alla sede del loro liceo. La loro classe è stata smistata e così Eva, Giovanni e due dei loro migliori amici, Martino ed Elia, hanno cambiato sezione.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208020500 +0000" stop="20261208022500 +0000" channel="Rai2.custom">
+    <title lang="it">Skam Italia</title>
+    <sub-title lang="it">Sei uno st....o</sub-title>
+    <desc lang="it">Eva sta cenando con i suoi genitori quando ricorda loro che per Pasquetta non sarà a casa, ma con le sue amiche, Laura e Sara. In realtà Eva non è più loro amica, ma nasconde la verità ai genitori per poterla usare come scusa per andare al lago con Giovanni, il suo ragazzo segreto.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208022500 +0000" stop="20261208024500 +0000" channel="Rai2.custom">
+    <title lang="it">Skam Italia</title>
+    <sub-title lang="it">Una festa in cui nessuno ti vuole</sub-title>
+    <desc lang="it">Eva è insieme a Giovanni. Il ragazzo la implora di far pace, ma lei continua a rinfacciargli di tenere più ai suoi amici che a lei. Giovanni ammette di aver bisogno di stare anche con i suoi amici e le suggerisce di fare altrettanto. Eva è riluttante perché non sente affinità con le sue compagne di classe.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208024500 +0000" stop="20261208025500 +0000" channel="Rai2.custom">
+    <title lang="it">Zio Gianni</title>
+    <sub-title lang="it">Il lavoro</sub-title>
+    <desc lang="it">Zio Gianni è felice perché ha ottenuto un posto di lavoro come ragioniere all'interno di un'azienda, ma presto scopre che è stato assunto per svolgere uno stage non retribuito. Zio Gianni è felice perché ha ottenuto un posto di lavoro come ragioniere all'interno di un'azienda, ma presto scopre che è stato assunto per svolgere uno stage non retribuito.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208025500 +0000" stop="20261208030500 +0000" channel="Rai2.custom">
+    <title lang="it">Impazienti</title>
+    <sub-title lang="it">Doppio sogno - Il tablet - Lasagne - Formula1</sub-title>
+    <desc lang="it">Tra sogni avvincenti da condividere e tablet scomparsi, la degenza riserva sempre sorprese. Tra sogni avvincenti da condividere e tablet scomparsi, la degenza riserva sempre sorprese.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208030500 +0000" stop="20261208032000 +0000" channel="Rai2.custom">
+    <title lang="it">Piloti</title>
+    <desc lang="it">Il commendator Aurelio è il titolare della compagnia aerea low-cost "Piccione AirLines". Sull'aereo e nella cabina di pilotaggio, può accadere di tutto.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208032000 +0000" stop="20261208041000 +0000" channel="Rai2.custom">
+    <title lang="it">Medici in corsia</title>
+    <sub-title lang="it">La prova del fuoco</sub-title>
+    <desc lang="it">C'è bisogno di designare il nuovo medico di reparto per Chirurgia e Matteo si occupa della selezione con il suo spirito un po' perfido. Sarà un esame in parte pratico e la cosa sconvolge molti. C'è bisogno di designare il nuovo medico di reparto per Chirurgia e Matteo si occupa della selezione con il suo spirito un po' perfido. Sarà un esame in parte pratico e la cosa sconvolge molti.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208041000 +0000" stop="20261208050000 +0000" channel="Rai2.custom">
+    <title lang="it">La Grande Vallata</title>
+    <sub-title lang="it">La gabbia dell'aquila</sub-title>
+    <desc lang="it">Nick assume Madigan come esperto di esplosivi, pur sapendo che nel suo Paese è ricercato, ma un ingegnere minerario britannico gli mette i bastoni fra le ruote. Episodio 59.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208050000 +0000" stop="20261208060500 +0000" channel="Rai2.custom">
+    <title lang="it">Radio2 Social Club</title>
+    <sub-title lang="it">Puntata del 07/12/2026</sub-title>
+    <desc lang="it">Luca Barbarossa ed Ema Stokholma aprono le porte di via Asiago a Roma ad importanti ospiti musicali della scena nazionale ed internazionale che si esibiscono dal vivo accompagnati dalla Social Band e dalla voce di Frances Alina Ascione. Luca Barbarossa ed Ema Stokholma aprono le porte di via Asiago a Roma ad importanti ospiti musicali della scena nazionale ed internazionale che si esibiscono dal vivo accompagnati dalla Social Band e dalla voce di Frances Alina Ascione.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208060500 +0000" stop="20261208064500 +0000" channel="Rai2.custom">
+    <title lang="it">Baywatch</title>
+    <sub-title lang="it">Qualcuno da sorvegliare</sub-title>
+    <desc lang="it">L'intervento dell'FBI per catturare un boss malavitoso tramite sua moglie, detta "la Sirena", si complica a causa di un duro scontro tra Mitch e l'agente incaricato del caso. L'intervento dell'FBI per catturare un boss malavitoso tramite sua moglie, detta \"la Sirena\.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208064500 +0000" stop="20261208073000 +0000" channel="Rai2.custom">
+    <title lang="it">Baywatch</title>
+    <sub-title lang="it">Il doblone conteso</sub-title>
+    <desc lang="it">Il caos travolge la spiaggia quando il DJ Larry "Loomin" Large annuncia una caccia al tesoro aperta a tutti per una moneta d'oro dei pirati da 100.000 dollari, costringendo il team di Baywatch alla massima allerta per l'invasione di migliaia di cercatori spericolati. Il caos travolge la spiaggia quando il DJ Larry \"Loomin\" Large annuncia una caccia al tesoro aperta a tutti per una moneta d'oro dei pirati da 100.000 dollari, costringendo il team di Baywatch alla massima allerta per l'invasione di migliaia di cercatori spericolati.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208073000 +0000" stop="20261208074500 +0000" channel="Rai2.custom">
+    <title lang="it">Tg2</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208074500 +0000" stop="20261208085800 +0000" channel="Rai2.custom">
+    <title lang="it">Radio2 Social Club</title>
+    <sub-title lang="it">Puntata del 08/12/2026</sub-title>
+    <desc lang="it">Luca Barbarossa ed Ema Stokholma aprono le porte di via Asiago a Roma ad importanti ospiti musicali della scena nazionale ed internazionale che si esibiscono dal vivo accompagnati dalla Social Band e dalla voce di Frances Alina Ascione.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208085800 +0000" stop="20261208090000 +0000" channel="Rai2.custom">
+    <title lang="it">Meteo 2</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208090000 +0000" stop="20261208095500 +0000" channel="Rai2.custom">
+    <title lang="it">TG2 Italia Europa</title>
+    <desc lang="it">Direttore Antonio Preziosi.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208095500 +0000" stop="20261208100000 +0000" channel="Rai2.custom">
+    <title lang="it">Tg2 Flash</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208100000 +0000" stop="20261208101000 +0000" channel="Rai2.custom">
+    <title lang="it">Tg Sport</title>
+    <desc lang="it">A cura di Rai Sport.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208101000 +0000" stop="20261208120000 +0000" channel="Rai2.custom">
+    <title lang="it">I Fatti Vostri</title>
+    <sub-title lang="it">Puntata del 08/12/2026</sub-title>
+    <desc lang="it">Dalla Piazza più famosa della TV, musica dal vivo con il Maestro Stefano Palatresi e la sua Orchestra, l'oroscopo di Paolo Fox e tanti ospiti e rubriche ricche di curiosità e consigli pratici per la vita quotidiana.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208120000 +0000" stop="20261208123000 +0000" channel="Rai2.custom">
+    <title lang="it">Tg2</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208123000 +0000" stop="20261208125000 +0000" channel="Rai2.custom">
+    <title lang="it">Tg2 Costume &amp; Società</title>
+    <desc lang="it">Direttore Antonio Preziosi Di Francesco Paolo Cozza.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208125000 +0000" stop="20261208130000 +0000" channel="Rai2.custom">
+    <title lang="it">Tg2 Medicina 33</title>
+    <desc lang="it">Direttore Antonio Preziosi A cura di Laura Berti.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208130000 +0000" stop="20261208130500 +0000" channel="Rai2.custom">
+    <title lang="it">2 di picche</title>
+    <sub-title lang="it">Puntata del 08/12/2026</sub-title>
+    <desc lang="it">Una lettura critica delle notizie di attualità, della politica, dell'economia, della società e dei fenomeni culturali e sociali che incidono sul dibattito pubblico.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208130500 +0000" stop="20261208143000 +0000" channel="Rai2.custom">
+    <title lang="it">Ore 14</title>
+    <sub-title lang="it">Puntata del 08/12/2026</sub-title>
+    <desc lang="it">Un faro acceso sui principali avvenimenti del giorno di cronaca ed attualità, raccontati con collegamenti in diretta dai luoghi dove i fatti sono avvenuti e commentati da autorevoli opinionisti.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208143000 +0000" stop="20261208160000 +0000" channel="Rai2.custom">
+    <title lang="it">BellaMa</title>
+    <sub-title lang="it">Puntata del 08/12/2026</sub-title>
+    <desc lang="it">20 concorrenti, equamente divisi tra Generazione Z (18 - 25 anni) e Boomer (oltre i 55 anni) intervistano gli ospiti, animano i talk sull'attualità e si confrontano a colpi di reel e gare di ballo e canto.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208160000 +0000" stop="20261208170000 +0000" channel="Rai2.custom">
+    <title lang="it">La Porta Magica</title>
+    <sub-title lang="it">Puntata del 08/12/2026</sub-title>
+    <desc lang="it">Grazie ad Andrea Delogu ed al suo team di coach specializzati in cambiamenti, persone comuni hanno la possibilità di realizzare il sogno di rivoluzionare la propria vita e mostrare la trasformazione ai propri cari.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208170000 +0000" stop="20261208171000 +0000" channel="Rai2.custom">
+    <title lang="it">Tg Parlamento</title>
+    <desc lang="it">Direttrice Francesca De Martino.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208171000 +0000" stop="20261208171300 +0000" channel="Rai2.custom">
+    <title lang="it">TG2 LIS</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208171300 +0000" stop="20261208171500 +0000" channel="Rai2.custom">
+    <title lang="it">Meteo 2</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208171500 +0000" stop="20261208173500 +0000" channel="Rai2.custom">
+    <title lang="it">Tg2</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208173500 +0000" stop="20261208175000 +0000" channel="Rai2.custom">
+    <title lang="it">Tg Sport</title>
+    <desc lang="it">A cura di Rai Sport.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208175000 +0000" stop="20261208184500 +0000" channel="Rai2.custom">
+    <title lang="it">Dentro la truffa</title>
+    <sub-title lang="it">Il prezzo della speranza - 01/12/2026</sub-title>
+    <desc lang="it">Un prestito facile e super veloce sembra la soluzione a tutti i problemi, ma è l'inizio di un incubo. Roberta Bruzzone e il suo team svelano la truffa e salvano un piccolo imprenditore. Un prestito facile e super veloce sembra la soluzione a tutti i problemi, ma è l'inizio di un incubo. Roberta Bruzzone e il suo team svelano la truffa e salvano un piccolo imprenditore.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208184500 +0000" stop="20261208193000 +0000" channel="Rai2.custom">
+    <title lang="it">Blue Bloods</title>
+    <sub-title lang="it">Il dilemma di Jamie</sub-title>
+    <desc lang="it">Anthony scopre che suo fratello Leo si è rivolto a Vangelis, che è appena uscito di prigione, per chiedergli un lavoro e teme che sia ricaduto nel giro della malavita. Danny e Baez indagano sul tentato omicidio della figlia di una famiglia molto ricca. Il sindaco offre a Jamie di diventare capo della sua scorta; Frank e Jamie si confrontano su dubbi, perplessità e scelte di vita.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208193000 +0000" stop="20261208200000 +0000" channel="Rai2.custom">
+    <title lang="it">Tg2</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208200000 +0000" stop="20261208202000 +0000" channel="Rai2.custom">
+    <title lang="it">TG2 Post</title>
+    <desc lang="it">Rubrica informativa del TG2. Direttore Antonio Preziosi.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208202000 +0000" stop="20261209003500 +0000" channel="Rai2.custom">
+    <title lang="it">Belve</title>
+    <sub-title lang="it">Puntata del 08/12/2026</sub-title>
+    <desc lang="it">Francesca Fagnani faccia a faccia con le sue belve, sedute su una sedia scomoda ma rivelatrice, in un dialogo senza sconti e caratterizzato dai toni ironici e graffianti, ma anche intimi e profondi. Ospiti della puntata Alberto Matano, Elisabetta Gregoraci e Lino Guanciale.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209003500 +0000" stop="20261209021100 +0000" channel="Rai2.custom">
+    <title lang="it">Il bambino nascosto</title>
+    <desc lang="it">Gabriele Santoro vive in un quartiere popolare di Napoli ed è insegnante di piano. Una mattina, mentre si sta facendo la barba, un fattorino suona il campanello e un bambino di dieci anni si intrufola nel suo appartamento e si nasconde. "L'insegnante", come viene chiamato nel quartiere, lo realizzerà solo a tarda sera. Riconoscerà l'intruso, Ciro, un bambino che vive con i suoi genitori, camorristi, nello stesso edificio. Gabriele Santoro vive in un quartiere popolare di Napoli ed è insegnante di piano. Una mattina, mentre si sta facendo la barba, un fattorino suona il campanello e un bambino di dieci anni si intrufola nel suo appartamento e si nasconde. \"L'insegnante\.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209021100 +0000" stop="20261209021500 +0000" channel="Rai2.custom">
+    <title lang="it">Meteo 2</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209021500 +0000" stop="20261209022000 +0000" channel="Rai2.custom">
+    <title lang="it">Appuntamento al cinema</title>
+    <desc lang="it">Rubrica per la promozione della cultura cinematografica in Italia.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209022000 +0000" stop="20261209023500 +0000" channel="Rai2.custom">
+    <title lang="it">Skam Italia</title>
+    <sub-title lang="it">Il tuo ragazzo lo sa che ci scriviamo</sub-title>
+    <desc lang="it">Eva è sdraiata insieme a Giovanni sul letto, i due parlano, ma improvvisamente la mamma di Eva torna a casa. Eva non ha mai raccontato ai suoi genitori di Giovanni, perciò lui è costretto a fuggire dalla finestra mezzo nudo. Alla fine delle lezioni, Eva si incammina verso casa, ma viene fermata davanti a scuola da Silvia che la invita al bar.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209023500 +0000" stop="20261209031000 +0000" channel="Rai2.custom">
+    <title lang="it">Skam Italia</title>
+    <desc lang="it">TELEFILM - - Giovanni sta giocando a calcetto con i suoi amici quando li raggiunge Eva. I ragazzi cominciano ad ironizzare sulla nuova abitudine di Eva di andare alle feste.... - Con Federico Cesari, Ludovica Martino, Ludovico Tersigni - PROGRAMMA ADATTO AD UNA VISIONE CONGIUNTA CON UN ADULTO.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209031000 +0000" stop="20261209032000 +0000" channel="Rai2.custom">
+    <title lang="it">Piloti</title>
+    <desc lang="it">Il commendator Aurelio è il titolare della compagnia aerea low-cost "Piccione AirLines". Sull'aereo e nella cabina di pilotaggio, può accadere di tutto.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209032000 +0000" stop="20261209041000 +0000" channel="Rai2.custom">
+    <title lang="it">Medici in corsia</title>
+    <sub-title lang="it">Seguire l'istinto</sub-title>
+    <desc lang="it">Destano preoccupazioni il caso di un anziano addetto alle pulizie che presenta una strana spossatezza e quello di un uomo ricoverato per problemi cardiaci e afflitto anche da problemi di natura sentimentale. Destano preoccupazioni il caso di un anziano addetto alle pulizie che presenta una strana spossatezza e quello di un uomo ricoverato per problemi cardiaci e afflitto anche da problemi di natura sentimentale.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209041000 +0000" stop="20261209050000 +0000" channel="Rai2.custom">
+    <title lang="it">La Grande Vallata</title>
+    <sub-title lang="it">Una suora con la pistola</sub-title>
+    <desc lang="it">Ricercato dalla Giustizia, Heath viene aiutato a fuggire da una sua vecchia amica che è convinta della sua innocenza. Episodio 60.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209050000 +0000" stop="20261209060500 +0000" channel="Rai2.custom">
+    <title lang="it">Radio2 Social Club</title>
+    <sub-title lang="it">Puntata del 08/12/2026</sub-title>
+    <desc lang="it">Luca Barbarossa ed Ema Stokholma aprono le porte di via Asiago a Roma ad importanti ospiti musicali della scena nazionale ed internazionale che si esibiscono dal vivo accompagnati dalla Social Band e dalla voce di Frances Alina Ascione.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209060500 +0000" stop="20261209064500 +0000" channel="Rai2.custom">
+    <title lang="it">Baywatch</title>
+    <sub-title lang="it">Vento caldo</sub-title>
+    <desc lang="it">Quando i caldi venti di Santa Ana arrivano dal deserto, la situazione in spiaggia si fa rovente sotto ogni aspetto: sembra infatti che tutti gli "stravaganti" siano stati spinti fin lì dal vento. Quando i caldi venti di Santa Ana arrivano dal deserto, la situazione in spiaggia si fa rovente sotto ogni aspetto: sembra infatti che tutti gli \"stravaganti\" siano stati spinti fin lì dal vento.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209064500 +0000" stop="20261209073000 +0000" channel="Rai2.custom">
+    <title lang="it">Baywatch</title>
+    <sub-title lang="it">Momenti di crisi</sub-title>
+    <desc lang="it">Tracy, esperta bagnina, arriva a Baywatch per presentare un nuovo hovercraft di salvataggio. Contemporaneamente la spiaggia ospita il torneo professionistico di beach volley, scatenando in Matt il rimpianto per non aver seguito la carriera agonistica. Tracy, esperta bagnina, arriva a Baywatch per presentare un nuovo hovercraft di salvataggio. Contemporaneamente la spiaggia ospita il torneo professionistico di beach volley, scatenando in Matt il rimpianto per non aver seguito la carriera agonistica.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209073000 +0000" stop="20261209074500 +0000" channel="Rai2.custom">
+    <title lang="it">Tg2</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209074500 +0000" stop="20261209085800 +0000" channel="Rai2.custom">
+    <title lang="it">Radio2 Social Club</title>
+    <sub-title lang="it">Puntata del 09/12/2026</sub-title>
+    <desc lang="it">Luca Barbarossa ed Ema Stokholma aprono le porte di via Asiago a Roma ad importanti ospiti musicali della scena nazionale ed internazionale che si esibiscono dal vivo accompagnati dalla Social Band e dalla voce di Frances Alina Ascione.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209085800 +0000" stop="20261209090000 +0000" channel="Rai2.custom">
+    <title lang="it">Meteo 2</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209090000 +0000" stop="20261209095500 +0000" channel="Rai2.custom">
+    <title lang="it">TG2 Italia Europa</title>
+    <desc lang="it">Direttore Antonio Preziosi.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209095500 +0000" stop="20261209100000 +0000" channel="Rai2.custom">
+    <title lang="it">Tg2 Flash</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209100000 +0000" stop="20261209101000 +0000" channel="Rai2.custom">
+    <title lang="it">Tg Sport</title>
+    <desc lang="it">A cura di Rai Sport.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209101000 +0000" stop="20261209120000 +0000" channel="Rai2.custom">
+    <title lang="it">I Fatti Vostri</title>
+    <sub-title lang="it">Puntata del 09/12/2026</sub-title>
+    <desc lang="it">Dalla Piazza più famosa della TV, musica dal vivo con il Maestro Stefano Palatresi e la sua Orchestra, l'oroscopo di Paolo Fox e tanti ospiti e rubriche ricche di curiosità e consigli pratici per la vita quotidiana.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209120000 +0000" stop="20261209123000 +0000" channel="Rai2.custom">
+    <title lang="it">Tg2</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209123000 +0000" stop="20261209125000 +0000" channel="Rai2.custom">
+    <title lang="it">Tg2 Costume &amp; Società</title>
+    <desc lang="it">Direttore Antonio Preziosi Di Francesco Paolo Cozza.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209125000 +0000" stop="20261209130000 +0000" channel="Rai2.custom">
+    <title lang="it">Tg2 Medicina 33</title>
+    <desc lang="it">Direttore Antonio Preziosi A cura di Laura Berti.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209130000 +0000" stop="20261209130500 +0000" channel="Rai2.custom">
+    <title lang="it">2 di picche</title>
+    <sub-title lang="it">Puntata del 09/12/2026</sub-title>
+    <desc lang="it">Una lettura critica delle notizie di attualità, della politica, dell'economia, della società e dei fenomeni culturali e sociali che incidono sul dibattito pubblico.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209130500 +0000" stop="20261209143000 +0000" channel="Rai2.custom">
+    <title lang="it">Ore 14</title>
+    <sub-title lang="it">Puntata del 09/12/2026</sub-title>
+    <desc lang="it">Un faro acceso sui principali avvenimenti del giorno di cronaca ed attualità, raccontati con collegamenti in diretta dai luoghi dove i fatti sono avvenuti e commentati da autorevoli opinionisti.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209143000 +0000" stop="20261209160000 +0000" channel="Rai2.custom">
+    <title lang="it">BellaMa</title>
+    <sub-title lang="it">Puntata del 09/12/2026</sub-title>
+    <desc lang="it">20 concorrenti, equamente divisi tra Generazione Z (18 - 25 anni) e Boomer (oltre i 55 anni) intervistano gli ospiti, animano i talk sull'attualità e si confrontano a colpi di reel e gare di ballo e canto.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209160000 +0000" stop="20261209170000 +0000" channel="Rai2.custom">
+    <title lang="it">La Porta Magica</title>
+    <sub-title lang="it">Puntata del 09/12/2026</sub-title>
+    <desc lang="it">Grazie ad Andrea Delogu ed al suo team di coach specializzati in cambiamenti, persone comuni hanno la possibilità di realizzare il sogno di rivoluzionare la propria vita e mostrare la trasformazione ai propri cari.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209170000 +0000" stop="20261209171000 +0000" channel="Rai2.custom">
+    <title lang="it">Tg Parlamento</title>
+    <desc lang="it">Direttrice Francesca De Martino.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209171000 +0000" stop="20261209171500 +0000" channel="Rai2.custom">
+    <title lang="it">TG2 LIS</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209171500 +0000" stop="20261209173500 +0000" channel="Rai2.custom">
+    <title lang="it">Tg2</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209173500 +0000" stop="20261209175800 +0000" channel="Rai2.custom">
+    <title lang="it">Tg Sport</title>
+    <desc lang="it">A cura di Rai Sport.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209175800 +0000" stop="20261209180000 +0000" channel="Rai2.custom">
+    <title lang="it">Meteo 2</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209180000 +0000" stop="20261209184500 +0000" channel="Rai2.custom">
+    <title lang="it">Blue Bloods</title>
+    <sub-title lang="it">Essere un leader</sub-title>
+    <desc lang="it">Un bambino viene rapito mentre va a scuola, Reagan e Baez scoprono che dietro il rapimento c'è una storia dolorosa. Un ex compagno di liceo di Erin la sfida a ricontrollare un vecchio caso di omicidio in cui è stato condannato un suo assistito.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209184500 +0000" stop="20261209193000 +0000" channel="Rai2.custom">
+    <title lang="it">Blue Bloods</title>
+    <sub-title lang="it">Nessuna intromissione</sub-title>
+    <desc lang="it">Erin viene assillata da un ex detenuto che si ritiene vittima di un'ingiustizia. Jamie, mentre torna in macchina da una festa, si rende conto di aver assunto a sua insaputa della droga.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209193000 +0000" stop="20261209200000 +0000" channel="Rai2.custom">
+    <title lang="it">Tg2</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209200000 +0000" stop="20261209202000 +0000" channel="Rai2.custom">
+    <title lang="it">TG2 Post</title>
+    <desc lang="it">Rubrica informativa del TG2. Direttore Antonio Preziosi.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209202000 +0000" stop="20261210003900 +0000" channel="Rai2.custom">
+    <title lang="it">Patù, la passione delle idee</title>
+    <sub-title lang="it">Puntata del 09/12/2026</sub-title>
+    <desc lang="it">Il racconto dell'attualità italiana ed internazionale, con attenzione ai temi politici, sociali ed economici, il tutto trattato con ritmo rapido e linguaggio semplice e comprensibile.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210003900 +0000" stop="20261210004500 +0000" channel="Rai2.custom">
+    <title lang="it">Meteo 2</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210004500 +0000" stop="20261210010500 +0000" channel="Rai2.custom">
+    <title lang="it">Skam Italia</title>
+    <sub-title lang="it">Laura mi ha detto tutto</sub-title>
+    <desc lang="it">Eva si incontra con Martino. Il ragazzo si accorge subito che c'è qualcosa che non va e Eva gli confessa che ha paura che Giovanni si stia vedendo con Laura. Martino ricorda ad Eva che una relazione deve basarsi sulla fiducia e che se essa manca l'unica soluzione è lasciarsi.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210010500 +0000" stop="20261210013000 +0000" channel="Rai2.custom">
+    <title lang="it">Skam Italia</title>
+    <sub-title lang="it">Ho fatto un casino</sub-title>
+    <desc lang="it">Eva sta guardando Giovanni e i suoi amici fare skateboard quando la raggiunge Martino. La ragazza, sentendosi in colpa per aver baciato Federico, sente il bisogno di sfogarsi con il suo migliore amico.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210013000 +0000" stop="20261210021000 +0000" channel="Rai2.custom">
+    <title lang="it">Skam Italia</title>
+    <sub-title lang="it">Lo sanno tutti a scuola</sub-title>
+    <desc lang="it">Durante l'ora di ricreazione. Giovanni, insieme a Martino ed Elia, esce dall'aula senza considerare Eva. Silvia informa la ragazza che in giro circola la voce che sia stata lei a provarci con Federico.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210021000 +0000" stop="20261210025500 +0000" channel="Rai2.custom">
+    <title lang="it">Rex</title>
+    <sub-title lang="it">Quarantena</sub-title>
+    <desc lang="it">Nella valigetta di un diplomatico appena tornato dalla Corea del Sud viene ritrovata una fiala del virus letale H5N1. Una donna aggredisce e accoltella Giorgio Vettori mentre tenta di portare la valigetta in commissariato. Nella valigetta di un diplomatico appena tornato dalla Corea del Sud viene ritrovata una fiala del virus letale H5N1. Una donna aggredisce e accoltella Giorgio Vettori mentre tenta di portare la valigetta in commissariato.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210025500 +0000" stop="20261210030500 +0000" channel="Rai2.custom">
+    <title lang="it">Zio Gianni</title>
+    <sub-title lang="it">L'onomastico</sub-title>
+    <desc lang="it">Zio Gianni è preoccupato perché è l'onomastico di sua moglie Fiorella e non ha i soldi per poterle fare un regalo. Chiede aiuto ai suoi coinquilini, grazie ai quali riesce a trovare su un sito internet il regalo ideale per Fiorella. Zio Gianni è preoccupato perché è l'onomastico di sua moglie Fiorella e non ha i soldi per poterle fare un regalo. Chiede aiuto ai suoi coinquilini, grazie ai quali riesce a trovare su un sito internet il regalo ideale per Fiorella.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210030500 +0000" stop="20261210031000 +0000" channel="Rai2.custom">
+    <title lang="it">Impazienti</title>
+    <sub-title lang="it">I mimi - Precedenza - Cena grassa e malsana - Scaldabagno rotto</sub-title>
+    <desc lang="it">Passando il tempo col gioco dei mimi. Passando il tempo col gioco dei mimi.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210031000 +0000" stop="20261210032000 +0000" channel="Rai2.custom">
+    <title lang="it">Piloti</title>
+    <desc lang="it">Il commendator Aurelio è il titolare della compagnia aerea low-cost "Piccione AirLines". Sull'aereo e nella cabina di pilotaggio, può accadere di tutto.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210032000 +0000" stop="20261210041000 +0000" channel="Rai2.custom">
+    <title lang="it">Medici in corsia</title>
+    <sub-title lang="it">Fratelli</sub-title>
+    <desc lang="it">Dennis Sturm cerca di rubare il portafoglio di Moreau, ma viene investito da un'ambulanza. Dennis dovrebbe sottoporsi ad un intervento chirurgico il prima possibile. Dennis Sturm cerca di rubare il portafoglio di Moreau, ma viene investito da un'ambulanza. Dennis dovrebbe sottoporsi ad un intervento chirurgico il prima possibile.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210041000 +0000" stop="20261210050000 +0000" channel="Rai2.custom">
+    <title lang="it">La Grande Vallata</title>
+    <sub-title lang="it">Joaquin Murrieta è vivo</sub-title>
+    <desc lang="it">Un neo assunto alla fattoria dei Barkley è sospettato di essere il famoso bandito Joaquin Murrieta, considerato morto dieci anni prima. Episodio 61.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210050000 +0000" stop="20261210060500 +0000" channel="Rai2.custom">
+    <title lang="it">Radio2 Social Club</title>
+    <sub-title lang="it">Puntata del 09/12/2026</sub-title>
+    <desc lang="it">Luca Barbarossa ed Ema Stokholma aprono le porte di via Asiago a Roma ad importanti ospiti musicali della scena nazionale ed internazionale che si esibiscono dal vivo accompagnati dalla Social Band e dalla voce di Frances Alina Ascione.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210060500 +0000" stop="20261210064500 +0000" channel="Rai2.custom">
+    <title lang="it">Baywatch</title>
+    <sub-title lang="it">Gli elfi di Babbo Natale - Parte prima</sub-title>
+    <desc lang="it">Matt e Hobie salvano un ragazzino bullizzato da un teppista e si prendono cura di lui finché non riescono a riportarlo dalla madre, ma il giovane sembra nascondere qualcosa. Nel frattempo, CJ perde la testa per un giovane e affascinante sacerdote. Matt e Hobie salvano un ragazzino bullizzato da un teppista e si prendono cura di lui finché non riescono a riportarlo dalla madre, ma il giovane sembra nascondere qualcosa. Nel frattempo, CJ perde la testa per un giovane e affascinante sacerdote.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210064500 +0000" stop="20261210073000 +0000" channel="Rai2.custom">
+    <title lang="it">Baywatch</title>
+    <sub-title lang="it">Gli elfi di Babbo Natale - Parte seconda</sub-title>
+    <desc lang="it">Joey inizia a rivelare qualcosa in più del suo passato mentre lavora con Mitch e Hobie alle decorazioni natalizie. Nel frattempo, CJ teme che Padre Ryan possa abbandonare il sacerdozio per lei. Joey inizia a rivelare qualcosa in più del suo passato mentre lavora con Mitch e Hobie alle decorazioni natalizie. Nel frattempo, CJ teme che Padre Ryan possa abbandonare il sacerdozio per lei.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210073000 +0000" stop="20261210074500 +0000" channel="Rai2.custom">
+    <title lang="it">Tg2</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210074500 +0000" stop="20261210085800 +0000" channel="Rai2.custom">
+    <title lang="it">Radio2 Social Club</title>
+    <sub-title lang="it">Puntata del 10/12/2026</sub-title>
+    <desc lang="it">Luca Barbarossa ed Ema Stokholma aprono le porte di via Asiago a Roma ad importanti ospiti musicali della scena nazionale ed internazionale che si esibiscono dal vivo accompagnati dalla Social Band e dalla voce di Frances Alina Ascione.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210085800 +0000" stop="20261210090000 +0000" channel="Rai2.custom">
+    <title lang="it">Meteo 2</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210090000 +0000" stop="20261210095500 +0000" channel="Rai2.custom">
+    <title lang="it">TG2 Italia Europa</title>
+    <desc lang="it">Direttore Antonio Preziosi.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210095500 +0000" stop="20261210100000 +0000" channel="Rai2.custom">
+    <title lang="it">Tg2 Flash</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210100000 +0000" stop="20261210101000 +0000" channel="Rai2.custom">
+    <title lang="it">Tg Sport</title>
+    <desc lang="it">A cura di Rai Sport.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210101000 +0000" stop="20261210120000 +0000" channel="Rai2.custom">
+    <title lang="it">I Fatti Vostri</title>
+    <sub-title lang="it">Puntata del 10/12/2026</sub-title>
+    <desc lang="it">Dalla Piazza più famosa della TV, musica dal vivo con il Maestro Stefano Palatresi e la sua Orchestra, l'oroscopo di Paolo Fox e tanti ospiti e rubriche ricche di curiosità e consigli pratici per la vita quotidiana.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210120000 +0000" stop="20261210123000 +0000" channel="Rai2.custom">
+    <title lang="it">Tg2</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210123000 +0000" stop="20261210125000 +0000" channel="Rai2.custom">
+    <title lang="it">TG2 Tutto il bello che c'è</title>
+    <sub-title lang="it">TG2 Tutto il bello che c'è del 10/12/2026</sub-title>
+    <desc lang="it">Direttore Antonio Preziosi Vicedirettore Alfonso Samengo A cura di Silvia Vaccarezza.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210125000 +0000" stop="20261210130000 +0000" channel="Rai2.custom">
+    <title lang="it">Tg2 Medicina 33</title>
+    <desc lang="it">Direttore Antonio Preziosi A cura di Laura Berti.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210130000 +0000" stop="20261210130500 +0000" channel="Rai2.custom">
+    <title lang="it">2 di picche</title>
+    <desc lang="it">Una lettura critica delle notizie di attualità, della politica, dell'economia, della società e dei fenomeni culturali e sociali che incidono sul dibattito pubblico.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210130500 +0000" stop="20261210143000 +0000" channel="Rai2.custom">
+    <title lang="it">Ore 14</title>
+    <sub-title lang="it">Puntata del 10/12/2026</sub-title>
+    <desc lang="it">Un faro acceso sui principali avvenimenti del giorno di cronaca ed attualità, raccontati con collegamenti in diretta dai luoghi dove i fatti sono avvenuti e commentati da autorevoli opinionisti.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210143000 +0000" stop="20261210160000 +0000" channel="Rai2.custom">
+    <title lang="it">BellaMa</title>
+    <sub-title lang="it">Puntata del 10/12/2026</sub-title>
+    <desc lang="it">20 concorrenti, equamente divisi tra Generazione Z (18 - 25 anni) e Boomer (oltre i 55 anni) intervistano gli ospiti, animano i talk sull'attualità e si confrontano a colpi di reel e gare di ballo e canto.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210160000 +0000" stop="20261210170000 +0000" channel="Rai2.custom">
+    <title lang="it">La Porta Magica</title>
+    <sub-title lang="it">Puntata del 10/12/2026</sub-title>
+    <desc lang="it">Grazie ad Andrea Delogu ed al suo team di coach specializzati in cambiamenti, persone comuni hanno la possibilità di realizzare il sogno di rivoluzionare la propria vita e mostrare la trasformazione ai propri cari.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210170000 +0000" stop="20261210171000 +0000" channel="Rai2.custom">
+    <title lang="it">Tg Parlamento</title>
+    <desc lang="it">Direttrice Francesca De Martino.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210171000 +0000" stop="20261210171500 +0000" channel="Rai2.custom">
+    <title lang="it">TG2 LIS</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210171500 +0000" stop="20261210173500 +0000" channel="Rai2.custom">
+    <title lang="it">Tg2</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210173500 +0000" stop="20261210175800 +0000" channel="Rai2.custom">
+    <title lang="it">Tg Sport</title>
+    <desc lang="it">A cura di Rai Sport.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210175800 +0000" stop="20261210180000 +0000" channel="Rai2.custom">
+    <title lang="it">Meteo 2</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210180000 +0000" stop="20261210184500 +0000" channel="Rai2.custom">
+    <title lang="it">Blue Bloods</title>
+    <sub-title lang="it">I tre Reagan</sub-title>
+    <desc lang="it">Frank attacca la Procura per la sua politica che tende ad alleggerire le incriminazioni e a rilasciare i malfattori. Erin si trova in mezzo ed alla fine deve prendere una decisione coraggiosa.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210184500 +0000" stop="20261210193000 +0000" channel="Rai2.custom">
+    <title lang="it">Blue Bloods</title>
+    <sub-title lang="it">Buoni propositi</sub-title>
+    <desc lang="it">Al dipartimento c'è aria di crisi, la polizia, che ha le mani legate da innumerevoli norme, è sempre più malvista dai cittadini, inoltre molti poliziotti esasperati e frustrati si licenziano. Frank, sull'esempio di Roosvelt, decide di andare a toccare con mano il disagio nelle strade e chiede all'arcivescovo Kearns di accompagnarlo in un giro notturno.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210193000 +0000" stop="20261210200000 +0000" channel="Rai2.custom">
+    <title lang="it">Tg2</title>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210200000 +0000" stop="20261210202000 +0000" channel="Rai2.custom">
+    <title lang="it">TG2 Post</title>
+    <desc lang="it">Rubrica informativa del TG2. Direttore Antonio Preziosi.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207054900 +0000" stop="20261207062000 +0000" channel="Rai5.custom">
+    <title lang="it">Un giorno per</title>
+    <desc lang="it">Oggi è: Giornata Internazionale dell'Aviazione Civile - RUBRICA - Il 7 dicembre si celebra la Giornata internazionale dell'aviazione civile, per ricordare che in questo giorno, nel 1944, è stata firmata a - Chicago la Convenzione sull'aviazione civile internazionale. - 2024 ITA.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207062000 +0000" stop="20261207071300 +0000" channel="Rai5.custom">
+    <title lang="it">Overland</title>
+    <sub-title lang="it">Eritrea: tracce italiane da Asmara a Cheren - 06/08/2024</sub-title>
+    <desc lang="it">Il team di Overland inizia la sua avventura in Eritrea, esplorando Asmara, una città che conserva forti tracce della dominazione coloniale italiana. Dalla stazione ferroviaria con i suoi treni centenari restaurati alla stazione di servizio Fiat Tagliero, simbolo dell'architettura futurista, ogni angolo della città racconta una storia di modernizzazione e influenza italiana. Asmara, conosciuta anche come "La Piccola Roma", offre un affascinante mix di cultura italiana e africana, visibile nei suoi mercati, teatri e hotel storici. Proseguendo il viaggio, il team si dirige verso Cheren, città circondata da montagne che ha giocato un ruolo cruciale nella storia coloniale italiana. Il team di Overland inizia la sua avventura in Eritrea, esplorando Asmara, una città che conserva forti tracce della dominazione coloniale italiana. Dalla stazione ferroviaria con i suoi treni centenari restaurati alla stazione di servizio Fiat Tagliero, simbolo dell'architettura futurista, ogni angolo della città racconta una storia di modernizzazione e influenza italiana. Asmara, conosciuta anche come \"La Piccola Roma\.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207071300 +0000" stop="20261207080900 +0000" channel="Rai5.custom">
+    <title lang="it">Di là dal fiume e tra gli alberi</title>
+    <sub-title lang="it">Agrigento e la strada degli scrittori</sub-title>
+    <desc lang="it">La nostra Monica Ghezzi ci porta lungo la Strada degli Scrittori tra Agrigento, Porto Empedocle e Racalmuto, nei luoghi di Pirandello, Sciascia e Camilleri. Un viaggio tra letteratura, memoria e rigenerazione urbana, dalle storie degli abitanti alla Valle dei Templi, cuore simbolico di un territorio senza tempo. La nostra Monica Ghezzi ci porta lungo la Strada degli Scrittori tra Agrigento, Porto Empedocle e Racalmuto, nei luoghi di Pirandello, Sciascia e Camilleri. Un viaggio tra letteratura, memoria e rigenerazione urbana, dalle storie degli abitanti alla Valle dei Templi, cuore simbolico di un territorio senza tempo.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207080900 +0000" stop="20261207090700 +0000" channel="Rai5.custom">
+    <title lang="it">Le isole scozzesi</title>
+    <sub-title lang="it">Le isole Orcadi</sub-title>
+    <desc lang="it">Seguendo le orme di santi guerrieri e leggendari eremiti, Fogle scopre antichi siti sacri, splendide spiagge, grotte segrete e cerca di immergersi più possibile nelle meraviglie che lo circondano. Seguendo le orme di santi guerrieri e leggendari eremiti, Fogle scopre antichi siti sacri, splendide spiagge, grotte segrete e cerca di immergersi più possibile nelle meraviglie che lo circondano.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207090700 +0000" stop="20261207091300 +0000" channel="Rai5.custom">
+    <title lang="it">Appuntamento al cinema</title>
+    <desc lang="it">Rubrica per la promozione della cultura cinematografica in Italia.. - 2026 ITA. Rubrica per la promozione della cultura cinematografica in Italia.. -  2026 ITA.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207091300 +0000" stop="20261207100900 +0000" channel="Rai5.custom">
+    <title lang="it">Storie della Scienza</title>
+    <sub-title lang="it">Elementi</sub-title>
+    <desc lang="it">Cosa succede se facciamo interagire tra loro diversi materiali? Se già l'alchimia provava a combinare la materia, è la chimica che inizia a comprendere che quello che ci circonda è fatto da elementi diversi. In questo episodio scopriremo come siamo stati in grado di catalogare il mondo, di ordinarlo grazie alla Tavola degli elementi di Mendelev, e infine, con la meccanica quantistica, di comprendere i motivi per cui gli elementi hanno determinate caratteristiche e un certo modo di reagire tra loro quando entrano in contatto. Percorriamo questa storia della scienza con Silvano Fuso - Chimico e divulgatore, Giorgio Moro - Professore di chimica Teorica, Università di Padova, Valentina Domenici - Professore di Chimica Fisica, Università di Pisa. Cosa succede se facciamo interagire tra loro diversi materiali? Se già l'alchimia provava a combinare la materia, è la chimica che inizia a comprendere che quello che ci circonda è fatto da elementi diversi. In questo episodio scopriremo come siamo stati in grado di catalogare il mondo, di ordinarlo grazie alla Tavola degli elementi di Mendelev, e infine, con la meccanica quantistica, di comprendere i motivi per cui gli elementi hanno determinate caratteristiche e un certo modo di reagire tra loro quando entrano in contatto. Percorriamo questa storia della scienza con Silvano Fuso - Chimico e divulgatore, Giorgio Moro - Professore di chimica Teorica, Università di Padova, Valentina Domenici - Professore di Chimica Fisica, Università di Pisa.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207100900 +0000" stop="20261207123300 +0000" channel="Rai5.custom">
+    <title lang="it">Geo</title>
+    <sub-title lang="it">Puntata del 30/11/2026</sub-title>
+    <desc lang="it">Sveva Sagramola ed Emanuele Biggi raccontano le persone, le meraviglie e le fragilità del nostro pianeta, grazie agli esperti in studio e i grandi documentari di "Geo. Sveva Sagramola ed Emanuele Biggi raccontano le persone, le meraviglie e le fragilità del nostro pianeta, grazie agli esperti in studio e i grandi documentari di \"Geo\".</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207123300 +0000" stop="20261207124700 +0000" channel="Rai5.custom">
+    <title lang="it">Geo</title>
+    <sub-title lang="it">Le Cucchitelle - 17/05/2021</sub-title>
+    <desc lang="it">Siamo in Sicilia, tra gli antichi vicoli di Sciacca, in provincia di Agrigento, per una visita alle meraviglie della città: a cominciare dal "Castello Incantato", oggi museo a cielo aperto, che ci farà scoprire la storia di Filippo Bentivegna, uno scultore con una storia davvero molto particolare. Siamo in Sicilia, tra gli antichi vicoli di Sciacca, in provincia di Agrigento, per una visita alle meraviglie della città: a cominciare dal \"Castello Incantato\.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207124700 +0000" stop="20261207131400 +0000" channel="Rai5.custom">
+    <title lang="it">L'isola</title>
+    <sub-title lang="it">L'isola degli orti</sub-title>
+    <desc lang="it">Andiamo ora alla scoperta di un'isola piccola e poco conosciuta: Linosa. Qui gli abitanti hanno dovuto imparare a sfruttare ogni risorsa che la natura possa offrire loro: dall'allevamento alla coltivazione degli orti familiari, alla pesca praticata con metodi tradizionali a basso impatto ambientale. Di Norma Colombero. Andiamo ora alla scoperta di un'isola piccola e poco conosciuta: Linosa. Qui gli abitanti hanno dovuto imparare a sfruttare ogni risorsa che la natura possa offrire loro: dall'allevamento alla coltivazione degli orti familiari, alla pesca praticata con metodi tradizionali a basso impatto ambientale. Di Norma Colombero.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207131400 +0000" stop="20261207140600 +0000" channel="Rai5.custom">
+    <title lang="it">Overland</title>
+    <sub-title lang="it">Eritrea: tracce italiane da Asmara a Cheren - 06/08/2024</sub-title>
+    <desc lang="it">Il team di Overland inizia la sua avventura in Eritrea, esplorando Asmara, una città che conserva forti tracce della dominazione coloniale italiana. Dalla stazione ferroviaria con i suoi treni centenari restaurati alla stazione di servizio Fiat Tagliero, simbolo dell'architettura futurista, ogni angolo della città racconta una storia di modernizzazione e influenza italiana. Asmara, conosciuta anche come "La Piccola Roma", offre un affascinante mix di cultura italiana e africana, visibile nei suoi mercati, teatri e hotel storici. Proseguendo il viaggio, il team si dirige verso Cheren, città circondata da montagne che ha giocato un ruolo cruciale nella storia coloniale italiana. Il team di Overland inizia la sua avventura in Eritrea, esplorando Asmara, una città che conserva forti tracce della dominazione coloniale italiana. Dalla stazione ferroviaria con i suoi treni centenari restaurati alla stazione di servizio Fiat Tagliero, simbolo dell'architettura futurista, ogni angolo della città racconta una storia di modernizzazione e influenza italiana. Asmara, conosciuta anche come \"La Piccola Roma\.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207140600 +0000" stop="20261207140800 +0000" channel="Rai5.custom">
+    <title lang="it">Evolution - Il viaggio di Darwin</title>
+    <desc lang="it">Evolution - Il viaggio di Darwin Puntata 55 Prima Visione RAI - RUBRICA - In questa puntata "Cacciatori del Mediterraneo 2" e "Serengeti Serie 2 - Ep.06 La Resa Dei Conti" - 2026 ITA. Evolution - Il viaggio di Darwin Puntata 55 Prima Visione RAI - RUBRICA - In questa puntata \"Cacciatori del Mediterraneo 2\" e \"Serengeti Serie 2 - Ep.06 La Resa Dei Conti\" -  2026 ITA.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207140800 +0000" stop="20261207150200 +0000" channel="Rai5.custom">
+    <title lang="it">Cacciatori del Mediterraneo</title>
+    <sub-title lang="it">Lotta per la sopravvivenza</sub-title>
+    <desc lang="it">Cacciatori e prede si evolvono insieme e hanno le proprie strategie per cacciare e non essere cacciati. Ma anche per i più efficienti, il successo non è mai garantito. Cacciatori e prede si evolvono insieme e hanno le proprie strategie per cacciare e non essere cacciati. Ma anche per i più efficienti, il successo non è mai garantito.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207150200 +0000" stop="20261207155500 +0000" channel="Rai5.custom">
+    <title lang="it">Evolution - Il viaggio di Darwin</title>
+    <sub-title lang="it">La resa dei conti</sub-title>
+    <desc lang="it">Tutti devono affrontare la resa dei conti finale quando inizia il grande attraversamento del fiume. I coccodrilli bloccano la strada a Gnu, mentre Duma si assume maggiori responsabilità. Tamu scopre che la velocità è la sua arma e Kali ha finalmente trovato la felicità.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207155500 +0000" stop="20261207171500 +0000" channel="Rai5.custom">
+    <title lang="it">Innesti</title>
+    <desc lang="it">A Viola Castello l'equilibrio millenario tra uomo e natura, custodito dalle anziane "castagnere", rinasce grazie a Ettore. In vent'anni, documentato dal figlio Sandro, il castanicoltore ridona linfa alle piante con l'innesto, salvando dal declino una tradizione quasi scomparsa nel resto d'Italia. A Viola Castello l'equilibrio millenario tra uomo e natura, custodito dalle anziane \"castagnere\.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207171500 +0000" stop="20261207184600 +0000" channel="Rai5.custom">
+    <title lang="it">David Bowie: Ziggy Stardust</title>
+    <desc lang="it">L'ultimo show in cui David Bowie impersona la figura dell'alieno Ziggy Stardust. Concerto registrato il 3 Luglio 1973 al Hammersmith Odeon di Londra per la regia di D.A. Pennebaker, rimissato da Bowie e Tony Visconti nel 1981. L'ultimo show in cui David Bowie impersona la figura dell'alieno Ziggy Stardust. Concerto registrato il 3 Luglio 1973 al Hammersmith Odeon di Londra per la regia di D.A. Pennebaker, rimissato da Bowie e Tony Visconti nel 1981.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207184600 +0000" stop="20261207184800 +0000" channel="Rai5.custom">
+    <title lang="it">RaiNews</title>
+    <desc lang="it">Cronaca, politica, economia, cultura, spettacolo e sport dall'Italia e dal mondo. I fatti del giorno in tre minuti a cura di Rai News, il canale all news della Rai.. - 2026 ITA. NOTIZIARIO - Cronaca, politica, economia, cultura, spettacolo e sport dall'Italia e dal mondo. I fatti del giorno in tre minuti a cura di Rai News, il canale all news della Rai.. -  2026 ITA.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207184800 +0000" stop="20261207193000 +0000" channel="Rai5.custom">
+    <title lang="it">Arabesque</title>
+    <sub-title lang="it">Giselle Teatro alla Scala - Milano</sub-title>
+    <desc lang="it">Alla Scala, Arabesque incontra Giselle, il balletto romantico per eccellenza, nella storica coreografia di Jean Coralli e Jules Perrot ripresa da Yvette Chauviré. Amore, tradimento e redenzione attraversano due mondi opposti: la vitalità del villaggio e l'universo notturno delle Willi. Alla Scala, Arabesque incontra Giselle, il balletto romantico per eccellenza, nella storica coreografia di Jean Coralli e Jules Perrot ripresa da Yvette Chauviré. Amore, tradimento e redenzione attraversano due mondi opposti: la vitalità del villaggio e l'universo notturno delle Willi.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207193000 +0000" stop="20261207202200 +0000" channel="Rai5.custom">
+    <title lang="it">Overland</title>
+    <sub-title lang="it">Eritrea: echi di conflitti e resilienza - 13/08/2024</sub-title>
+    <desc lang="it">Il team di Overland esplora le tracce della presenza italiana in Eritrea, concentrandosi su Massaua e l'altopiano di Qohaito. Massaua, affacciata sul Mar Rosso, conserva i segni di un passato coloniale e delle devastazioni della guerra contro l'Etiopia. La città, un tempo prospera, è ora in rovina, ma il fascino delle sue architetture italiane resiste. Il team di Overland esplora le tracce della presenza italiana in Eritrea, concentrandosi su Massaua e l'altopiano di Qohaito. Massaua, affacciata sul Mar Rosso, conserva i segni di un passato coloniale e delle devastazioni della guerra contro l'Etiopia. La città, un tempo prospera, è ora in rovina, ma il fascino delle sue architetture italiane resiste.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207202200 +0000" stop="20261207221300 +0000" channel="Rai5.custom">
+    <title lang="it">La notte del 12</title>
+    <sub-title lang="it">La notte del 12</sub-title>
+    <desc lang="it">A San Giovanni di Moriana, la notte del 12 ottobre 2016, la ventunenne Clara Royer sta rincasando quando viene uccisa da un uomo che la cosparge di benzina e le dà fuoco. Yohan, il nuovo capo della polizia di Grenoble, e il suo più anziano collega Marceau si occupano del caso: i sospettati sono molti, a partire dai minacciosi ex della ragazza, ma le prove non sembrano inchiodare nessuno.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207221300 +0000" stop="20261208002200 +0000" channel="Rai5.custom">
+    <title lang="it">Black Box - La scatola nera</title>
+    <desc lang="it">Mathieu Vassier, tecnico responsabile delle indagini per l'incidente al volo Dubai-Parigi, ha scoperto dei risvolti sconcertanti sul disastro aereo; ma qualcuno non vuole far emergere la verità. Mathieu Vassier, tecnico responsabile delle indagini per l'incidente al volo Dubai-Parigi, ha scoperto dei risvolti sconcertanti sul disastro aereo; ma qualcuno non vuole far emergere la verità.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208002200 +0000" stop="20261208015700 +0000" channel="Rai5.custom">
+    <title lang="it">Carole King &amp; James Taylor: Just Call Out My Name</title>
+    <desc lang="it">La collaborazione artistica tra Carole King e James Taylor, due dei cantautori americani più prolifici del nostro tempo. Il leggendario produttore e regista Frank Marshall ne ripercorre le vite e le carriere: dal sodalizio artistico e affettivo sino al grande successo come solisti. La collaborazione artistica tra Carole King e James Taylor, due dei cantautori americani più prolifici del nostro tempo. Il leggendario produttore e regista Frank Marshall ne ripercorre le vite e le carriere: dal sodalizio artistico e affettivo sino al grande successo come solisti.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208015700 +0000" stop="20261208024800 +0000" channel="Rai5.custom">
+    <title lang="it">Overland</title>
+    <sub-title lang="it">Eritrea: echi di conflitti e resilienza - 13/08/2024</sub-title>
+    <desc lang="it">Il team di Overland esplora le tracce della presenza italiana in Eritrea, concentrandosi su Massaua e l'altopiano di Qohaito. Massaua, affacciata sul Mar Rosso, conserva i segni di un passato coloniale e delle devastazioni della guerra contro l'Etiopia. La città, un tempo prospera, è ora in rovina, ma il fascino delle sue architetture italiane resiste. Il team di Overland esplora le tracce della presenza italiana in Eritrea, concentrandosi su Massaua e l'altopiano di Qohaito. Massaua, affacciata sul Mar Rosso, conserva i segni di un passato coloniale e delle devastazioni della guerra contro l'Etiopia. La città, un tempo prospera, è ora in rovina, ma il fascino delle sue architetture italiane resiste.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208024800 +0000" stop="20261208034500 +0000" channel="Rai5.custom">
+    <title lang="it">Storie della Scienza</title>
+    <sub-title lang="it">Elementi</sub-title>
+    <desc lang="it">Cosa succede se facciamo interagire tra loro diversi materiali? Se già l'alchimia provava a combinare la materia, è la chimica che inizia a comprendere che quello che ci circonda è fatto da elementi diversi. In questo episodio scopriremo come siamo stati in grado di catalogare il mondo, di ordinarlo grazie alla Tavola degli elementi di Mendelev, e infine, con la meccanica quantistica, di comprendere i motivi per cui gli elementi hanno determinate caratteristiche e un certo modo di reagire tra loro quando entrano in contatto. Percorriamo questa storia della scienza con Silvano Fuso - Chimico e divulgatore, Giorgio Moro - Professore di chimica Teorica, Università di Padova, Valentina Domenici - Professore di Chimica Fisica, Università di Pisa. Cosa succede se facciamo interagire tra loro diversi materiali? Se già l'alchimia provava a combinare la materia, è la chimica che inizia a comprendere che quello che ci circonda è fatto da elementi diversi. In questo episodio scopriremo come siamo stati in grado di catalogare il mondo, di ordinarlo grazie alla Tavola degli elementi di Mendelev, e infine, con la meccanica quantistica, di comprendere i motivi per cui gli elementi hanno determinate caratteristiche e un certo modo di reagire tra loro quando entrano in contatto. Percorriamo questa storia della scienza con Silvano Fuso - Chimico e divulgatore, Giorgio Moro - Professore di chimica Teorica, Università di Padova, Valentina Domenici - Professore di Chimica Fisica, Università di Pisa.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208034500 +0000" stop="20261208040100 +0000" channel="Rai5.custom">
+    <title lang="it">Ferdinando (Teatro)</title>
+    <sub-title lang="it">Il fagiolo ritrovato</sub-title>
+    <desc lang="it">Ferdinando, perito agrario in pensione, da alcuni anni è tornato a seminare il fagiolo gentile di Labro, in provincia di Rieti. Insieme a Carlo, Savino e Bruno, contadini della zona, ci svela i segreti di questa terra generosa, dove si producono anche ceci, lenticchie e fave utilizzate per preparare una zuppa chiamata "le Meraviglie", per il suo sapore intenso e squisito. Di Salvatore Braca. Ferdinando, perito agrario in pensione, da alcuni anni è tornato a seminare il fagiolo gentile di Labro, in provincia di Rieti. Insieme a Carlo, Savino e Bruno, contadini della zona, ci svela i segreti di questa terra generosa, dove si producono anche ceci, lenticchie e fave utilizzate per preparare una zuppa chiamata \"le Meraviglie\.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208040100 +0000" stop="20261208050000 +0000" channel="Rai5.custom">
+    <title lang="it">Serengeti</title>
+    <sub-title lang="it">La resa dei conti</sub-title>
+    <desc lang="it">Tutti devono affrontare la resa dei conti finale quando inizia il grande attraversamento del fiume. I coccodrilli bloccano la strada a Gnu, mentre Duma si assume maggiori responsabilità. Tamu scopre che la velocità è la sua arma e Kali ha finalmente trovato la felicità.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208050000 +0000" stop="20261208055600 +0000" channel="Rai5.custom">
+    <title lang="it">Storie della Scienza</title>
+    <sub-title lang="it">Elementi</sub-title>
+    <desc lang="it">Cosa succede se facciamo interagire tra loro diversi materiali? Se già l'alchimia provava a combinare la materia, è la chimica che inizia a comprendere che quello che ci circonda è fatto da elementi diversi. In questo episodio scopriremo come siamo stati in grado di catalogare il mondo, di ordinarlo grazie alla Tavola degli elementi di Mendelev, e infine, con la meccanica quantistica, di comprendere i motivi per cui gli elementi hanno determinate caratteristiche e un certo modo di reagire tra loro quando entrano in contatto. Percorriamo questa storia della scienza con Silvano Fuso - Chimico e divulgatore, Giorgio Moro - Professore di chimica Teorica, Università di Padova, Valentina Domenici - Professore di Chimica Fisica, Università di Pisa. Cosa succede se facciamo interagire tra loro diversi materiali? Se già l'alchimia provava a combinare la materia, è la chimica che inizia a comprendere che quello che ci circonda è fatto da elementi diversi. In questo episodio scopriremo come siamo stati in grado di catalogare il mondo, di ordinarlo grazie alla Tavola degli elementi di Mendelev, e infine, con la meccanica quantistica, di comprendere i motivi per cui gli elementi hanno determinate caratteristiche e un certo modo di reagire tra loro quando entrano in contatto. Percorriamo questa storia della scienza con Silvano Fuso - Chimico e divulgatore, Giorgio Moro - Professore di chimica Teorica, Università di Padova, Valentina Domenici - Professore di Chimica Fisica, Università di Pisa.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208055600 +0000" stop="20261208062700 +0000" channel="Rai5.custom">
+    <title lang="it">Un giorno per</title>
+    <sub-title lang="it">La lotta contro il tabacco</sub-title>
+    <desc lang="it">In compagnia di Simona Pichini dell'Istituto Superiore di Sanità, di Giulia Veronesi dell'Ospedale San Raffaele di Milano e di altri ospiti andiamo alla scoperta dei danni che fa il tabacco alla salute e all'ambiente, di come sia possibile e necessario smettere di fumare.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208062700 +0000" stop="20261208071900 +0000" channel="Rai5.custom">
+    <title lang="it">Overland</title>
+    <sub-title lang="it">Eritrea: echi di conflitti e resilienza - 13/08/2024</sub-title>
+    <desc lang="it">Il team di Overland esplora le tracce della presenza italiana in Eritrea, concentrandosi su Massaua e l'altopiano di Qohaito. Massaua, affacciata sul Mar Rosso, conserva i segni di un passato coloniale e delle devastazioni della guerra contro l'Etiopia. La città, un tempo prospera, è ora in rovina, ma il fascino delle sue architetture italiane resiste. Il team di Overland esplora le tracce della presenza italiana in Eritrea, concentrandosi su Massaua e l'altopiano di Qohaito. Massaua, affacciata sul Mar Rosso, conserva i segni di un passato coloniale e delle devastazioni della guerra contro l'Etiopia. La città, un tempo prospera, è ora in rovina, ma il fascino delle sue architetture italiane resiste.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208071900 +0000" stop="20261208072100 +0000" channel="Rai5.custom">
+    <title lang="it">Evolution - Il viaggio di Darwin</title>
+    <desc lang="it">Evolution - Il viaggio di Darwin Puntata 55 Prima Visione RAI - RUBRICA - In questa puntata "Cacciatori del Mediterraneo 2" e "Serengeti Serie 2 - Ep.06 La Resa Dei Conti" - 2026 ITA. Evolution - Il viaggio di Darwin Puntata 55 Prima Visione RAI - RUBRICA - In questa puntata \"Cacciatori del Mediterraneo 2\" e \"Serengeti Serie 2 - Ep.06 La Resa Dei Conti\" -  2026 ITA.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208072100 +0000" stop="20261208081500 +0000" channel="Rai5.custom">
+    <title lang="it">Cacciatori del Mediterraneo</title>
+    <sub-title lang="it">Lotta per la sopravvivenza</sub-title>
+    <desc lang="it">Cacciatori e prede si evolvono insieme e hanno le proprie strategie per cacciare e non essere cacciati. Ma anche per i più efficienti, il successo non è mai garantito. Cacciatori e prede si evolvono insieme e hanno le proprie strategie per cacciare e non essere cacciati. Ma anche per i più efficienti, il successo non è mai garantito.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208081500 +0000" stop="20261208090900 +0000" channel="Rai5.custom">
+    <title lang="it">Evolution - Il viaggio di Darwin</title>
+    <sub-title lang="it">La resa dei conti</sub-title>
+    <desc lang="it">Tutti devono affrontare la resa dei conti finale quando inizia il grande attraversamento del fiume. I coccodrilli bloccano la strada a Gnu, mentre Duma si assume maggiori responsabilità. Tamu scopre che la velocità è la sua arma e Kali ha finalmente trovato la felicità.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208090900 +0000" stop="20261208094700 +0000" channel="Rai5.custom">
+    <title lang="it">I Luoghi della Scienza</title>
+    <sub-title lang="it">Alla ricerca della Biodiversità</sub-title>
+    <desc lang="it">In questa puntata dedicata alla biodiversità, cominciamo con il conoscere il nostro patrimonio marino e terrestre costiero visitando l'Area Marina Protetta di Punta Campanella in Campania. Lo facciamo attraverso il racconto del Direttore, Alberico Simioli, del biologo marino dell'area marina, Domenico Sgambati, e del botanico ambientale e docente all'Università di Napoli Federico II, Veronica De Micco. Per analizzare la biodiversità delle specie selvatiche andiamo poi in Sardegna, a Bonassai in provincia di Sassari, dove incontriamo Marco Roberto Muzzeddu, veterinario di Agenzia Forestas, che ci racconta l'attività del Centro Allevamento e Recupero Fauna Selvatica. Ancora in Sardegna, ma questa volta nel territorio di Bosa, in provincia di Oristano, scopriamo infine come l'Istituto Superiore per la Protezione e la Ricerca Ambientale porta avanti, insieme a diversi partner, tra cui Grefa e Forestas, il progetto "Aquila a-Life" per la reintroduzione in Sardegna dell'aquila di Bonelli. In questa puntata dedicata alla biodiversità, cominciamo con il conoscere il nostro patrimonio marino e terrestre costiero visitando l'Area Marina Protetta di Punta Campanella in Campania. Lo facciamo attraverso il racconto del Direttore, Alberico Simioli, del biologo marino dell'area marina, Domenico Sgambati, e del botanico ambientale e docente all'Università di Napoli Federico II, Veronica De Micco. Per analizzare la biodiversità delle specie selvatiche andiamo poi in Sardegna, a Bonassai in provincia di Sassari, dove incontriamo Marco Roberto Muzzeddu, veterinario di Agenzia Forestas, che ci racconta l'attività del Centro Allevamento e Recupero Fauna Selvatica. Ancora in Sardegna, ma questa volta nel territorio di Bosa, in provincia di Oristano, scopriamo infine come l'Istituto Superiore per la Protezione e la Ricerca Ambientale porta avanti, insieme a diversi partner, tra cui Grefa e Forestas, il progetto \"Aquila a-Life\" per la reintroduzione in Sardegna dell'aquila di Bonelli.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208094700 +0000" stop="20261208122100 +0000" channel="Rai5.custom">
+    <title lang="it">Geo</title>
+    <sub-title lang="it">Puntata del 01/12/2026</sub-title>
+    <desc lang="it">Sveva Sagramola ed Emanuele Biggi raccontano le persone, le meraviglie e le fragilità del nostro pianeta, grazie agli esperti in studio e i grandi documentari di "Geo. Sveva Sagramola ed Emanuele Biggi raccontano le persone, le meraviglie e le fragilità del nostro pianeta, grazie agli esperti in studio e i grandi documentari di \"Geo\".</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208122100 +0000" stop="20261208124700 +0000" channel="Rai5.custom">
+    <title lang="it">Geo</title>
+    <sub-title lang="it">La memoria dell'acqua - 08/12/2022</sub-title>
+    <desc lang="it">Un Piemonte poco conosciuto, l'Oltregiogo.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208124700 +0000" stop="20261208130400 +0000" channel="Rai5.custom">
+    <title lang="it">Amal</title>
+    <sub-title lang="it">Il pescato della costa di Amalfi - 02/12/2022</sub-title>
+    <desc lang="it">Il legame profondo tra i pescatori e il mare della Costiera Amalfitana, tra tradizioni antiche e quotidianità. Un viaggio alla scoperta del pescato locale, delle tecniche di pesca e dei sapori che nascono dal rapporto autentico con il Mediterraneo. Il legame profondo tra i pescatori e il mare della Costiera Amalfitana, tra tradizioni antiche e quotidianità. Un viaggio alla scoperta del pescato locale, delle tecniche di pesca e dei sapori che nascono dal rapporto autentico con il Mediterraneo.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208130400 +0000" stop="20261208135400 +0000" channel="Rai5.custom">
+    <title lang="it">Overland</title>
+    <sub-title lang="it">Eritrea: echi di conflitti e resilienza - 13/08/2024</sub-title>
+    <desc lang="it">Il team di Overland esplora le tracce della presenza italiana in Eritrea, concentrandosi su Massaua e l'altopiano di Qohaito. Massaua, affacciata sul Mar Rosso, conserva i segni di un passato coloniale e delle devastazioni della guerra contro l'Etiopia. La città, un tempo prospera, è ora in rovina, ma il fascino delle sue architetture italiane resiste. Il team di Overland esplora le tracce della presenza italiana in Eritrea, concentrandosi su Massaua e l'altopiano di Qohaito. Massaua, affacciata sul Mar Rosso, conserva i segni di un passato coloniale e delle devastazioni della guerra contro l'Etiopia. La città, un tempo prospera, è ora in rovina, ma il fascino delle sue architetture italiane resiste.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208135400 +0000" stop="20261208135700 +0000" channel="Rai5.custom">
+    <title lang="it">Appuntamento al cinema</title>
+    <desc lang="it">Rubrica per la promozione della cultura cinematografica in Italia.. - 2026 ITA.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208135700 +0000" stop="20261208140100 +0000" channel="Rai5.custom">
+    <title lang="it">Evolution - Il viaggio di Darwin</title>
+    <desc lang="it">In questa puntata "Antilopi - Le eroine silenziose della pianura" e "La Caccia - Ep.01: La sfida più ardua" - 2026 ITA.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208140100 +0000" stop="20261208145300 +0000" channel="Rai5.custom">
+    <title lang="it">Evolution - Il viaggio di Darwin</title>
+    <desc lang="it">Nel mondo esistono oltre 90 specie di antilopi. Alcune piccole come un gatto domestico, come il dik-dik, altre grandi come l'eland, che supera i 500 kg di peso. Sono presenti dalle pianure della Mongolia fino al Capo del Sudafrica. Ovunque si trovino, questi animali straordinari, sono le eroine silenziose della natura. Nel mondo esistono oltre 90 specie di antilopi. Alcune piccole come un gatto domestico, come il dik-dik, altre grandi come l'eland, che supera i 500 kg di peso. Sono presenti dalle pianure della Mongolia fino al Capo del Sudafrica. Ovunque si trovino, questi animali straordinari, sono le eroine silenziose della natura.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208145300 +0000" stop="20261208154400 +0000" channel="Rai5.custom">
+    <title lang="it">La caccia (Doc)</title>
+    <sub-title lang="it">La sfida più ardua</sub-title>
+    <desc lang="it">In natura, la lotta tra predatore e preda è un evento decisivo. La sfida più ardua rivela la straordinaria varietà di tecniche impiegate dai predatori per catturare la loro preda, da un leopardo che sfrutta appieno la propria capacità di passare inosservato per inseguire un impala in pieno giorno ai licaoni, la cui tattica è quella di logorare la preda sulle lunghe distanze; dai coccodrilli del Nilo, i predatori più pazienti del pianeta, alle Orche, che fanno ricorso al lavoro di squadra e all'intelligenza per poter affrontare le megattere. Nonostante tutte queste strategie raffinate, l'esito è tutt'altro che scontato. Sorprendentemente la maggior parte dei predatori, il più delle volte, fallisce nell'impresa.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208154400 +0000" stop="20261208170500 +0000" channel="Rai5.custom">
+    <title lang="it">Las Leonas. La coppa del mondo</title>
+    <desc lang="it">In un campo da calcio nel cuore della città due squadre femminili si sfidano. Le giocatrici indossano con orgoglio la maglia del proprio paese d'origine o del paese che le ha adottate. In un campo da calcio nel cuore della città due squadre femminili si sfidano. Le giocatrici indossano con orgoglio la maglia del proprio paese d'origine o del paese che le ha adottate.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208170500 +0000" stop="20261208175000 +0000" channel="Rai5.custom">
+    <title lang="it">Rock Legends: Coldplay</title>
+    <desc lang="it">Una storia come quella di mille band che sognano di fare l'impresa. Un repertorio - in apparenza - altrettanto semplice: melodie sognanti, condite con quel pizzico di spleen disperato che non guasta mai. Eppure, sono loro gli alfieri del pop britannico del Duemila. Gli unici in grado di riempire gli stadi senza scontentare la critica. L'irrestibile scalata di Chris Martin &amp; C.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208175000 +0000" stop="20261208183800 +0000" channel="Rai5.custom">
+    <title lang="it">The Great Songwriters</title>
+    <sub-title lang="it">Johnny Marr</sub-title>
+    <desc lang="it">Chitarrista e cantautore britannico divenuto famoso negli anni Ottanta con il gruppo degli Smiths insieme a Morrissey, Johnny Marr racconta, in uno studio raccolto, la genesi e il processo creativo dei suoi grandi successi, corredando la narrazione con un live rigorosamente acustico. Chitarrista e cantautore britannico divenuto famoso negli anni Ottanta con il gruppo degli Smiths insieme a Morrissey, Johnny Marr racconta, in uno studio raccolto, la genesi e il processo creativo dei suoi grandi successi, corredando la narrazione con un live rigorosamente acustico.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208183800 +0000" stop="20261208184100 +0000" channel="Rai5.custom">
+    <title lang="it">RaiNews</title>
+    <desc lang="it">Cronaca, politica, economia, cultura, spettacolo e sport dall'Italia e dal mondo. I fatti del giorno in tre minuti a cura di Rai News, il canale all news della Rai.. - 2026 ITA.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208184100 +0000" stop="20261208192800 +0000" channel="Rai5.custom">
+    <title lang="it">Arabesque</title>
+    <sub-title lang="it">Bolero, Three Preludes, Nuova Creazione - Teatro di San Carlo. Napoli</sub-title>
+    <desc lang="it">Tre linguaggi coreografici diversi si incontrano sul palcoscenico del San Carlo. Il rito ipnotico del Boléro di Maurice Béjart, l'eleganza neoclassica di Three Preludes di Ben Stevenson e la fisicità della Nuova Creazione di Garrett Smith mostrano tre modi profondamente differenti di utilizzare il corpo.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208192800 +0000" stop="20261208201900 +0000" channel="Rai5.custom">
+    <title lang="it">Overland</title>
+    <sub-title lang="it">Ecuador: dalle Ande all'Amazzonia - 20/08/2024</sub-title>
+    <desc lang="it">In questa puntata di "Il mondo con gli occhi di Overland", Filippo Tenti ci porta oltreoceano, alla scoperta dell'Ecuador. Un viaggio tra storia, cultura e biodiversità unica, da Quito alle profondità della foresta amazzonica, passando dalle vette andine. Il viaggio inizia a Quito, la capitale più alta al mondo, famosa per il suo centro storico dichiarato Patrimonio dell'Umanità dall'UNESCO. Con le sue influenze coloniali e moderne, Quito offre un affascinante mix di architetture spagnole e miti locali. Ci dirigiamo poi verso il vulcano Cotopaxi, uno dei più alti e attivi del mondo. Esploriamo le eruzioni storiche e la bellezza naturale del Parco Nazionale Cotopaxi, abitato da una varietà di fauna incredibile per l'altitudine, quali puma, condor e cavalli selvaggi. Il viaggio è costellato di incontri e piacevoli scoperte. La nostra avventura continua nella foresta amazzonica ecuadoriana, una delle aree con la maggiore biodiversità del pianeta. Guidati da un indigeno locale, Filippo scopre piante uniche come la "Palma che cammina" e le "formiche al limone" e naviga su zattere di balsa in uno degli ecosistemi più ricchi al mondo. In questa puntata di \"Il mondo con gli occhi di Overland\.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208201900 +0000" stop="20261208221200 +0000" channel="Rai5.custom">
+    <title lang="it">L'Arminuta</title>
+    <desc lang="it">Nell'estate del 1975 a Pescara, una ragazzina di tredici anni viene improvvisamente restituita alla famiglia di origine, cui non sapeva di appartenere. È costretta a lasciare alle spalle tutta la sua vita agiata precedente. Lo scontro tra il mondo dell'arminuta", "la ritrovata", e quello della sua nuova famiglia è dirompente per tutti. Dal romanzo vincitore del Premio Campiello. Un David di Donatello per la migliore sceneggiatura non originale 2022.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208221200 +0000" stop="20261208224500 +0000" channel="Rai5.custom">
+    <title lang="it">Tappeto Rosso</title>
+    <sub-title lang="it">Puntata del 08/12/2026</sub-title>
+    <desc lang="it">Sono Vinicio Marchioni e Laura Delli Colli, presidente del Sindacato Nazionale Giornalisti Cinematografici Italiani, gli ospiti di "Tappeto Rosso". Con Marilina Succo, Marchioni e Delli Colli riflettono sulle loro esperienze professionali e sulle rispettive passioni, tra libri, cinema, teatro e televisione. Paola Jacobbi, invece, ripercorre alcune delle più celebri coppie del cinema attraverso immagini d'archivio che hanno segnato la storia del grande schermo. In sala "Succederà questa notte" di Nanni Moretti, presentato all'ultima Mostra Internazionale d'Arte Cinematografica di Venezia: "Tappeto Rosso" incontra il regista e i protagonisti del film, Louis Garrel e Jasmine Trinca, per conoscere più da vicino il lavoro svolto sul set. Il consueto corsivo di Federico Pontiggia è dedicato alle shortlist degli Oscar, mentre Massimo Scaglioni presenta l'Annuario Tv 2026 del Centro di Ricerca sulla Televisione e gli Audiovisivi dell'Università Cattolica di Milano, analizzando le nuove abitudini di consumo degli italiani e le trasformazioni del sistema televisivo.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261208224500 +0000" stop="20261209003200 +0000" channel="Rai5.custom">
+    <title lang="it">Gli agnelli possono pascolare in pace</title>
+    <desc lang="it">Alfonsina Milletarì, collaboratrice scolastica in pensione che vive in un paese della Puglia, conduce una vita tranquilla fino a quando una misteriosa visione notturna sconvolge le sue certezze. Spinta da un messaggio inatteso, intraprende un percorso che coinvolge la sua famiglia e l'intera comunità, tra fede, ricordi e ricerca della verità.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209003200 +0000" stop="20261209020600 +0000" channel="Rai5.custom">
+    <title lang="it">God Bless Ozzy Osbourne</title>
+    <desc lang="it">Realizzato da una troupe che ha vissuto a fianco di Ozzy Osbourne per due anni, questo film offre uno sguardo a 360 gradi sul genio, la sregolatezza e capacità di redenzione del frontman dei Black Sabbath. Immagini live eroiche, backstage in puro stile rock and roll, interviste ad hoc di Sir Paul McCartney e Tommy Lee. Realizzato da una troupe che ha vissuto a fianco di Ozzy Osbourne per due anni, questo film offre uno sguardo a 360 gradi sul genio, la sregolatezza e capacità di redenzione del frontman dei Black Sabbath. Immagini live eroiche, backstage in puro stile rock and roll, interviste ad hoc di Sir Paul McCartney e Tommy Lee.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209020600 +0000" stop="20261209025700 +0000" channel="Rai5.custom">
+    <title lang="it">Overland</title>
+    <sub-title lang="it">Ecuador: dalle Ande all'Amazzonia - 20/08/2024</sub-title>
+    <desc lang="it">In questa puntata di "Il mondo con gli occhi di Overland", Filippo Tenti ci porta oltreoceano, alla scoperta dell'Ecuador. Un viaggio tra storia, cultura e biodiversità unica, da Quito alle profondità della foresta amazzonica, passando dalle vette andine. Il viaggio inizia a Quito, la capitale più alta al mondo, famosa per il suo centro storico dichiarato Patrimonio dell'Umanità dall'UNESCO. Con le sue influenze coloniali e moderne, Quito offre un affascinante mix di architetture spagnole e miti locali. Ci dirigiamo poi verso il vulcano Cotopaxi, uno dei più alti e attivi del mondo. Esploriamo le eruzioni storiche e la bellezza naturale del Parco Nazionale Cotopaxi, abitato da una varietà di fauna incredibile per l'altitudine, quali puma, condor e cavalli selvaggi. Il viaggio è costellato di incontri e piacevoli scoperte. La nostra avventura continua nella foresta amazzonica ecuadoriana, una delle aree con la maggiore biodiversità del pianeta. Guidati da un indigeno locale, Filippo scopre piante uniche come la "Palma che cammina" e le "formiche al limone" e naviga su zattere di balsa in uno degli ecosistemi più ricchi al mondo. In questa puntata di \"Il mondo con gli occhi di Overland\.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209025700 +0000" stop="20261209034300 +0000" channel="Rai5.custom">
+    <title lang="it">Arabesque</title>
+    <sub-title lang="it">Bolero, Three Preludes, Nuova Creazione - Teatro di San Carlo. Napoli</sub-title>
+    <desc lang="it">Tre linguaggi coreografici diversi si incontrano sul palcoscenico del San Carlo. Il rito ipnotico del Boléro di Maurice Béjart, l'eleganza neoclassica di Three Preludes di Ben Stevenson e la fisicità della Nuova Creazione di Garrett Smith mostrano tre modi profondamente differenti di utilizzare il corpo.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209034300 +0000" stop="20261209040300 +0000" channel="Rai5.custom">
+    <title lang="it">Geo</title>
+    <sub-title lang="it">Piana degli albanesi - 30/04/2021</sub-title>
+    <desc lang="it">Il documentario racconta il legame profondo tra la comunità e il territorio, tra paesaggi, artigianato e memoria dove il cannolo diventa simbolo di una tradizione dolciaria profondamente legata alla cultura arbëreshë. Un viaggio alla scoperta di una Sicilia dove le radici albanesi continuano a vivere nel presente. Il documentario racconta il legame profondo tra la comunità e il territorio, tra paesaggi, artigianato e memoria dove il cannolo diventa simbolo di una tradizione dolciaria profondamente legata alla cultura arbëreshë. Un viaggio alla scoperta di una Sicilia dove le radici albanesi continuano a vivere nel presente.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209040300 +0000" stop="20261209050000 +0000" channel="Rai5.custom">
+    <title lang="it">La caccia (Doc)</title>
+    <sub-title lang="it">La sfida più ardua</sub-title>
+    <desc lang="it">In natura, la lotta tra predatore e preda è un evento decisivo. La sfida più ardua rivela la straordinaria varietà di tecniche impiegate dai predatori per catturare la loro preda, da un leopardo che sfrutta appieno la propria capacità di passare inosservato per inseguire un impala in pieno giorno ai licaoni, la cui tattica è quella di logorare la preda sulle lunghe distanze; dai coccodrilli del Nilo, i predatori più pazienti del pianeta, alle Orche, che fanno ricorso al lavoro di squadra e all'intelligenza per poter affrontare le megattere. Nonostante tutte queste strategie raffinate, l'esito è tutt'altro che scontato. Sorprendentemente la maggior parte dei predatori, il più delle volte, fallisce nell'impresa.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209050000 +0000" stop="20261209050600 +0000" channel="Rai5.custom">
+    <title lang="it">Poke Stories</title>
+    <sub-title lang="it">Abbazia di San Galgano</sub-title>
+    <desc lang="it">Giorgio Pasotti racconta la storia dell'Abbazia di San Galgano (Chiusdino, Siena), uno dei siti più affascinanti del Medioevo italiano. Si parte dalla sua caratteristica più celebre: l'assenza del tetto, che trasforma la navata in una cattedrale a cielo aperto dove le pareti sembrano incorniciare l'infinito. Viene rievocata la storia di Galgano Guidotti, il cavaliere che, abbandonata la vita mondana e bellicosa, infisse la sua spada nel terreno (nella vicina Rotonda di Montesiepi) come segno di pace e conversione, trasformandola in una croce. Giorgio Pasotti racconta la storia dell'Abbazia di San Galgano (Chiusdino, Siena), uno dei siti più affascinanti del Medioevo italiano. Si parte dalla sua caratteristica più celebre: l'assenza del tetto, che trasforma la navata in una cattedrale a cielo aperto dove le pareti sembrano incorniciare l'infinito. Viene rievocata la storia di Galgano Guidotti, il cavaliere che, abbandonata la vita mondana e bellicosa, infisse la sua spada nel terreno (nella vicina Rotonda di Montesiepi) come segno di pace e conversione, trasformandola in una croce.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209050600 +0000" stop="20261209054500 +0000" channel="Rai5.custom">
+    <title lang="it">I Luoghi della Scienza</title>
+    <sub-title lang="it">Alla ricerca della Biodiversità</sub-title>
+    <desc lang="it">In questa puntata dedicata alla biodiversità, cominciamo con il conoscere il nostro patrimonio marino e terrestre costiero visitando l'Area Marina Protetta di Punta Campanella in Campania. Lo facciamo attraverso il racconto del Direttore, Alberico Simioli, del biologo marino dell'area marina, Domenico Sgambati, e del botanico ambientale e docente all'Università di Napoli Federico II, Veronica De Micco. Per analizzare la biodiversità delle specie selvatiche andiamo poi in Sardegna, a Bonassai in provincia di Sassari, dove incontriamo Marco Roberto Muzzeddu, veterinario di Agenzia Forestas, che ci racconta l'attività del Centro Allevamento e Recupero Fauna Selvatica. Ancora in Sardegna, ma questa volta nel territorio di Bosa, in provincia di Oristano, scopriamo infine come l'Istituto Superiore per la Protezione e la Ricerca Ambientale porta avanti, insieme a diversi partner, tra cui Grefa e Forestas, il progetto "Aquila a-Life" per la reintroduzione in Sardegna dell'aquila di Bonelli. In questa puntata dedicata alla biodiversità, cominciamo con il conoscere il nostro patrimonio marino e terrestre costiero visitando l'Area Marina Protetta di Punta Campanella in Campania. Lo facciamo attraverso il racconto del Direttore, Alberico Simioli, del biologo marino dell'area marina, Domenico Sgambati, e del botanico ambientale e docente all'Università di Napoli Federico II, Veronica De Micco. Per analizzare la biodiversità delle specie selvatiche andiamo poi in Sardegna, a Bonassai in provincia di Sassari, dove incontriamo Marco Roberto Muzzeddu, veterinario di Agenzia Forestas, che ci racconta l'attività del Centro Allevamento e Recupero Fauna Selvatica. Ancora in Sardegna, ma questa volta nel territorio di Bosa, in provincia di Oristano, scopriamo infine come l'Istituto Superiore per la Protezione e la Ricerca Ambientale porta avanti, insieme a diversi partner, tra cui Grefa e Forestas, il progetto \"Aquila a-Life\" per la reintroduzione in Sardegna dell'aquila di Bonelli.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209054500 +0000" stop="20261209061400 +0000" channel="Rai5.custom">
+    <title lang="it">Un giorno per</title>
+    <sub-title lang="it">Un giorno per... la consapevolezza del rischio tsunami</sub-title>
+    <desc lang="it">Nel 2004 nell'Oceano Indiano non esisteva ancora un sistema di allarme tsunami. Il 26 dicembre di quell'anno, il sud-est asiatico fu colpito da uno dei più catastrofici maremoti della storia, che in poche ore raggiunse le coste dell'Africa orientale, causando più di 230 mila morti. - 2024 ITA.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209061400 +0000" stop="20261209070500 +0000" channel="Rai5.custom">
+    <title lang="it">Overland</title>
+    <sub-title lang="it">Ecuador: dalle Ande all'Amazzonia - 20/08/2024</sub-title>
+    <desc lang="it">In questa puntata di "Il mondo con gli occhi di Overland", Filippo Tenti ci porta oltreoceano, alla scoperta dell'Ecuador. Un viaggio tra storia, cultura e biodiversità unica, da Quito alle profondità della foresta amazzonica, passando dalle vette andine. Il viaggio inizia a Quito, la capitale più alta al mondo, famosa per il suo centro storico dichiarato Patrimonio dell'Umanità dall'UNESCO. Con le sue influenze coloniali e moderne, Quito offre un affascinante mix di architetture spagnole e miti locali. Ci dirigiamo poi verso il vulcano Cotopaxi, uno dei più alti e attivi del mondo. Esploriamo le eruzioni storiche e la bellezza naturale del Parco Nazionale Cotopaxi, abitato da una varietà di fauna incredibile per l'altitudine, quali puma, condor e cavalli selvaggi. Il viaggio è costellato di incontri e piacevoli scoperte. La nostra avventura continua nella foresta amazzonica ecuadoriana, una delle aree con la maggiore biodiversità del pianeta. Guidati da un indigeno locale, Filippo scopre piante uniche come la "Palma che cammina" e le "formiche al limone" e naviga su zattere di balsa in uno degli ecosistemi più ricchi al mondo. In questa puntata di \"Il mondo con gli occhi di Overland\.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209070500 +0000" stop="20261209070900 +0000" channel="Rai5.custom">
+    <title lang="it">Evolution - Il viaggio di Darwin</title>
+    <desc lang="it">In questa puntata "Antilopi - Le eroine silenziose della pianura" e "La Caccia - Ep.01: La sfida più ardua" - 2026 ITA.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209070900 +0000" stop="20261209080100 +0000" channel="Rai5.custom">
+    <title lang="it">Evolution - Il viaggio di Darwin</title>
+    <desc lang="it">Nel mondo esistono oltre 90 specie di antilopi. Alcune piccole come un gatto domestico, come il dik-dik, altre grandi come l'eland, che supera i 500 kg di peso. Sono presenti dalle pianure della Mongolia fino al Capo del Sudafrica. Ovunque si trovino, questi animali straordinari, sono le eroine silenziose della natura. Nel mondo esistono oltre 90 specie di antilopi. Alcune piccole come un gatto domestico, come il dik-dik, altre grandi come l'eland, che supera i 500 kg di peso. Sono presenti dalle pianure della Mongolia fino al Capo del Sudafrica. Ovunque si trovino, questi animali straordinari, sono le eroine silenziose della natura.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209080100 +0000" stop="20261209084900 +0000" channel="Rai5.custom">
+    <title lang="it">La caccia (Doc)</title>
+    <sub-title lang="it">La sfida più ardua</sub-title>
+    <desc lang="it">In natura, la lotta tra predatore e preda è un evento decisivo. La sfida più ardua rivela la straordinaria varietà di tecniche impiegate dai predatori per catturare la loro preda, da un leopardo che sfrutta appieno la propria capacità di passare inosservato per inseguire un impala in pieno giorno ai licaoni, la cui tattica è quella di logorare la preda sulle lunghe distanze; dai coccodrilli del Nilo, i predatori più pazienti del pianeta, alle Orche, che fanno ricorso al lavoro di squadra e all'intelligenza per poter affrontare le megattere. Nonostante tutte queste strategie raffinate, l'esito è tutt'altro che scontato. Sorprendentemente la maggior parte dei predatori, il più delle volte, fallisce nell'impresa.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209084900 +0000" stop="20261209085300 +0000" channel="Rai5.custom">
+    <title lang="it">Appuntamento al cinema</title>
+    <desc lang="it">Rubrica per la promozione della cultura cinematografica in Italia.. - 2026 ITA.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209085300 +0000" stop="20261209095900 +0000" channel="Rai5.custom">
+    <title lang="it">Touch Sky. Carte, mappe, atlanti stellari</title>
+    <sub-title lang="it">Touch Sky. Carte, mappe, atlanti stellari</sub-title>
+    <desc lang="it">Alla scoperta dei rari atlanti celesti, delle cartografie lunari e di quelle del Sistema solare, custoditi presso gli Osservatori INAF. Un viaggio fatto insieme alle persone che li preservano e contribuiscono alla loro valorizzazione, per raccontare il contributo italiano alla visione e alla conoscenza del cosmo. Alla scoperta dei rari atlanti celesti, delle cartografie lunari e di quelle del Sistema solare, custoditi presso gli Osservatori INAF. Un viaggio fatto insieme alle persone che li preservano e contribuiscono alla loro valorizzazione, per raccontare il contributo italiano alla visione e alla conoscenza del cosmo.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209095900 +0000" stop="20261209121900 +0000" channel="Rai5.custom">
+    <title lang="it">Geo</title>
+    <sub-title lang="it">Puntata del 02/12/2026</sub-title>
+    <desc lang="it">Sveva Sagramola ed Emanuele Biggi raccontano le persone, le meraviglie e le fragilità del nostro pianeta, grazie agli esperti in studio e i grandi documentari di "Geo. Sveva Sagramola ed Emanuele Biggi raccontano le persone, le meraviglie e le fragilità del nostro pianeta, grazie agli esperti in studio e i grandi documentari di \"Geo\".</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209121900 +0000" stop="20261209124500 +0000" channel="Rai5.custom">
+    <title lang="it">Geo</title>
+    <sub-title lang="it">La masseria - 25/05/2022</sub-title>
+    <desc lang="it">Viaggio in Puglia alla scoperta delle masserie. Sono per lo più conosciute come casali pieni di fascino, ideali per soggiorni turistici, eppure le masserie hanno una tradizione agricola molto antica, fortemente legata all'identità del territorio. Di Elfriede Gaeng.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209124500 +0000" stop="20261209124600 +0000" channel="Rai5.custom">
+    <title lang="it">Geo</title>
+    <sub-title lang="it">Le quattro province - 04/04/2022</sub-title>
+    <desc lang="it">Una porzione di Appennino fatto di versanti costellati da pascoli e boschi immacolati e i cui abitanti, a dispetto del frazionamento amministrativo che la divide in quattro province di quattro regioni confinanti (Alessandria, Genova, Pavia e Piacenza), mantengono ancora oggi inalterata la propria peculiare identità, con usi e tradizioni comuni che ne caratterizzano da sempre la struttura sociale. Collante della straordinaria coesione di queste genti di montagna è la musica tradizionale, eseguita da tempo immemore a orecchio con piffero e fisarmonica, strumento quest'ultimo che da qualche decennio ha sostituito la cornamusa. Una porzione di Appennino fatto di versanti costellati da pascoli e boschi immacolati e i cui abitanti, a dispetto del frazionamento amministrativo che la divide in quattro province di quattro regioni confinanti (Alessandria, Genova, Pavia e Piacenza), mantengono ancora oggi inalterata la propria peculiare identità, con usi e tradizioni comuni che ne caratterizzano da sempre la struttura sociale. Collante della straordinaria coesione di queste genti di montagna è la musica tradizionale, eseguita da tempo immemore a orecchio con piffero e fisarmonica, strumento quest'ultimo che da qualche decennio ha sostituito la cornamusa.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209124600 +0000" stop="20261209132100 +0000" channel="Rai5.custom">
+    <title lang="it">Le Quattro Province</title>
+    <sub-title lang="it">Le quattro province - 04/04/2022</sub-title>
+    <desc lang="it">Una porzione di Appennino fatto di versanti costellati da pascoli e boschi immacolati e i cui abitanti, a dispetto del frazionamento amministrativo che la divide in quattro province di quattro regioni confinanti (Alessandria, Genova, Pavia e Piacenza), mantengono ancora oggi inalterata la propria peculiare identità, con usi e tradizioni comuni che ne caratterizzano da sempre la struttura sociale. Collante della straordinaria coesione di queste genti di montagna è la musica tradizionale, eseguita da tempo immemore a orecchio con piffero e fisarmonica, strumento quest'ultimo che da qualche decennio ha sostituito la cornamusa. Una porzione di Appennino fatto di versanti costellati da pascoli e boschi immacolati e i cui abitanti, a dispetto del frazionamento amministrativo che la divide in quattro province di quattro regioni confinanti (Alessandria, Genova, Pavia e Piacenza), mantengono ancora oggi inalterata la propria peculiare identità, con usi e tradizioni comuni che ne caratterizzano da sempre la struttura sociale. Collante della straordinaria coesione di queste genti di montagna è la musica tradizionale, eseguita da tempo immemore a orecchio con piffero e fisarmonica, strumento quest'ultimo che da qualche decennio ha sostituito la cornamusa.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209132100 +0000" stop="20261209141200 +0000" channel="Rai5.custom">
+    <title lang="it">Overland</title>
+    <sub-title lang="it">Ecuador: dalle Ande all'Amazzonia - 20/08/2024</sub-title>
+    <desc lang="it">In questa puntata di "Il mondo con gli occhi di Overland", Filippo Tenti ci porta oltreoceano, alla scoperta dell'Ecuador. Un viaggio tra storia, cultura e biodiversità unica, da Quito alle profondità della foresta amazzonica, passando dalle vette andine. Il viaggio inizia a Quito, la capitale più alta al mondo, famosa per il suo centro storico dichiarato Patrimonio dell'Umanità dall'UNESCO. Con le sue influenze coloniali e moderne, Quito offre un affascinante mix di architetture spagnole e miti locali. Ci dirigiamo poi verso il vulcano Cotopaxi, uno dei più alti e attivi del mondo. Esploriamo le eruzioni storiche e la bellezza naturale del Parco Nazionale Cotopaxi, abitato da una varietà di fauna incredibile per l'altitudine, quali puma, condor e cavalli selvaggi. Il viaggio è costellato di incontri e piacevoli scoperte. La nostra avventura continua nella foresta amazzonica ecuadoriana, una delle aree con la maggiore biodiversità del pianeta. Guidati da un indigeno locale, Filippo scopre piante uniche come la "Palma che cammina" e le "formiche al limone" e naviga su zattere di balsa in uno degli ecosistemi più ricchi al mondo. In questa puntata di \"Il mondo con gli occhi di Overland\.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209141200 +0000" stop="20261209141500 +0000" channel="Rai5.custom">
+    <title lang="it">Evolution - Il viaggio di Darwin</title>
+    <desc lang="it">Evolution - Il viaggio di Darwin Puntata 57 - RUBRICA - In questa puntata "Paradisi da salvare - Ep.10: Pantanal, il Brasile Selvaggio" e "La Caccia - Ep.02: Prigionieri delle stagioni" - 2026 ITA.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209141500 +0000" stop="20261209151000 +0000" channel="Rai5.custom">
+    <title lang="it">Paradisi da salvare</title>
+    <sub-title lang="it">Pantanal, il Brasile Selvaggio</sub-title>
+    <desc lang="it">Il Pantanal, la più grande zona umida del Brasile è un santuario per giaguari, rettili, tapiri e molte specie di uccelli. Salvare questo ecosistema unico nel suo genere e le sue specie, minacciato dai continui incendi boschivi e dallo sviluppo intensivo di agricoltura e allevamento, sta diventando una questione urgente. Il Pantanal, la più grande zona umida del Brasile è un santuario per giaguari, rettili, tapiri e molte specie di uccelli. Salvare questo ecosistema unico nel suo genere e le sue specie, minacciato dai continui incendi boschivi e dallo sviluppo intensivo di agricoltura e allevamento, sta diventando una questione urgente.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209151000 +0000" stop="20261209160200 +0000" channel="Rai5.custom">
+    <title lang="it">La caccia (Doc)</title>
+    <sub-title lang="it">Prigionieri delle stagioni</sub-title>
+    <desc lang="it">Per un predatore, il cambiamento stagionale rappresenta un problema. Tutti i parametri della caccia, ossia le condizioni, le strategie, la preda stessa, cambiano con il mutare delle stagioni. L'unica possibilità per i maggiori predatori dell'Artico, come il lupo, la volpe artica e l'orso polare, è quella di adattarsi continuamente al mondo che cambia, sfruttando i tempi dell'abbondanza e tollerando quelli di magra.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209160200 +0000" stop="20261209173600 +0000" channel="Rai5.custom">
+    <title lang="it">Brotherhood (2021)</title>
+    <desc lang="it">Jabir, Usama e Useir, tre giovani fratelli bosniaci, figli di un severo predicatore islamico radicale, sono lasciati a se stessi dopo che il padre, di ritorno dalla Siria, viene condannato a due anni di carcere per terrorismo. Dovranno badare alla casa, prendersi cura di un gregge di pecore, studiare. Jabir, Usama e Useir, tre giovani fratelli bosniaci, figli di un severo predicatore islamico radicale, sono lasciati a se stessi dopo che il padre, di ritorno dalla Siria, viene condannato a due anni di carcere per terrorismo. Dovranno badare alla casa, prendersi cura di un gregge di pecore, studiare.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209173600 +0000" stop="20261209184100 +0000" channel="Rai5.custom">
+    <title lang="it">Decades Rock: Pretenders &amp; Friends</title>
+    <desc lang="it">Concerto dei Pretenders, capitanati dalla intramontabile Chrissie Hynde, con ospiti speciali: Iggy Pop, Shirley Manson (Garbage) e i Kings of Leon. In scaletta tutti I più celebri brani della band: "Brass In Pocket", "Back On The Chain Gang" e "Middle Of The Road. Concerto dei Pretenders, capitanati dalla intramontabile Chrissie Hynde, con ospiti speciali: Iggy Pop, Shirley Manson (Garbage) e i Kings of Leon. In scaletta tutti I più celebri brani della band: \"Brass In Pocket\.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209184100 +0000" stop="20261209184300 +0000" channel="Rai5.custom">
+    <title lang="it">RaiNews</title>
+    <desc lang="it">NOTIZIARIO - Cronaca, politica, economia, cultura, spettacolo e sport dall'Italia e dal mondo. I fatti del giorno in tre minuti a cura di Rai News, il canale all news della Rai.. - 2026 ITA.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209184300 +0000" stop="20261209192700 +0000" channel="Rai5.custom">
+    <title lang="it">Arabesque</title>
+    <sub-title lang="it">Ceneri, Doppiogioco - Teatro Municipale valli. Reggio Emilia</sub-title>
+    <desc lang="it">Al Teatro Valli, Aterballetto presenta in prima assoluta due nuove creazioni che interrogano le relazioni tra individuo e comunità. In Ceneri, Marcos Morau parte da Le ceneri di Gramsci di Giovanna Marini per costruire, attraverso sedici danzatori, un paesaggio umano sul senso contemporaneo di appartenenza e ... - 2026 ITA.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209192700 +0000" stop="20261209201900 +0000" channel="Rai5.custom">
+    <title lang="it">Overland</title>
+    <sub-title lang="it">Ecuador: meraviglie naturali e tradizioni ancestrali - 27/08/2024</sub-title>
+    <desc lang="it">Nel settimo episodio ci immergiamo nella foresta pluviale dell'Amazzonia ecuadoriana, un ecosistema ricco di biodiversità e meraviglie naturali. Esploriamo l'Oriente Amazzonico, la regione amazzonica ecuadoriana, vasta e quasi incontaminata, dimora di una varietà di specie animali e vegetali uniche. Visitiamo un centro di recupero e riabilitazione per animali esotici, dove i volontari lavorano instancabilmente per salvare e curare animali vittime del traffico illegale. La nostra guida indigena condivide la sua vasta conoscenza della flora e della fauna locali, e l'importanza di preservare la cultura e le tradizioni del suo popolo, la lingua quichua e altre abilità ancestrali. L'incontro con uno sciamano ci offre uno sguardo profondo sui rituali di purificazione e la medicina tradizionale. Scopriamo il processo di coltivazione e fermentazione del cacao, apprezzando la qualità del pregiato cacao bianco ecuadoriano in una piantagione a conduzione familiare nel cuore della foresta. Nel settimo episodio ci immergiamo nella foresta pluviale dell'Amazzonia ecuadoriana, un ecosistema ricco di biodiversità e meraviglie naturali. Esploriamo l'Oriente Amazzonico, la regione amazzonica ecuadoriana, vasta e quasi incontaminata, dimora di una varietà di specie animali e vegetali uniche. Visitiamo un centro di recupero e riabilitazione per animali esotici, dove i volontari lavorano instancabilmente per salvare e curare animali vittime del traffico illegale. La nostra guida indigena condivide la sua vasta conoscenza della flora e della fauna locali, e l'importanza di preservare la cultura e le tradizioni del suo popolo, la lingua quichua e altre abilità ancestrali. L'incontro con uno sciamano ci offre uno sguardo profondo sui rituali di purificazione e la medicina tradizionale. Scopriamo il processo di coltivazione e fermentazione del cacao, apprezzando la qualità del pregiato cacao bianco ecuadoriano in una piantagione a conduzione familiare nel cuore della foresta.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209201900 +0000" stop="20261209224300 +0000" channel="Rai5.custom">
+    <title lang="it">Sapiens - Un solo pianeta</title>
+    <sub-title lang="it">Italia, la fragile bellezza - 31/10/2026</sub-title>
+    <desc lang="it">Sessant'anni fa il cielo sopra Firenze si è tramutato in fango sommergendo palazzi, chiese, opere d'arte, libri e monumenti: quante possibilità ci sono che accada di nuovo? L'Italia vanta il record europeo di frane, ma non quello della prevenzione: perché si costruisce così tanto nelle aree vulnerabili? L'Italia è geologicamente attiva, ma gli italiani hanno memoria corta: perché non si fa pianificazione territoriale? Perché sono consentiti i condoni edilizi? Chi deve pagare il conto dei danni della crisi climatica, i comuni cittadini o le compagnie petrolifere? Le alluvioni e le frane hanno una memoria, l'uomo no. In un Paese come l'Italia molto esposto al rischio idrogeologico e alle inondazioni intervenire a catastrofe avvenuta è l'inevitabile conseguenza di una prevenzione mancata. Tappa quindi a Firenze, sessant'anni dopo l'alluvione del 1966 e a Niscemi a pochi mesi dalla frana che l'ha colpita, per capire quanto i Sapiens abbiano fatto tesoro dell'esperienza mettendo in sicurezza il loro territorio. Sessant'anni fa il cielo sopra Firenze si è tramutato in fango sommergendo palazzi, chiese, opere d'arte, libri e monumenti: quante possibilità ci sono che accada di nuovo? L'Italia vanta il record europeo di frane, ma non quello della prevenzione: perché si costruisce così tanto nelle aree vulnerabili? L'Italia è geologicamente attiva, ma gli italiani hanno memoria corta: perché non si fa pianificazione territoriale? Perché sono consentiti i condoni edilizi? Chi deve pagare il conto dei danni della crisi climatica, i comuni cittadini o le compagnie petrolifere? Le alluvioni e le frane hanno una memoria, l'uomo no. In un Paese come l'Italia molto esposto al rischio idrogeologico e alle inondazioni intervenire a catastrofe avvenuta è l'inevitabile conseguenza di una prevenzione mancata. Tappa quindi a Firenze, sessant'anni dopo l'alluvione del 1966 e a Niscemi a pochi mesi dalla frana che l'ha colpita, per capire quanto i Sapiens abbiano fatto tesoro dell'esperienza mettendo in sicurezza il loro territorio.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209224300 +0000" stop="20261209233900 +0000" channel="Rai5.custom">
+    <title lang="it">Bob Marley. La leggenda del reggae</title>
+    <desc lang="it">Il racconto dei momenti chiave della vita di Bob Marley, attraverso filmati d'archivio, performance, e testimonianze di artisti internazionali. A oltre quarant'anni dalla sua morte, Bob Marley è celebrato in ogni angolo del mondo, a volte ricordato come un profeta. Il racconto dei momenti chiave della vita di Bob Marley, attraverso filmati d'archivio, performance, e testimonianze di artisti internazionali. A oltre quarant'anni dalla sua morte, Bob Marley è celebrato in ogni angolo del mondo, a volte ricordato come un profeta.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261209233900 +0000" stop="20261210011200 +0000" channel="Rai5.custom">
+    <title lang="it">David Bowie: Ziggy Stardust</title>
+    <desc lang="it">L'ultimo show in cui David Bowie impersona la figura dell'alieno Ziggy Stardust. Concerto registrato il 3 Luglio 1973 al Hammersmith Odeon di Londra per la regia di D.A. Pennebaker, rimissato da Bowie e Tony Visconti nel 1981. L'ultimo show in cui David Bowie impersona la figura dell'alieno Ziggy Stardust. Concerto registrato il 3 Luglio 1973 al Hammersmith Odeon di Londra per la regia di D.A. Pennebaker, rimissato da Bowie e Tony Visconti nel 1981.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210011200 +0000" stop="20261210020400 +0000" channel="Rai5.custom">
+    <title lang="it">Overland</title>
+    <sub-title lang="it">Ecuador: meraviglie naturali e tradizioni ancestrali - 27/08/2024</sub-title>
+    <desc lang="it">Nel settimo episodio ci immergiamo nella foresta pluviale dell'Amazzonia ecuadoriana, un ecosistema ricco di biodiversità e meraviglie naturali. Esploriamo l'Oriente Amazzonico, la regione amazzonica ecuadoriana, vasta e quasi incontaminata, dimora di una varietà di specie animali e vegetali uniche. Visitiamo un centro di recupero e riabilitazione per animali esotici, dove i volontari lavorano instancabilmente per salvare e curare animali vittime del traffico illegale. La nostra guida indigena condivide la sua vasta conoscenza della flora e della fauna locali, e l'importanza di preservare la cultura e le tradizioni del suo popolo, la lingua quichua e altre abilità ancestrali. L'incontro con uno sciamano ci offre uno sguardo profondo sui rituali di purificazione e la medicina tradizionale. Scopriamo il processo di coltivazione e fermentazione del cacao, apprezzando la qualità del pregiato cacao bianco ecuadoriano in una piantagione a conduzione familiare nel cuore della foresta. Nel settimo episodio ci immergiamo nella foresta pluviale dell'Amazzonia ecuadoriana, un ecosistema ricco di biodiversità e meraviglie naturali. Esploriamo l'Oriente Amazzonico, la regione amazzonica ecuadoriana, vasta e quasi incontaminata, dimora di una varietà di specie animali e vegetali uniche. Visitiamo un centro di recupero e riabilitazione per animali esotici, dove i volontari lavorano instancabilmente per salvare e curare animali vittime del traffico illegale. La nostra guida indigena condivide la sua vasta conoscenza della flora e della fauna locali, e l'importanza di preservare la cultura e le tradizioni del suo popolo, la lingua quichua e altre abilità ancestrali. L'incontro con uno sciamano ci offre uno sguardo profondo sui rituali di purificazione e la medicina tradizionale. Scopriamo il processo di coltivazione e fermentazione del cacao, apprezzando la qualità del pregiato cacao bianco ecuadoriano in una piantagione a conduzione familiare nel cuore della foresta.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210020400 +0000" stop="20261210030800 +0000" channel="Rai5.custom">
+    <title lang="it">Touch Sky. Carte, mappe, atlanti stellari</title>
+    <sub-title lang="it">Touch Sky. Carte, mappe, atlanti stellari</sub-title>
+    <desc lang="it">Alla scoperta dei rari atlanti celesti, delle cartografie lunari e di quelle del Sistema solare, custoditi presso gli Osservatori INAF. Un viaggio fatto insieme alle persone che li preservano e contribuiscono alla loro valorizzazione, per raccontare il contributo italiano alla visione e alla conoscenza del cosmo. Alla scoperta dei rari atlanti celesti, delle cartografie lunari e di quelle del Sistema solare, custoditi presso gli Osservatori INAF. Un viaggio fatto insieme alle persone che li preservano e contribuiscono alla loro valorizzazione, per raccontare il contributo italiano alla visione e alla conoscenza del cosmo.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210030800 +0000" stop="20261210034900 +0000" channel="Rai5.custom">
+    <title lang="it">Arabesque</title>
+    <sub-title lang="it">Ceneri, Doppiogioco - Teatro Municipale valli. Reggio Emilia</sub-title>
+    <desc lang="it">Al Teatro Valli, Aterballetto presenta in prima assoluta due nuove creazioni che interrogano le relazioni tra individuo e comunità. In Ceneri, Marcos Morau parte da Le ceneri di Gramsci di Giovanna Marini per costruire, attraverso sedici danzatori, un paesaggio umano sul senso contemporaneo di appartenenza e ... - 2026 ITA.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210034900 +0000" stop="20261210040400 +0000" channel="Rai5.custom">
+    <title lang="it">L'anice verde di Castignano</title>
+    <sub-title lang="it">Anice verde - 05/12/2023</sub-title>
+    <desc lang="it">Costruito sul più alto di cinque colli gemelli, circondato da suggestivi calanchi scoscesi, Castignano appare con il suo profilo inconfondibile: un paese a forma di piramide, sostenuto da un colossale muraglione, dominato da una torre romanica dalla cuspide svettante. La più antica testimonianza del suo passato è la "Stele di Castignano", rinvenuta nel suo territorio. Essa riporta un'iscrizione picena datata VI sec. a.C., la quale costituisce uno dei pezzi più pregiati del Museo Archeologico di Ascoli Piceno, dove è conservata. Castignano è nota in Italia e nel mondo oltre che per la Stele anche per la produzione di una semenza particolarmente apprezzata l'anice . L'orgoglio, la proverbiale "cocciutagine castignanese" ha portato ad insistere ed a rilanciare la produzione di questa pianta. Costruito sul più alto di cinque colli gemelli, circondato da suggestivi calanchi scoscesi, Castignano appare con il suo profilo inconfondibile: un paese a forma di piramide, sostenuto da un colossale muraglione, dominato da una torre romanica dalla cuspide svettante. La più antica testimonianza del suo passato è la \"Stele di Castignano\.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210040400 +0000" stop="20261210050000 +0000" channel="Rai5.custom">
+    <title lang="it">La caccia (Doc)</title>
+    <sub-title lang="it">Prigionieri delle stagioni</sub-title>
+    <desc lang="it">Per un predatore, il cambiamento stagionale rappresenta un problema. Tutti i parametri della caccia, ossia le condizioni, le strategie, la preda stessa, cambiano con il mutare delle stagioni. L'unica possibilità per i maggiori predatori dell'Artico, come il lupo, la volpe artica e l'orso polare, è quella di adattarsi continuamente al mondo che cambia, sfruttando i tempi dell'abbondanza e tollerando quelli di magra.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210050000 +0000" stop="20261210060500 +0000" channel="Rai5.custom">
+    <title lang="it">Touch Sky. Carte, mappe, atlanti stellari</title>
+    <sub-title lang="it">Touch Sky. Carte, mappe, atlanti stellari</sub-title>
+    <desc lang="it">Alla scoperta dei rari atlanti celesti, delle cartografie lunari e di quelle del Sistema solare, custoditi presso gli Osservatori INAF. Un viaggio fatto insieme alle persone che li preservano e contribuiscono alla loro valorizzazione, per raccontare il contributo italiano alla visione e alla conoscenza del cosmo. Alla scoperta dei rari atlanti celesti, delle cartografie lunari e di quelle del Sistema solare, custoditi presso gli Osservatori INAF. Un viaggio fatto insieme alle persone che li preservano e contribuiscono alla loro valorizzazione, per raccontare il contributo italiano alla visione e alla conoscenza del cosmo.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210060500 +0000" stop="20261210063600 +0000" channel="Rai5.custom">
+    <title lang="it">Un giorno per</title>
+    <sub-title lang="it">La televisione</sub-title>
+    <desc lang="it">Nel 1996 l'Onu ha promosso la giornata Mondiale della Televisione per il suo essere simbolo di connessione e positiva globalizzazione della comunità.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210063600 +0000" stop="20261210072800 +0000" channel="Rai5.custom">
+    <title lang="it">Overland</title>
+    <sub-title lang="it">Ecuador: meraviglie naturali e tradizioni ancestrali - 27/08/2024</sub-title>
+    <desc lang="it">Nel settimo episodio ci immergiamo nella foresta pluviale dell'Amazzonia ecuadoriana, un ecosistema ricco di biodiversità e meraviglie naturali. Esploriamo l'Oriente Amazzonico, la regione amazzonica ecuadoriana, vasta e quasi incontaminata, dimora di una varietà di specie animali e vegetali uniche. Visitiamo un centro di recupero e riabilitazione per animali esotici, dove i volontari lavorano instancabilmente per salvare e curare animali vittime del traffico illegale. La nostra guida indigena condivide la sua vasta conoscenza della flora e della fauna locali, e l'importanza di preservare la cultura e le tradizioni del suo popolo, la lingua quichua e altre abilità ancestrali. L'incontro con uno sciamano ci offre uno sguardo profondo sui rituali di purificazione e la medicina tradizionale. Scopriamo il processo di coltivazione e fermentazione del cacao, apprezzando la qualità del pregiato cacao bianco ecuadoriano in una piantagione a conduzione familiare nel cuore della foresta. Nel settimo episodio ci immergiamo nella foresta pluviale dell'Amazzonia ecuadoriana, un ecosistema ricco di biodiversità e meraviglie naturali. Esploriamo l'Oriente Amazzonico, la regione amazzonica ecuadoriana, vasta e quasi incontaminata, dimora di una varietà di specie animali e vegetali uniche. Visitiamo un centro di recupero e riabilitazione per animali esotici, dove i volontari lavorano instancabilmente per salvare e curare animali vittime del traffico illegale. La nostra guida indigena condivide la sua vasta conoscenza della flora e della fauna locali, e l'importanza di preservare la cultura e le tradizioni del suo popolo, la lingua quichua e altre abilità ancestrali. L'incontro con uno sciamano ci offre uno sguardo profondo sui rituali di purificazione e la medicina tradizionale. Scopriamo il processo di coltivazione e fermentazione del cacao, apprezzando la qualità del pregiato cacao bianco ecuadoriano in una piantagione a conduzione familiare nel cuore della foresta.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210072800 +0000" stop="20261210073100 +0000" channel="Rai5.custom">
+    <title lang="it">Evolution - Il viaggio di Darwin</title>
+    <desc lang="it">Evolution - Il viaggio di Darwin Puntata 57 - RUBRICA - In questa puntata "Paradisi da salvare - Ep.10: Pantanal, il Brasile Selvaggio" e "La Caccia - Ep.02: Prigionieri delle stagioni" - 2026 ITA.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210073100 +0000" stop="20261210082400 +0000" channel="Rai5.custom">
+    <title lang="it">Paradisi da salvare</title>
+    <sub-title lang="it">Pantanal, il Brasile Selvaggio</sub-title>
+    <desc lang="it">Il Pantanal, la più grande zona umida del Brasile è un santuario per giaguari, rettili, tapiri e molte specie di uccelli. Salvare questo ecosistema unico nel suo genere e le sue specie, minacciato dai continui incendi boschivi e dallo sviluppo intensivo di agricoltura e allevamento, sta diventando una questione urgente. Il Pantanal, la più grande zona umida del Brasile è un santuario per giaguari, rettili, tapiri e molte specie di uccelli. Salvare questo ecosistema unico nel suo genere e le sue specie, minacciato dai continui incendi boschivi e dallo sviluppo intensivo di agricoltura e allevamento, sta diventando una questione urgente.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210082400 +0000" stop="20261210091200 +0000" channel="Rai5.custom">
+    <title lang="it">La caccia (Doc)</title>
+    <sub-title lang="it">Prigionieri delle stagioni</sub-title>
+    <desc lang="it">Per un predatore, il cambiamento stagionale rappresenta un problema. Tutti i parametri della caccia, ossia le condizioni, le strategie, la preda stessa, cambiano con il mutare delle stagioni. L'unica possibilità per i maggiori predatori dell'Artico, come il lupo, la volpe artica e l'orso polare, è quella di adattarsi continuamente al mondo che cambia, sfruttando i tempi dell'abbondanza e tollerando quelli di magra.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210091200 +0000" stop="20261210091700 +0000" channel="Rai5.custom">
+    <title lang="it">Appuntamento al cinema</title>
+    <desc lang="it">Rubrica per la promozione della cultura cinematografica in Italia.. - 2026 ITA.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210091700 +0000" stop="20261210094900 +0000" channel="Rai5.custom">
+    <title lang="it">ECCE OPERA - Diritti Umani e Teatro</title>
+    <desc lang="it">Nella Giornata dei Diritti Umani, le quattro opere del Festival Verismo messe in scena dal Teatro Regio di Torino - Cavalleria rusticana e Iris di Pietro Mascagni, La bohème e Pagliacci di Ruggero Leoncavallo - diventano occasione di dialogo per parlare dei diritti del popolo con i giovani. Regia di Barbara Napolitano - 2026 ITA.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210094900 +0000" stop="20261210122000 +0000" channel="Rai5.custom">
+    <title lang="it">Geo</title>
+    <sub-title lang="it">Puntata del 03/12/2026</sub-title>
+    <desc lang="it">Sveva Sagramola ed Emanuele Biggi raccontano le persone, le meraviglie e le fragilità del nostro pianeta, grazie agli esperti in studio e i grandi documentari di "Geo. Sveva Sagramola ed Emanuele Biggi raccontano le persone, le meraviglie e le fragilità del nostro pianeta, grazie agli esperti in studio e i grandi documentari di \"Geo\".</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210122000 +0000" stop="20261210124600 +0000" channel="Rai5.custom">
+    <title lang="it">Geo</title>
+    <sub-title lang="it">I Percebes e la Galizia</sub-title>
+    <desc lang="it">I Percebes sono dei crostacei che vivono sulle coste oceaniche aggrappati alle rocce. Poco conosciuti al di fuori della Spagna sono una prelibatezza per i Galieghi e gli spagnoli in genere. Di Mario Gianni.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210124600 +0000" stop="20261210132000 +0000" channel="Rai5.custom">
+    <title lang="it">Fano tra terra e mare</title>
+    <sub-title lang="it">Fano tra terra e mare - 04/04/2023</sub-title>
+    <desc lang="it">Fano rappresenta in maniera esemplare la fusione di due culture differenti ma qui diventate complementari: quella del mare che ha contraddistinto la sua storia secolare; e quella di una terra feconda, laboriosa e intraprendente nella quale il cibo è considerato ancora un atto agricolo e l'agricoltura è un atto d'amore. Fano rappresenta in maniera esemplare la fusione di due culture differenti ma qui diventate complementari: quella del mare che ha contraddistinto la sua storia secolare; e quella di una terra feconda, laboriosa e intraprendente nella quale il cibo è considerato ancora un atto agricolo e l'agricoltura è un atto d'amore.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210132000 +0000" stop="20261210141100 +0000" channel="Rai5.custom">
+    <title lang="it">Overland</title>
+    <sub-title lang="it">Ecuador: meraviglie naturali e tradizioni ancestrali - 27/08/2024</sub-title>
+    <desc lang="it">Nel settimo episodio ci immergiamo nella foresta pluviale dell'Amazzonia ecuadoriana, un ecosistema ricco di biodiversità e meraviglie naturali. Esploriamo l'Oriente Amazzonico, la regione amazzonica ecuadoriana, vasta e quasi incontaminata, dimora di una varietà di specie animali e vegetali uniche. Visitiamo un centro di recupero e riabilitazione per animali esotici, dove i volontari lavorano instancabilmente per salvare e curare animali vittime del traffico illegale. La nostra guida indigena condivide la sua vasta conoscenza della flora e della fauna locali, e l'importanza di preservare la cultura e le tradizioni del suo popolo, la lingua quichua e altre abilità ancestrali. L'incontro con uno sciamano ci offre uno sguardo profondo sui rituali di purificazione e la medicina tradizionale. Scopriamo il processo di coltivazione e fermentazione del cacao, apprezzando la qualità del pregiato cacao bianco ecuadoriano in una piantagione a conduzione familiare nel cuore della foresta. Nel settimo episodio ci immergiamo nella foresta pluviale dell'Amazzonia ecuadoriana, un ecosistema ricco di biodiversità e meraviglie naturali. Esploriamo l'Oriente Amazzonico, la regione amazzonica ecuadoriana, vasta e quasi incontaminata, dimora di una varietà di specie animali e vegetali uniche. Visitiamo un centro di recupero e riabilitazione per animali esotici, dove i volontari lavorano instancabilmente per salvare e curare animali vittime del traffico illegale. La nostra guida indigena condivide la sua vasta conoscenza della flora e della fauna locali, e l'importanza di preservare la cultura e le tradizioni del suo popolo, la lingua quichua e altre abilità ancestrali. L'incontro con uno sciamano ci offre uno sguardo profondo sui rituali di purificazione e la medicina tradizionale. Scopriamo il processo di coltivazione e fermentazione del cacao, apprezzando la qualità del pregiato cacao bianco ecuadoriano in una piantagione a conduzione familiare nel cuore della foresta.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210141100 +0000" stop="20261210141500 +0000" channel="Rai5.custom">
+    <title lang="it">Evolution - Il viaggio di Darwin</title>
+    <desc lang="it">Evolution - Il viaggio di Darwin Puntata 58 Prima Visione RAI - RUBRICA - In questa puntata "Paradisi da salvare - Ep.11: Canaima, gli Altipiani del Venezuela" e "La Caccia - Ep.03: Giocare a nascondino" - 2026 ITA.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210141500 +0000" stop="20261210150700 +0000" channel="Rai5.custom">
+    <title lang="it">Paradisi da salvare</title>
+    <sub-title lang="it">Canaima, gli Altipiani del Venezuela</sub-title>
+    <desc lang="it">A Sud del Venezuela, il Parco nazionale Canaima ospita un meraviglioso mix di ambienti naturali, tra foreste tropicali, aride savane e imponenti montagne dalla cima piatta. Purtroppo, però, l'estrazione mineraria illegale, alla periferia del parco, sta minacciando il fragile equilibrio di questo ecosistema. A Sud del Venezuela, il Parco nazionale Canaima ospita un meraviglioso mix di ambienti naturali, tra foreste tropicali, aride savane e imponenti montagne dalla cima piatta. Purtroppo, però, l'estrazione mineraria illegale, alla periferia del parco, sta minacciando il fragile equilibrio di questo ecosistema.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210150700 +0000" stop="20261210155700 +0000" channel="Rai5.custom">
+    <title lang="it">La caccia (Doc)</title>
+    <sub-title lang="it">Giocare a nascondino</sub-title>
+    <desc lang="it">In questa puntata seguiremo i vari predatori mentre cacciano nella foresta, un mondo tridimensionale denso e confuso, in cui il fatto stesso di individuare la preda è un'attività logorante. Il premio per chi vince a questo gioco è di enorme valore. Le foreste coprono un terzo della superficie terrestre, e nascosta al loro interno si trova oltre la metà delle specie terrestri.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210155700 +0000" stop="20261210165000 +0000" channel="Rai5.custom">
+    <title lang="it">Per mosse d'anima</title>
+    <desc lang="it">Un viaggio che attraversa la vita e le opere di Pirandello seguendo un doppio percorso fra il ricordo di vicende personali e il concretizzarsi di personaggi e azioni sceniche da lui immaginate e descritte.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210165000 +0000" stop="20261210174400 +0000" channel="Rai5.custom">
+    <title lang="it">Illuminate</title>
+    <sub-title lang="it">Oriana Fallaci: il lato oscuro della Luna</sub-title>
+    <desc lang="it">A guidare il racconto del primo docu-film di questa seconda serie di "Illuminate" è l'attrice Sabrina Impacciatore che, attraverso la raccolta di preziose testimonianze, si immerge in una ricerca attenta e sentita sulle tracce della personalità di Oriana Fallaci e degli eventi più significativi della sua carriera, descrivendo anche gli aspetti più umani e privati di una scrittrice che con il suo carattere forte e solitario ha vissuto con coraggio e determinazione. Regia di Marco Spagnoli. A guidare il racconto del primo docu-film di questa seconda serie di \"Illuminate\" è l'attrice Sabrina Impacciatore che, attraverso la raccolta di preziose testimonianze, si immerge in una ricerca attenta e sentita sulle tracce della personalità di Oriana Fallaci e degli eventi più significativi della sua carriera, descrivendo anche gli aspetti più umani e privati di una scrittrice che con il suo carattere forte e solitario ha vissuto con coraggio e determinazione. Regia di Marco Spagnoli.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210174400 +0000" stop="20261210183800 +0000" channel="Rai5.custom">
+    <title lang="it">Bob Marley. La leggenda del reggae</title>
+    <desc lang="it">Il racconto dei momenti chiave della vita di Bob Marley, attraverso filmati d'archivio, performance, e testimonianze di artisti internazionali. A oltre quarant'anni dalla sua morte, Bob Marley è celebrato in ogni angolo del mondo, a volte ricordato come un profeta. Il racconto dei momenti chiave della vita di Bob Marley, attraverso filmati d'archivio, performance, e testimonianze di artisti internazionali. A oltre quarant'anni dalla sua morte, Bob Marley è celebrato in ogni angolo del mondo, a volte ricordato come un profeta.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210183800 +0000" stop="20261210184100 +0000" channel="Rai5.custom">
+    <title lang="it">RaiNews</title>
+    <desc lang="it">NOTIZIARIO - Cronaca, politica, economia, cultura, spettacolo e sport dall'Italia e dal mondo. I fatti del giorno in tre minuti a cura di Rai News, il canale all news della Rai.. - 2026 ITA.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210184100 +0000" stop="20261210192500 +0000" channel="Rai5.custom">
+    <title lang="it">Arabesque</title>
+    <sub-title lang="it">Arabesque Lo Schiaccianoci - Teatro dell'Opera di Roma</sub-title>
+    <desc lang="it">Al Teatro Nazionale di Roma, Lo Schiaccianoci di Tchajkovskij torna in scena nella coreografia di Paul Chalmer, affidato agli allievi della Scuola di Danza del Teatro dell'Opera di Roma. Arabesque entra nel lavoro quotidiano dei giovani danzatori e racconta il momento in cui lo studio, la disciplina e gli anni di ... - 2026 ITA.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210192500 +0000" stop="20261210201900 +0000" channel="Rai5.custom">
+    <title lang="it">Overland</title>
+    <sub-title lang="it">Galapagos: il più incredibile esperimento della natura - 03/09/2024</sub-title>
+    <desc lang="it">Veniamo catapultati nell'incredibile biodiversità delle Isole Galapagos, un arcipelago noto per la sua straordinaria fauna e flora uniche al mondo. Tantissime sono le domande a cui Filippo cerca di dare risposta osservando con i propri occhi "il più incredibile esperimento che la natura abbia mai compiuto". Supportato da guide locali e biologi marini, Filippo esplora l'arcipelago dalle sue viscere, percorrendo tunnel scavati dalla lava, alle vette dei suoi vulcani, fino alle profondità marine che lo circondano. Un ambiente naturale affascinante da ogni punto di vista. Veniamo catapultati nell'incredibile biodiversità delle Isole Galapagos, un arcipelago noto per la sua straordinaria fauna e flora uniche al mondo. Tantissime sono le domande a cui Filippo cerca di dare risposta osservando con i propri occhi \"il più incredibile esperimento che la natura abbia mai compiuto\". Supportato da guide locali e biologi marini, Filippo esplora l'arcipelago dalle sue viscere, percorrendo tunnel scavati dalla lava, alle vette dei suoi vulcani, fino alle profondità marine che lo circondano. Un ambiente naturale affascinante da ogni punto di vista.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210201900 +0000" stop="20261210202100 +0000" channel="Rai5.custom">
+    <title lang="it">Dentro le note con Gloria Campaner</title>
+    <desc lang="it">Dentro le note con Gloria Campaner Prima Visione RAI - RUBRICA - Una breve introduzione al concerto dell'Orchestra Sinfonica Nazionale della Rai, che prevede l'esecuzione dei Quattro ultimi Lieder per sopr - ano e orchestra, op. 150 di Richard Strauss e della Sinfonia "La Grande" di Franz Schubert. Dirige Michele Mariotti. - 2026 ITA.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210202100 +0000" stop="20261210214700 +0000" channel="Rai5.custom">
+    <title lang="it">OSN Mariotti Strauss Schubert</title>
+    <desc lang="it">Dall'Auditorium Toscanini di Torino, l'Orchestra Sinfonica Nazionale della Rai, diretta da Michele Mariotti, esegue: Quattro ultimi Lied - er per soprano e orchestra, op. 150 di Richard Strauss, con il soprano Miah Persson, e Sinfonia "La Grande" di Franz Schubert. Regia Maria Baratta - 2026 ITA.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261210214700 +0000" stop="20261210224800 +0000" channel="Rai5.custom">
+    <title lang="it">Scena Aperta</title>
+    <sub-title lang="it">Scrivere oggi - 10/12/2026</sub-title>
+    <desc lang="it">A "Scena Aperta" con Massimo Bernardini si riflette su "scrivere oggi". Tra storie, musica e drammaturgia, intervengono Paola Turci, Maurizio Fabrizio, Angela Dematté, Fabrizio Sinisi, Giulia Calenda, Furio Andreotti e Silvia Colasanti, con esibizioni dal vivo ed esperienze a confronto.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261207040000 +0000" stop="20261207060500 +0000" channel="RaiMovie.custom">
+    <title lang="it">Valerian e la città dei mille pianeti</title>
+    <desc lang="it">Gli agenti speciali operativi Valerian e Laureline sono incaricati di mantenere l'ordine nel vasto universo. La loro prossima missione li conduce alle porte della città di Alpha, una metropoli rivoluzionaria. Gli agenti speciali operativi Valerian e Laureline sono incaricati di mantenere l'ordine nel vasto universo. La loro prossima missione li conduce alle porte della città di Alpha, una metropoli rivoluzionaria.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261207060500 +0000" stop="20261207081000 +0000" channel="RaiMovie.custom">
+    <title lang="it">Il vento e il leone</title>
+    <desc lang="it">Tangeri, 1904. Il capo berbero Raisuli rapisce l'americana Eden Pedecàris e i figli, chiedendo il riscatto e la testa del sultano, accusato di sottomettersi a Francia e Germania. Il Presidente Roosevelt sfrutta il caso per inserirsi tra le potenze e invadere il Marocco. Con Sean Connery. Ispirato a una storia vera.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261207081000 +0000" stop="20261207081500 +0000" channel="RaiMovie.custom">
+    <title lang="it">Appuntamento al cinema</title>
+    <desc lang="it">Rubrica per la promozione della cultura cinematografica in Italia. Rubrica per la promozione della cultura cinematografica in Italia..</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261207081500 +0000" stop="20261207104500 +0000" channel="RaiMovie.custom">
+    <title lang="it">Il traditore (2019)</title>
+    <sub-title lang="it">Il traditore</sub-title>
+    <desc lang="it">Nella Sicilia dei primi anni '80 è in corso una guerra tra le cosche mafiose per il controllo sul traffico della droga. I l boss Tommaso Buscetta fugge in Brasile per nascondersi e, da lontano, assiste impotente all'omicidio dei suoi due figli e del fratello a Palermo. Dopo l'arresto da parte delle autorità brasiliane, il criminale viene estradato in Italia. Tornato in patria, Buscetta prende una decisione epocale, che permetterà di fare luce sulla struttura interna di cosa nostra, sulle sue regole e sul suo funzionamento: incontrare il magistrato Giovanni Falcone e collaborare con la giustizia. Nella Sicilia dei primi anni '80 è in corso una guerra tra le cosche mafiose per il controllo sul traffico della droga. I l boss Tommaso Buscetta fugge in Brasile per nascondersi e, da lontano, assiste impotente all'omicidio dei suoi due figli e del fratello a Palermo. Dopo l'arresto da parte delle autorità brasiliane, il criminale viene estradato in Italia. Tornato in patria, Buscetta prende una decisione epocale, che permetterà di fare luce sulla struttura interna di cosa nostra, sulle sue regole e sul suo funzionamento: incontrare il magistrato Giovanni Falcone e collaborare con la giustizia.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261207104500 +0000" stop="20261207124000 +0000" channel="RaiMovie.custom">
+    <title lang="it">Air - La storia del grande salto</title>
+    <desc lang="it">Siamo nel 1984. Incaricato dalla Nike di far crescere la divisione basket dell'azienda, il manager Sonny Vaccaro riesce a convincere un giovane ed emergente Michael Jordan a firmare, cambiando per sempre la storia dello sport, del marketing e dell'abbigliamento sportivo. Due candidature ai Golden Globes. Disponibile anche in lingua originale.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261207124000 +0000" stop="20261207125500 +0000" channel="RaiMovie.custom">
+    <title lang="it">Stanlio e Ollio - Pranzo di gala</title>
+    <desc lang="it">Stanlio e Ollio sono due camerieri inesperti incautamente spediti da un'agenzia a servire a un pranzo elegante. Stanlio e Ollio sono due camerieri inesperti incautamente spediti da un'agenzia a servire a un pranzo elegante.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261207125500 +0000" stop="20261207150000 +0000" channel="RaiMovie.custom">
+    <title lang="it">Secret Team 355</title>
+    <desc lang="it">In Colombia, il criminale Elijah Clarke cerca di ottenere un programma di decrittazione globale. Il dispositivo però, finisce nelle mani dell'agente Luis Rojas. La CIA affida la missione di recupero ad una squadra segreta, tutta al femminile, la 355, per proteggere la sicurezza mondiale. In Colombia, il criminale Elijah Clarke cerca di ottenere un programma di decrittazione globale. Il dispositivo però, finisce nelle mani dell'agente Luis Rojas. La CIA affida la missione di recupero ad una squadra segreta, tutta al femminile, la 355, per proteggere la sicurezza mondiale.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261207150000 +0000" stop="20261207170500 +0000" channel="RaiMovie.custom">
+    <title lang="it">I lunghi giorni della vendetta</title>
+    <desc lang="it">Evaso dalla prigione dove sta scontando una pena per un delitto che non ha commesso, il giovane Ted si dedica alla vendetta, sgominando una banda di trafficanti d'armi. Evaso dalla prigione dove sta scontando una pena per un delitto che non ha commesso, il giovane Ted si dedica alla vendetta, sgominando una banda di trafficanti d'armi.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261207170500 +0000" stop="20261207201000 +0000" channel="RaiMovie.custom">
+    <title lang="it">Il buono, il brutto, il cattivo</title>
+    <desc lang="it">Mentre divampa la Guerra di Secessione, tre uomini privi di scrupoli e di ideali vivono ai margini della legalità: Tuco "il brutto", Joe "il buono" e Sentenza "il cattivo". Sentenza è da tempo sulle tracce di una grande quantità d'oro nascosta al sicuro dal temibile Bill Carson dentro una tomba. Per uno scherzo del destino, però, è il buono a scoprire quale sia il nome scritto sulla tomba e il brutto a individuarne l'ubicazione. Musiche di Ennio Morricone. Mentre divampa la Guerra di Secessione, tre uomini privi di scrupoli e di ideali vivono ai margini della legalità: Tuco \"il brutto\.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261207201000 +0000" stop="20261207221000 +0000" channel="RaiMovie.custom">
+    <title lang="it">Passione ribelle</title>
+    <desc lang="it">Cresciuto nel ranch di famiglia che la madre vende a una società petrolifera, John Grady Cole se ne va in Messico con l'amico Rawlins. Trova lavoro in un ranch e l'amore della figlia del padrone, che però non gradisce e le cose iniziano a mettersi male. Dal romanzo "Cavalli selvaggi" di Cormac McCarthy.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261207221000 +0000" stop="20261208022300 +0000" channel="RaiMovie.custom">
+    <title lang="it">The Missing</title>
+    <desc lang="it">New Mexico, 1885. Per ritrovare la figlia rapita dagli Apache, Magdalena stringe alleanza con il proprio padre, da tempo assente e divenuto un saggio pellerossa. Disponibile anche in lingua originale.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261208022300 +0000" stop="20261208040000 +0000" channel="RaiMovie.custom">
+    <title lang="it">Stand by Me</title>
+    <desc lang="it">Oregon, 1959. Nel Labor Day weekend, quattro dodicenni viaggiano verso il luogo in cui un ragazzo è stato ucciso. Dal racconto "Il corpo" di Stephen King. Candidatura Oscar 1987.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261208040000 +0000" stop="20261208061000 +0000" channel="RaiMovie.custom">
+    <title lang="it">Il peccato - Il furore di Michelangelo</title>
+    <desc lang="it">Andrey Konchalovskiy racconta il genio inquieto di Michelangelo alle prese con due grandi lavori commissionati da mecenati rivali, i Medici e i Della Rovere. Un affresco realistico del Rinascimento e un ritratto in carne e ossa di un artista dalle mani sporche e le unghie rotte dal lavoro, ambizioso e scaltro, sempre in bilico tra la grazia divina e la voglia di primeggiare che non si ferma davanti a niente. Andrey Konchalovskiy racconta il genio inquieto di Michelangelo alle prese con due grandi lavori commissionati da mecenati rivali, i Medici e i Della Rovere. Un affresco realistico del Rinascimento e un ritratto in carne e ossa di un artista dalle mani sporche e le unghie rotte dal lavoro, ambizioso e scaltro, sempre in bilico tra la grazia divina e la voglia di primeggiare che non si ferma davanti a niente.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261208061000 +0000" stop="20261208081500 +0000" channel="RaiMovie.custom">
+    <title lang="it">Sempre amici</title>
+    <desc lang="it">Philip Lacasse è un miliardario rimasto paralizzato dopo un grave incidente. Dell invece è un piccolo criminale alla disperata ricerca di un lavoro. Quando Dell si fa assumere da Philip tra i due nasce un'inaspettata amicizia. Philip Lacasse è un miliardario rimasto paralizzato dopo un grave incidente. Dell invece è un piccolo criminale alla disperata ricerca di un lavoro. Quando Dell si fa assumere da Philip tra i due nasce un'inaspettata amicizia.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261208081500 +0000" stop="20261208110000 +0000" channel="RaiMovie.custom">
+    <title lang="it">Il Patriota</title>
+    <desc lang="it">Carolina del Sud, 1776. Durante la guerra d'indipendenza, Benjamin Martin, vedovo con sette figli, vorrebbe restare neutrale, lasciando il conflitto aldilà del suo podere. Ma quando il figlio maggiore si arruola e rischia l'impiccagione, è costretto a intervenire, abbandonando i buoni propositi di pace. 3 candidature agli Oscar. Disponibile anche in lingua originale.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261208110000 +0000" stop="20261208123500 +0000" channel="RaiMovie.custom">
+    <title lang="it">After Earth</title>
+    <desc lang="it">Un millennio dopo che l'umanità ha abbandonato la Terra, dopo una catastrofe ambientale, l'astronave del generale Raige precipita sul nostro pianeta, ormai deserto, inospitale e popolato da mostruosi predatori.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261208123500 +0000" stop="20261208124000 +0000" channel="RaiMovie.custom">
+    <title lang="it">Stanlio e Ollio - I detective pensano</title>
+    <desc lang="it">Il giudice Foozle condanna alla prigione un delinquente soprannominato "Il tagliagole". Questi però evade con l'intento di uccidere il giudice, che per proteggersi si affida a due detective: Finkleberry e Pinkam. L'uomo non sa però di essersi affidato ai due peggiori detective possibili. Versione restaurata. Il giudice Foozle condanna alla prigione un delinquente soprannominato \"Il tagliagole\". Questi però evade con l'intento di uccidere il giudice, che per proteggersi si affida a due detective: Finkleberry e Pinkam. L'uomo non sa però di essersi affidato ai due peggiori detective possibili. Versione restaurata.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261208124000 +0000" stop="20261208130000 +0000" channel="RaiMovie.custom">
+    <title lang="it">Stanlio e Ollio 1</title>
+    <desc lang="it">Il giudice Foozle condanna alla prigione un delinquente soprannominato "Il tagliagole". Questi però evade con l'intento di uccidere il giudice, che per proteggersi si affida a due detective: Finkleberry e Pinkam. L'uomo non sa però di essersi affidato ai due peggiori detective possibili. Versione restaurata. Il giudice Foozle condanna alla prigione un delinquente soprannominato \"Il tagliagole\". Questi però evade con l'intento di uccidere il giudice, che per proteggersi si affida a due detective: Finkleberry e Pinkam. L'uomo non sa però di essersi affidato ai due peggiori detective possibili. Versione restaurata.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261208130000 +0000" stop="20261208150000 +0000" channel="RaiMovie.custom">
+    <title lang="it">Passione ribelle</title>
+    <desc lang="it">Cresciuto nel ranch di famiglia che la madre vende a una società petrolifera, John Grady Cole se ne va in Messico con l'amico Rawlins. Trova lavoro in un ranch e l'amore della figlia del padrone, che però non gradisce e le cose iniziano a mettersi male. Dal romanzo "Cavalli selvaggi" di Cormac McCarthy.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261208150000 +0000" stop="20261208164000 +0000" channel="RaiMovie.custom">
+    <title lang="it">The Bounty Killer</title>
+    <desc lang="it">Vecchio west. Luke Chilson, cacciatore di taglie, dà la caccia al messicano José Faradin, accolto dalla sua comunità come un figlio devoto. Ma dietro l'apparenza si cela un uomo spietato e violento: quando la sua vera natura emerge, persino chi lo aveva protetto sarà costretto a schierarsi contro di lui. Come finirà.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261208164000 +0000" stop="20261208181500 +0000" channel="RaiMovie.custom">
+    <title lang="it">C'è Sartana... vendi la pistola e comprati la bara</title>
+    <desc lang="it">Nel vecchio west, nella città di Appaloosa, l'abile pistolero Sartana scopre che un gruppo di banditi simula rapine d'oro per arricchire un insospettabile mandante. Dopo essere sfuggito a un agguato, unisce le forze con il "collega" Sabata, e decide di fare giustizia. L'obiettivo è fermare i criminali e recuperare l'oro rubato. Ci riusciranno.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261208181500 +0000" stop="20261208201000 +0000" channel="RaiMovie.custom">
+    <title lang="it">Piedone d'Egitto</title>
+    <sub-title lang="it">Piedone d'Egitto</sub-title>
+    <desc lang="it">Insieme ai suoi abituali collaboratori, il celebre commissario Rizzo si reca in Egitto per una singolare missione: ricercare uno scienziato scomparso che ha scoperto un coleottero speciale capace di localizzare giacimenti petroliferi. Piedone il poliziotto dovrà proteggere lo scienziato e la sua scoperta. Insieme ai suoi abituali collaboratori, il celebre commissario Rizzo si reca in Egitto per una singolare missione: ricercare uno scienziato scomparso che ha scoperto un coleottero speciale capace di localizzare giacimenti petroliferi. Piedone il poliziotto dovrà proteggere lo scienziato e la sua scoperta.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261208201000 +0000" stop="20261208215500 +0000" channel="RaiMovie.custom">
+    <title lang="it">Notte prima degli esami</title>
+    <desc lang="it">Roma, 1989. Luca e i suoi amici si preparano ad affrontare l'esame di maturità ma il ragazzo ha la brillante idea di litigare col professore di lettere, senza sapere che il docente sarà membro interno della sua commissione. Tra ansie, amori veri, amori sognati e giri in motorino i ragazzi affrontano gli ultimi ostacoli prima di entrare, definitivamente, nella vita adulta. Roma, 1989. Luca e i suoi amici si preparano ad affrontare l'esame di maturità ma il ragazzo ha la brillante idea di litigare col professore di lettere, senza sapere che il docente sarà membro interno della sua commissione. Tra ansie, amori veri, amori sognati e giri in motorino i ragazzi affrontano gli ultimi ostacoli prima di entrare, definitivamente, nella vita adulta.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261208215500 +0000" stop="20261209010500 +0000" channel="RaiMovie.custom">
+    <title lang="it">Ex - Amici come prima</title>
+    <desc lang="it">Persone normali con un unico minimo comune denominatore: il tradimento e la solitudine. Il politico che inizia una storia con un primo ministro straniero; l'architetto che si innamora dell'avvocato sbagliato; una vecchia fiamma che riaccende un amore, mai svanito, di un novello sposo; un uomo che millanta di essere psichiatra per corteggiare una paziente e, infine, il ragazzo alla ricerca di ragazze appena lasciate. Persone normali con un unico minimo comune denominatore: il tradimento e la solitudine. Il politico che inizia una storia con un primo ministro straniero; l'architetto che si innamora dell'avvocato sbagliato; una vecchia fiamma che riaccende un amore, mai svanito, di un novello sposo; un uomo che millanta di essere psichiatra per corteggiare una paziente e, infine, il ragazzo alla ricerca di ragazze appena lasciate.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261209010500 +0000" stop="20261209011000 +0000" channel="RaiMovie.custom">
+    <title lang="it">Appuntamento al cinema</title>
+    <desc lang="it">RUBRICA - Rubrica per la promozione della cultura cinematografica in Italia.. - 2026 ITA.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261209011000 +0000" stop="20261209040000 +0000" channel="RaiMovie.custom">
+    <title lang="it">Storia di mia moglie</title>
+    <desc lang="it">Anni Venti. Il valoroso capitano di lungo corso Jakob Storr, mentre si trova in un bar con un amico, scommette con lui di sposare la prima donna che entrerà nella caffetteria. Il destino gli porta così Lizzy, sua futura moglie. Una ardita scommessa, fatta quasi per gioco, cambia per sempre la sua vita semplice e disciplinata. Tratto dal romanzo di Milán Füst. Anni Venti. Il valoroso capitano di lungo corso Jakob Storr, mentre si trova in un bar con un amico, scommette con lui di sposare la prima donna che entrerà nella caffetteria. Il destino gli porta così Lizzy, sua futura moglie. Una ardita scommessa, fatta quasi per gioco, cambia per sempre la sua vita semplice e disciplinata. Tratto dal romanzo di Milán Füst.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261209040000 +0000" stop="20261209060000 +0000" channel="RaiMovie.custom">
+    <title lang="it">I cospiratori</title>
+    <desc lang="it">1876, Pennsylvania. Per combattere la società mineraria, un gruppo di minatori, i "Molly Maguires", si dedica a sabotaggi e azioni violente. Per fermarli, il detective James McParlan si infiltra nel gruppo. L'uomo riesce a conquistare la fiducia del capo, John Kehoe, ma sarà costretto a fare una scelta difficile. Dal romanzo di Arthur H. Lewis.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261209060000 +0000" stop="20261209081500 +0000" channel="RaiMovie.custom">
+    <title lang="it">Fire Squad - Incubo di fuoco</title>
+    <desc lang="it">Eric Marsh, sovrintendente dei vigili del fuoco di Prescott, in Arizona, mette insieme un valoroso gruppo di pompieri municipali con cui aspira al titolo di "Hotshots", l'unica categoria che può combattere in prima linea gli incendi più gravi. Nel giugno 2013 un incendio gigantesco minaccia di distruggere la città di Yarnell e la sua squadra si batterà con determinazione e spirito di sacrificio per salvare più vite umane possibili. Eric Marsh, sovrintendente dei vigili del fuoco di Prescott, in Arizona, mette insieme un valoroso gruppo di pompieri municipali con cui aspira al titolo di \"Hotshots\.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261209081500 +0000" stop="20261209082000 +0000" channel="RaiMovie.custom">
+    <title lang="it">Appuntamento al cinema</title>
+    <desc lang="it">RUBRICA - Rubrica per la promozione della cultura cinematografica in Italia.. - 2026 ITA.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261209082000 +0000" stop="20261209100000 +0000" channel="RaiMovie.custom">
+    <title lang="it">Le paludi della morte</title>
+    <desc lang="it">Due poliziotti indagano su un'impressionante serie di omicidi che hanno come vittime soprattutto giovani prostitute. Due poliziotti indagano su un'impressionante serie di omicidi che hanno come vittime soprattutto giovani prostitute.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261209100000 +0000" stop="20261209120500 +0000" channel="RaiMovie.custom">
+    <title lang="it">Phenomenon</title>
+    <desc lang="it">In una cittadina della California, il meccanico George acquisisce all'improvviso capacità mentali straordinarie dopo un misterioso incontro. Mentre la sua intelligenza sembra superare ogni limite, amici e conoscenti cercano di capire l'origine del fenomeno, tra stupore, speranze e interrogativi sul suo destino. In una cittadina della California, il meccanico George acquisisce all'improvviso capacità mentali straordinarie dopo un misterioso incontro. Mentre la sua intelligenza sembra superare ogni limite, amici e conoscenti cercano di capire l'origine del fenomeno, tra stupore, speranze e interrogativi sul suo destino.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261209120500 +0000" stop="20261209121000 +0000" channel="RaiMovie.custom">
+    <title lang="it">Stanlio e Ollio 1</title>
+    <sub-title lang="it">Stanlio e Ollio - Mettendo i pantaloni a Filippo</sub-title>
+    <desc lang="it">Ollio riceve la visita di un nipote scozzese (Stanlio) che rifiuta di sostituire il suo kilt con pantaloni e insegue tutte le ragazze che gli passano a tiro. Versione restaurata. Ollio riceve la visita di un nipote scozzese (Stanlio) che rifiuta di sostituire il suo kilt con pantaloni e insegue tutte le ragazze che gli passano a tiro. Versione restaurata.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261209121000 +0000" stop="20261209123000 +0000" channel="RaiMovie.custom">
+    <title lang="it">Stanlio e Ollio - Mettendo i pantaloni a Filippo</title>
+    <sub-title lang="it">Stanlio e Ollio - Mettendo i pantaloni a Filippo</sub-title>
+    <desc lang="it">Ollio riceve la visita di un nipote scozzese (Stanlio) che rifiuta di sostituire il suo kilt con pantaloni e insegue tutte le ragazze che gli passano a tiro. Versione restaurata. Ollio riceve la visita di un nipote scozzese (Stanlio) che rifiuta di sostituire il suo kilt con pantaloni e insegue tutte le ragazze che gli passano a tiro. Versione restaurata.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261209123000 +0000" stop="20261209125500 +0000" channel="RaiMovie.custom">
+    <title lang="it">Stanlio e Ollio - Buone vacanze</title>
+    <desc lang="it">Stanlio e Ollio sono due venditori di pesce porta a porta. Durante uno dei tanti viaggi, Stanlio propone all'amico di dedicarsi anche alla pesca, in modo da procurarsi da soli il pesce prima di venderlo e senza doverlo acquistare altrove; Ollio accetta ed i due decidono di comprare una barca. Versione restaurata. Stanlio e Ollio sono due venditori di pesce porta a porta. Durante uno dei tanti viaggi, Stanlio propone all'amico di dedicarsi anche alla pesca, in modo da procurarsi da soli il pesce prima di venderlo e senza doverlo acquistare altrove; Ollio accetta ed i due decidono di comprare una barca. Versione restaurata.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261209125500 +0000" stop="20261209143500 +0000" channel="RaiMovie.custom">
+    <title lang="it">Quelli che mi vogliono morto</title>
+    <desc lang="it">Il dodicenne Connor è testimone di un omicidio e viene inserito in un programma di protezione testimoni. Viene nascosto tra le foreste del Montana, ma gli autori dell'assassinio sono sulle sue tracce.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261209143500 +0000" stop="20261209161500 +0000" channel="RaiMovie.custom">
+    <title lang="it">California addio</title>
+    <desc lang="it">Reduce sudista, Willy viene ucciso sulla strada del ritorno a casa e il commilitone California si reca dai suoi familiari portando la triste notizia. Accolto come un figlio e innamoratosi della sorella di Willy, decide di fermarsi, ma tre loschi individui inseguiti dall'esercito prendono la sua ragazza in ostaggio. Reduce sudista, Willy viene ucciso sulla strada del ritorno a casa e il commilitone California si reca dai suoi familiari portando la triste notizia. Accolto come un figlio e innamoratosi della sorella di Willy, decide di fermarsi, ma tre loschi individui inseguiti dall'esercito prendono la sua ragazza in ostaggio.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261209161500 +0000" stop="20261209181500 +0000" channel="RaiMovie.custom">
+    <title lang="it">Piedone a Hong Kong</title>
+    <sub-title lang="it">Piedone a Hong Kong</sub-title>
+    <desc lang="it">Il commissario Rizzo, detto Piedone, in rotta con i suoi superiori della sezione narcotici di Napoli, decide di fare di testa sua. Si imbarca così in una rocambolesca vicenda internazionale che lo porterà dall'Italia fino a Bangkok. Tra indagini serrate, pugni e sberle memorabili, il poliziotto riuscirà a far trionfare la giustizia. Il commissario Rizzo, detto Piedone, in rotta con i suoi superiori della sezione narcotici di Napoli, decide di fare di testa sua. Si imbarca così in una rocambolesca vicenda internazionale che lo porterà dall'Italia fino a Bangkok. Tra indagini serrate, pugni e sberle memorabili, il poliziotto riuscirà a far trionfare la giustizia.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261209181500 +0000" stop="20261209201000 +0000" channel="RaiMovie.custom">
+    <title lang="it">Indio 2 - La rivolta</title>
+    <desc lang="it">Capeggiata da un ex marine eroico e inarrestabile, una tribù di indigeni della foresta amazzonica si oppone ai piani di deforestazione di una spietata multinazionale. Capeggiata da un ex marine eroico e inarrestabile, una tribù di indigeni della foresta amazzonica si oppone ai piani di deforestazione di una spietata multinazionale.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261209201000 +0000" stop="20261209220500 +0000" channel="RaiMovie.custom">
+    <title lang="it">Gunpowder Milkshake</title>
+    <desc lang="it">Sam è stata abbandonata da piccola dalla madre, una feroce assassina che lavorava per The Firm, un sindacato malavitoso. La bambina cresce allevata proprio da The Firm e quindici anni dopo diventa anche lei una killer. Ma qualcosa va storto e in ballo c'è la vita di una bambina. Disponibile anche in lingua originale.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261209220500 +0000" stop="20261210021000 +0000" channel="RaiMovie.custom">
+    <title lang="it">La furia di un uomo - Wrath of Man</title>
+    <desc lang="it">Una rapina finita tragicamente nel sangue, spinge Patrick Hill a farsi assumere dalla Fortico, la compagnia di trasporti presa di mira. Infiltratosi, intuisce che all'interno del gruppo di lavoro si nasconde una talpa che ha aiutato i rapinatori tempo addietro. Disponibile anche in lingua originale. Una rapina finita tragicamente nel sangue, spinge Patrick Hill a farsi assumere dalla Fortico, la compagnia di trasporti presa di mira. Infiltratosi, intuisce che all'interno del gruppo di lavoro si nasconde una talpa che ha aiutato i rapinatori tempo addietro. Disponibile anche in lingua originale.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261210021000 +0000" stop="20261210040000 +0000" channel="RaiMovie.custom">
+    <title lang="it">Kilo Due Bravo - Ad un passo dalla morte</title>
+    <desc lang="it">Afghanistan, 2006. Un gruppo di paracadutisti britannici, in missione contro i Talebani, è impegnato nel presidiare il territorio. Durante uno dei tanti giri di perlustrazione, un soldato posa il piede su di una mina: il plotone si trova su di una striscia di terra infestato da mine sovietiche dormienti da 25 anni. Ce la faranno ad uscirne indenni? Basato su eventi reali.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261210040000 +0000" stop="20261210060000 +0000" channel="RaiMovie.custom">
+    <title lang="it">Taras il magnifico</title>
+    <desc lang="it">XVI secolo. Dopo aver sconfitto l'esercito turco, i cosacchi di Taras Bulba vengono traditi dal principe polacco Grigory. Ferito, Taras riesce a fuggire e attende il momento per vendicarsi e riconquistare la libertà del suo popolo. Riuscirà a ottenere giustizia? Disponibile anche in lingua originale.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261210060000 +0000" stop="20261210081500 +0000" channel="RaiMovie.custom">
+    <title lang="it">Miss Sloane - Giochi di potere</title>
+    <sub-title lang="it">Miss Sloane - Giochi di potere</sub-title>
+    <desc lang="it">Alla cinica lobbysta Elizabeth Sloane viene chiesto di lavorare per impedire l'approvazione di una legge che regolamenti la vendita delle armi da fuoco. Lei rifiuta la proposta del suo committente e si unisce invece alla battaglia per l'approvazione della legge. Disponibile anche in lingua originale. Alla cinica lobbysta Elizabeth Sloane viene chiesto di lavorare per impedire l'approvazione di una legge che regolamenti la vendita delle armi da fuoco. Lei rifiuta la proposta del suo committente e si unisce invece alla battaglia per l'approvazione della legge. Disponibile anche in lingua originale.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261210081500 +0000" stop="20261210101000 +0000" channel="RaiMovie.custom">
+    <title lang="it">L'immortale</title>
+    <desc lang="it">L'ex criminale marsigliese Charly Matteï aveva deciso di cambiare vita e negli ultimi anni si era dedicato solo a sua moglie e ai suoi due bambini. Un giorno però viene crivellato da 22 pallottole in un parcheggio del vecchio porto. Inaspettatamente sopravvive e decide di prendersi la sua vendetta. L'ex criminale marsigliese Charly Matteï aveva deciso di cambiare vita e negli ultimi anni si era dedicato solo a sua moglie e ai suoi due bambini. Un giorno però viene crivellato da 22 pallottole in un parcheggio del vecchio porto. Inaspettatamente sopravvive e decide di prendersi la sua vendetta.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261210101000 +0000" stop="20261210123500 +0000" channel="RaiMovie.custom">
+    <title lang="it">Le crociate - Kingdom Of Heaven</title>
+    <desc lang="it">Nel 1158, il maniscalco Baliano ha perso la moglie e la fede. Quando il crociato Goffredo di Ibelin gli rivela di essere suo padre, decide di seguirlo in Oriente. Tra guerre, intrighi e ideali, intraprende un viaggio che cambierà per sempre il suo destino. Disponibile anche in lingua originale. Nel 1158, il maniscalco Baliano ha perso la moglie e la fede. Quando il crociato Goffredo di Ibelin gli rivela di essere suo padre, decide di seguirlo in Oriente. Tra guerre, intrighi e ideali, intraprende un viaggio che cambierà per sempre il suo destino. Disponibile anche in lingua originale.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261210123500 +0000" stop="20261210130500 +0000" channel="RaiMovie.custom">
+    <title lang="it">Stanlio e Ollio - La scala musicale</title>
+    <desc lang="it">Stanlio e Ollio sono impegnati nella consegna a domicilio di un pianoforte. Ovviamente nulla andrà come previsto. Il film ha vinto il premio Oscar per il miglior cortometraggio nel 1932. Versione restaurata. Stanlio e Ollio sono impegnati nella consegna a domicilio di un pianoforte. Ovviamente nulla andrà come previsto. Il film ha vinto il premio Oscar per il miglior cortometraggio nel 1932. Versione restaurata.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261210130500 +0000" stop="20261210144500 +0000" channel="RaiMovie.custom">
+    <title lang="it">Damaged</title>
+    <desc lang="it">In Scozia, un sadico killer miete vittime con modalità analoghe a un caso irrisolto di Chicago. Il detective Dan Lawson vola nel Regno Unito per affiancare il collega locale Glen Boyd. Entrambi tormentati da passati traumatici, i due investigatori iniziano una caccia all'uomo per fermare la scia di sangue. Disponibile anche in lingua originale.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261210144500 +0000" stop="20261210164000 +0000" channel="RaiMovie.custom">
+    <title lang="it">Piedone l'Africano</title>
+    <sub-title lang="it">Piedone l'Africano</sub-title>
+    <desc lang="it">Piedone, l'immenso poliziotto napoletano, è in missione a Johannesburg per scoprire chi gestisce il contrabbando di diamanti. Ad accompagnarlo ci sono il fedele brigadiere Caputo e il piccolo Bobo, un bambino del posto diventato suo figlioccio. Tra un'avventura rocambolesca e l'altra, il trio riuscirà infine a svelare il trucco dei criminali. Piedone, l'immenso poliziotto napoletano, è in missione a Johannesburg per scoprire chi gestisce il contrabbando di diamanti. Ad accompagnarlo ci sono il fedele brigadiere Caputo e il piccolo Bobo, un bambino del posto diventato suo figlioccio. Tra un'avventura rocambolesca e l'altra, il trio riuscirà infine a svelare il trucco dei criminali.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261210164000 +0000" stop="20261210182000 +0000" channel="RaiMovie.custom">
+    <title lang="it">Sugar Colt</title>
+    <desc lang="it">Di ritorno dalla guerra, un intero gruppo di soldati scompare nel nulla. Dopo due anni di mistero e un'inchiesta fallita, la famiglia di uno degli scomparsi riceve una lettera che riapre il caso. Sarà il mitico pistolero Sugar Colt a occuparsi delle indagini per scoprire cosa è successo ai militari. Riuscirà a risolvere il mistero.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261210182000 +0000" stop="20261210201000 +0000" channel="RaiMovie.custom">
+    <title lang="it">Trinità e Sartana figli di..</title>
+    <desc lang="it">Sartana e Trinità, ladri gentiluomini che perdono sempre il bottino, arrivano a Quintana. Qui devono difendere i contadini dalle mire del prepotente Barton e affrontare il bandito El Tigre, a cui sottraggono due milioni in oro. Sartana e Trinità, ladri gentiluomini che perdono sempre il bottino, arrivano a Quintana. Qui devono difendere i contadini dalle mire del prepotente Barton e affrontare il bandito El Tigre, a cui sottraggono due milioni in oro.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261210201000 +0000" stop="20261210215500 +0000" channel="RaiMovie.custom">
+    <title lang="it">Un amore a 5 stelle</title>
+    <desc lang="it">Marisa una madre single, indipendente e intraprendente di New York, lavora come cameriera in un hotel a 5 stelle di Manhattan. Aspira a una condizione migliore, ma la vita le ha insegnato a contare solo su stessa e a restare con i piedi ben piantati per terra riuscendo ad avere per sé e per suo figlio di dieci anni, Ty, una vita più che dignitosa. Per uno scherzo del destino e uno scambio di identità, Marisa incontra Christopher, un affascinante e disinvolto erede di una dinastia politica, che la crede un'ospite dell'hotel. L'improbabile coppia si ritrova a passare una magica notte d'amore, ma quando l'identità di Marisa viene svelata, i due scoprono di appartenere a due mondi differenti. Disponibile anche in lingua originale.</desc>
+    <category lang="en">Movie</category>
   </programme>
   <programme start="20261207050500 +0000" stop="20261207061000 +0000" channel="La7Cinema.custom">
     <title lang="it">The Hollywood Collection</title>
