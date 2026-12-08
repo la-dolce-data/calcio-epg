@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261208074907 +0000">
+<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261208134353 +0000">
   <channel id="Calcio_Atalanta.custom">
     <display-name lang="it">IT| DAZN : SERIE A 8 Atalanta</display-name>
     <display-name lang="en">Atalanta (Serie A)</display-name>
@@ -6167,120 +6167,120 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261207060000 +0000" stop="20261207120000 +0000" channel="Calcio_Benevento.custom">
-    <title lang="en">Next game: Padova at Benevento, Tue 12/8 5:30 AM CT</title>
-    <desc lang="en">Next Serie B game: Padova at Benevento on Tuesday, December 8, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Ciro Vigorito, Benevento. Last game: Juve Stabia 2-1 Benevento (Dec 5).</desc>
+    <title lang="en">Next game: Benevento at Mantova, Sat 12/12 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Benevento at Mantova on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Danilo Martelli, Mantova. Last game: Juve Stabia 2-1 Benevento (Dec 5).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261207120000 +0000" stop="20261207180000 +0000" channel="Calcio_Benevento.custom">
-    <title lang="en">Next game: Padova at Benevento, Tue 12/8 5:30 AM CT</title>
-    <desc lang="en">Next Serie B game: Padova at Benevento on Tuesday, December 8, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Ciro Vigorito, Benevento. Last game: Juve Stabia 2-1 Benevento (Dec 5).</desc>
+    <title lang="en">Next game: Benevento at Mantova, Sat 12/12 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Benevento at Mantova on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Danilo Martelli, Mantova. Last game: Juve Stabia 2-1 Benevento (Dec 5).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261207180000 +0000" stop="20261208000000 +0000" channel="Calcio_Benevento.custom">
-    <title lang="en">Next game: Padova at Benevento, Tue 12/8 5:30 AM CT</title>
-    <desc lang="en">Next Serie B game: Padova at Benevento on Tuesday, December 8, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Ciro Vigorito, Benevento. Last game: Juve Stabia 2-1 Benevento (Dec 5).</desc>
+    <title lang="en">Next game: Benevento at Mantova, Sat 12/12 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Benevento at Mantova on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Danilo Martelli, Mantova. Last game: Juve Stabia 2-1 Benevento (Dec 5).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261208000000 +0000" stop="20261208060000 +0000" channel="Calcio_Benevento.custom">
-    <title lang="en">Next game: Padova at Benevento, Tue 12/8 5:30 AM CT</title>
-    <desc lang="en">Next Serie B game: Padova at Benevento on Tuesday, December 8, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Ciro Vigorito, Benevento. Last game: Juve Stabia 2-1 Benevento (Dec 5).</desc>
+    <title lang="en">Next game: Benevento at Mantova, Sat 12/12 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Benevento at Mantova on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Danilo Martelli, Mantova. Last game: Juve Stabia 2-1 Benevento (Dec 5).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261208060000 +0000" stop="20261208113000 +0000" channel="Calcio_Benevento.custom">
-    <title lang="en">Next game: Padova at Benevento, Tue 12/8 5:30 AM CT</title>
-    <desc lang="en">Next Serie B game: Padova at Benevento on Tuesday, December 8, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Ciro Vigorito, Benevento. Last game: Juve Stabia 2-1 Benevento (Dec 5).</desc>
+    <title lang="en">Next game: Benevento at Mantova, Sat 12/12 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Benevento at Mantova on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Danilo Martelli, Mantova. Last game: Juve Stabia 2-1 Benevento (Dec 5).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261208113000 +0000" stop="20261208133000 +0000" channel="Calcio_Benevento.custom">
     <title lang="en">Padova at Benevento</title>
     <sub-title lang="en">Serie B, live on DAZN</sub-title>
-    <desc lang="en">Serie B. Padova at Benevento. Stadio Ciro Vigorito, Benevento. Kickoff 5:30 AM CT (12:30 in Italy).</desc>
+    <desc lang="en">Serie B. Padova at Benevento. Stadio Ciro Vigorito, Benevento. Kickoff 5:30 AM CT (12:30 in Italy). Final: Benevento 3-1 Padova (Dec 8).</desc>
     <category lang="en">Sports</category>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261208133000 +0000" stop="20261208173000 +0000" channel="Calcio_Benevento.custom">
     <title lang="en">Next game: Benevento at Mantova, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Benevento at Mantova on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Danilo Martelli, Mantova.</desc>
+    <desc lang="en">Next Serie B game: Benevento at Mantova on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Danilo Martelli, Mantova. Last game: Benevento 3-1 Padova (Dec 8).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261208173000 +0000" stop="20261208233000 +0000" channel="Calcio_Benevento.custom">
     <title lang="en">Next game: Benevento at Mantova, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Benevento at Mantova on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Danilo Martelli, Mantova.</desc>
+    <desc lang="en">Next Serie B game: Benevento at Mantova on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Danilo Martelli, Mantova. Last game: Benevento 3-1 Padova (Dec 8).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261208233000 +0000" stop="20261209053000 +0000" channel="Calcio_Benevento.custom">
     <title lang="en">Next game: Benevento at Mantova, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Benevento at Mantova on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Danilo Martelli, Mantova.</desc>
+    <desc lang="en">Next Serie B game: Benevento at Mantova on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Danilo Martelli, Mantova. Last game: Benevento 3-1 Padova (Dec 8).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261209053000 +0000" stop="20261209113000 +0000" channel="Calcio_Benevento.custom">
     <title lang="en">Next game: Benevento at Mantova, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Benevento at Mantova on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Danilo Martelli, Mantova.</desc>
+    <desc lang="en">Next Serie B game: Benevento at Mantova on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Danilo Martelli, Mantova. Last game: Benevento 3-1 Padova (Dec 8).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261209113000 +0000" stop="20261209173000 +0000" channel="Calcio_Benevento.custom">
     <title lang="en">Next game: Benevento at Mantova, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Benevento at Mantova on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Danilo Martelli, Mantova.</desc>
+    <desc lang="en">Next Serie B game: Benevento at Mantova on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Danilo Martelli, Mantova. Last game: Benevento 3-1 Padova (Dec 8).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261209173000 +0000" stop="20261209233000 +0000" channel="Calcio_Benevento.custom">
     <title lang="en">Next game: Benevento at Mantova, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Benevento at Mantova on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Danilo Martelli, Mantova.</desc>
+    <desc lang="en">Next Serie B game: Benevento at Mantova on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Danilo Martelli, Mantova. Last game: Benevento 3-1 Padova (Dec 8).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261209233000 +0000" stop="20261210053000 +0000" channel="Calcio_Benevento.custom">
     <title lang="en">Next game: Benevento at Mantova, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Benevento at Mantova on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Danilo Martelli, Mantova.</desc>
+    <desc lang="en">Next Serie B game: Benevento at Mantova on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Danilo Martelli, Mantova. Last game: Benevento 3-1 Padova (Dec 8).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261210053000 +0000" stop="20261210113000 +0000" channel="Calcio_Benevento.custom">
     <title lang="en">Next game: Benevento at Mantova, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Benevento at Mantova on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Danilo Martelli, Mantova.</desc>
+    <desc lang="en">Next Serie B game: Benevento at Mantova on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Danilo Martelli, Mantova. Last game: Benevento 3-1 Padova (Dec 8).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261210113000 +0000" stop="20261210173000 +0000" channel="Calcio_Benevento.custom">
     <title lang="en">Next game: Benevento at Mantova, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Benevento at Mantova on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Danilo Martelli, Mantova.</desc>
+    <desc lang="en">Next Serie B game: Benevento at Mantova on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Danilo Martelli, Mantova. Last game: Benevento 3-1 Padova (Dec 8).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261210173000 +0000" stop="20261210233000 +0000" channel="Calcio_Benevento.custom">
     <title lang="en">Next game: Benevento at Mantova, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Benevento at Mantova on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Danilo Martelli, Mantova.</desc>
+    <desc lang="en">Next Serie B game: Benevento at Mantova on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Danilo Martelli, Mantova. Last game: Benevento 3-1 Padova (Dec 8).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261210233000 +0000" stop="20261211053000 +0000" channel="Calcio_Benevento.custom">
     <title lang="en">Next game: Benevento at Mantova, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Benevento at Mantova on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Danilo Martelli, Mantova.</desc>
+    <desc lang="en">Next Serie B game: Benevento at Mantova on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Danilo Martelli, Mantova. Last game: Benevento 3-1 Padova (Dec 8).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211053000 +0000" stop="20261211113000 +0000" channel="Calcio_Benevento.custom">
     <title lang="en">Next game: Benevento at Mantova, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Benevento at Mantova on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Danilo Martelli, Mantova.</desc>
+    <desc lang="en">Next Serie B game: Benevento at Mantova on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Danilo Martelli, Mantova. Last game: Benevento 3-1 Padova (Dec 8).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211113000 +0000" stop="20261211173000 +0000" channel="Calcio_Benevento.custom">
     <title lang="en">Next game: Benevento at Mantova, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Benevento at Mantova on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Danilo Martelli, Mantova.</desc>
+    <desc lang="en">Next Serie B game: Benevento at Mantova on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Danilo Martelli, Mantova. Last game: Benevento 3-1 Padova (Dec 8).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211173000 +0000" stop="20261211233000 +0000" channel="Calcio_Benevento.custom">
     <title lang="en">Next game: Benevento at Mantova, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Benevento at Mantova on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Danilo Martelli, Mantova.</desc>
+    <desc lang="en">Next Serie B game: Benevento at Mantova on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Danilo Martelli, Mantova. Last game: Benevento 3-1 Padova (Dec 8).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211233000 +0000" stop="20261212053000 +0000" channel="Calcio_Benevento.custom">
     <title lang="en">Next game: Benevento at Mantova, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Benevento at Mantova on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Danilo Martelli, Mantova.</desc>
+    <desc lang="en">Next Serie B game: Benevento at Mantova on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Danilo Martelli, Mantova. Last game: Benevento 3-1 Padova (Dec 8).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212053000 +0000" stop="20261212113000 +0000" channel="Calcio_Benevento.custom">
     <title lang="en">Next game: Benevento at Mantova, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Benevento at Mantova on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Danilo Martelli, Mantova.</desc>
+    <desc lang="en">Next Serie B game: Benevento at Mantova on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Danilo Martelli, Mantova. Last game: Benevento 3-1 Padova (Dec 8).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212113000 +0000" stop="20261212140000 +0000" channel="Calcio_Benevento.custom">
     <title lang="en">Next game: Benevento at Mantova, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Benevento at Mantova on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Danilo Martelli, Mantova.</desc>
+    <desc lang="en">Next Serie B game: Benevento at Mantova on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Danilo Martelli, Mantova. Last game: Benevento 3-1 Padova (Dec 8).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212140000 +0000" stop="20261212160000 +0000" channel="Calcio_Benevento.custom">
@@ -8786,120 +8786,120 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261207060000 +0000" stop="20261207120000 +0000" channel="Calcio_Padova.custom">
-    <title lang="en">Next game: Padova at Benevento, Tue 12/8 5:30 AM CT</title>
-    <desc lang="en">Next Serie B game: Padova at Benevento on Tuesday, December 8, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Ciro Vigorito, Benevento. Last game: Padova 1-1 Vicenza (Dec 5).</desc>
+    <title lang="en">Next game: Padova at Juve Stabia, Sat 12/12 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Padova at Juve Stabia on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia. Last game: Padova 1-1 Vicenza (Dec 5).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261207120000 +0000" stop="20261207180000 +0000" channel="Calcio_Padova.custom">
-    <title lang="en">Next game: Padova at Benevento, Tue 12/8 5:30 AM CT</title>
-    <desc lang="en">Next Serie B game: Padova at Benevento on Tuesday, December 8, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Ciro Vigorito, Benevento. Last game: Padova 1-1 Vicenza (Dec 5).</desc>
+    <title lang="en">Next game: Padova at Juve Stabia, Sat 12/12 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Padova at Juve Stabia on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia. Last game: Padova 1-1 Vicenza (Dec 5).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261207180000 +0000" stop="20261208000000 +0000" channel="Calcio_Padova.custom">
-    <title lang="en">Next game: Padova at Benevento, Tue 12/8 5:30 AM CT</title>
-    <desc lang="en">Next Serie B game: Padova at Benevento on Tuesday, December 8, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Ciro Vigorito, Benevento. Last game: Padova 1-1 Vicenza (Dec 5).</desc>
+    <title lang="en">Next game: Padova at Juve Stabia, Sat 12/12 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Padova at Juve Stabia on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia. Last game: Padova 1-1 Vicenza (Dec 5).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261208000000 +0000" stop="20261208060000 +0000" channel="Calcio_Padova.custom">
-    <title lang="en">Next game: Padova at Benevento, Tue 12/8 5:30 AM CT</title>
-    <desc lang="en">Next Serie B game: Padova at Benevento on Tuesday, December 8, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Ciro Vigorito, Benevento. Last game: Padova 1-1 Vicenza (Dec 5).</desc>
+    <title lang="en">Next game: Padova at Juve Stabia, Sat 12/12 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Padova at Juve Stabia on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia. Last game: Padova 1-1 Vicenza (Dec 5).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261208060000 +0000" stop="20261208113000 +0000" channel="Calcio_Padova.custom">
-    <title lang="en">Next game: Padova at Benevento, Tue 12/8 5:30 AM CT</title>
-    <desc lang="en">Next Serie B game: Padova at Benevento on Tuesday, December 8, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Ciro Vigorito, Benevento. Last game: Padova 1-1 Vicenza (Dec 5).</desc>
+    <title lang="en">Next game: Padova at Juve Stabia, Sat 12/12 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Padova at Juve Stabia on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia. Last game: Padova 1-1 Vicenza (Dec 5).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261208113000 +0000" stop="20261208133000 +0000" channel="Calcio_Padova.custom">
     <title lang="en">Padova at Benevento</title>
     <sub-title lang="en">Serie B, live on DAZN</sub-title>
-    <desc lang="en">Serie B. Padova at Benevento. Stadio Ciro Vigorito, Benevento. Kickoff 5:30 AM CT (12:30 in Italy).</desc>
+    <desc lang="en">Serie B. Padova at Benevento. Stadio Ciro Vigorito, Benevento. Kickoff 5:30 AM CT (12:30 in Italy). Final: Benevento 3-1 Padova (Dec 8).</desc>
     <category lang="en">Sports</category>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261208133000 +0000" stop="20261208173000 +0000" channel="Calcio_Padova.custom">
     <title lang="en">Next game: Padova at Juve Stabia, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Padova at Juve Stabia on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia.</desc>
+    <desc lang="en">Next Serie B game: Padova at Juve Stabia on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia. Last game: Benevento 3-1 Padova (Dec 8).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261208173000 +0000" stop="20261208233000 +0000" channel="Calcio_Padova.custom">
     <title lang="en">Next game: Padova at Juve Stabia, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Padova at Juve Stabia on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia.</desc>
+    <desc lang="en">Next Serie B game: Padova at Juve Stabia on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia. Last game: Benevento 3-1 Padova (Dec 8).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261208233000 +0000" stop="20261209053000 +0000" channel="Calcio_Padova.custom">
     <title lang="en">Next game: Padova at Juve Stabia, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Padova at Juve Stabia on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia.</desc>
+    <desc lang="en">Next Serie B game: Padova at Juve Stabia on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia. Last game: Benevento 3-1 Padova (Dec 8).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261209053000 +0000" stop="20261209113000 +0000" channel="Calcio_Padova.custom">
     <title lang="en">Next game: Padova at Juve Stabia, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Padova at Juve Stabia on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia.</desc>
+    <desc lang="en">Next Serie B game: Padova at Juve Stabia on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia. Last game: Benevento 3-1 Padova (Dec 8).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261209113000 +0000" stop="20261209173000 +0000" channel="Calcio_Padova.custom">
     <title lang="en">Next game: Padova at Juve Stabia, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Padova at Juve Stabia on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia.</desc>
+    <desc lang="en">Next Serie B game: Padova at Juve Stabia on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia. Last game: Benevento 3-1 Padova (Dec 8).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261209173000 +0000" stop="20261209233000 +0000" channel="Calcio_Padova.custom">
     <title lang="en">Next game: Padova at Juve Stabia, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Padova at Juve Stabia on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia.</desc>
+    <desc lang="en">Next Serie B game: Padova at Juve Stabia on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia. Last game: Benevento 3-1 Padova (Dec 8).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261209233000 +0000" stop="20261210053000 +0000" channel="Calcio_Padova.custom">
     <title lang="en">Next game: Padova at Juve Stabia, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Padova at Juve Stabia on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia.</desc>
+    <desc lang="en">Next Serie B game: Padova at Juve Stabia on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia. Last game: Benevento 3-1 Padova (Dec 8).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261210053000 +0000" stop="20261210113000 +0000" channel="Calcio_Padova.custom">
     <title lang="en">Next game: Padova at Juve Stabia, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Padova at Juve Stabia on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia.</desc>
+    <desc lang="en">Next Serie B game: Padova at Juve Stabia on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia. Last game: Benevento 3-1 Padova (Dec 8).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261210113000 +0000" stop="20261210173000 +0000" channel="Calcio_Padova.custom">
     <title lang="en">Next game: Padova at Juve Stabia, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Padova at Juve Stabia on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia.</desc>
+    <desc lang="en">Next Serie B game: Padova at Juve Stabia on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia. Last game: Benevento 3-1 Padova (Dec 8).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261210173000 +0000" stop="20261210233000 +0000" channel="Calcio_Padova.custom">
     <title lang="en">Next game: Padova at Juve Stabia, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Padova at Juve Stabia on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia.</desc>
+    <desc lang="en">Next Serie B game: Padova at Juve Stabia on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia. Last game: Benevento 3-1 Padova (Dec 8).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261210233000 +0000" stop="20261211053000 +0000" channel="Calcio_Padova.custom">
     <title lang="en">Next game: Padova at Juve Stabia, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Padova at Juve Stabia on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia.</desc>
+    <desc lang="en">Next Serie B game: Padova at Juve Stabia on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia. Last game: Benevento 3-1 Padova (Dec 8).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211053000 +0000" stop="20261211113000 +0000" channel="Calcio_Padova.custom">
     <title lang="en">Next game: Padova at Juve Stabia, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Padova at Juve Stabia on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia.</desc>
+    <desc lang="en">Next Serie B game: Padova at Juve Stabia on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia. Last game: Benevento 3-1 Padova (Dec 8).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211113000 +0000" stop="20261211173000 +0000" channel="Calcio_Padova.custom">
     <title lang="en">Next game: Padova at Juve Stabia, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Padova at Juve Stabia on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia.</desc>
+    <desc lang="en">Next Serie B game: Padova at Juve Stabia on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia. Last game: Benevento 3-1 Padova (Dec 8).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211173000 +0000" stop="20261211233000 +0000" channel="Calcio_Padova.custom">
     <title lang="en">Next game: Padova at Juve Stabia, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Padova at Juve Stabia on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia.</desc>
+    <desc lang="en">Next Serie B game: Padova at Juve Stabia on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia. Last game: Benevento 3-1 Padova (Dec 8).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211233000 +0000" stop="20261212053000 +0000" channel="Calcio_Padova.custom">
     <title lang="en">Next game: Padova at Juve Stabia, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Padova at Juve Stabia on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia.</desc>
+    <desc lang="en">Next Serie B game: Padova at Juve Stabia on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia. Last game: Benevento 3-1 Padova (Dec 8).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212053000 +0000" stop="20261212113000 +0000" channel="Calcio_Padova.custom">
     <title lang="en">Next game: Padova at Juve Stabia, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Padova at Juve Stabia on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia.</desc>
+    <desc lang="en">Next Serie B game: Padova at Juve Stabia on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia. Last game: Benevento 3-1 Padova (Dec 8).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212113000 +0000" stop="20261212140000 +0000" channel="Calcio_Padova.custom">
     <title lang="en">Next game: Padova at Juve Stabia, Sat 12/12 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Padova at Juve Stabia on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia.</desc>
+    <desc lang="en">Next Serie B game: Padova at Juve Stabia on Saturday, December 12, 2026 at 8:00 AM CT (15:00 in Italy). Romeo Menti di Castellammare, Castellammare di Stabia. Last game: Benevento 3-1 Padova (Dec 8).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212140000 +0000" stop="20261212160000 +0000" channel="Calcio_Padova.custom">

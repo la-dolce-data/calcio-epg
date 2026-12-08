@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-08T07:49:07+00:00",
+ "built_utc": "2026-12-08T13:43:53+00:00",
  "channels": 61,
  "programmes": 4443,
- "bytes": 1853213,
- "body_sha256": "aea158e43ef1daaddc29eccb04abe9cd4660da07d484e366aaffb27e915147a9",
+ "bytes": 1854851,
+ "body_sha256": "48cdba89f1365ae0e30e5f8ad25e2804544f4c152c86a1f9b0d3596f71e3d1ec",
  "unknown_teams": [],
  "missing_known_teams": [],
  "teams_with_no_upcoming": [],
@@ -222,7 +222,7 @@
    "name": "Benevento",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 23
+   "upcoming_in_season": 22
   },
   {
    "espn_id": "3988",
@@ -312,7 +312,7 @@
    "name": "Padova",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 23
+   "upcoming_in_season": 22
   },
   {
    "espn_id": "2923",
