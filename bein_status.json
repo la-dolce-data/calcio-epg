@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-08T18:14:40+00:00",
+ "built_utc": "2026-12-08T22:20:52+00:00",
  "channels": 24,
- "programmes": 2697,
- "bytes": 1183872,
- "body_sha256": "1e3cdfd8c577a6d2397c7e48ce09ca204c5ce16b5bbf6bc982496d6cec32daff",
+ "programmes": 2724,
+ "bytes": 1189389,
+ "body_sha256": "9ea23d258f30b209ba7ba79ed3d27c1d3ef161a75894a4776c1a57e11f57f174",
  "espn_games": 697,
  "live_games_titled": 11,
  "divider_channel": "Divider.custom",
@@ -15,7 +15,7 @@
   "SalemNewsChannel.custom"
  ],
  "web_channels": {
-  "La7Cinema.custom": 24
+  "La7Cinema.custom": 51
  },
  "copied_channels": {
   "Nove.custom": 79,
