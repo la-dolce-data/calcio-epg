@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-08T13:43:53+00:00",
+ "built_utc": "2026-12-08T16:29:57+00:00",
  "channels": 61,
  "programmes": 4443,
- "bytes": 1854851,
- "body_sha256": "48cdba89f1365ae0e30e5f8ad25e2804544f4c152c86a1f9b0d3596f71e3d1ec",
+ "bytes": 1858089,
+ "body_sha256": "7d14cb697336b67d0ae8150e1f91f6171d2b957b4a89aae6c6605fe648812d33",
  "unknown_teams": [],
  "missing_known_teams": [],
  "teams_with_no_upcoming": [],
@@ -204,7 +204,7 @@
    "name": "Ascoli",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 23
+   "upcoming_in_season": 22
   },
   {
    "espn_id": "4055",
@@ -231,7 +231,7 @@
    "name": "Carrarese",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 23
+   "upcoming_in_season": 22
   },
   {
    "espn_id": "3257",
@@ -285,7 +285,7 @@
    "name": "Juve Stabia",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 23
+   "upcoming_in_season": 22
   },
   {
    "espn_id": "3991",
@@ -294,7 +294,7 @@
    "name": "Mantova",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 23
+   "upcoming_in_season": 22
   },
   {
    "espn_id": "2573",
@@ -330,7 +330,7 @@
    "name": "Pisa",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 23
+   "upcoming_in_season": 22
   },
   {
    "espn_id": "2734",
@@ -357,7 +357,7 @@
    "name": "Vicenza",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 23
+   "upcoming_in_season": 22
   },
   {
    "espn_id": "11137",
