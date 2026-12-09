@@ -1,10 +1,10 @@
 {
- "built_utc": "2026-12-09T08:23:31+00:00",
- "channels": 24,
- "programmes": 2754,
- "bytes": 1207384,
- "body_sha256": "33fdfcf2d003bb85f19e9f0dea29ef4f796dae2f289cd9c8aaf741498bda6b7e",
- "espn_games": 618,
+ "built_utc": "2026-12-09T19:30:45+00:00",
+ "channels": 25,
+ "programmes": 2811,
+ "bytes": 1233492,
+ "body_sha256": "ed156f69e0f196c6dcdbe3a51b08ffc0031f6f1709032044dd0abf9f860fde5b",
+ "espn_games": 619,
  "live_games_titled": 19,
  "divider_channel": "Divider.custom",
  "filler_channels": [
@@ -25,7 +25,8 @@
   "Class.CNBC.it": 80,
   "Rai2.custom": 138,
   "Rai5.custom": 108,
-  "RaiMovie.custom": 52
+  "RaiMovie.custom": 52,
+  "SkyCinemaComedy.custom": 57
  },
  "channels_detail": [
   {
