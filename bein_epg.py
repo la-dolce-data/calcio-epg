@@ -120,7 +120,10 @@ COPIES = [
       # Rai 2, Rai 5 and Rai Movie added Dec 8, 2026: same problem as Nove (holes at midday and evening).
       ("Rai2.it", "Rai2.custom", ["Rai 2 (Italy)", "IT| RAI 2 HD"], "Entertainment", "it"),
       ("Rai5.it", "Rai5.custom", ["Rai 5 (Italy)", "IT| RAI 5 HD"], "Entertainment", "it"),
-      ("RaiMovie.it", "RaiMovie.custom", ["Rai Movie (Italy)", "IT| RAI MOVIE HD"], "Movie", "it")]),
+      ("RaiMovie.it", "RaiMovie.custom", ["Rai Movie (Italy)", "IT| RAI MOVIE HD"], "Movie", "it"),
+      # Sky Cinema Comedy added Dec 9, 2026: same problem (overnight hole in the premium listing).
+      ("Sky.Cinema.Comedy.it", "SkyCinemaComedy.custom", ["Sky Cinema Comedy (Italy)", "IT| SKY CINEMA COMEDY HD"],
+       "Movie", "it")]),
 ]
 
 # Channels whose daily schedule is read from a public TV listings page (Italian TV day, Rome time).
