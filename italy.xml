@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261209082323 +0000">
+<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261209193032 +0000">
   <channel id="Calcio_Atalanta.custom">
     <display-name lang="it">IT| DAZN : SERIE A 8 Atalanta</display-name>
     <display-name lang="en">Atalanta (Serie A)</display-name>
@@ -280,6 +280,10 @@
   <channel id="RaiMovie.custom">
     <display-name lang="en">Rai Movie (Italy)</display-name>
     <display-name lang="en">IT| RAI MOVIE HD</display-name>
+  </channel>
+  <channel id="SkyCinemaComedy.custom">
+    <display-name lang="en">Sky Cinema Comedy (Italy)</display-name>
+    <display-name lang="en">IT| SKY CINEMA COMEDY HD</display-name>
   </channel>
   <channel id="La7Cinema.custom">
     <display-name lang="en">La7 Cinema</display-name>
@@ -24351,6 +24355,292 @@
   <programme start="20261211201000 +0000" stop="20261211220500 +0000" channel="RaiMovie.custom">
     <title lang="it">Sei mai stata sulla luna</title>
     <desc lang="it">Guia, una giornalista di moda sofisticata e snob, eredita una masseria in Puglia. Giunta al Sud per vendere la proprietà trova la fattoria occupata da tre uomini molto "particolari", lontani dal suo stile di vita mondano. Guia, una giornalista di moda sofisticata e snob, eredita una masseria in Puglia. Giunta al Sud per vendere la proprietà trova la fattoria occupata da tre uomini molto \"particolari\.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261208051000 +0000" stop="20261208070000 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">CHiPS</title>
+    <desc lang="it">Dax Shepard, Michael Pena e un cameo di Erik Estrada nella commedia ispirata alla serie tv anni 80. Per indagare su un giro di corruzione, un agente Fbi lavorerà con una recluta.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261208070000 +0000" stop="20261208072000 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">Speciale - I delitti del Barlume - Le nuove storie</title>
+    <desc lang="it">Una giornata sul set con il cast tra prove, risate, aneddoti e retroscena che raccontano il mondo del Barlume e i nuovi misteri da risolvere.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261208072000 +0000" stop="20261208092000 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">Grazie ragazzi</title>
+    <desc lang="it">Antonio Albanese e Vinicio Marchioni in una commedia di Riccardo Milani. Un attore disoccupato accetta di insegnare teatro a una classe di detenuti e mette in scena "Aspettando Godot".</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261208092000 +0000" stop="20261208112000 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">Mia moglie per finta</title>
+    <desc lang="it">Adam Sandler, Jennifer Aniston e Nicole Kidman in una brillante commedia. Un chirurgo seduce le donne indossando una fede finta e inventando inesistenti crisi coniugali.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261208112000 +0000" stop="20261208125500 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">Buona giornata</title>
+    <desc lang="it">Commedia di Carlo Vanzina con Diego Abatantuono, Christian De Sica e Lino Banfi. L'Italia di oggi in sette episodi su politici corrotti, escort, quiz televisivi e tifosi di calcio.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261208125500 +0000" stop="20261208143500 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">Cattivi vicini</title>
+    <desc lang="it">Esilarante commedia con Seth Rogen e Zac Efron. Una pacifica coppia di sposi ingaggia una guerra all'insegna dei dispetti contro una chiassosa e disinibita confraternita di studenti.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261208143500 +0000" stop="20261208163000 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">Now you see me - I maghi del crimine</title>
+    <desc lang="it">Illusionismo e colpi di scena in un thriller con Jesse Eisenberg, Mark Ruffalo e Morgan Freeman. Quattro maghi inscenano spettacolari trucchi di magia, sempre connessi a giganteschi furti.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261208163000 +0000" stop="20261208181500 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">... altrimenti ci arrabbiamo!</title>
+    <desc lang="it">Bud e Kid si vendicano di un criminale i cui scagnozzi hanno distrutto la loro nuova dune buggy. Dietro l'episodio, però, si celano losche manovre per una speculazione edilizia e le scarre capacità di uno psicologo tedesco.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261208181500 +0000" stop="20261208200000 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">Una notte da leoni 3</title>
+    <desc lang="it">Torna Bradley Cooper con i suoi pazzi compagni di avventura in un'altra folle notte. Il quartetto di amici finisce in un vortice di incredibili imprevisti dopo un inaspettato sequestro.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261208200000 +0000" stop="20261208215500 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">Immaturi - Il viaggio</title>
+    <desc lang="it">Commedia con Raoul Bova, Ambra Angiolini e Barbora Bobulova. Per celebrare la raggiunta maturita', gli amici scelgono una vacanza su un'isola greca, circondati da mille tentazioni.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261208215500 +0000" stop="20261209000500 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">Now You See Me 2 - I maghi del crimine</title>
+    <desc lang="it">Torna la banda di illusionisti in un thriller con Jesse Eisenberg, Mark Ruffalo, Michael Caine e Morgan Freeman. I Quattro Cavalieri elaborano un piano per smascherare un corrotto magnate.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261209000500 +0000" stop="20261209014000 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">I pompieri</title>
+    <desc lang="it">Lino Banfi e Massimo Boldi fra incendi e allagamenti, in un mare di risate. Due vigili del fuoco in pensione ritornano in servizio unendosi ai colleghi più giovani della disastrosa squadra 17, il cui caposquadra è affetto da sonnambulismo. Oltre ai guai in cui finiscono ogni volta che affrontano una missione, questi goffi pompieri dovranno vedersela con lo zelante comandante della caserma e con un fastidioso giornalista alla ricerca continua di scoop. Cast arricchito da Christian De Sica, Gigi Sammarchi, Andrea Roncato e da un cameo di Moana Pozzi.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261209014000 +0000" stop="20261209032500 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">CHiPS</title>
+    <desc lang="it">Dax Shepard, Michael Pena e un cameo di Erik Estrada nella commedia ispirata alla serie tv anni 80. Per indagare su un giro di corruzione, un agente Fbi lavorerà con una recluta.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261209032500 +0000" stop="20261209051500 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">Il talento di Mr. C</title>
+    <desc lang="it">Nicolas Cage nella parodia di se stesso in una action-comedy con Pedro Pascal. Caduto in disgrazia, l'attore accetta la generosa offerta di un fan, ignorando che l'uomo e' un criminale.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261209051500 +0000" stop="20261209065000 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">Mollami</title>
+    <desc lang="it">Road movie targato Sky Original diretto da Matteo Gentiloni. Un’adolescente problematica viene costretta dal padre ad andare in collegio, ma il viaggio non sarà semplice.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261209065000 +0000" stop="20261209085000 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">Immaturi - Il viaggio</title>
+    <desc lang="it">Commedia con Raoul Bova, Ambra Angiolini e Barbora Bobulova. Per celebrare la raggiunta maturita', gli amici scelgono una vacanza su un'isola greca, circondati da mille tentazioni.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261209085000 +0000" stop="20261209104000 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">Brave ragazze</title>
+    <desc lang="it">Ambra Angiolini, Serena Rossi, Ilenia Pastorelli e Silvia D’Amico nella commedia diretta da Michela Andreozzi. Quattro ragazze di Gaeta si travestono da uomini per rapinare una banca.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261209104000 +0000" stop="20261209124500 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">Edtv</title>
+    <desc lang="it">La rete True TV è in crisi. Al fine di aumentare gli ascolti la direttrice decide di seguire 24 ore su 24 la vita di un uomo normale, azione che porta a radicali cambiamenti all'esistenza del protagonista.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261209124500 +0000" stop="20261209143000 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">Scordato</title>
+    <desc lang="it">Deliziosa commedia di Rocco Papaleo, anche protagonista accanto a Giorgia. Un accordatore di pianoforti si scopre affetto da una contrattura 'emotiva'.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261209143000 +0000" stop="20261209161000 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">Sapore di mare</title>
+    <desc lang="it">Celebre commedia diretta da Carlo Vanzina con Jerry Calà e Christian De Sica. Estate 1964: sulle spiagge della Versilia si intrecciano le vicende di un gruppo di vacanzieri in cerca di avventure, in particolare quelle di Paolo e Marina, due fratelli napoletani, e di Luca e Felicino, fratelli milanesi ricchi e viziati. Amori e avventure in un periodo per molti indimenticabile. Sullo sfondo i successi musicali dei meravigliosi anni 60. David di Donatello e Nastro d’argento come miglior attrice non protagonista a Virna Lisi.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261209161000 +0000" stop="20261209182500 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">Now You See Me 2 - I maghi del crimine</title>
+    <desc lang="it">Torna la banda di illusionisti in un thriller con Jesse Eisenberg, Mark Ruffalo, Michael Caine e Morgan Freeman. I Quattro Cavalieri elaborano un piano per smascherare un corrotto magnate.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261209182500 +0000" stop="20261209200000 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">I pompieri</title>
+    <desc lang="it">Lino Banfi e Massimo Boldi fra incendi e allagamenti, in un mare di risate. Due vigili del fuoco in pensione ritornano in servizio unendosi ai colleghi più giovani della disastrosa squadra 17, il cui caposquadra è affetto da sonnambulismo. Oltre ai guai in cui finiscono ogni volta che affrontano una missione, questi goffi pompieri dovranno vedersela con lo zelante comandante della caserma e con un fastidioso giornalista alla ricerca continua di scoop. Cast arricchito da Christian De Sica, Gigi Sammarchi, Andrea Roncato e da un cameo di Moana Pozzi.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261209200000 +0000" stop="20261209214500 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">Amiche da morire</title>
+    <desc lang="it">Claudia Gerini, Cristiana Capotondi e Sabrina Impacciatore in una commedia al femminile. In un'isola del Sud, tre donne, coinvolte in un omicidio, attirano i sospetti del commissario.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261209214500 +0000" stop="20261209234000 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">L'illusione perfetta - Now You See Me: Now You Don't</title>
+    <desc lang="it">I 'Quattro cavalieri' e una nuova generazione di illusionisti uniscono le forze per rubare il diamante più grande del mondo a un magnate sudafricano a capo di un'organizzazione criminale internazionale.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261209234000 +0000" stop="20261210011000 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">Come può uno scoglio</title>
+    <desc lang="it">Torna la comicità dirompente di Pio e Amedeo ancora diretti da Gennaro Nunziante. La vita di Pio, avvocato dal carattere remissivo, viene stravolta dall'incontro con il vulcanico Amedeo.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261210011000 +0000" stop="20261210030000 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">2 gran figli di...</title>
+    <desc lang="it">Owen Wilson, Ed Helms ("Una notte da leoni") e Glenn Close in una commedia 'on the road'. Peter e Kyle Reynolds sono due fratelli gemelli che si trovano, ormai adulti, davanti a una sconcertante verità: il loro padre biologico non è affatto morto ma nessuno, nemmeno la loro mamma Helen, ne conosce l'identità. Decidono quindi di attraversare gli Stati Uniti con la speranza di rintracciare l'uomo. Ma per farlo dovranno ascoltare tutte le avventure sessuali vissute dalla focosa e libertina Helen nei disinibiti anni Settanta. Nel cast i premi Oscar J.K. Simmons e Christopher Walken.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261210030000 +0000" stop="20261210063000 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">Scordato</title>
+    <desc lang="it">Deliziosa commedia di Rocco Papaleo, anche protagonista accanto a Giorgia. Un accordatore di pianoforti si scopre affetto da una contrattura 'emotiva'.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261210063000 +0000" stop="20261210080500 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">Vacanze in America</title>
+    <desc lang="it">Una scuola privata, gestita da sacerdoti, organizza per alunni ed ex alunni una gita di quindici giorni negli Stati Uniti. Il gruppo scatenato è accompagnato da un giovane prete ciociaro e da un prete più anziano, vittima ignara di scherzi.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261210080500 +0000" stop="20261210095500 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">La mia ombra e' tua</title>
+    <desc lang="it">Commedia con Marco Giallini e Giuseppe Maggio di Eugenio Cappuccio. Noto per un unico romanzo, un autore viaggia con il suo assistente fino a Milano per svelare il titolo dell'atteso sequel.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261210095500 +0000" stop="20261210112500 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">L'aereo più pazzo del mondo</title>
+    <desc lang="it">Cult del cinema demenziale con Leslie Nielsen. Un tassista si imbarca sul volo dove l'ex fidanzata lavora come hostess per riconquistarla. Quando i motori vanno in avaria, inizia il delirio.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261210112500 +0000" stop="20261210131000 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">Amiche da morire</title>
+    <desc lang="it">Claudia Gerini, Cristiana Capotondi e Sabrina Impacciatore in una commedia al femminile. In un'isola del Sud, tre donne, coinvolte in un omicidio, attirano i sospetti del commissario.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261210131000 +0000" stop="20261210144500 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">Mai Stati Uniti</title>
+    <desc lang="it">Commedia di Carlo Vanzina con Vincenzo Salemme e Ambra Angiolini. Cinque persone scoprono di essere figlie dello stesso padre. Per ricevere l'eredita', devono spargerne le ceneri in Arizona.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261210144500 +0000" stop="20261210164000 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">L'illusione perfetta - Now You See Me: Now You Don't</title>
+    <desc lang="it">I 'Quattro cavalieri' e una nuova generazione di illusionisti uniscono le forze per rubare il diamante più grande del mondo a un magnate sudafricano a capo di un'organizzazione criminale internazionale.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261210164000 +0000" stop="20261210182500 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">Starsky &amp; Hutch</title>
+    <desc lang="it">Il telefilm culto degli anni 70 diventa una commedia poliziesca con Ben Stiller e Owen Wilson. Indagando su un omicidio, i due detective seguono la pista che conduce a un narcotrafficante.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261210182500 +0000" stop="20261210200000 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">Come può uno scoglio</title>
+    <desc lang="it">Torna la comicità dirompente di Pio e Amedeo ancora diretti da Gennaro Nunziante. La vita di Pio, avvocato dal carattere remissivo, viene stravolta dall'incontro con il vulcanico Amedeo.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261210200000 +0000" stop="20261210214500 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">Un boss in salotto</title>
+    <desc lang="it">Commedia con Paola Cortellesi, Rocco Papaleo e Luca Argentero. La vita di una cittadina bolzanina di origini napoletane viene sconvolta dall'arrivo del fratello camorrista.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261210214500 +0000" stop="20261210233000 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">Poveri Noi</title>
+    <desc lang="it">La ricca famiglia Mariani affronta la rovina finanziaria ed è costretta a trasferirsi in una zona popolare, dove le persone che hanno sempre disprezzato in passato si rivelano le uniche disposte ad aiutarli.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261210233000 +0000" stop="20261210234500 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">Questo o quello - Speciale</title>
+    <sub-title lang="it">Ficarra &amp; Picone</sub-title>
+    <desc lang="it">Francesco Castelnuovo e Gianni Canova raccontano le pellicole del duo comico composto dai palermitani Salvatore Ficarra e Valentino Picone.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261210234500 +0000" stop="20261211013000 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">Bentornato Presidente</title>
+    <desc lang="it">Giancarlo Fontana e Giuseppe Stasi dirigono Claudio Bisio e Sarah Felberbaum nel divertente sequel di 'Benvenuto Presidente!'. Per riconquistare Janis, Peppino Garibaldi torna alla politica.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261211013000 +0000" stop="20261211032000 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">Quando</title>
+    <desc lang="it">Neri Marcorè e Valeria Solarino in un film di Walter Veltroni. Entrato in coma ai funerali di Berlinguer nel 1984, un uomo si risveglia dopo 31 anni. Sarà per lui una nuova rinascita.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261211032000 +0000" stop="20261211050000 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">Piuma</title>
+    <desc lang="it">Roan Johnson dirige una commedia prodotta da Sky Cinema e Palomar. Due diciottenni scoprono di aspettare un figlio e affrontano i mesi piu' emozionanti e complicati della loro vita.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261211050000 +0000" stop="20261211052000 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">Speciale - I delitti del Barlume - Le nuove storie</title>
+    <desc lang="it">Una giornata sul set con il cast tra prove, risate, aneddoti e retroscena che raccontano il mondo del Barlume e i nuovi misteri da risolvere.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261211052000 +0000" stop="20261211070000 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">I delitti del BarLume - La girata</title>
+    <desc lang="it">Nuove indagini nel 23esimo film della produzione Sky Original. Durante una battuta di caccia tra amici ci scappa il morto. Un incidente? Solo la Fusco e Massimo sapranno darci una risposta.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261211070000 +0000" stop="20261211084000 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">I delitti del BarLume - Sopra la panca</title>
+    <desc lang="it">24esimo capitolo della produzione Sky Original con i protagonisti del BarLume. Mentre il padre di Tiziana sparisce all'improvviso, un cadavere trovato in mare fa partire una nuova indagine.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261211084000 +0000" stop="20261211101500 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">I delitti del Barlume - Non e' un paese per bimbi</title>
+    <desc lang="it">Si torna a indagare nel 25esimo film targato Sky Original. Gino è sparito e sulle sue tracce c’è una coppia improbabile coinvolta in un traffico di diamanti.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261211101500 +0000" stop="20261211115500 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">I delitti del Barlume - Gatte da pelare</title>
+    <desc lang="it">26esimo capitolo della produzione Sky Original. Mentre la Fusco è a caccia della Rusic, Cioni e Govoni cercano di risolvere un caso da soli mettendo in difficoltà Pasquali.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261211115500 +0000" stop="20261211133500 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">I delitti del Barlume - Sasso carta forbici</title>
+    <desc lang="it">27esimo film ambientato a Pineta. A un passo dall’uscita della sua hit, Marchino scopre il cadavere della sua agente mentre i bimbi trovano un video hot di Pasquali.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261211133500 +0000" stop="20261211135500 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">Speciale - I delitti del Barlume - Le nuove storie</title>
+    <desc lang="it">Una giornata sul set con il cast tra prove, risate, aneddoti e retroscena che raccontano il mondo del Barlume e i nuovi misteri da risolvere.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261211135500 +0000" stop="20261211153000 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">I delitti del BarLume: Il gioco delle coppie</title>
+    <desc lang="it">La Commissaria Fusco e i suoi agenti indagano sulla misteriosa scomparsa di una donna. Pasquali fa di tutto per scampare al matrimonio con Susanita, escogitando scuse sempre più improbabili pur di rimandare l'inevitabile.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261211153000 +0000" stop="20261211171000 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">I delitti del BarLume: Il matrimonio di Pasquali</title>
+    <desc lang="it">29esimo capitolo della produzione Sky Original. A Pineta, Massimo deve vedersela con i bimbi, nel frattempo Pasquali è alle prese con il suo matrimonio in Calabria.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261211171000 +0000" stop="20261211183500 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">I Delitti Del Barlume - La Danza Dello Squalo</title>
+    <desc lang="it">Al largo nella comunità di Pineta viene avvistato uno squalo, il quale diventa l'incubo dell'estate. Quando il ragazzo di Olivia viene trovato morto in circostanze sospette, tutti sono pronti a indicare il predatore come responsabile.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261211183500 +0000" stop="20261211200000 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">I delitti del BarLume - Il re dei giochi</title>
+    <desc lang="it">Giallo e risate nella prima commedia targata Sky Cinema tratta dai bestseller di Marco Malvaldi. Un incidente d'auto scatena le fantasie investigative di Massimo e degli arzilli vecchietti.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261211200000 +0000" stop="20261211212500 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">I delitti del BarLume - La carta più alta</title>
+    <desc lang="it">Seconda commedia con Filippo Timi, tratta dai bestseller di Marco Malvaldi. Il mistero sul passaggio di proprieta' di un terreno innesca una catena d'eventi e una nuova indagine.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261211212500 +0000" stop="20261211230500 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">I delitti del BarLume - La tombola dei troiai</title>
+    <desc lang="it">Terza commedia Sky Cinema tratta dai romanzi di Marco Malvaldi. Il tradizionale scambio dei regali brutti avra' un ruolo fondamentale nella scoperta dell'assassino del farmacista di Pineta.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261211230500 +0000" stop="20261212004000 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">I delitti del BarLume - La briscola in cinque</title>
+    <desc lang="it">Quarta commedia con Filippo Timi tratta dai bestseller di Marco Malvaldi. Il ritrovamento del cadavere di una ragazza da' vita a un'indagine che coinvolge di nuovo il barista-detective.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261212004000 +0000" stop="20261212022000 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">I delitti del BarLume - Il telefono senza fili</title>
+    <desc lang="it">Quinto film prodotto da Sky Cinema tratto dai romanzi di Marco Malvaldi. Durante un'estate caldissima, la scomparsa di una donna scatena macabre ipotesi e maliziosi pettegolezzi.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261212022000 +0000" stop="20261212034500 +0000" channel="SkyCinemaComedy.custom">
+    <title lang="it">I delitti del BarLume - Azione e reazione</title>
+    <desc lang="it">Sesta commedia targata Sky Cinema ispirata ai racconti di Marco Malvaldi. La morte di un turista avvia le indagini della Fusco e il bar di Massimo e' al centro della scena del crimine.</desc>
     <category lang="en">Movie</category>
   </programme>
   <programme start="20261208053000 +0000" stop="20261208062500 +0000" channel="La7Cinema.custom">

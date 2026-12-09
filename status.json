@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-09T08:23:23+00:00",
- "channels": 64,
- "programmes": 4812,
- "bytes": 2075815,
- "body_sha256": "c0a65797fdbe07ac2421f14d197f4afcfb93223cdf090f0e2ee7bc83d65f931b",
+ "built_utc": "2026-12-09T19:30:32+00:00",
+ "channels": 65,
+ "programmes": 4869,
+ "bytes": 2101923,
+ "body_sha256": "b3a4bc72360ffb086d642f6e58074b9a3e51dc067cdc5d63c91867c2684dd00a",
  "unknown_teams": [],
  "missing_known_teams": [],
  "teams_with_no_upcoming": [],
@@ -195,7 +195,7 @@
    "name": "Arezzo",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 23
+   "upcoming_in_season": 22
   },
   {
    "espn_id": "3346",
@@ -213,7 +213,7 @@
    "name": "Avellino",
    "known": true,
    "games_in_window": 3,
-   "upcoming_in_season": 23
+   "upcoming_in_season": 22
   },
   {
    "espn_id": "4059",
@@ -240,7 +240,7 @@
    "name": "Catanzaro",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 23
+   "upcoming_in_season": 22
   },
   {
    "espn_id": "3337",
@@ -249,7 +249,7 @@
    "name": "Cesena",
    "known": true,
    "games_in_window": 3,
-   "upcoming_in_season": 23
+   "upcoming_in_season": 22
   },
   {
    "espn_id": "4050",
@@ -258,7 +258,7 @@
    "name": "Cremonese",
    "known": true,
    "games_in_window": 3,
-   "upcoming_in_season": 23
+   "upcoming_in_season": 22
   },
   {
    "espn_id": "2574",
@@ -267,7 +267,7 @@
    "name": "Empoli",
    "known": true,
    "games_in_window": 3,
-   "upcoming_in_season": 23
+   "upcoming_in_season": 22
   },
   {
    "espn_id": "119",
@@ -276,7 +276,7 @@
    "name": "Hellas Verona",
    "known": true,
    "games_in_window": 3,
-   "upcoming_in_season": 23
+   "upcoming_in_season": 22
   },
   {
    "espn_id": "3975",
@@ -321,7 +321,7 @@
    "name": "Palermo",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 23
+   "upcoming_in_season": 22
   },
   {
    "espn_id": "3956",
@@ -348,7 +348,7 @@
    "name": "Südtirol",
    "known": true,
    "games_in_window": 3,
-   "upcoming_in_season": 23
+   "upcoming_in_season": 22
   },
   {
    "espn_id": "120",
@@ -366,13 +366,13 @@
    "name": "Virtus Entella",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 23
+   "upcoming_in_season": 22
   }
  ],
  "included": {
   "file": "bein.xml",
   "from_this_run": true,
-  "channels": 24,
-  "programmes": 2754
+  "channels": 25,
+  "programmes": 2811
  }
 }
