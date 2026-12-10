@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-10T05:09:28+00:00",
+ "built_utc": "2026-12-10T08:37:03+00:00",
  "channels": 65,
- "programmes": 4776,
- "bytes": 2062065,
- "body_sha256": "e35fd051aecc2699867800f12992c62ca0183b47c7f3f1e17baf887c606b187d",
+ "programmes": 4853,
+ "bytes": 2072242,
+ "body_sha256": "0efccecc5c917ef773fa34c8edaef91a34771d5b6d23af2604dfed35f1c5632c",
  "unknown_teams": [],
  "missing_known_teams": [],
  "teams_with_no_upcoming": [],
@@ -14,7 +14,7 @@
    "league": "ita.1",
    "name": "Atalanta",
    "known": true,
-   "games_in_window": 1,
+   "games_in_window": 2,
    "upcoming_in_season": 24
   },
   {
@@ -23,7 +23,7 @@
    "league": "ita.1",
    "name": "Bologna",
    "known": true,
-   "games_in_window": 1,
+   "games_in_window": 2,
    "upcoming_in_season": 24
   },
   {
@@ -32,7 +32,7 @@
    "league": "ita.1",
    "name": "Cagliari",
    "known": true,
-   "games_in_window": 1,
+   "games_in_window": 2,
    "upcoming_in_season": 24
   },
   {
@@ -50,7 +50,7 @@
    "league": "ita.1",
    "name": "Fiorentina",
    "known": true,
-   "games_in_window": 1,
+   "games_in_window": 2,
    "upcoming_in_season": 24
   },
   {
@@ -68,7 +68,7 @@
    "league": "ita.1",
    "name": "Genoa",
    "known": true,
-   "games_in_window": 1,
+   "games_in_window": 2,
    "upcoming_in_season": 24
   },
   {
@@ -122,7 +122,7 @@
    "league": "ita.1",
    "name": "Monza",
    "known": true,
-   "games_in_window": 1,
+   "games_in_window": 2,
    "upcoming_in_season": 24
   },
   {
@@ -131,7 +131,7 @@
    "league": "ita.1",
    "name": "Napoli",
    "known": true,
-   "games_in_window": 1,
+   "games_in_window": 2,
    "upcoming_in_season": 24
   },
   {
@@ -167,7 +167,7 @@
    "league": "ita.1",
    "name": "Torino",
    "known": true,
-   "games_in_window": 1,
+   "games_in_window": 2,
    "upcoming_in_season": 24
   },
   {
@@ -176,7 +176,7 @@
    "league": "ita.1",
    "name": "Udinese",
    "known": true,
-   "games_in_window": 1,
+   "games_in_window": 2,
    "upcoming_in_season": 24
   },
   {
@@ -185,7 +185,7 @@
    "league": "ita.1",
    "name": "Venezia",
    "known": true,
-   "games_in_window": 1,
+   "games_in_window": 2,
    "upcoming_in_season": 24
   },
   {
@@ -194,7 +194,7 @@
    "league": "ita.2",
    "name": "Arezzo",
    "known": true,
-   "games_in_window": 2,
+   "games_in_window": 3,
    "upcoming_in_season": 22
   },
   {
@@ -203,7 +203,7 @@
    "league": "ita.2",
    "name": "Ascoli",
    "known": true,
-   "games_in_window": 3,
+   "games_in_window": 2,
    "upcoming_in_season": 22
   },
   {
@@ -221,7 +221,7 @@
    "league": "ita.2",
    "name": "Benevento",
    "known": true,
-   "games_in_window": 3,
+   "games_in_window": 2,
    "upcoming_in_season": 22
   },
   {
@@ -230,7 +230,7 @@
    "league": "ita.2",
    "name": "Carrarese",
    "known": true,
-   "games_in_window": 3,
+   "games_in_window": 2,
    "upcoming_in_season": 22
   },
   {
@@ -239,7 +239,7 @@
    "league": "ita.2",
    "name": "Catanzaro",
    "known": true,
-   "games_in_window": 2,
+   "games_in_window": 3,
    "upcoming_in_season": 22
   },
   {
@@ -284,7 +284,7 @@
    "league": "ita.2",
    "name": "Juve Stabia",
    "known": true,
-   "games_in_window": 3,
+   "games_in_window": 2,
    "upcoming_in_season": 22
   },
   {
@@ -293,7 +293,7 @@
    "league": "ita.2",
    "name": "Mantova",
    "known": true,
-   "games_in_window": 3,
+   "games_in_window": 2,
    "upcoming_in_season": 22
   },
   {
@@ -302,7 +302,7 @@
    "league": "ita.2",
    "name": "Modena",
    "known": true,
-   "games_in_window": 3,
+   "games_in_window": 2,
    "upcoming_in_season": 22
   },
   {
@@ -311,7 +311,7 @@
    "league": "ita.2",
    "name": "Padova",
    "known": true,
-   "games_in_window": 3,
+   "games_in_window": 2,
    "upcoming_in_season": 22
   },
   {
@@ -320,7 +320,7 @@
    "league": "ita.2",
    "name": "Palermo",
    "known": true,
-   "games_in_window": 2,
+   "games_in_window": 3,
    "upcoming_in_season": 22
   },
   {
@@ -329,7 +329,7 @@
    "league": "ita.2",
    "name": "Pisa",
    "known": true,
-   "games_in_window": 3,
+   "games_in_window": 2,
    "upcoming_in_season": 22
   },
   {
@@ -338,7 +338,7 @@
    "league": "ita.2",
    "name": "Sampdoria",
    "known": true,
-   "games_in_window": 3,
+   "games_in_window": 2,
    "upcoming_in_season": 22
   },
   {
@@ -356,7 +356,7 @@
    "league": "ita.2",
    "name": "Vicenza",
    "known": true,
-   "games_in_window": 3,
+   "games_in_window": 2,
    "upcoming_in_season": 22
   },
   {
@@ -365,7 +365,7 @@
    "league": "ita.2",
    "name": "Virtus Entella",
    "known": true,
-   "games_in_window": 2,
+   "games_in_window": 3,
    "upcoming_in_season": 22
   }
  ],
@@ -373,6 +373,6 @@
   "file": "bein.xml",
   "from_this_run": true,
   "channels": 25,
-  "programmes": 2718
+  "programmes": 2785
  }
 }
