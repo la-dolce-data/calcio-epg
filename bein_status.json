@@ -1,11 +1,11 @@
 {
- "built_utc": "2026-12-10T02:14:14+00:00",
+ "built_utc": "2026-12-10T05:09:42+00:00",
  "channels": 25,
- "programmes": 2828,
- "bytes": 1248126,
- "body_sha256": "a299808aafd3a4b3976b9ce4bd0f02078c17d1bc5aa587789acda7522bf4dda5",
+ "programmes": 2718,
+ "bytes": 1187345,
+ "body_sha256": "c5cfd6454c6b3a49673856e7dca32ea5dbeec8ff2039a22f7d75cd0e47246396",
  "espn_games": 619,
- "live_games_titled": 19,
+ "live_games_titled": 22,
  "divider_channel": "Divider.custom",
  "filler_channels": [
   "KissKissTV.custom"
@@ -32,77 +32,77 @@
   {
    "guide_id": "beIN_SPORTS_1_FR.custom",
    "feed": "France",
-   "programmes": 197,
+   "programmes": 177,
    "live_games": 1,
    "last_stop": "20261217070000 +0000"
   },
   {
    "guide_id": "beIN_SPORTS_2_FR.custom",
    "feed": "France",
-   "programmes": 165,
-   "live_games": 4,
+   "programmes": 160,
+   "live_games": 5,
    "last_stop": "20261217060000 +0000"
   },
   {
    "guide_id": "beIN_SPORTS_3_FR.custom",
    "feed": "France",
-   "programmes": 143,
+   "programmes": 137,
    "live_games": 0,
    "last_stop": "20261217070000 +0000"
   },
   {
    "guide_id": "beIN_SPORTS_MAX_4_FR.custom",
    "feed": "France",
-   "programmes": 72,
-   "live_games": 5,
+   "programmes": 66,
+   "live_games": 7,
    "last_stop": "20261217080000 +0000"
   },
   {
    "guide_id": "beIN_SPORTS_MAX_5_FR.custom",
    "feed": "France",
-   "programmes": 68,
+   "programmes": 61,
    "live_games": 2,
    "last_stop": "20261217080000 +0000"
   },
   {
    "guide_id": "beIN_SPORTS_MAX_6_FR.custom",
    "feed": "France",
-   "programmes": 63,
-   "live_games": 3,
+   "programmes": 57,
+   "live_games": 2,
    "last_stop": "20261217080000 +0000"
   },
   {
    "guide_id": "beIN_SPORTS_MAX_7_FR.custom",
    "feed": "France",
-   "programmes": 60,
-   "live_games": 1,
+   "programmes": 55,
+   "live_games": 2,
    "last_stop": "20261217080000 +0000"
   },
   {
    "guide_id": "beIN_SPORTS_MAX_8_FR.custom",
    "feed": "France",
-   "programmes": 60,
+   "programmes": 55,
    "live_games": 1,
    "last_stop": "20261217080000 +0000"
   },
   {
    "guide_id": "beIN_SPORTS_MAX_9_FR.custom",
    "feed": "France",
-   "programmes": 58,
+   "programmes": 53,
    "live_games": 1,
    "last_stop": "20261217080000 +0000"
   },
   {
    "guide_id": "beIN_SPORTS_MAX_10_FR.custom",
    "feed": "France",
-   "programmes": 59,
+   "programmes": 54,
    "live_games": 1,
    "last_stop": "20261217080000 +0000"
   },
   {
    "guide_id": "BSmartTV.fr",
    "feed": "France",
-   "programmes": 472,
+   "programmes": 432,
    "live_games": 0,
    "last_stop": "20261217060000 +0000"
   }
