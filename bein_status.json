@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-11T08:19:42+00:00",
+ "built_utc": "2026-12-11T11:00:49+00:00",
  "channels": 35,
  "programmes": 3503,
- "bytes": 1428441,
- "body_sha256": "6d4e61967fdd4a191422baa33b93aa288b47c792c8794cea88345b9cfdaea543",
+ "bytes": 1428440,
+ "body_sha256": "0f1556caa689193b0eff0ce306a1b548c2f3e8dbd1b59165f4be67e1321f5b62",
  "espn_games": 739,
  "live_games_titled": 39,
  "divider_channel": "Divider.custom",

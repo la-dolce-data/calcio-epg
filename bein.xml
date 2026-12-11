@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="bein-epg" source-info-name="xmltvfr.fr (beIN SPORTS France, Ligue 1+), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove, Rai Premium, Rai Storia, Rai 2, Rai 5, Rai Movie, Sky TG24, Class CNBC), Salem News Channel program guide" date="20261211081942 +0000">
+<tv generator-info-name="bein-epg" source-info-name="xmltvfr.fr (beIN SPORTS France, Ligue 1+), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove, Rai Premium, Rai Storia, Rai 2, Rai 5, Rai Movie, Sky TG24, Class CNBC), Salem News Channel program guide" date="20261211110049 +0000">
   <channel id="beIN_SPORTS_1_FR.custom">
     <display-name lang="en">beIN SPORTS 1 (France)</display-name>
   </channel>
@@ -1264,7 +1264,7 @@
   <programme start="20261212160000 +0000" stop="20261212180000 +0000" channel="beIN_SPORTS_2_FR.custom">
     <title lang="en">Galatasaray at Eyupspor</title>
     <sub-title lang="en">Turkish Super Lig, live on beIN SPORTS 2</sub-title>
-    <desc lang="en">Eyupspor vs Galatasaray. Kickoff Sat Dec 12, 10:00 AM CT. At Esenyurt Necmi Kadioglu Stadi. Listed as: Football : Süper Lig | Eyupspor / Galatasaray. Retransmission d'un match du championnat de Turquie de football, appelé Süper Lig.</desc>
+    <desc lang="en">Eyupspor vs Galatasaray. Kickoff Sat Dec 12, 10:00 AM CT. At Recep Tayyip Erdogan Stadium. Listed as: Football : Süper Lig | Eyupspor / Galatasaray. Retransmission d'un match du championnat de Turquie de football, appelé Süper Lig.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Soccer</category>
   </programme>
