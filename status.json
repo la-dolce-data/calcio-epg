@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-11T00:23:52+00:00",
+ "built_utc": "2026-12-11T08:19:35+00:00",
  "channels": 75,
- "programmes": 5613,
- "bytes": 2353660,
- "body_sha256": "fd994004269d7671e56c674e1f0746df2f801f80003b41a0d6557a06a4e33013",
+ "programmes": 5554,
+ "bytes": 2284655,
+ "body_sha256": "0feafd4e1b09d721538eb21827dbc98d718b28c10c6a9885ff576a21bc75f720",
  "unknown_teams": [],
  "missing_known_teams": [],
  "teams_with_no_upcoming": [],
@@ -194,7 +194,7 @@
    "league": "ita.2",
    "name": "Arezzo",
    "known": true,
-   "games_in_window": 3,
+   "games_in_window": 2,
    "upcoming_in_season": 22
   },
   {
@@ -212,7 +212,7 @@
    "league": "ita.2",
    "name": "Avellino",
    "known": true,
-   "games_in_window": 3,
+   "games_in_window": 2,
    "upcoming_in_season": 22
   },
   {
@@ -239,7 +239,7 @@
    "league": "ita.2",
    "name": "Catanzaro",
    "known": true,
-   "games_in_window": 3,
+   "games_in_window": 2,
    "upcoming_in_season": 22
   },
   {
@@ -248,7 +248,7 @@
    "league": "ita.2",
    "name": "Cesena",
    "known": true,
-   "games_in_window": 3,
+   "games_in_window": 2,
    "upcoming_in_season": 22
   },
   {
@@ -257,7 +257,7 @@
    "league": "ita.2",
    "name": "Cremonese",
    "known": true,
-   "games_in_window": 3,
+   "games_in_window": 2,
    "upcoming_in_season": 22
   },
   {
@@ -266,7 +266,7 @@
    "league": "ita.2",
    "name": "Empoli",
    "known": true,
-   "games_in_window": 3,
+   "games_in_window": 2,
    "upcoming_in_season": 22
   },
   {
@@ -275,7 +275,7 @@
    "league": "ita.2",
    "name": "Hellas Verona",
    "known": true,
-   "games_in_window": 3,
+   "games_in_window": 2,
    "upcoming_in_season": 22
   },
   {
@@ -320,7 +320,7 @@
    "league": "ita.2",
    "name": "Palermo",
    "known": true,
-   "games_in_window": 3,
+   "games_in_window": 2,
    "upcoming_in_season": 22
   },
   {
@@ -347,7 +347,7 @@
    "league": "ita.2",
    "name": "Südtirol",
    "known": true,
-   "games_in_window": 3,
+   "games_in_window": 2,
    "upcoming_in_season": 22
   },
   {
@@ -365,7 +365,7 @@
    "league": "ita.2",
    "name": "Virtus Entella",
    "known": true,
-   "games_in_window": 3,
+   "games_in_window": 2,
    "upcoming_in_season": 22
   }
  ],
@@ -373,6 +373,6 @@
   "file": "bein.xml",
   "from_this_run": true,
   "channels": 35,
-  "programmes": 3545
+  "programmes": 3503
  }
 }
