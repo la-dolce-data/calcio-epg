@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261211195158 +0000">
+<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261211223207 +0000">
   <channel id="Calcio_Atalanta.custom">
     <display-name lang="it">IT| DAZN : SERIE A 8 Atalanta</display-name>
     <display-name lang="en">Atalanta (Serie A)</display-name>
@@ -1630,185 +1630,185 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261210060000 +0000" stop="20261210120000 +0000" channel="Calcio_Frosinone.custom">
-    <title lang="en">Next game: Frosinone at Udinese, Fri 12/11 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine. Last game: Frosinone 4-4 Internazionale (Dec 5).</desc>
+    <title lang="en">Next game: Lazio at Frosinone, Fri 12/18 11:30 AM CT</title>
+    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone. Last game: Frosinone 4-4 Internazionale (Dec 5).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261210120000 +0000" stop="20261210180000 +0000" channel="Calcio_Frosinone.custom">
-    <title lang="en">Next game: Frosinone at Udinese, Fri 12/11 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine. Last game: Frosinone 4-4 Internazionale (Dec 5).</desc>
+    <title lang="en">Next game: Lazio at Frosinone, Fri 12/18 11:30 AM CT</title>
+    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone. Last game: Frosinone 4-4 Internazionale (Dec 5).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261210180000 +0000" stop="20261211000000 +0000" channel="Calcio_Frosinone.custom">
-    <title lang="en">Next game: Frosinone at Udinese, Fri 12/11 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine. Last game: Frosinone 4-4 Internazionale (Dec 5).</desc>
+    <title lang="en">Next game: Lazio at Frosinone, Fri 12/18 11:30 AM CT</title>
+    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone. Last game: Frosinone 4-4 Internazionale (Dec 5).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211000000 +0000" stop="20261211060000 +0000" channel="Calcio_Frosinone.custom">
-    <title lang="en">Next game: Frosinone at Udinese, Fri 12/11 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine. Last game: Frosinone 4-4 Internazionale (Dec 5).</desc>
+    <title lang="en">Next game: Lazio at Frosinone, Fri 12/18 11:30 AM CT</title>
+    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone. Last game: Frosinone 4-4 Internazionale (Dec 5).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211060000 +0000" stop="20261211120000 +0000" channel="Calcio_Frosinone.custom">
-    <title lang="en">Next game: Frosinone at Udinese, Fri 12/11 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine. Last game: Frosinone 4-4 Internazionale (Dec 5).</desc>
+    <title lang="en">Next game: Lazio at Frosinone, Fri 12/18 11:30 AM CT</title>
+    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone. Last game: Frosinone 4-4 Internazionale (Dec 5).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211120000 +0000" stop="20261211180000 +0000" channel="Calcio_Frosinone.custom">
-    <title lang="en">Next game: Frosinone at Udinese, Fri 12/11 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine. Last game: Frosinone 4-4 Internazionale (Dec 5).</desc>
+    <title lang="en">Next game: Lazio at Frosinone, Fri 12/18 11:30 AM CT</title>
+    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone. Last game: Frosinone 4-4 Internazionale (Dec 5).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211180000 +0000" stop="20261211194500 +0000" channel="Calcio_Frosinone.custom">
-    <title lang="en">Next game: Frosinone at Udinese, Fri 12/11 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine. Last game: Frosinone 4-4 Internazionale (Dec 5).</desc>
+    <title lang="en">Next game: Lazio at Frosinone, Fri 12/18 11:30 AM CT</title>
+    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone. Last game: Frosinone 4-4 Internazionale (Dec 5).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211194500 +0000" stop="20261211214500 +0000" channel="Calcio_Frosinone.custom">
     <title lang="en">Frosinone at Udinese</title>
     <sub-title lang="en">Serie A, live on DAZN</sub-title>
-    <desc lang="en">Serie A. Frosinone at Udinese. Stadio Friuli, Udine. Kickoff 1:45 PM CT (20:45 in Italy).</desc>
+    <desc lang="en">Serie A. Frosinone at Udinese. Stadio Friuli, Udine. Kickoff 1:45 PM CT (20:45 in Italy). Final: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261211214500 +0000" stop="20261212014500 +0000" channel="Calcio_Frosinone.custom">
     <title lang="en">Next game: Lazio at Frosinone, Fri 12/18 11:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212014500 +0000" stop="20261212074500 +0000" channel="Calcio_Frosinone.custom">
     <title lang="en">Next game: Lazio at Frosinone, Fri 12/18 11:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212074500 +0000" stop="20261212134500 +0000" channel="Calcio_Frosinone.custom">
     <title lang="en">Next game: Lazio at Frosinone, Fri 12/18 11:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212134500 +0000" stop="20261212194500 +0000" channel="Calcio_Frosinone.custom">
     <title lang="en">Next game: Lazio at Frosinone, Fri 12/18 11:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212194500 +0000" stop="20261213014500 +0000" channel="Calcio_Frosinone.custom">
     <title lang="en">Next game: Lazio at Frosinone, Fri 12/18 11:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213014500 +0000" stop="20261213074500 +0000" channel="Calcio_Frosinone.custom">
     <title lang="en">Next game: Lazio at Frosinone, Fri 12/18 11:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213074500 +0000" stop="20261213134500 +0000" channel="Calcio_Frosinone.custom">
     <title lang="en">Next game: Lazio at Frosinone, Fri 12/18 11:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213134500 +0000" stop="20261213194500 +0000" channel="Calcio_Frosinone.custom">
     <title lang="en">Next game: Lazio at Frosinone, Fri 12/18 11:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213194500 +0000" stop="20261214014500 +0000" channel="Calcio_Frosinone.custom">
     <title lang="en">Next game: Lazio at Frosinone, Fri 12/18 11:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214014500 +0000" stop="20261214074500 +0000" channel="Calcio_Frosinone.custom">
     <title lang="en">Next game: Lazio at Frosinone, Fri 12/18 11:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214074500 +0000" stop="20261214134500 +0000" channel="Calcio_Frosinone.custom">
     <title lang="en">Next game: Lazio at Frosinone, Fri 12/18 11:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214134500 +0000" stop="20261214194500 +0000" channel="Calcio_Frosinone.custom">
     <title lang="en">Next game: Lazio at Frosinone, Fri 12/18 11:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214194500 +0000" stop="20261215014500 +0000" channel="Calcio_Frosinone.custom">
     <title lang="en">Next game: Lazio at Frosinone, Fri 12/18 11:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261215014500 +0000" stop="20261215074500 +0000" channel="Calcio_Frosinone.custom">
     <title lang="en">Next game: Lazio at Frosinone, Fri 12/18 11:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261215074500 +0000" stop="20261215134500 +0000" channel="Calcio_Frosinone.custom">
     <title lang="en">Next game: Lazio at Frosinone, Fri 12/18 11:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261215134500 +0000" stop="20261215194500 +0000" channel="Calcio_Frosinone.custom">
     <title lang="en">Next game: Lazio at Frosinone, Fri 12/18 11:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261215194500 +0000" stop="20261216014500 +0000" channel="Calcio_Frosinone.custom">
     <title lang="en">Next game: Lazio at Frosinone, Fri 12/18 11:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216014500 +0000" stop="20261216074500 +0000" channel="Calcio_Frosinone.custom">
     <title lang="en">Next game: Lazio at Frosinone, Fri 12/18 11:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216074500 +0000" stop="20261216134500 +0000" channel="Calcio_Frosinone.custom">
     <title lang="en">Next game: Lazio at Frosinone, Fri 12/18 11:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216134500 +0000" stop="20261216194500 +0000" channel="Calcio_Frosinone.custom">
     <title lang="en">Next game: Lazio at Frosinone, Fri 12/18 11:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216194500 +0000" stop="20261217014500 +0000" channel="Calcio_Frosinone.custom">
     <title lang="en">Next game: Lazio at Frosinone, Fri 12/18 11:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261217014500 +0000" stop="20261217074500 +0000" channel="Calcio_Frosinone.custom">
     <title lang="en">Next game: Lazio at Frosinone, Fri 12/18 11:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261217074500 +0000" stop="20261217134500 +0000" channel="Calcio_Frosinone.custom">
     <title lang="en">Next game: Lazio at Frosinone, Fri 12/18 11:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261217134500 +0000" stop="20261217194500 +0000" channel="Calcio_Frosinone.custom">
     <title lang="en">Next game: Lazio at Frosinone, Fri 12/18 11:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261217194500 +0000" stop="20261218014500 +0000" channel="Calcio_Frosinone.custom">
     <title lang="en">Next game: Lazio at Frosinone, Fri 12/18 11:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261218014500 +0000" stop="20261218074500 +0000" channel="Calcio_Frosinone.custom">
     <title lang="en">Next game: Lazio at Frosinone, Fri 12/18 11:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261218074500 +0000" stop="20261218134500 +0000" channel="Calcio_Frosinone.custom">
     <title lang="en">Next game: Lazio at Frosinone, Fri 12/18 11:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261218134500 +0000" stop="20261218173000 +0000" channel="Calcio_Frosinone.custom">
     <title lang="en">Next game: Lazio at Frosinone, Fri 12/18 11:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Frosinone on Friday, December 18, 2026 at 11:30 AM CT (18:30 in Italy). Stadio Benito Stirpe, Frosinone. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261218173000 +0000" stop="20261218193000 +0000" channel="Calcio_Frosinone.custom">
@@ -5012,225 +5012,225 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261210060000 +0000" stop="20261210120000 +0000" channel="Calcio_Udinese.custom">
-    <title lang="en">Next game: Frosinone at Udinese, Fri 12/11 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
+    <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261210120000 +0000" stop="20261210180000 +0000" channel="Calcio_Udinese.custom">
-    <title lang="en">Next game: Frosinone at Udinese, Fri 12/11 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
+    <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261210180000 +0000" stop="20261211000000 +0000" channel="Calcio_Udinese.custom">
-    <title lang="en">Next game: Frosinone at Udinese, Fri 12/11 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
+    <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211000000 +0000" stop="20261211060000 +0000" channel="Calcio_Udinese.custom">
-    <title lang="en">Next game: Frosinone at Udinese, Fri 12/11 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
+    <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211060000 +0000" stop="20261211120000 +0000" channel="Calcio_Udinese.custom">
-    <title lang="en">Next game: Frosinone at Udinese, Fri 12/11 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
+    <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211120000 +0000" stop="20261211180000 +0000" channel="Calcio_Udinese.custom">
-    <title lang="en">Next game: Frosinone at Udinese, Fri 12/11 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
+    <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211180000 +0000" stop="20261211194500 +0000" channel="Calcio_Udinese.custom">
-    <title lang="en">Next game: Frosinone at Udinese, Fri 12/11 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Frosinone at Udinese on Friday, December 11, 2026 at 1:45 PM CT (20:45 in Italy). Stadio Friuli, Udine. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
+    <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Juventus 4-0 Udinese (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211194500 +0000" stop="20261211214500 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Frosinone at Udinese</title>
     <sub-title lang="en">Serie A, live on DAZN</sub-title>
-    <desc lang="en">Serie A. Frosinone at Udinese. Stadio Friuli, Udine. Kickoff 1:45 PM CT (20:45 in Italy).</desc>
+    <desc lang="en">Serie A. Frosinone at Udinese. Stadio Friuli, Udine. Kickoff 1:45 PM CT (20:45 in Italy). Final: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261211214500 +0000" stop="20261212014500 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212014500 +0000" stop="20261212074500 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212074500 +0000" stop="20261212134500 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212134500 +0000" stop="20261212194500 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212194500 +0000" stop="20261213014500 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213014500 +0000" stop="20261213074500 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213074500 +0000" stop="20261213134500 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213134500 +0000" stop="20261213194500 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213194500 +0000" stop="20261214014500 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214014500 +0000" stop="20261214074500 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214074500 +0000" stop="20261214134500 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214134500 +0000" stop="20261214194500 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214194500 +0000" stop="20261215014500 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261215014500 +0000" stop="20261215074500 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261215074500 +0000" stop="20261215134500 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261215134500 +0000" stop="20261215194500 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261215194500 +0000" stop="20261216014500 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216014500 +0000" stop="20261216074500 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216074500 +0000" stop="20261216134500 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216134500 +0000" stop="20261216194500 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216194500 +0000" stop="20261217014500 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261217014500 +0000" stop="20261217074500 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261217074500 +0000" stop="20261217134500 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261217134500 +0000" stop="20261217194500 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261217194500 +0000" stop="20261218014500 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261218014500 +0000" stop="20261218074500 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261218074500 +0000" stop="20261218134500 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261218134500 +0000" stop="20261218194500 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261218194500 +0000" stop="20261219014500 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219014500 +0000" stop="20261219074500 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219074500 +0000" stop="20261219134500 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219134500 +0000" stop="20261219194500 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219194500 +0000" stop="20261220014500 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220014500 +0000" stop="20261220074500 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220074500 +0000" stop="20261220134500 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220134500 +0000" stop="20261220170000 +0000" channel="Calcio_Udinese.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Udinese 2-3 Frosinone (Dec 11).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220170000 +0000" stop="20261220190000 +0000" channel="Calcio_Udinese.custom">
