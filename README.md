@@ -33,6 +33,8 @@ Guide URLs:
 - Also copied as they are, so a player doesn't need the whole 130 MB xmltvfr.fr file for one channel: B Smart (business news), guide id `BSmartTV.fr` (xmltvfr's own id). Add more in `EXTRA` in `bein_epg.py`.
 - French listings title these games "Football : Ligue 2 BKT" and put the teams in the sub-title. A programme that is the live airing of a game ESPN lists is retitled `<away> at <home>` with ESPN's team names (for example `Nantes at Montpellier`), the same form as `italy.xml`, so sports apps can pair the game with the channel. Other programmes keep their own titles.
 
+Ligue 1+ (the league's own channel, which carries most French Ligue 1 games) is in the same file: the main channel `Ligue1Plus_FR.custom` and the numbered match channels `Ligue1Plus_2_FR.custom` to `Ligue1Plus_10_FR.custom`, from xmltvfr.fr, which lists the match each numbered channel carries. The live match gets the same `<away> at <home>` title (the block can open up to 75 minutes before kickoff). Hours with no match on a numbered channel show a plain "No match on this channel" block.
+
 The same file has one more channel, `Divider.custom` ("Category divider"): a neutral block per day for the category divider rows that some channel lists contain (for example `##### IT - ITALY #####`). Pointing a divider row's guide id at it keeps it from borrowing a real channel's guide and showing up as a game channel.
 
 Guide URLs:

@@ -19,6 +19,15 @@ What this builds
     always in the title.
 
 Guide ids look like beIN_SPORTS_1_FR.custom and beIN_SPORTS_MAX_5_FR.custom.
+
+Ligue 1+ (added Dec 10, 2026): the LFP's own channel (Ligue1Plus_FR.custom) and its numbered match
+channels 2 to 10 (Ligue1Plus_2_FR.custom ... Ligue1Plus_10_FR.custom), from xmltvfr.fr, which lists the
+match each numbered channel carries (the same channel numbers the league publishes for each matchday).
+xmltvfr titles them "Football : Ligue 1 McDonald's | Home / Away"; here the live match gets the same
+"<away> at <home>" title as the beIN channels, so TVLok's Sports tab can pair the channel with the game.
+On these channels the programme starts up to 75 minutes before kickoff (the Friday match block opens at
+19:45 Paris time for a 20:45 kickoff). Between matches the numbered channels carry no programme; those hours
+get a plain "No match on this channel" block, worded so it never names a competition.
 Times in the file are UTC.
 
 Standard library only (Python 3.9+). Writes nothing if a source fails or comes
@@ -144,6 +153,12 @@ FRANCE = [
     ("beINSPORTS3.fr", "beIN_SPORTS_3_FR.custom", ["beIN SPORTS 3 (France)"]),
 ] + [(f"beINSPORTSMAX{n}.fr", f"beIN_SPORTS_MAX_{n}_FR.custom", [f"beIN SPORTS MAX {n} (France)"])
      for n in range(4, 11)]
+
+# Ligue 1+ channels: xmltvfr id -> (guide id, names). Added Dec 10, 2026.
+LIGUE1PLUS = [("Ligue1Plus.fr", "Ligue1Plus_FR.custom", ["Ligue 1+ (France)"])] + \
+    [(f"Ligue1Plus{n}.fr", f"Ligue1Plus_{n}_FR.custom", [f"Ligue 1+ {n} (France)"]) for n in range(2, 11)]
+L1P_IDLE_TITLE = "No match on this channel"
+L1P_IDLE_DESC = "Event channel. A match is listed here when one is scheduled on it."
 
 # Other French channels copied as they are (no match titles): xmltvfr id -> (guide id, names, category).
 # The guide id is xmltvfr's own id, so guide ids already set in TVLok keep working. Added Dec 4, 2026.
@@ -301,7 +316,7 @@ def split_sides(title, sub):
     return None
 
 
-def match_fixture(start, stop, title, sub, fixtures):
+def match_fixture(start, stop, title, sub, fixtures, lead_max=40):
     """ESPN fixture this programme is the live airing of, or None."""
     if (stop - start) < timedelta(minutes=75) or NOT_LIVE.search(title):
         return None
@@ -311,7 +326,7 @@ def match_fixture(start, stop, title, sub, fixtures):
     best, best_score = None, 0.0
     for fx in fixtures:
         lead = (fx["kickoff"] - start).total_seconds() / 60
-        if not (-20 <= lead <= 40):
+        if not (-20 <= lead <= lead_max):
             continue
         a = side_score(sides[0], fx["home"]) * side_score(sides[1], fx["away"])
         b = side_score(sides[0], fx["away"]) * side_score(sides[1], fx["home"])
@@ -330,14 +345,14 @@ def ct_text(dt):
     return c.strftime("%a %b ") + str(c.day) + ", " + c.strftime("%I:%M %p").lstrip("0") + " CT"
 
 
-def build_channel(progs, feed_name, fixtures, keep_from, keep_to, lang):
+def build_channel(progs, feed_name, fixtures, keep_from, keep_to, lang, lead_max=40):
     """Rewrite one channel's programmes; returns list of (start, stop, title, sub, desc, is_game, lang) and match count."""
     progs = sorted(p for p in progs if p[1] > keep_from and p[0] < keep_to and p[1] > p[0])
     out, games, last_stop = [], 0, None
     for start, stop, title, sub, desc in progs:
         if last_stop and start < last_stop:          # overlapping rows in the source: keep the first
             continue
-        fx = match_fixture(start, stop, title, sub, fixtures_near(fixtures, start))
+        fx = match_fixture(start, stop, title, sub, fixtures_near(fixtures, start), lead_max)
         if fx:
             home, away = fx["home"]["displayName"], fx["away"]["displayName"]
             new_title = f"{away} at {home}"
@@ -361,6 +376,38 @@ def build_channel(progs, feed_name, fixtures, keep_from, keep_to, lang):
                 out.append((start, stop, title or "beIN SPORTS", sub, desc, False, lang))
         last_stop = stop
     return out, games
+
+
+def l1p_prep(progs, chan_name):
+    """xmltvfr's Ligue 1+ rows: "Football : Ligue 1 McDonald's | Home / Away" (or " - Home / Away") -> title "Football : Ligue 1
+    McDonald's", sub "Home / Away" (any old sub, such as "Ligue 3", goes in front of the description), and the
+    numbered channels' idle rows (titled with the channel's own name) -> a plain block that names no competition."""
+    out = []
+    for start, stop, title, sub, desc in progs:
+        m = (re.match(r"^((?:Football|Soccer)\s*:\s*[^|]+?)\s*\|\s*(.+)$", title or "", re.I)
+             or re.match(r"^((?:Football|Soccer)\s*:\s*.+?)\s+[-–]\s+(.+?\s/\s.+)$", title or "", re.I))
+        if m:
+            if sub:
+                desc = f"{sub}. {desc}" if desc else sub
+            title, sub = m.group(1).strip(), m.group(2).strip()
+        elif chan_name and (title or "").strip().lower() == chan_name.lower():
+            title, sub, desc = L1P_IDLE_TITLE, None, L1P_IDLE_DESC
+        out.append((start, stop, title, sub, desc))
+    return out
+
+
+def fill_gaps(built, keep_from, keep_to, title, desc, lang="en"):
+    """Add plain blocks where a channel has no programme (whole hours, at most 6 hours each)."""
+    out, cur = [], keep_from
+    for p in sorted(built) + [(keep_to, keep_to, None, None, None, False, lang)]:
+        while p[0] - cur >= timedelta(minutes=30):
+            nxt = min(p[0], cur + timedelta(hours=6))
+            out.append((cur, nxt, title, None, desc, False, lang))
+            cur = nxt
+        if p[2] is not None:
+            out.append(p)
+            cur = max(cur, p[1])
+    return out
 
 
 def copy_channel(progs, name, keep_from, keep_to, lang="fr"):
@@ -477,7 +524,7 @@ def main():
     fr_raw = open(a.fr_file, "rb").read() if a.fr_file else get(FR_URL, timeout=300)
     if fr_raw[:2] == b"\x1f\x8b":
         fr_raw = gzip.decompress(fr_raw)
-    fprogs, ficons = parse_xmltv(fr_raw, {src for src, _, _ in FRANCE} | {src for src, _, _, _ in EXTRA})
+    fprogs, ficons = parse_xmltv(fr_raw, {src for src, _, _ in FRANCE + LIGUE1PLUS} | {src for src, _, _, _ in EXTRA})
     fr_count = sum(len(fprogs.get(src, [])) for src, _, _ in FRANCE)
     if fr_count < 300:
         raise SystemExit(f"France source has only {fr_count} programmes for beIN; not writing")
@@ -488,6 +535,22 @@ def main():
         chans.append((gid, names, ICON))
         allprogs += [(gid,) + p for p in built]
         rows.append({"guide_id": gid, "feed": "France", "programmes": len(built), "live_games": games,
+                     "last_stop": xt(max(p[1] for p in built)) if built else None})
+
+    # Ligue 1+. A missing or empty channel is left out; it never stops the build.
+    for src, gid, names in LIGUE1PLUS:
+        feed = names[0].replace(" (France)", "")
+        progs = l1p_prep(fprogs.get(src, []), feed if src != "Ligue1Plus.fr" else None)
+        if not progs:
+            print(f"note: no programmes for {src}; left out", file=sys.stderr)
+            continue
+        built, games = build_channel(progs, feed, fixtures, keep_from, keep_to, "fr", lead_max=75)
+        if src != "Ligue1Plus.fr":
+            built = fill_gaps(built, keep_from, keep_to, L1P_IDLE_TITLE, L1P_IDLE_DESC)
+        built = [p[:6] + ("en",) if p[2] == L1P_IDLE_TITLE else p for p in built]
+        chans.append((gid, names, ICON))
+        allprogs += [(gid,) + p for p in built]
+        rows.append({"guide_id": gid, "feed": "France (Ligue 1+)", "programmes": len(built), "live_games": games,
                      "last_stop": xt(max(p[1] for p in built)) if built else None})
 
     # Other French channels, copied as they are. A missing one is left out; it never stops the build.
@@ -578,7 +641,7 @@ def main():
 
     if not allprogs:
         raise SystemExit("no programmes; not writing")
-    data = render(chans, allprogs, now, "xmltvfr.fr (beIN SPORTS France), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove, Rai Premium, Rai Storia, Rai 2, Rai 5, Rai Movie, Sky TG24, Class CNBC), Salem News Channel program guide")
+    data = render(chans, allprogs, now, "xmltvfr.fr (beIN SPORTS France, Ligue 1+), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove, Rai Premium, Rai Storia, Rai 2, Rai 5, Rai Movie, Sky TG24, Class CNBC), Salem News Channel program guide")
     tmp = a.out + ".tmp"
     with open(tmp, "wb") as f:
         f.write(data)
