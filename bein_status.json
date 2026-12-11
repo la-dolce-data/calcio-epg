@@ -1,11 +1,11 @@
 {
- "built_utc": "2026-12-10T08:37:11+00:00",
- "channels": 25,
- "programmes": 2785,
- "bytes": 1200780,
- "body_sha256": "4d067de68953b276a599f75236143a04b48f768b3c150f30dda1721be8a39114",
- "espn_games": 632,
- "live_games_titled": 22,
+ "built_utc": "2026-12-11T00:24:05+00:00",
+ "channels": 35,
+ "programmes": 3545,
+ "bytes": 1482208,
+ "body_sha256": "3c355a052c38330bb9bd39e6178fb8292e53feb000a970233724e79cde2734c9",
+ "espn_games": 636,
+ "live_games_titled": 36,
  "divider_channel": "Divider.custom",
  "filler_channels": [
   "KissKissTV.custom"
@@ -18,15 +18,15 @@
   "La7Cinema.custom": 52
  },
  "copied_channels": {
-  "Nove.custom": 89,
+  "Nove.custom": 91,
   "RaiPremium.custom": 87,
-  "RaiStoria.custom": 138,
-  "Sky.TG24.it": 239,
-  "Class.CNBC.it": 65,
-  "Rai2.custom": 137,
-  "Rai5.custom": 104,
-  "RaiMovie.custom": 49,
-  "SkyCinemaComedy.custom": 59
+  "RaiStoria.custom": 149,
+  "Sky.TG24.it": 243,
+  "Class.CNBC.it": 49,
+  "Rai2.custom": 140,
+  "Rai5.custom": 112,
+  "RaiMovie.custom": 50,
+  "SkyCinemaComedy.custom": 61
  },
  "channels_detail": [
   {
@@ -98,6 +98,76 @@
    "programmes": 59,
    "live_games": 1,
    "last_stop": "20261218080000 +0000"
+  },
+  {
+   "guide_id": "Ligue1Plus_FR.custom",
+   "feed": "France (Ligue 1+)",
+   "programmes": 171,
+   "live_games": 4,
+   "last_stop": "20261216235000 +0000"
+  },
+  {
+   "guide_id": "Ligue1Plus_2_FR.custom",
+   "feed": "France (Ligue 1+)",
+   "programmes": 68,
+   "live_games": 3,
+   "last_stop": "20261218060000 +0000"
+  },
+  {
+   "guide_id": "Ligue1Plus_3_FR.custom",
+   "feed": "France (Ligue 1+)",
+   "programmes": 63,
+   "live_games": 2,
+   "last_stop": "20261218060000 +0000"
+  },
+  {
+   "guide_id": "Ligue1Plus_4_FR.custom",
+   "feed": "France (Ligue 1+)",
+   "programmes": 63,
+   "live_games": 2,
+   "last_stop": "20261218060000 +0000"
+  },
+  {
+   "guide_id": "Ligue1Plus_5_FR.custom",
+   "feed": "France (Ligue 1+)",
+   "programmes": 62,
+   "live_games": 1,
+   "last_stop": "20261218060000 +0000"
+  },
+  {
+   "guide_id": "Ligue1Plus_6_FR.custom",
+   "feed": "France (Ligue 1+)",
+   "programmes": 62,
+   "live_games": 1,
+   "last_stop": "20261218060000 +0000"
+  },
+  {
+   "guide_id": "Ligue1Plus_7_FR.custom",
+   "feed": "France (Ligue 1+)",
+   "programmes": 61,
+   "live_games": 0,
+   "last_stop": "20261218060000 +0000"
+  },
+  {
+   "guide_id": "Ligue1Plus_8_FR.custom",
+   "feed": "France (Ligue 1+)",
+   "programmes": 61,
+   "live_games": 0,
+   "last_stop": "20261218060000 +0000"
+  },
+  {
+   "guide_id": "Ligue1Plus_9_FR.custom",
+   "feed": "France (Ligue 1+)",
+   "programmes": 61,
+   "live_games": 0,
+   "last_stop": "20261218060000 +0000"
+  },
+  {
+   "guide_id": "Ligue1Plus_10_FR.custom",
+   "feed": "France (Ligue 1+)",
+   "programmes": 73,
+   "live_games": 1,
+   "last_stop": "20261218060000 +0000"
   },
   {
    "guide_id": "BSmartTV.fr",
