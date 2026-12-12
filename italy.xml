@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261212181405 +0000">
+<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261212194124 +0000">
   <channel id="Calcio_Atalanta.custom">
     <display-name lang="it">IT| DAZN : SERIE A 8 Atalanta</display-name>
     <display-name lang="en">Atalanta (Serie A)</display-name>
@@ -2942,165 +2942,165 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211060000 +0000" stop="20261211120000 +0000" channel="Calcio_Lecce.custom">
-    <title lang="en">Next game: Sassuolo at Lecce, Sat 12/12 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Sassuolo at Lecce on Saturday, December 12, 2026 at 11:00 AM CT (18:00 in Italy). Via Del Mare, Lecce. Last game: Napoli 0-1 Lecce (Dec 5).</desc>
+    <title lang="en">Next game: Internazionale at Lecce, Fri 12/18 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce. Last game: Napoli 0-1 Lecce (Dec 5).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211120000 +0000" stop="20261211180000 +0000" channel="Calcio_Lecce.custom">
-    <title lang="en">Next game: Sassuolo at Lecce, Sat 12/12 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Sassuolo at Lecce on Saturday, December 12, 2026 at 11:00 AM CT (18:00 in Italy). Via Del Mare, Lecce. Last game: Napoli 0-1 Lecce (Dec 5).</desc>
+    <title lang="en">Next game: Internazionale at Lecce, Fri 12/18 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce. Last game: Napoli 0-1 Lecce (Dec 5).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211180000 +0000" stop="20261212000000 +0000" channel="Calcio_Lecce.custom">
-    <title lang="en">Next game: Sassuolo at Lecce, Sat 12/12 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Sassuolo at Lecce on Saturday, December 12, 2026 at 11:00 AM CT (18:00 in Italy). Via Del Mare, Lecce. Last game: Napoli 0-1 Lecce (Dec 5).</desc>
+    <title lang="en">Next game: Internazionale at Lecce, Fri 12/18 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce. Last game: Napoli 0-1 Lecce (Dec 5).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212000000 +0000" stop="20261212060000 +0000" channel="Calcio_Lecce.custom">
-    <title lang="en">Next game: Sassuolo at Lecce, Sat 12/12 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Sassuolo at Lecce on Saturday, December 12, 2026 at 11:00 AM CT (18:00 in Italy). Via Del Mare, Lecce. Last game: Napoli 0-1 Lecce (Dec 5).</desc>
+    <title lang="en">Next game: Internazionale at Lecce, Fri 12/18 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce. Last game: Napoli 0-1 Lecce (Dec 5).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212060000 +0000" stop="20261212120000 +0000" channel="Calcio_Lecce.custom">
-    <title lang="en">Next game: Sassuolo at Lecce, Sat 12/12 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Sassuolo at Lecce on Saturday, December 12, 2026 at 11:00 AM CT (18:00 in Italy). Via Del Mare, Lecce. Last game: Napoli 0-1 Lecce (Dec 5).</desc>
+    <title lang="en">Next game: Internazionale at Lecce, Fri 12/18 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce. Last game: Napoli 0-1 Lecce (Dec 5).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212120000 +0000" stop="20261212170000 +0000" channel="Calcio_Lecce.custom">
-    <title lang="en">Next game: Sassuolo at Lecce, Sat 12/12 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Sassuolo at Lecce on Saturday, December 12, 2026 at 11:00 AM CT (18:00 in Italy). Via Del Mare, Lecce. Last game: Napoli 0-1 Lecce (Dec 5).</desc>
+    <title lang="en">Next game: Internazionale at Lecce, Fri 12/18 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce. Last game: Napoli 0-1 Lecce (Dec 5).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212170000 +0000" stop="20261212190000 +0000" channel="Calcio_Lecce.custom">
     <title lang="en">Sassuolo at Lecce</title>
     <sub-title lang="en">Serie A, live on DAZN</sub-title>
-    <desc lang="en">Serie A. Sassuolo at Lecce. Via Del Mare, Lecce. Kickoff 11:00 AM CT (18:00 in Italy).</desc>
+    <desc lang="en">Serie A. Sassuolo at Lecce. Via Del Mare, Lecce. Kickoff 11:00 AM CT (18:00 in Italy). Final: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261212190000 +0000" stop="20261212230000 +0000" channel="Calcio_Lecce.custom">
     <title lang="en">Next game: Internazionale at Lecce, Fri 12/18 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce.</desc>
+    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212230000 +0000" stop="20261213050000 +0000" channel="Calcio_Lecce.custom">
     <title lang="en">Next game: Internazionale at Lecce, Fri 12/18 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce.</desc>
+    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213050000 +0000" stop="20261213110000 +0000" channel="Calcio_Lecce.custom">
     <title lang="en">Next game: Internazionale at Lecce, Fri 12/18 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce.</desc>
+    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213110000 +0000" stop="20261213170000 +0000" channel="Calcio_Lecce.custom">
     <title lang="en">Next game: Internazionale at Lecce, Fri 12/18 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce.</desc>
+    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213170000 +0000" stop="20261213230000 +0000" channel="Calcio_Lecce.custom">
     <title lang="en">Next game: Internazionale at Lecce, Fri 12/18 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce.</desc>
+    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213230000 +0000" stop="20261214050000 +0000" channel="Calcio_Lecce.custom">
     <title lang="en">Next game: Internazionale at Lecce, Fri 12/18 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce.</desc>
+    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214050000 +0000" stop="20261214110000 +0000" channel="Calcio_Lecce.custom">
     <title lang="en">Next game: Internazionale at Lecce, Fri 12/18 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce.</desc>
+    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214110000 +0000" stop="20261214170000 +0000" channel="Calcio_Lecce.custom">
     <title lang="en">Next game: Internazionale at Lecce, Fri 12/18 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce.</desc>
+    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214170000 +0000" stop="20261214230000 +0000" channel="Calcio_Lecce.custom">
     <title lang="en">Next game: Internazionale at Lecce, Fri 12/18 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce.</desc>
+    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214230000 +0000" stop="20261215050000 +0000" channel="Calcio_Lecce.custom">
     <title lang="en">Next game: Internazionale at Lecce, Fri 12/18 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce.</desc>
+    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261215050000 +0000" stop="20261215110000 +0000" channel="Calcio_Lecce.custom">
     <title lang="en">Next game: Internazionale at Lecce, Fri 12/18 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce.</desc>
+    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261215110000 +0000" stop="20261215170000 +0000" channel="Calcio_Lecce.custom">
     <title lang="en">Next game: Internazionale at Lecce, Fri 12/18 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce.</desc>
+    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261215170000 +0000" stop="20261215230000 +0000" channel="Calcio_Lecce.custom">
     <title lang="en">Next game: Internazionale at Lecce, Fri 12/18 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce.</desc>
+    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261215230000 +0000" stop="20261216050000 +0000" channel="Calcio_Lecce.custom">
     <title lang="en">Next game: Internazionale at Lecce, Fri 12/18 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce.</desc>
+    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216050000 +0000" stop="20261216110000 +0000" channel="Calcio_Lecce.custom">
     <title lang="en">Next game: Internazionale at Lecce, Fri 12/18 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce.</desc>
+    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216110000 +0000" stop="20261216170000 +0000" channel="Calcio_Lecce.custom">
     <title lang="en">Next game: Internazionale at Lecce, Fri 12/18 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce.</desc>
+    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216170000 +0000" stop="20261216230000 +0000" channel="Calcio_Lecce.custom">
     <title lang="en">Next game: Internazionale at Lecce, Fri 12/18 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce.</desc>
+    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216230000 +0000" stop="20261217050000 +0000" channel="Calcio_Lecce.custom">
     <title lang="en">Next game: Internazionale at Lecce, Fri 12/18 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce.</desc>
+    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261217050000 +0000" stop="20261217110000 +0000" channel="Calcio_Lecce.custom">
     <title lang="en">Next game: Internazionale at Lecce, Fri 12/18 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce.</desc>
+    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261217110000 +0000" stop="20261217170000 +0000" channel="Calcio_Lecce.custom">
     <title lang="en">Next game: Internazionale at Lecce, Fri 12/18 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce.</desc>
+    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261217170000 +0000" stop="20261217230000 +0000" channel="Calcio_Lecce.custom">
     <title lang="en">Next game: Internazionale at Lecce, Fri 12/18 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce.</desc>
+    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261217230000 +0000" stop="20261218050000 +0000" channel="Calcio_Lecce.custom">
     <title lang="en">Next game: Internazionale at Lecce, Fri 12/18 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce.</desc>
+    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261218050000 +0000" stop="20261218110000 +0000" channel="Calcio_Lecce.custom">
     <title lang="en">Next game: Internazionale at Lecce, Fri 12/18 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce.</desc>
+    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261218110000 +0000" stop="20261218170000 +0000" channel="Calcio_Lecce.custom">
     <title lang="en">Next game: Internazionale at Lecce, Fri 12/18 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce.</desc>
+    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261218170000 +0000" stop="20261218194500 +0000" channel="Calcio_Lecce.custom">
     <title lang="en">Next game: Internazionale at Lecce, Fri 12/18 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce.</desc>
+    <desc lang="en">Next Serie A game: Internazionale at Lecce on Friday, December 18, 2026 at 1:45 PM CT (20:45 in Italy). Via Del Mare, Lecce. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261218194500 +0000" stop="20261218214500 +0000" channel="Calcio_Lecce.custom">
@@ -4506,180 +4506,180 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211060000 +0000" stop="20261211120000 +0000" channel="Calcio_Sassuolo.custom">
-    <title lang="en">Next game: Sassuolo at Lecce, Sat 12/12 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Sassuolo at Lecce on Saturday, December 12, 2026 at 11:00 AM CT (18:00 in Italy). Via Del Mare, Lecce. Last game: Venezia 2-1 Sassuolo (Dec 7).</desc>
+    <title lang="en">Next game: Parma at Sassuolo, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia. Last game: Venezia 2-1 Sassuolo (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211120000 +0000" stop="20261211180000 +0000" channel="Calcio_Sassuolo.custom">
-    <title lang="en">Next game: Sassuolo at Lecce, Sat 12/12 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Sassuolo at Lecce on Saturday, December 12, 2026 at 11:00 AM CT (18:00 in Italy). Via Del Mare, Lecce. Last game: Venezia 2-1 Sassuolo (Dec 7).</desc>
+    <title lang="en">Next game: Parma at Sassuolo, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia. Last game: Venezia 2-1 Sassuolo (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211180000 +0000" stop="20261212000000 +0000" channel="Calcio_Sassuolo.custom">
-    <title lang="en">Next game: Sassuolo at Lecce, Sat 12/12 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Sassuolo at Lecce on Saturday, December 12, 2026 at 11:00 AM CT (18:00 in Italy). Via Del Mare, Lecce. Last game: Venezia 2-1 Sassuolo (Dec 7).</desc>
+    <title lang="en">Next game: Parma at Sassuolo, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia. Last game: Venezia 2-1 Sassuolo (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212000000 +0000" stop="20261212060000 +0000" channel="Calcio_Sassuolo.custom">
-    <title lang="en">Next game: Sassuolo at Lecce, Sat 12/12 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Sassuolo at Lecce on Saturday, December 12, 2026 at 11:00 AM CT (18:00 in Italy). Via Del Mare, Lecce. Last game: Venezia 2-1 Sassuolo (Dec 7).</desc>
+    <title lang="en">Next game: Parma at Sassuolo, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia. Last game: Venezia 2-1 Sassuolo (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212060000 +0000" stop="20261212120000 +0000" channel="Calcio_Sassuolo.custom">
-    <title lang="en">Next game: Sassuolo at Lecce, Sat 12/12 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Sassuolo at Lecce on Saturday, December 12, 2026 at 11:00 AM CT (18:00 in Italy). Via Del Mare, Lecce. Last game: Venezia 2-1 Sassuolo (Dec 7).</desc>
+    <title lang="en">Next game: Parma at Sassuolo, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia. Last game: Venezia 2-1 Sassuolo (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212120000 +0000" stop="20261212170000 +0000" channel="Calcio_Sassuolo.custom">
-    <title lang="en">Next game: Sassuolo at Lecce, Sat 12/12 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Sassuolo at Lecce on Saturday, December 12, 2026 at 11:00 AM CT (18:00 in Italy). Via Del Mare, Lecce. Last game: Venezia 2-1 Sassuolo (Dec 7).</desc>
+    <title lang="en">Next game: Parma at Sassuolo, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia. Last game: Venezia 2-1 Sassuolo (Dec 7).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212170000 +0000" stop="20261212190000 +0000" channel="Calcio_Sassuolo.custom">
     <title lang="en">Sassuolo at Lecce</title>
     <sub-title lang="en">Serie A, live on DAZN</sub-title>
-    <desc lang="en">Serie A. Sassuolo at Lecce. Via Del Mare, Lecce. Kickoff 11:00 AM CT (18:00 in Italy).</desc>
+    <desc lang="en">Serie A. Sassuolo at Lecce. Via Del Mare, Lecce. Kickoff 11:00 AM CT (18:00 in Italy). Final: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261212190000 +0000" stop="20261212230000 +0000" channel="Calcio_Sassuolo.custom">
     <title lang="en">Next game: Parma at Sassuolo, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia.</desc>
+    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212230000 +0000" stop="20261213050000 +0000" channel="Calcio_Sassuolo.custom">
     <title lang="en">Next game: Parma at Sassuolo, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia.</desc>
+    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213050000 +0000" stop="20261213110000 +0000" channel="Calcio_Sassuolo.custom">
     <title lang="en">Next game: Parma at Sassuolo, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia.</desc>
+    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213110000 +0000" stop="20261213170000 +0000" channel="Calcio_Sassuolo.custom">
     <title lang="en">Next game: Parma at Sassuolo, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia.</desc>
+    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213170000 +0000" stop="20261213230000 +0000" channel="Calcio_Sassuolo.custom">
     <title lang="en">Next game: Parma at Sassuolo, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia.</desc>
+    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213230000 +0000" stop="20261214050000 +0000" channel="Calcio_Sassuolo.custom">
     <title lang="en">Next game: Parma at Sassuolo, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia.</desc>
+    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214050000 +0000" stop="20261214110000 +0000" channel="Calcio_Sassuolo.custom">
     <title lang="en">Next game: Parma at Sassuolo, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia.</desc>
+    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214110000 +0000" stop="20261214170000 +0000" channel="Calcio_Sassuolo.custom">
     <title lang="en">Next game: Parma at Sassuolo, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia.</desc>
+    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214170000 +0000" stop="20261214230000 +0000" channel="Calcio_Sassuolo.custom">
     <title lang="en">Next game: Parma at Sassuolo, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia.</desc>
+    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214230000 +0000" stop="20261215050000 +0000" channel="Calcio_Sassuolo.custom">
     <title lang="en">Next game: Parma at Sassuolo, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia.</desc>
+    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261215050000 +0000" stop="20261215110000 +0000" channel="Calcio_Sassuolo.custom">
     <title lang="en">Next game: Parma at Sassuolo, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia.</desc>
+    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261215110000 +0000" stop="20261215170000 +0000" channel="Calcio_Sassuolo.custom">
     <title lang="en">Next game: Parma at Sassuolo, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia.</desc>
+    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261215170000 +0000" stop="20261215230000 +0000" channel="Calcio_Sassuolo.custom">
     <title lang="en">Next game: Parma at Sassuolo, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia.</desc>
+    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261215230000 +0000" stop="20261216050000 +0000" channel="Calcio_Sassuolo.custom">
     <title lang="en">Next game: Parma at Sassuolo, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia.</desc>
+    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216050000 +0000" stop="20261216110000 +0000" channel="Calcio_Sassuolo.custom">
     <title lang="en">Next game: Parma at Sassuolo, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia.</desc>
+    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216110000 +0000" stop="20261216170000 +0000" channel="Calcio_Sassuolo.custom">
     <title lang="en">Next game: Parma at Sassuolo, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia.</desc>
+    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216170000 +0000" stop="20261216230000 +0000" channel="Calcio_Sassuolo.custom">
     <title lang="en">Next game: Parma at Sassuolo, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia.</desc>
+    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216230000 +0000" stop="20261217050000 +0000" channel="Calcio_Sassuolo.custom">
     <title lang="en">Next game: Parma at Sassuolo, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia.</desc>
+    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261217050000 +0000" stop="20261217110000 +0000" channel="Calcio_Sassuolo.custom">
     <title lang="en">Next game: Parma at Sassuolo, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia.</desc>
+    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261217110000 +0000" stop="20261217170000 +0000" channel="Calcio_Sassuolo.custom">
     <title lang="en">Next game: Parma at Sassuolo, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia.</desc>
+    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261217170000 +0000" stop="20261217230000 +0000" channel="Calcio_Sassuolo.custom">
     <title lang="en">Next game: Parma at Sassuolo, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia.</desc>
+    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261217230000 +0000" stop="20261218050000 +0000" channel="Calcio_Sassuolo.custom">
     <title lang="en">Next game: Parma at Sassuolo, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia.</desc>
+    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261218050000 +0000" stop="20261218110000 +0000" channel="Calcio_Sassuolo.custom">
     <title lang="en">Next game: Parma at Sassuolo, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia.</desc>
+    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261218110000 +0000" stop="20261218170000 +0000" channel="Calcio_Sassuolo.custom">
     <title lang="en">Next game: Parma at Sassuolo, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia.</desc>
+    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261218170000 +0000" stop="20261218230000 +0000" channel="Calcio_Sassuolo.custom">
     <title lang="en">Next game: Parma at Sassuolo, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia.</desc>
+    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261218230000 +0000" stop="20261219050000 +0000" channel="Calcio_Sassuolo.custom">
     <title lang="en">Next game: Parma at Sassuolo, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia.</desc>
+    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219050000 +0000" stop="20261219110000 +0000" channel="Calcio_Sassuolo.custom">
     <title lang="en">Next game: Parma at Sassuolo, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia.</desc>
+    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219110000 +0000" stop="20261219140000 +0000" channel="Calcio_Sassuolo.custom">
     <title lang="en">Next game: Parma at Sassuolo, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia.</desc>
+    <desc lang="en">Next Serie A game: Parma at Sassuolo on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Mapei Stadium, Reggio Emilia. Last game: Lecce 0-1 Sassuolo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219140000 +0000" stop="20261219160000 +0000" channel="Calcio_Sassuolo.custom">
@@ -7106,180 +7106,180 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211060000 +0000" stop="20261211120000 +0000" channel="Calcio_Cesena.custom">
-    <title lang="en">Next game: Palermo at Cesena, Sat 12/12 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Palermo at Cesena on Saturday, December 12, 2026 at 10:15 AM CT (17:15 in Italy). Estadio Dino Manuzzi, Cesena. Last game: Arezzo 2-1 Cesena (Dec 9).</desc>
+    <title lang="en">Next game: Cesena at Padova, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova. Last game: Arezzo 2-1 Cesena (Dec 9).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211120000 +0000" stop="20261211180000 +0000" channel="Calcio_Cesena.custom">
-    <title lang="en">Next game: Palermo at Cesena, Sat 12/12 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Palermo at Cesena on Saturday, December 12, 2026 at 10:15 AM CT (17:15 in Italy). Estadio Dino Manuzzi, Cesena. Last game: Arezzo 2-1 Cesena (Dec 9).</desc>
+    <title lang="en">Next game: Cesena at Padova, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova. Last game: Arezzo 2-1 Cesena (Dec 9).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211180000 +0000" stop="20261212000000 +0000" channel="Calcio_Cesena.custom">
-    <title lang="en">Next game: Palermo at Cesena, Sat 12/12 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Palermo at Cesena on Saturday, December 12, 2026 at 10:15 AM CT (17:15 in Italy). Estadio Dino Manuzzi, Cesena. Last game: Arezzo 2-1 Cesena (Dec 9).</desc>
+    <title lang="en">Next game: Cesena at Padova, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova. Last game: Arezzo 2-1 Cesena (Dec 9).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212000000 +0000" stop="20261212060000 +0000" channel="Calcio_Cesena.custom">
-    <title lang="en">Next game: Palermo at Cesena, Sat 12/12 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Palermo at Cesena on Saturday, December 12, 2026 at 10:15 AM CT (17:15 in Italy). Estadio Dino Manuzzi, Cesena. Last game: Arezzo 2-1 Cesena (Dec 9).</desc>
+    <title lang="en">Next game: Cesena at Padova, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova. Last game: Arezzo 2-1 Cesena (Dec 9).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212060000 +0000" stop="20261212120000 +0000" channel="Calcio_Cesena.custom">
-    <title lang="en">Next game: Palermo at Cesena, Sat 12/12 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Palermo at Cesena on Saturday, December 12, 2026 at 10:15 AM CT (17:15 in Italy). Estadio Dino Manuzzi, Cesena. Last game: Arezzo 2-1 Cesena (Dec 9).</desc>
+    <title lang="en">Next game: Cesena at Padova, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova. Last game: Arezzo 2-1 Cesena (Dec 9).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212120000 +0000" stop="20261212161500 +0000" channel="Calcio_Cesena.custom">
-    <title lang="en">Next game: Palermo at Cesena, Sat 12/12 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Palermo at Cesena on Saturday, December 12, 2026 at 10:15 AM CT (17:15 in Italy). Estadio Dino Manuzzi, Cesena. Last game: Arezzo 2-1 Cesena (Dec 9).</desc>
+    <title lang="en">Next game: Cesena at Padova, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova. Last game: Arezzo 2-1 Cesena (Dec 9).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212161500 +0000" stop="20261212181500 +0000" channel="Calcio_Cesena.custom">
     <title lang="en">Palermo at Cesena</title>
     <sub-title lang="en">Serie B, live on DAZN</sub-title>
-    <desc lang="en">Serie B. Palermo at Cesena. Estadio Dino Manuzzi, Cesena. Kickoff 10:15 AM CT (17:15 in Italy).</desc>
+    <desc lang="en">Serie B. Palermo at Cesena. Estadio Dino Manuzzi, Cesena. Kickoff 10:15 AM CT (17:15 in Italy). Final: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261212181500 +0000" stop="20261212221500 +0000" channel="Calcio_Cesena.custom">
     <title lang="en">Next game: Cesena at Padova, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova.</desc>
+    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212221500 +0000" stop="20261213041500 +0000" channel="Calcio_Cesena.custom">
     <title lang="en">Next game: Cesena at Padova, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova.</desc>
+    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213041500 +0000" stop="20261213101500 +0000" channel="Calcio_Cesena.custom">
     <title lang="en">Next game: Cesena at Padova, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova.</desc>
+    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213101500 +0000" stop="20261213161500 +0000" channel="Calcio_Cesena.custom">
     <title lang="en">Next game: Cesena at Padova, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova.</desc>
+    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213161500 +0000" stop="20261213221500 +0000" channel="Calcio_Cesena.custom">
     <title lang="en">Next game: Cesena at Padova, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova.</desc>
+    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213221500 +0000" stop="20261214041500 +0000" channel="Calcio_Cesena.custom">
     <title lang="en">Next game: Cesena at Padova, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova.</desc>
+    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214041500 +0000" stop="20261214101500 +0000" channel="Calcio_Cesena.custom">
     <title lang="en">Next game: Cesena at Padova, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova.</desc>
+    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214101500 +0000" stop="20261214161500 +0000" channel="Calcio_Cesena.custom">
     <title lang="en">Next game: Cesena at Padova, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova.</desc>
+    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214161500 +0000" stop="20261214221500 +0000" channel="Calcio_Cesena.custom">
     <title lang="en">Next game: Cesena at Padova, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova.</desc>
+    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214221500 +0000" stop="20261215041500 +0000" channel="Calcio_Cesena.custom">
     <title lang="en">Next game: Cesena at Padova, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova.</desc>
+    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261215041500 +0000" stop="20261215101500 +0000" channel="Calcio_Cesena.custom">
     <title lang="en">Next game: Cesena at Padova, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova.</desc>
+    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261215101500 +0000" stop="20261215161500 +0000" channel="Calcio_Cesena.custom">
     <title lang="en">Next game: Cesena at Padova, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova.</desc>
+    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261215161500 +0000" stop="20261215221500 +0000" channel="Calcio_Cesena.custom">
     <title lang="en">Next game: Cesena at Padova, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova.</desc>
+    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261215221500 +0000" stop="20261216041500 +0000" channel="Calcio_Cesena.custom">
     <title lang="en">Next game: Cesena at Padova, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova.</desc>
+    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216041500 +0000" stop="20261216101500 +0000" channel="Calcio_Cesena.custom">
     <title lang="en">Next game: Cesena at Padova, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova.</desc>
+    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216101500 +0000" stop="20261216161500 +0000" channel="Calcio_Cesena.custom">
     <title lang="en">Next game: Cesena at Padova, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova.</desc>
+    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216161500 +0000" stop="20261216221500 +0000" channel="Calcio_Cesena.custom">
     <title lang="en">Next game: Cesena at Padova, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova.</desc>
+    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216221500 +0000" stop="20261217041500 +0000" channel="Calcio_Cesena.custom">
     <title lang="en">Next game: Cesena at Padova, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova.</desc>
+    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261217041500 +0000" stop="20261217101500 +0000" channel="Calcio_Cesena.custom">
     <title lang="en">Next game: Cesena at Padova, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova.</desc>
+    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261217101500 +0000" stop="20261217161500 +0000" channel="Calcio_Cesena.custom">
     <title lang="en">Next game: Cesena at Padova, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova.</desc>
+    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261217161500 +0000" stop="20261217221500 +0000" channel="Calcio_Cesena.custom">
     <title lang="en">Next game: Cesena at Padova, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova.</desc>
+    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261217221500 +0000" stop="20261218041500 +0000" channel="Calcio_Cesena.custom">
     <title lang="en">Next game: Cesena at Padova, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova.</desc>
+    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261218041500 +0000" stop="20261218101500 +0000" channel="Calcio_Cesena.custom">
     <title lang="en">Next game: Cesena at Padova, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova.</desc>
+    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261218101500 +0000" stop="20261218161500 +0000" channel="Calcio_Cesena.custom">
     <title lang="en">Next game: Cesena at Padova, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova.</desc>
+    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261218161500 +0000" stop="20261218221500 +0000" channel="Calcio_Cesena.custom">
     <title lang="en">Next game: Cesena at Padova, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova.</desc>
+    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261218221500 +0000" stop="20261219041500 +0000" channel="Calcio_Cesena.custom">
     <title lang="en">Next game: Cesena at Padova, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova.</desc>
+    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219041500 +0000" stop="20261219101500 +0000" channel="Calcio_Cesena.custom">
     <title lang="en">Next game: Cesena at Padova, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova.</desc>
+    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219101500 +0000" stop="20261219140000 +0000" channel="Calcio_Cesena.custom">
     <title lang="en">Next game: Cesena at Padova, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova.</desc>
+    <desc lang="en">Next Serie B game: Cesena at Padova on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Euganeo, Padova. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219140000 +0000" stop="20261219160000 +0000" channel="Calcio_Cesena.custom">
@@ -9178,200 +9178,200 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211060000 +0000" stop="20261211120000 +0000" channel="Calcio_Palermo.custom">
-    <title lang="en">Next game: Palermo at Cesena, Sat 12/12 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Palermo at Cesena on Saturday, December 12, 2026 at 10:15 AM CT (17:15 in Italy). Estadio Dino Manuzzi, Cesena. Last game: Palermo 2-2 Cremonese (Dec 9).</desc>
+    <title lang="en">Next game: Virtus Entella at Palermo, Sun 12/20 10:15 AM CT</title>
+    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo. Last game: Palermo 2-2 Cremonese (Dec 9).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211120000 +0000" stop="20261211180000 +0000" channel="Calcio_Palermo.custom">
-    <title lang="en">Next game: Palermo at Cesena, Sat 12/12 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Palermo at Cesena on Saturday, December 12, 2026 at 10:15 AM CT (17:15 in Italy). Estadio Dino Manuzzi, Cesena. Last game: Palermo 2-2 Cremonese (Dec 9).</desc>
+    <title lang="en">Next game: Virtus Entella at Palermo, Sun 12/20 10:15 AM CT</title>
+    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo. Last game: Palermo 2-2 Cremonese (Dec 9).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211180000 +0000" stop="20261212000000 +0000" channel="Calcio_Palermo.custom">
-    <title lang="en">Next game: Palermo at Cesena, Sat 12/12 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Palermo at Cesena on Saturday, December 12, 2026 at 10:15 AM CT (17:15 in Italy). Estadio Dino Manuzzi, Cesena. Last game: Palermo 2-2 Cremonese (Dec 9).</desc>
+    <title lang="en">Next game: Virtus Entella at Palermo, Sun 12/20 10:15 AM CT</title>
+    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo. Last game: Palermo 2-2 Cremonese (Dec 9).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212000000 +0000" stop="20261212060000 +0000" channel="Calcio_Palermo.custom">
-    <title lang="en">Next game: Palermo at Cesena, Sat 12/12 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Palermo at Cesena on Saturday, December 12, 2026 at 10:15 AM CT (17:15 in Italy). Estadio Dino Manuzzi, Cesena. Last game: Palermo 2-2 Cremonese (Dec 9).</desc>
+    <title lang="en">Next game: Virtus Entella at Palermo, Sun 12/20 10:15 AM CT</title>
+    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo. Last game: Palermo 2-2 Cremonese (Dec 9).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212060000 +0000" stop="20261212120000 +0000" channel="Calcio_Palermo.custom">
-    <title lang="en">Next game: Palermo at Cesena, Sat 12/12 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Palermo at Cesena on Saturday, December 12, 2026 at 10:15 AM CT (17:15 in Italy). Estadio Dino Manuzzi, Cesena. Last game: Palermo 2-2 Cremonese (Dec 9).</desc>
+    <title lang="en">Next game: Virtus Entella at Palermo, Sun 12/20 10:15 AM CT</title>
+    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo. Last game: Palermo 2-2 Cremonese (Dec 9).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212120000 +0000" stop="20261212161500 +0000" channel="Calcio_Palermo.custom">
-    <title lang="en">Next game: Palermo at Cesena, Sat 12/12 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Palermo at Cesena on Saturday, December 12, 2026 at 10:15 AM CT (17:15 in Italy). Estadio Dino Manuzzi, Cesena. Last game: Palermo 2-2 Cremonese (Dec 9).</desc>
+    <title lang="en">Next game: Virtus Entella at Palermo, Sun 12/20 10:15 AM CT</title>
+    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo. Last game: Palermo 2-2 Cremonese (Dec 9).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212161500 +0000" stop="20261212181500 +0000" channel="Calcio_Palermo.custom">
     <title lang="en">Palermo at Cesena</title>
     <sub-title lang="en">Serie B, live on DAZN</sub-title>
-    <desc lang="en">Serie B. Palermo at Cesena. Estadio Dino Manuzzi, Cesena. Kickoff 10:15 AM CT (17:15 in Italy).</desc>
+    <desc lang="en">Serie B. Palermo at Cesena. Estadio Dino Manuzzi, Cesena. Kickoff 10:15 AM CT (17:15 in Italy). Final: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261212181500 +0000" stop="20261212221500 +0000" channel="Calcio_Palermo.custom">
     <title lang="en">Next game: Virtus Entella at Palermo, Sun 12/20 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212221500 +0000" stop="20261213041500 +0000" channel="Calcio_Palermo.custom">
     <title lang="en">Next game: Virtus Entella at Palermo, Sun 12/20 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213041500 +0000" stop="20261213101500 +0000" channel="Calcio_Palermo.custom">
     <title lang="en">Next game: Virtus Entella at Palermo, Sun 12/20 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213101500 +0000" stop="20261213161500 +0000" channel="Calcio_Palermo.custom">
     <title lang="en">Next game: Virtus Entella at Palermo, Sun 12/20 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213161500 +0000" stop="20261213221500 +0000" channel="Calcio_Palermo.custom">
     <title lang="en">Next game: Virtus Entella at Palermo, Sun 12/20 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213221500 +0000" stop="20261214041500 +0000" channel="Calcio_Palermo.custom">
     <title lang="en">Next game: Virtus Entella at Palermo, Sun 12/20 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214041500 +0000" stop="20261214101500 +0000" channel="Calcio_Palermo.custom">
     <title lang="en">Next game: Virtus Entella at Palermo, Sun 12/20 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214101500 +0000" stop="20261214161500 +0000" channel="Calcio_Palermo.custom">
     <title lang="en">Next game: Virtus Entella at Palermo, Sun 12/20 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214161500 +0000" stop="20261214221500 +0000" channel="Calcio_Palermo.custom">
     <title lang="en">Next game: Virtus Entella at Palermo, Sun 12/20 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214221500 +0000" stop="20261215041500 +0000" channel="Calcio_Palermo.custom">
     <title lang="en">Next game: Virtus Entella at Palermo, Sun 12/20 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261215041500 +0000" stop="20261215101500 +0000" channel="Calcio_Palermo.custom">
     <title lang="en">Next game: Virtus Entella at Palermo, Sun 12/20 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261215101500 +0000" stop="20261215161500 +0000" channel="Calcio_Palermo.custom">
     <title lang="en">Next game: Virtus Entella at Palermo, Sun 12/20 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261215161500 +0000" stop="20261215221500 +0000" channel="Calcio_Palermo.custom">
     <title lang="en">Next game: Virtus Entella at Palermo, Sun 12/20 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261215221500 +0000" stop="20261216041500 +0000" channel="Calcio_Palermo.custom">
     <title lang="en">Next game: Virtus Entella at Palermo, Sun 12/20 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216041500 +0000" stop="20261216101500 +0000" channel="Calcio_Palermo.custom">
     <title lang="en">Next game: Virtus Entella at Palermo, Sun 12/20 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216101500 +0000" stop="20261216161500 +0000" channel="Calcio_Palermo.custom">
     <title lang="en">Next game: Virtus Entella at Palermo, Sun 12/20 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216161500 +0000" stop="20261216221500 +0000" channel="Calcio_Palermo.custom">
     <title lang="en">Next game: Virtus Entella at Palermo, Sun 12/20 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216221500 +0000" stop="20261217041500 +0000" channel="Calcio_Palermo.custom">
     <title lang="en">Next game: Virtus Entella at Palermo, Sun 12/20 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261217041500 +0000" stop="20261217101500 +0000" channel="Calcio_Palermo.custom">
     <title lang="en">Next game: Virtus Entella at Palermo, Sun 12/20 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261217101500 +0000" stop="20261217161500 +0000" channel="Calcio_Palermo.custom">
     <title lang="en">Next game: Virtus Entella at Palermo, Sun 12/20 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261217161500 +0000" stop="20261217221500 +0000" channel="Calcio_Palermo.custom">
     <title lang="en">Next game: Virtus Entella at Palermo, Sun 12/20 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261217221500 +0000" stop="20261218041500 +0000" channel="Calcio_Palermo.custom">
     <title lang="en">Next game: Virtus Entella at Palermo, Sun 12/20 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261218041500 +0000" stop="20261218101500 +0000" channel="Calcio_Palermo.custom">
     <title lang="en">Next game: Virtus Entella at Palermo, Sun 12/20 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261218101500 +0000" stop="20261218161500 +0000" channel="Calcio_Palermo.custom">
     <title lang="en">Next game: Virtus Entella at Palermo, Sun 12/20 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261218161500 +0000" stop="20261218221500 +0000" channel="Calcio_Palermo.custom">
     <title lang="en">Next game: Virtus Entella at Palermo, Sun 12/20 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261218221500 +0000" stop="20261219041500 +0000" channel="Calcio_Palermo.custom">
     <title lang="en">Next game: Virtus Entella at Palermo, Sun 12/20 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219041500 +0000" stop="20261219101500 +0000" channel="Calcio_Palermo.custom">
     <title lang="en">Next game: Virtus Entella at Palermo, Sun 12/20 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219101500 +0000" stop="20261219161500 +0000" channel="Calcio_Palermo.custom">
     <title lang="en">Next game: Virtus Entella at Palermo, Sun 12/20 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219161500 +0000" stop="20261219221500 +0000" channel="Calcio_Palermo.custom">
     <title lang="en">Next game: Virtus Entella at Palermo, Sun 12/20 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219221500 +0000" stop="20261220041500 +0000" channel="Calcio_Palermo.custom">
     <title lang="en">Next game: Virtus Entella at Palermo, Sun 12/20 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220041500 +0000" stop="20261220101500 +0000" channel="Calcio_Palermo.custom">
     <title lang="en">Next game: Virtus Entella at Palermo, Sun 12/20 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220101500 +0000" stop="20261220161500 +0000" channel="Calcio_Palermo.custom">
     <title lang="en">Next game: Virtus Entella at Palermo, Sun 12/20 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo.</desc>
+    <desc lang="en">Next Serie B game: Virtus Entella at Palermo on Sunday, December 20, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Renzo Barbera, Palermo. Last game: Cesena 0-1 Palermo (Dec 12).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220161500 +0000" stop="20261220181500 +0000" channel="Calcio_Palermo.custom">

@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-12T18:14:05+00:00",
+ "built_utc": "2026-12-12T19:41:24+00:00",
  "channels": 78,
  "programmes": 5880,
- "bytes": 2423481,
- "body_sha256": "224f3bd17e19d457dd029af54bd5b9281f60b079de58b47431de28499361acea",
+ "bytes": 2428223,
+ "body_sha256": "606a2ea3c22c6f5f9d93ee8c4d5fd3847ee1eff735e1158fbc6da890d6e593a4",
  "unknown_teams": [],
  "missing_known_teams": [],
  "teams_with_no_upcoming": [],
@@ -339,7 +339,7 @@
    "name": "Sampdoria",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 22
+   "upcoming_in_season": 21
   },
   {
    "espn_id": "11139",
@@ -357,7 +357,7 @@
    "name": "Vicenza",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 22
+   "upcoming_in_season": 21
   },
   {
    "espn_id": "11137",
