@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-12T19:41:24+00:00",
+ "built_utc": "2026-12-12T22:33:50+00:00",
  "channels": 78,
  "programmes": 5880,
- "bytes": 2428223,
- "body_sha256": "606a2ea3c22c6f5f9d93ee8c4d5fd3847ee1eff735e1158fbc6da890d6e593a4",
+ "bytes": 2433243,
+ "body_sha256": "cd4a3c15557e1335548025cae7fbea67f33e5de1d0850a0deb5627fe605b392e",
  "unknown_teams": [],
  "missing_known_teams": [],
  "teams_with_no_upcoming": [],
@@ -24,7 +24,7 @@
    "name": "Bologna",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 24
+   "upcoming_in_season": 23
   },
   {
    "espn_id": "2925",
@@ -42,7 +42,7 @@
    "name": "Como",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 24
+   "upcoming_in_season": 23
   },
   {
    "espn_id": "109",
