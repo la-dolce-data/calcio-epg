@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261212163147 +0000">
+<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261212181405 +0000">
   <channel id="Calcio_Atalanta.custom">
     <display-name lang="it">IT| DAZN : SERIE A 8 Atalanta</display-name>
     <display-name lang="en">Atalanta (Serie A)</display-name>
@@ -314,6 +314,10 @@
   <channel id="SkyCinemaComedy.custom">
     <display-name lang="en">Sky Cinema Comedy (Italy)</display-name>
     <display-name lang="en">IT| SKY CINEMA COMEDY HD</display-name>
+  </channel>
+  <channel id="SkyCinemaCollection.custom">
+    <display-name lang="en">Sky Cinema Collection (Italy)</display-name>
+    <display-name lang="en">IT| SKY CINEMA COLLECTION HD</display-name>
   </channel>
   <channel id="MovieItaly.custom">
     <display-name lang="en">Movieitaly Channel</display-name>
@@ -28918,6 +28922,296 @@
   <programme start="20261215032500 +0000" stop="20261215045000 +0000" channel="SkyCinemaComedy.custom">
     <title lang="it">I delitti del BarLume - Il re dei giochi</title>
     <desc lang="it">Giallo e risate nella prima commedia targata Sky Cinema tratta dai bestseller di Marco Malvaldi. Un incidente d'auto scatena le fantasie investigative di Massimo e degli arzilli vecchietti.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261211062000 +0000" stop="20261211083000 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">Biancaneve e il cacciatore</title>
+    <desc lang="it">Kristen Stewart, Chris Hemsworth e Charlize Theron nella rilettura della famosa fiaba. La crudele regina incarica un cacciatore di uccidere la figliastra Biancaneve, in fuga verso il bosco.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261211083000 +0000" stop="20261211085000 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">Speciale - I delitti del Barlume - Le nuove storie</title>
+    <desc lang="it">Una giornata sul set con il cast tra prove, risate, aneddoti e retroscena che raccontano il mondo del Barlume e i nuovi misteri da risolvere.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261211085000 +0000" stop="20261211103500 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">10 giorni con Babbo Natale</title>
+    <desc lang="it">A bordo di un camper, la famiglia Rovelli si dirige verso Stoccolma per un importante appuntamento. Durante il viaggio Carlo, Giulia e i tre figli si imbattono in un uomo anziano ed eccentrico che afferma di essere il vero Babbo Natale.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261211103500 +0000" stop="20261211120000 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">Natale a prima vista</title>
+    <desc lang="it">Un giocatore di hockey professionista si innamora di un'agente immobiliare in crisi di carriera quando lui viene trasferito nella sua citta' natale.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261211120000 +0000" stop="20261211133000 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">Sotto una nuova stella</title>
+    <desc lang="it">Una stella televisiva caduta in disgrazia si rifugia nel Vermont e stringe amicizia con un albergatore e sua figlia, mentre l'aiuta a dirigere la recita natalizia locale.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261211133000 +0000" stop="20261211151000 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">Flavia De Luce - Una Piccola Sherlock Holmes</title>
+    <desc lang="it">Avventurosa commedia dai romanzi di Alan Bradley. Inghilterra, 1951. La brillante undicenne Flavia deve usare tutto il suo ingegno per scagionare il padre dall'accusa di omicidio.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261211151000 +0000" stop="20261211164500 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">Il Natale della porta accanto</title>
+    <desc lang="it">Eric Randall, scrittore e scapolo convinto, deve occuparsi dei nipoti durante le vacanze. Trovandosi in difficoltà, Eric chiede aiuto alla propria vicina April, la cui passione è tutto ciò che riguarda il Natale.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261211164500 +0000" stop="20261211201500 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">Ben Hur</title>
+    <desc lang="it">11 Oscar per il leggendario kolossal di William Wyler, con Charlton Heston. Il principe Ben Hur, caduto prigioniero per colpa di Messala, cerca vendetta nei confronti del suo nemico.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261211201500 +0000" stop="20261211220000 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">Un Natale con i Fiocchi</title>
+    <desc lang="it">Alessandro Gassmann e Silvio Orlando in una commedia firmata Sky Cinema. Un poliziotto incontra dopo anni un vecchio amico che sbarca il lunario facendo l'autista per rapinatori.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261211220000 +0000" stop="20261211235500 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">Innamorarsi</title>
+    <desc lang="it">Un'intensa storia romantica con la straordinaria coppia da Oscar, Robert De Niro-Meryl Streep. Lui ingegnere, lei disegnatrice pubblicitaria, si incontrano casualmente in una libreria di New York, alla vigilia di Natale. Si rivedono poi ogni giorno, sul treno per andare a lavoro. Entrambi sposati, si innamorano sia pure tra mille riserve che alla fine prendono il sopravvento. Tra loro cala il silenzio, ma il destino li fara' incontrare ancora un anno piu' tardi... David di Donatello alla Streep come miglior attrice straniera.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261211235500 +0000" stop="20261212012000 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">La dolce luce del Natale</title>
+    <desc lang="it">Samantha, fotografa, si reca a Cape Cod per la celebrazione del matrimonio di suo padre alla vigilia di Natale. Qui incontra un vecchio amico d'infanzia, Mike, e finisce per innamorarsi di lui.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261212012000 +0000" stop="20261212025000 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">Un Natale da ristrutturare</title>
+    <desc lang="it">Rose, interior designer, sfrutta le sue competenze lavorative per la ristrutturazione di una casa di beneficenza.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261212025000 +0000" stop="20261212042000 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">Serendipity - Quando l'amore è magia</title>
+    <desc lang="it">Commedia romantica con Kate Beckinsale e John Cusack. Un uomo e una donna si innamorano a New York alla vigilia di Natale, ma affidano il loro prossimo incontro al destino.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261212042000 +0000" stop="20261212055000 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">Il mio angelo di Natale</title>
+    <desc lang="it">La morte prematura di una donna ossessionata dal lavoro la porta a essere reclutata come angelo di Natale. Il suo primo compito è aiutare un cantante in difficoltà a usare la sua musica per guarire delle vecchie ferite.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261212055000 +0000" stop="20261212074500 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">Chi ha incastrato Babbo Natale?</title>
+    <desc lang="it">Alessandro Siani dirige e interpreta una commedia con Christian De Sica, Diletta Leotta e Angela Finocchiaro. Per far fallire Babbo Natale, un'azienda infiltra un truffatore al Polo Nord.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261212074500 +0000" stop="20261212091000 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">Un Natale sorprendente</title>
+    <desc lang="it">Due amiche si imbucano alle feste di Natale e inaspettatamente trovano l'amore.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261212091000 +0000" stop="20261212105000 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">Cosa fai a Capodanno?</title>
+    <desc lang="it">Luca Argentero, Ilenia Pastorelli e Alessandro Haber in una commedia dai piccanti equivoci. Un gruppo di scambisti si riunisce in una baita di montagna per festeggiare il nuovo anno.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261212105000 +0000" stop="20261212123000 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">Un Natale con i Fiocchi</title>
+    <desc lang="it">Alessandro Gassmann e Silvio Orlando in una commedia firmata Sky Cinema. Un poliziotto incontra dopo anni un vecchio amico che sbarca il lunario facendo l'autista per rapinatori.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261212123000 +0000" stop="20261212140500 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">Serendipity - Quando l'amore è magia</title>
+    <desc lang="it">Commedia romantica con Kate Beckinsale e John Cusack. Un uomo e una donna si innamorano a New York alla vigilia di Natale, ma affidano il loro prossimo incontro al destino.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261212140500 +0000" stop="20261212155000 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">Willy Wonka e la fabbrica di cioccolato</title>
+    <desc lang="it">Gene Wilder in un inno alla fantasia, dal romanzo di Roald Dahl. Lo stravagante Willy Wonka accompagna cinque bambini in un tour all'interno della sua inaccessibile fabbrica di dolciumi.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261212155000 +0000" stop="20261212172000 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">Un amico molto speciale</title>
+    <desc lang="it">Dai produttori di "Quasi amici", una toccante commedia natalizia con Tahar Rahim ("Il profeta"). Un bambino (Victor Cabal) sorprende sul fatto un ladro di appartamenti, mascherato da Babbo Natale. Convinto che si tratti proprio dell'arzillo barbuto amato dai bimbi di tutto il mondo, decide di accompagnarlo in giro per i tetti parigini. Lo scassinatore, per evitare di essere scoperto, non avra' altra scelta che assecondare il piccolo amico, la cui vicinanza dara' vita a una serie di imprevedibili peripezie fra le luci della festa piu' bella e piu' attesa dell'anno.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261212172000 +0000" stop="20261212191500 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">This Time Next Year - Cosa Fai A Capodanno?</title>
+    <desc lang="it">Favola romantica con Sophie Cookson e Lucien Laviscount. Quinn, brillante imprenditore, e Minnie, iellata pasticcera, sono nati nella stessa clinica la notte di Capodanno del 1990. 30 anni dopo la loro vita non poteva essere più diversa, ma sono destinati a innamorarsi.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261212191500 +0000" stop="20261212225500 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">Il Grinch</title>
+    <desc lang="it">Animazione campione d'incassi targata Illumination tratta dal racconto del Dr. Seuss. Lo scontroso mostriciattolo verde odia lo spirito del Natale ed elabora un piano per sabotare la festa.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261212225500 +0000" stop="20261213010500 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">Batman - Il ritorno</title>
+    <desc lang="it">Michael Keaton, Michelle Pfeiffer e Danny DeVito nel secondo capitolo diretto da Tim Burton. Batman affronta Pinguino, un individuo sinistro cresciuto nelle fogne di Gotham City.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261213010500 +0000" stop="20261213022500 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">Quel piccolo grande miracolo di Natale</title>
+    <desc lang="it">A pochi giorni da Natale, i medici comunicano a Heather, gioiosa studentessa in ambito sanitario, che le restano pochi mesi di vita a meno di sottoporsi a un trapianto di fegato.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261213022500 +0000" stop="20261213024500 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">Speciale - I delitti del Barlume - Le nuove storie</title>
+    <desc lang="it">Una giornata sul set con il cast tra prove, risate, aneddoti e retroscena che raccontano il mondo del Barlume e i nuovi misteri da risolvere.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261213024500 +0000" stop="20261213041000 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">Natale con Peppermint</title>
+    <desc lang="it">La biologa marina e viaggiatrice Juniper si reca a Mystic, nel Connecticut, durante le vacanze natalizie per lavorare nell'acquario locale. Qui ritrova Sawyer, suo vecchio amore, ora proprietario di una pizzeria.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261213041000 +0000" stop="20261213053500 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">#Christmas</title>
+    <desc lang="it">Una donna che ha partecipato a un contest deve decidere se continuare a far finta di avere una famiglia 'perfetta' o se rivelare la verità.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261213053500 +0000" stop="20261213071000 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">Il Natale della porta accanto</title>
+    <desc lang="it">Eric Randall, scrittore e scapolo convinto, deve occuparsi dei nipoti durante le vacanze. Trovandosi in difficoltà, Eric chiede aiuto alla propria vicina April, la cui passione è tutto ciò che riguarda il Natale.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261213071000 +0000" stop="20261213073000 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">Speciale - I delitti del Barlume - Le nuove storie</title>
+    <desc lang="it">Una giornata sul set con il cast tra prove, risate, aneddoti e retroscena che raccontano il mondo del Barlume e i nuovi misteri da risolvere.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261213073000 +0000" stop="20261213112000 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">Willy Wonka e la fabbrica di cioccolato</title>
+    <desc lang="it">Gene Wilder in un inno alla fantasia, dal romanzo di Roald Dahl. Lo stravagante Willy Wonka accompagna cinque bambini in un tour all'interno della sua inaccessibile fabbrica di dolciumi.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261213112000 +0000" stop="20261213125500 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">La dolce luce del Natale</title>
+    <desc lang="it">Samantha, fotografa, si reca a Cape Cod per la celebrazione del matrimonio di suo padre alla vigilia di Natale. Qui incontra un vecchio amico d'infanzia, Mike, e finisce per innamorarsi di lui.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261213125500 +0000" stop="20261213144500 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">Indovina chi viene a Natale?</title>
+    <desc lang="it">Commedia natalizia di Fausto Brizzi con Diego Abatantuono e Claudio Bisio. Una famiglia allargata si riunisce per le feste in una località di montagna, scatenando equivoci e incomprensioni.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261213144500 +0000" stop="20261213162500 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">Le 5 leggende</title>
+    <desc lang="it">Avventura d'animazione targata DreamWorks. Babbo Natale forma una squadra speciale per fermare l'Uomo Nero, che minaccia di trasformare i sogni dei bambini in incubi.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261213162500 +0000" stop="20261213175500 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">#Christmas</title>
+    <desc lang="it">Una donna che ha partecipato a un contest deve decidere se continuare a far finta di avere una famiglia 'perfetta' o se rivelare la verità.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261213175500 +0000" stop="20261213201500 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">L'amore non va in vacanza</title>
+    <desc lang="it">Commedia romantica con Cameron Diaz, Kate Winslet, Jude Law e Jack Black. Deluse dall’amore, due donne si scambiano l’appartamento andando incontro a nuove opportunità.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261213201500 +0000" stop="20261213220500 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">Bad Moms 2 - Mamme molto piu' cattive</title>
+    <desc lang="it">Mila Kunis e Susan Sarandon in uno scatenato sequel natalizio. A Natale tre amiche ricevono la visita delle rispettive mamme che porteranno ancora piu' scompiglio nelle loro vite.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261213220500 +0000" stop="20261213233000 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">Un Natale per ritrovarsi</title>
+    <desc lang="it">Una giornalista si presenta sotto mentite spoglie dal suo vero padre nella speranza di conoscerlo e di trascorrere del tempo con lui.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261213233000 +0000" stop="20261214010000 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">Sotto una nuova stella</title>
+    <desc lang="it">Una stella televisiva caduta in disgrazia si rifugia nel Vermont e stringe amicizia con un albergatore e sua figlia, mentre l'aiuta a dirigere la recita natalizia locale.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261214010000 +0000" stop="20261214023000 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">The Amazing Mr. Blunden</title>
+    <desc lang="it">Adattamento Sky Original di un classico racconto gotico di Natale. Una donna riceve dal misterioso Mr. Blunden l'offerta di lavorare come custode di una casa che potrebbe essere infestata.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261214023000 +0000" stop="20261214035500 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">Un Natale sorprendente</title>
+    <desc lang="it">Due amiche si imbucano alle feste di Natale e inaspettatamente trovano l'amore.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261214035500 +0000" stop="20261214052000 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">Un Capodanno da favola</title>
+    <desc lang="it">Il mondo della giovane stilista Caitlyn viene sconvolto quando il principe Jeffrey e la fidanzata Isabelle arrivano in città commissionandole un abito per il ballo di Capodanno. L'amore ci mette lo zampino.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261214052000 +0000" stop="20261214064500 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">Natale a prima vista</title>
+    <desc lang="it">Un giocatore di hockey professionista si innamora di un'agente immobiliare in crisi di carriera quando lui viene trasferito nella sua citta' natale.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261214064500 +0000" stop="20261214083000 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">Indovina chi viene a Natale?</title>
+    <desc lang="it">Commedia natalizia di Fausto Brizzi con Diego Abatantuono e Claudio Bisio. Una famiglia allargata si riunisce per le feste in una località di montagna, scatenando equivoci e incomprensioni.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261214083000 +0000" stop="20261214100500 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">Un Natale per rinnamorarsi</title>
+    <desc lang="it">Una coppia in crisi va in una tranquilla cittadina per provare a riaccendere il proprio amore durante le feste.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261214100500 +0000" stop="20261214122000 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">L'amore non va in vacanza</title>
+    <desc lang="it">Commedia romantica con Cameron Diaz, Kate Winslet, Jude Law e Jack Black. Deluse dall’amore, due donne si scambiano l’appartamento andando incontro a nuove opportunità.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261214122000 +0000" stop="20261214135000 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">Quel piccolo grande miracolo di Natale</title>
+    <desc lang="it">A pochi giorni da Natale, i medici comunicano a Heather, gioiosa studentessa in ambito sanitario, che le restano pochi mesi di vita a meno di sottoporsi a un trapianto di fegato.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261214135000 +0000" stop="20261214151500 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">Il Grinch</title>
+    <desc lang="it">Animazione campione d'incassi targata Illumination tratta dal racconto del Dr. Seuss. Lo scontroso mostriciattolo verde odia lo spirito del Natale ed elabora un piano per sabotare la festa.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261214151500 +0000" stop="20261214170500 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">Beata te</title>
+    <desc lang="it">Serena Rossi e Fabio Balsamo nella commedia Sky Original di Paola Randi. Marta riceve la visita dell'Arcangelo che le annuncia l'arrivo di un figlio. Basteranno 14 giorni per decidere?</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261214170500 +0000" stop="20261214183500 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">Un biglietto per Natale</title>
+    <desc lang="it">Rimasta single poco prima di Natale, Jessica decide di inviare cinque cartoline alle persone che hanno segnato la sua vita.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261214183500 +0000" stop="20261214201500 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">Il mio angelo di Natale</title>
+    <desc lang="it">La morte prematura di una donna ossessionata dal lavoro la porta a essere reclutata come angelo di Natale. Il suo primo compito è aiutare un cantante in difficoltà a usare la sua musica per guarire delle vecchie ferite.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261214201500 +0000" stop="20261214215000 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">Un Natale da favola</title>
+    <desc lang="it">Una principessa fugge dai propri obblighi e doveri ufficiali per vedere come vivono le persone normali. La giovane si innamora di un buon samaritano che non è a conoscenza della sua vera identità.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261214215000 +0000" stop="20261214233500 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">La banda dei Babbi Natale</title>
+    <desc lang="it">Aldo, Giovanni e Giacomo in una brillante commedia natalizia. Arrestati la notte della Vigilia, tre babbi natale raccontano le loro esistenze complicate per dimostrare di essere innocenti.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261214233500 +0000" stop="20261215010500 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">Babbo Natale cercasi</title>
+    <desc lang="it">Jessica è elettrizzata all'idea di organizzare la parata natalizia della sua città del New England. Tuttavia, quando l'uomo che interpreta Babbo Natale cade e si fa male, la donna deve trovare un sostituto.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261215010500 +0000" stop="20261215012500 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">Speciale - I delitti del Barlume - Le nuove storie</title>
+    <desc lang="it">Una giornata sul set con il cast tra prove, risate, aneddoti e retroscena che raccontano il mondo del Barlume e i nuovi misteri da risolvere.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261215012500 +0000" stop="20261215025000 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">Lo schiaccianoci e il flauto magico</title>
+    <desc lang="it">Versione animata della celebre fiaba. La notte della Vigilia di Natale, una magia rimpicciolisce la giovane Marie e i suoi giocattoli prendono vita, compreso il burattino Schiaccianoci.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261215025000 +0000" stop="20261215041500 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">The Secret Gift of Christmas</title>
+    <desc lang="it">Una personal shopper aiuta il suo nuovo cliente, vedovo da poco, a riallacciare i rapporti con la giovane figlia, a trovare a entrambi tutto ciò che c'è nella loro lista dei desideri e a riscoprire le gioie del Natale.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261215041500 +0000" stop="20261215043500 +0000" channel="SkyCinemaCollection.custom">
+    <title lang="it">Speciale - I delitti del Barlume - Le nuove storie</title>
+    <desc lang="it">Una giornata sul set con il cast tra prove, risate, aneddoti e retroscena che raccontano il mondo del Barlume e i nuovi misteri da risolvere.</desc>
     <category lang="en">Movie</category>
   </programme>
   <programme start="20261211230351 +0000" stop="20261212005652 +0000" channel="MovieItaly.custom">

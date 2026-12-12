@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-12T16:31:47+00:00",
- "channels": 77,
- "programmes": 5822,
- "bytes": 2397965,
- "body_sha256": "a57a719f905549ccd10ca58c52c8fc324f06640064ac22dc372fe1e25b0e4e0e",
+ "built_utc": "2026-12-12T18:14:05+00:00",
+ "channels": 78,
+ "programmes": 5880,
+ "bytes": 2423481,
+ "body_sha256": "224f3bd17e19d457dd029af54bd5b9281f60b079de58b47431de28499361acea",
  "unknown_teams": [],
  "missing_known_teams": [],
  "teams_with_no_upcoming": [],
@@ -105,7 +105,7 @@
    "name": "Lecce",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 24
+   "upcoming_in_season": 23
   },
   {
    "espn_id": "103",
@@ -159,7 +159,7 @@
    "name": "Sassuolo",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 24
+   "upcoming_in_season": 23
   },
   {
    "espn_id": "239",
@@ -372,7 +372,7 @@
  "included": {
   "file": "bein.xml",
   "from_this_run": true,
-  "channels": 37,
-  "programmes": 3771
+  "channels": 38,
+  "programmes": 3829
  }
 }
