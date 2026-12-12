@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-12T08:05:40+00:00",
- "channels": 36,
- "programmes": 3672,
- "bytes": 1509634,
- "body_sha256": "e4f2fe5e5bcda7192574a0121d9b93727de1fab8f982e53e03bb0df6bfc30c4d",
+ "built_utc": "2026-12-12T13:48:09+00:00",
+ "channels": 37,
+ "programmes": 3770,
+ "bytes": 1535945,
+ "body_sha256": "346f9a0a966a45ec50f13daacfb225b976437d32f337edc5b8d03e61c38d99b0",
  "espn_games": 784,
  "live_games_titled": 40,
  "divider_channel": "Divider.custom",
@@ -14,6 +14,10 @@
   "AlexJonesNetwork.custom",
   "SalemNewsChannel.custom"
  ],
+ "schwab": {
+  "programmes": 93,
+  "today_from_schedule": true
+ },
  "web_channels": {
   "La7Cinema.custom": 62
  },
@@ -47,7 +51,7 @@
   {
    "guide_id": "beIN_SPORTS_3_FR.custom",
    "feed": "France",
-   "programmes": 168,
+   "programmes": 169,
    "live_games": 0,
    "last_stop": "20261220070000 +0000"
   },
@@ -103,7 +107,7 @@
   {
    "guide_id": "Ligue1Plus_FR.custom",
    "feed": "France (Ligue 1+)",
-   "programmes": 183,
+   "programmes": 187,
    "live_games": 4,
    "last_stop": "20261218230000 +0000"
   },

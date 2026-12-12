@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="bein-epg" source-info-name="xmltvfr.fr (beIN SPORTS France, Ligue 1+), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove, Rai Premium, Rai Storia, Rai 2, Rai 5, Rai Movie, Sky TG24, Class CNBC), Plex via i.mjh.nz (Movieitaly Channel), Salem News Channel program guide" date="20261212080540 +0000">
+<tv generator-info-name="bein-epg" source-info-name="xmltvfr.fr (beIN SPORTS France, Ligue 1+), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove, Rai Premium, Rai Storia, Rai 2, Rai 5, Rai Movie, Sky TG24, Class CNBC), Plex via i.mjh.nz (Movieitaly Channel), Salem News Channel program guide, Schwab Network schedule" date="20261212134809 +0000">
   <channel id="beIN_SPORTS_1_FR.custom">
     <display-name lang="en">beIN SPORTS 1 (France)</display-name>
   </channel>
@@ -122,6 +122,10 @@
   <channel id="La7Cinema.custom">
     <display-name lang="en">La7 Cinema</display-name>
     <display-name lang="en">LA7 CINEMA HD</display-name>
+  </channel>
+  <channel id="SchwabNetwork.custom">
+    <display-name lang="en">Schwab Network</display-name>
+    <display-name lang="en">US: Schwab Network</display-name>
   </channel>
   <programme start="20261211050000 +0000" stop="20261211070000 +0000" channel="beIN_SPORTS_1_FR.custom">
     <title lang="fr">Galatasaray / Rizespor</title>
@@ -247,7 +251,7 @@
   </programme>
   <programme start="20261212094500 +0000" stop="20261212114500 +0000" channel="beIN_SPORTS_1_FR.custom">
     <title lang="fr">Basket-ball : Euroligue masculine | Panathinaïkos / Olympiakos</title>
-    <desc lang="fr">A suivre des matchs de la prestigieuse EuroLigue de basket-ball, officiellement appelée EuroLeague.</desc>
+    <desc lang="fr">Le choc grec entre le Panathinaïkos et l'Olympiakos se dispute au Telekom Center Athens, dans le cadre de la 16e journée d'Euroligue. Les deux clubs dominent actuellement le classement de la saison régulière et affichent les deux meilleurs différentiels de points de la compétition. Le club du Pirée reste sur une série de cinq succès consécutifs en Euroligue, tandis que les Verts sont sur une dynamique de trois victoires de rang. Une victoire du Panathinaïkos permettrait aux Athéniens de rejoindre l'Olympiakos en tête du classement, avec un bilan identique de 12 victoires pour 4 défaites.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212114500 +0000" stop="20261212123000 +0000" channel="beIN_SPORTS_1_FR.custom">
@@ -260,7 +264,7 @@
   </programme>
   <programme start="20261212130000 +0000" stop="20261212150000 +0000" channel="beIN_SPORTS_1_FR.custom">
     <title lang="fr">Rugby : Champions Cup | Lions / Toulouse</title>
-    <desc lang="fr">Retransmission d'un match de Champions Cup de rugby à XV.</desc>
+    <desc lang="fr">Le Stade Toulousain affronte les Lions, à l'Ellis Park Stadium de Johannesburg, à l'occasion de la 2e journée du groupe 2 de la Champions Cup. Antoine Dupont et les siens arrivent en pleine confiance, co-leaders du Top 14 et vainqueurs avec bonus du Racing 92 le week-end dernier. Lors de la 1re journée européenne en octobre, ils se sont imposés sur le fil face aux Exeter Chiefs (43-40).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212150000 +0000" stop="20261212151500 +0000" channel="beIN_SPORTS_1_FR.custom">
@@ -269,7 +273,7 @@
   </programme>
   <programme start="20261212151500 +0000" stop="20261212171500 +0000" channel="beIN_SPORTS_1_FR.custom">
     <title lang="fr">Rugby : Champions Cup | Montpellier / Bulls</title>
-    <desc lang="fr">Retransmission d'un match de Champions Cup de rugby à XV.</desc>
+    <desc lang="fr">Le Montpellier Hérault Rugby affronte les Vodacom Bulls au Septeo Stadium, pour le choc au sommet du groupe 4, lors de la 2e journée de Champions Cup. Pour son retour dans la compétition après quatre ans d'absence, le MHR a frappé fort en allant s'imposer, avec le bonus offensif, sur la pelouse de Bath (14-32), lors de la première journée.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212171500 +0000" stop="20261212173000 +0000" channel="beIN_SPORTS_1_FR.custom">
@@ -278,7 +282,7 @@
   </programme>
   <programme start="20261212173000 +0000" stop="20261212193000 +0000" channel="beIN_SPORTS_1_FR.custom">
     <title lang="fr">Rugby : Champions Cup | Saracens / La Rochelle</title>
-    <desc lang="fr">Retransmission d'un match de Champions Cup de rugby à XV.</desc>
+    <desc lang="fr">Les Saracens reçoivent le Stade Rochelais, au StoneX Stadium de Londres, pour le compte de la 2e journée du groupe 2 de la Champions Cup. Battus d'entrée sur la pelouse du Connacht (45-36), sans ramener le moindre point de bonus, les Londoniens n'ont plus le droit à l'erreur à domicile.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212193000 +0000" stop="20261212200000 +0000" channel="beIN_SPORTS_1_FR.custom">
@@ -1265,7 +1269,7 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212181500 +0000" stop="20261212190000 +0000" channel="beIN_SPORTS_2_FR.custom">
-    <title lang="fr">Football : avant-match Ligue 2</title>
+    <title lang="fr">Avant-match Ligue 2</title>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212190000 +0000" stop="20261212210000 +0000" channel="beIN_SPORTS_2_FR.custom">
@@ -2108,7 +2112,7 @@
   </programme>
   <programme start="20261212090000 +0000" stop="20261212110000 +0000" channel="beIN_SPORTS_3_FR.custom">
     <title lang="fr">Rugby : Champions Cup | Glasgow Warriors / Pau</title>
-    <desc lang="fr">Retransmission d'un match de Champions Cup de rugby à XV.</desc>
+    <desc lang="fr">Les Glasgow Warriors reçoivent la Section Paloise, au Scotstoun Stadium, pour la 2e journée de la phase de groupes de la Champions Cup. Les deux équipes ont réussi leur entrée en lice en décrochant une victoire bonifiée lors de la 1re journée et se partagent la tête du groupe 1.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212110000 +0000" stop="20261212130000 +0000" channel="beIN_SPORTS_3_FR.custom">
@@ -2116,8 +2120,12 @@
     <desc lang="fr">Sévèrement battus par les Bulls lors de la 1re journée de Champions Cup, les Parisiens reçoivent les Anglais de Northampton. Louis Carbonel et les siens se doivent de remporter cette rencontre devant leur public s'ils souhaitent avoir une chance de se qualifier au prochain tour.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261212130000 +0000" stop="20261212134500 +0000" channel="beIN_SPORTS_3_FR.custom">
-    <title lang="fr">NFL Extra</title>
+  <programme start="20261212130000 +0000" stop="20261212133000 +0000" channel="beIN_SPORTS_3_FR.custom">
+    <title lang="fr">Entretien Gabby Williams</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212133000 +0000" stop="20261212134500 +0000" channel="beIN_SPORTS_3_FR.custom">
+    <title lang="fr">Ça se passe sur beIN SPORTS</title>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212134500 +0000" stop="20261212140000 +0000" channel="beIN_SPORTS_3_FR.custom">
@@ -2130,7 +2138,7 @@
   </programme>
   <programme start="20261212143000 +0000" stop="20261212163000 +0000" channel="beIN_SPORTS_3_FR.custom">
     <title lang="fr">Football : Bundesliga | Multiplex</title>
-    <desc lang="fr">Suivez les plus belles affiches de la Bundesliga, le championnat de football allemand. C'est la plus haute compétition de football d'Allemagne.</desc>
+    <desc lang="fr">Quatre matches sont au programme de ce multiplex de la 13e journée de Bundesliga : Stuttgart / Union Berlin, Cologne / RB Leipzig, Paderborn / Elversberg et Dortmund / Augsbourg.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212163000 +0000" stop="20261212164500 +0000" channel="beIN_SPORTS_3_FR.custom">
@@ -4875,16 +4883,36 @@
     <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261212001000 +0000" stop="20261212002000 +0000" channel="Ligue1Plus_FR.custom">
+  <programme start="20261212001600 +0000" stop="20261212002600 +0000" channel="Ligue1Plus_FR.custom">
     <title lang="fr">Best of Ligue 1</title>
     <sub-title lang="fr">Top 30 buts Pedro Miguel Pauleta</sub-title>
     <desc lang="fr">Retrouvez les 30 plus beaux buts de Pauleta en Ligue 1 McDonald's</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261212002000 +0000" stop="20261212040000 +0000" channel="Ligue1Plus_FR.custom">
-    <title lang="fr">Auxerre vs Toulouse</title>
+  <programme start="20261212002600 +0000" stop="20261212022200 +0000" channel="Ligue1Plus_FR.custom">
+    <title lang="fr">Angers vs Nice</title>
     <sub-title lang="fr">Ligue 1 McDonald's</sub-title>
-    <desc lang="fr">1ère période du match de la Journée 14 du Championnat de France de Ligue 1 McDonald's 2026/27 opposant AJ Auxerre et Toulouse FC</desc>
+    <desc lang="fr">1ère période du match de la Journée 10 du Championnat de France de Ligue 1 McDonald's 2026/27 opposant Angers SCO et OGC Nice</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212022200 +0000" stop="20261212023800 +0000" channel="Ligue1Plus_FR.custom">
+    <title lang="fr">A Toulouse, le foot rencontre le rugby</title>
+    <desc lang="fr">Une heure au restaurant avec Julian Vignolo et Santiago Hidalgo et leurs amis argentins du Stade Toulousain Juan Cruz Mallia et Santi Chocobares.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212023800 +0000" stop="20261212024400 +0000" channel="Ligue1Plus_FR.custom">
+    <title lang="fr">Elye Wahi, les 5 sens</title>
+    <desc lang="fr">Elye Wahi ferme les yeux et nous raconte ce qu'il voit, entend, sent…lors d'une rencontre de Ligue 1. Avant de retrouver à nouveau son ancien club, il revient notamment sur son match très animé au Vélodrome en avril dernier. Un contenu original à ne pas manquer.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212024400 +0000" stop="20261212024900 +0000" channel="Ligue1Plus_FR.custom">
+    <title lang="fr">Igor Paixão</title>
+    <desc lang="fr">L'OM aurait-il dû le laisser partir cet été ? Peut-il porter l'OM sur le podium de la Ligue 1 (s'il reste) ? Igor Paixãoest au centre des débats à Marseille. Pour Ligue 1+, l'attaquant de l'OM revient en exclusivité sur son début de saison mouvementé, sur son retour en forme, et sur son avenir.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212024900 +0000" stop="20261212040000 +0000" channel="Ligue1Plus_FR.custom">
+    <title lang="fr">Olivier Giroud : 40 ans / 40 questions / 1 plan-séquence</title>
+    <desc lang="fr">Interview évènement, format inédit ! Ligue 1 + a suivi Olivier Giroud avant un entraînement, pour revenir sur sa carrière, à l'occasion de ses 40 ans. En une seule prise !</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212040000 +0000" stop="20261212055000 +0000" channel="Ligue1Plus_FR.custom">
@@ -4901,7 +4929,7 @@
   </programme>
   <programme start="20261212060000 +0000" stop="20261212062300 +0000" channel="Ligue1Plus_FR.custom">
     <title lang="fr">Ma super Ligue 1</title>
-    <desc lang="fr">Ma Super Ligue 1 - Saison 2 Episode 13</desc>
+    <desc lang="fr">Ma Super Ligue 1 - Saison 2 Episode 8</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212062300 +0000" stop="20261212064800 +0000" channel="Ligue1Plus_FR.custom">
@@ -4916,7 +4944,7 @@
   </programme>
   <programme start="20261212071100 +0000" stop="20261212073400 +0000" channel="Ligue1Plus_FR.custom">
     <title lang="fr">Ma super Ligue 1</title>
-    <desc lang="fr">Ma Super Ligue 1 - Saison 2 Episode 13</desc>
+    <desc lang="fr">Ma Super Ligue 1 - Saison 2 Episode 9</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212073400 +0000" stop="20261212075800 +0000" channel="Ligue1Plus_FR.custom">
@@ -4931,7 +4959,7 @@
   </programme>
   <programme start="20261212082100 +0000" stop="20261212084400 +0000" channel="Ligue1Plus_FR.custom">
     <title lang="fr">Ma super Ligue 1</title>
-    <desc lang="fr">Ma Super Ligue 1 - Saison 2 Episode 13</desc>
+    <desc lang="fr">Ma Super Ligue 1 - Saison 2 Episode 10</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212084400 +0000" stop="20261212090100 +0000" channel="Ligue1Plus_FR.custom">
@@ -4946,7 +4974,7 @@
   </programme>
   <programme start="20261212092300 +0000" stop="20261212094600 +0000" channel="Ligue1Plus_FR.custom">
     <title lang="fr">Ma super Ligue 1</title>
-    <desc lang="fr">Ma Super Ligue 1 - Saison 2 Episode 13</desc>
+    <desc lang="fr">Ma Super Ligue 1 - Saison 2 Episode 11</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212094600 +0000" stop="20261212100600 +0000" channel="Ligue1Plus_FR.custom">
@@ -4956,7 +4984,7 @@
   </programme>
   <programme start="20261212100600 +0000" stop="20261212102900 +0000" channel="Ligue1Plus_FR.custom">
     <title lang="fr">Ma super Ligue 1</title>
-    <desc lang="fr">Ma Super Ligue 1 - Saison 2 Episode 13</desc>
+    <desc lang="fr">Ma Super Ligue 1 - Saison 2 Episode 12</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212102900 +0000" stop="20261212104000 +0000" channel="Ligue1Plus_FR.custom">
@@ -18569,5 +18597,470 @@
   <programme start="20261215034500 +0000" stop="20261215054500 +0000" channel="La7Cinema.custom">
     <title lang="it">Uozzap Cinema</title>
     <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261211060000 +0000" stop="20261211130000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Schwab Network</title>
+    <desc lang="en">Replays of the network's market shows.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261211130000 +0000" stop="20261211140000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Morning Movers</title>
+    <desc lang="en">Live.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261211140000 +0000" stop="20261211150000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Opening Bell With Nicole Petallides</title>
+    <desc lang="en">Live.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261211150000 +0000" stop="20261211160000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Morning Trade Live</title>
+    <desc lang="en">Live.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261211160000 +0000" stop="20261211170000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Trading 360</title>
+    <desc lang="en">Live.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261211170000 +0000" stop="20261211180000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Fast Market</title>
+    <desc lang="en">Live.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261211180000 +0000" stop="20261211190000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Next Gen Investing</title>
+    <desc lang="en">Live.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261211190000 +0000" stop="20261211200000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">The Watch List</title>
+    <desc lang="en">Live.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261211200000 +0000" stop="20261211213000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Market On Close</title>
+    <desc lang="en">Live.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261211213000 +0000" stop="20261211220000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Market Overtime</title>
+    <desc lang="en">Live.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261211220000 +0000" stop="20261211230000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Market Matters with Marley Kayden</title>
+    <desc lang="en">Live.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261211230000 +0000" stop="20261212000000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Schwab Network</title>
+    <desc lang="en">Replays of the network's market shows.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261212000000 +0000" stop="20261212010000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">The Wrap</title>
+    <desc lang="en">Live.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261212010000 +0000" stop="20261212060000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Schwab Network</title>
+    <desc lang="en">Replays of the network's market shows.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261212060000 +0000" stop="20261212063000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Liz Ann Live</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261212063000 +0000" stop="20261212080000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Market On Close</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261212080000 +0000" stop="20261212083000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Market Matters with Marley Kayden</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261212083000 +0000" stop="20261212090000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Market Matters with Marley Kayden</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261212090000 +0000" stop="20261212100000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Trading 360</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261212100000 +0000" stop="20261212110000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Fast Market</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261212110000 +0000" stop="20261212120000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Next Gen Investing</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261212120000 +0000" stop="20261212123000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Liz Ann Live</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261212123000 +0000" stop="20261212140000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">The Wrap</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261212140000 +0000" stop="20261212150000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Market Matters with Marley Kayden</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261212150000 +0000" stop="20261212153000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Market Overtime</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261212153000 +0000" stop="20261212160000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Market Overtime</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261212160000 +0000" stop="20261212170000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Market Matters with Marley Kayden</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261212170000 +0000" stop="20261212173000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Market Overtime</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261212173000 +0000" stop="20261212180000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Market Overtime</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261212180000 +0000" stop="20261212190000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Trading 360</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261212190000 +0000" stop="20261212200000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Fast Market</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261212200000 +0000" stop="20261212210000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Next Gen Investing</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261212210000 +0000" stop="20261212223000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Market On Close</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261212223000 +0000" stop="20261212230000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Liz Ann Live</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261212230000 +0000" stop="20261213000000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Fast Market</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261213000000 +0000" stop="20261213013000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">The Wrap</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261213013000 +0000" stop="20261213020000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Market Overtime</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261213020000 +0000" stop="20261213033000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Market On Close</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261213033000 +0000" stop="20261213040000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Market Overtime</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261213040000 +0000" stop="20261213050000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Trading 360</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261213050000 +0000" stop="20261213060000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Next Gen Investing</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261213060000 +0000" stop="20261213063000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Liz Ann Live</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261213063000 +0000" stop="20261213080000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Market On Close</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261213080000 +0000" stop="20261213090000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Market Matters with Marley Kayden</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261213090000 +0000" stop="20261213100000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Trading 360</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261213100000 +0000" stop="20261213110000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Fast Market</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261213110000 +0000" stop="20261213120000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Next Gen Investing</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261213120000 +0000" stop="20261213123000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Liz Ann Live</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261213123000 +0000" stop="20261213140000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">The Wrap</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261213140000 +0000" stop="20261213150000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Market Matters with Marley Kayden</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261213150000 +0000" stop="20261213160000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Market Overtime</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261213160000 +0000" stop="20261213170000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Market Matters with Marley Kayden</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261213170000 +0000" stop="20261213180000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Market Overtime</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261213180000 +0000" stop="20261213190000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Trading 360</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261213190000 +0000" stop="20261213200000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Fast Market</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261213200000 +0000" stop="20261213210000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Next Gen Investing</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261213210000 +0000" stop="20261213223000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Market On Close</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261213223000 +0000" stop="20261213230000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Liz Ann Live</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261213230000 +0000" stop="20261214000000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Fast Market</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261214000000 +0000" stop="20261214013000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">The Wrap</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261214013000 +0000" stop="20261214020000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Market Overtime</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261214020000 +0000" stop="20261214033000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Market On Close</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261214033000 +0000" stop="20261214040000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Market Overtime</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261214040000 +0000" stop="20261214050000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Trading 360</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261214050000 +0000" stop="20261214060000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Next Gen Investing</title>
+    <desc lang="en">Replay.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261214060000 +0000" stop="20261214130000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Schwab Network</title>
+    <desc lang="en">Replays of the network's market shows.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261214130000 +0000" stop="20261214140000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Morning Movers</title>
+    <desc lang="en">Live.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261214140000 +0000" stop="20261214150000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Opening Bell With Nicole Petallides</title>
+    <desc lang="en">Live.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261214150000 +0000" stop="20261214160000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Morning Trade Live</title>
+    <desc lang="en">Live.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261214160000 +0000" stop="20261214170000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Trading 360</title>
+    <desc lang="en">Live.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261214170000 +0000" stop="20261214180000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Fast Market</title>
+    <desc lang="en">Live.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261214180000 +0000" stop="20261214190000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Next Gen Investing</title>
+    <desc lang="en">Live.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261214190000 +0000" stop="20261214200000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">The Watch List</title>
+    <desc lang="en">Live.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261214200000 +0000" stop="20261214213000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Market On Close</title>
+    <desc lang="en">Live.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261214213000 +0000" stop="20261214220000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Market Overtime</title>
+    <desc lang="en">Live.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261214220000 +0000" stop="20261214230000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Market Matters with Marley Kayden</title>
+    <desc lang="en">Live.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261214230000 +0000" stop="20261215000000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Schwab Network</title>
+    <desc lang="en">Replays of the network's market shows.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261215000000 +0000" stop="20261215010000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">The Wrap</title>
+    <desc lang="en">Live.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261215010000 +0000" stop="20261215060000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Schwab Network</title>
+    <desc lang="en">Replays of the network's market shows.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261215060000 +0000" stop="20261215130000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Schwab Network</title>
+    <desc lang="en">Replays of the network's market shows.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261215130000 +0000" stop="20261215140000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Morning Movers</title>
+    <desc lang="en">Live.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261215140000 +0000" stop="20261215150000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Opening Bell With Nicole Petallides</title>
+    <desc lang="en">Live.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261215150000 +0000" stop="20261215160000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Morning Trade Live</title>
+    <desc lang="en">Live.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261215160000 +0000" stop="20261215170000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Trading 360</title>
+    <desc lang="en">Live.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261215170000 +0000" stop="20261215180000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Fast Market</title>
+    <desc lang="en">Live.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261215180000 +0000" stop="20261215190000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Next Gen Investing</title>
+    <desc lang="en">Live.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261215190000 +0000" stop="20261215200000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">The Watch List</title>
+    <desc lang="en">Live.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261215200000 +0000" stop="20261215213000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Market On Close</title>
+    <desc lang="en">Live.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261215213000 +0000" stop="20261215220000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Market Overtime</title>
+    <desc lang="en">Live.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261215220000 +0000" stop="20261215230000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Market Matters with Marley Kayden</title>
+    <desc lang="en">Live.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261215230000 +0000" stop="20261216000000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Schwab Network</title>
+    <desc lang="en">Replays of the network's market shows.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261216000000 +0000" stop="20261216010000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">The Wrap</title>
+    <desc lang="en">Live.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261216010000 +0000" stop="20261216060000 +0000" channel="SchwabNetwork.custom">
+    <title lang="en">Schwab Network</title>
+    <desc lang="en">Replays of the network's market shows.</desc>
+    <category lang="en">News</category>
   </programme>
 </tv>
