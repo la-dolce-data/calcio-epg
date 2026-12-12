@@ -90,23 +90,23 @@ WEEKLY = [
     # Salem News Channel added Dec 7, 2026. The listings feeds (Pluto, Gracenote: what the playlists' guides and
     # TV listings sites carry) still show the pre-2026 radio grid (Dennis Prager 12 to 3 PM ET), which Salem
     # replaced on Jan 5, 2026. Weekday grid from Salem's own program guide (salemnewschannel.com/watch-live),
-    # read Dec 7, 2026. That page labels its times ET but runs 3 hours late (it shows Hugh Hewitt at 6 PM ET while
-    # his host page says 3 PM ET, Larry Elder at 9 PM while his says 6 PM, and The Scott Jennings Show at 3 PM
-    # while it was on air at 1:15 PM ET), so its times are shifted back 3 hours here. Weekend grid not verified.
+    # re-read Dec 11, 2026 from the page HTML, where each slot holds its own time and title. The page's ET times
+    # are right: they match the hosts' own pages (Gallagher 9 AM, Hewitt 3 PM, Elder 6 PM ET). The Dec 7 grid had
+    # paired each show with the next slot's time. Weekend grid not verified.
     ("SalemNewsChannel.custom", ["Salem News Channel", "US: Salem News Channel"], "News",
-     [((1, 2, 3, 4, 5), "00:00", "01:00", "The Larry Elder Show", "Weekdays 5 PM Central; repeat."),
-      ((1, 2, 3, 4, 5), "01:00", "02:00", "The Alex Marlow Show", "Weekdays 6 PM Central; repeat."),
-      ((0, 1, 2, 3, 4), "02:00", "05:00", "The Scott Jennings Show", "Weekdays 11 AM to 2 PM Central; repeat."),
-      ((0, 1, 2, 3, 4), "05:00", "08:00", "O'Connor & Company", "Larry O'Connor, weekday mornings."),
-      ((0, 1, 2, 3, 4), "08:00", "09:00", "The Mike Gallagher Show", "Weekdays 8 AM Central."),
-      ((0, 1, 2, 3, 4), "09:00", "11:00", "Sekulow", "Jay Sekulow, weekdays 9 to 11 AM Central."),
-      ((0, 1, 2, 3, 4), "11:00", "14:00", "The Scott Jennings Show", "Weekdays 11 AM to 2 PM Central."),
+     [((1, 2, 3, 4, 5), "00:00", "03:00", "The Larry Elder Show", "Weekdays 5 to 8 PM Central; repeat."),
+      ((1, 2, 3, 4, 5), "03:00", "04:00", "The Alex Marlow Show", "Weekdays 8 PM Central; repeat."),
+      ((1, 2, 3, 4, 5), "04:00", "05:00", "The Scott Jennings Show", "Weekdays noon to 2 PM Central; repeat."),
+      ((0, 1, 2, 3, 4), "05:00", "08:00", "O'Connor & Company", "Larry O'Connor, weekdays 5 to 8 AM Central."),
+      ((0, 1, 2, 3, 4), "08:00", "11:00", "The Mike Gallagher Show", "Weekdays 8 to 11 AM Central."),
+      ((0, 1, 2, 3, 4), "11:00", "12:00", "Sekulow", "Jay Sekulow, weekdays 11 AM Central."),
+      ((0, 1, 2, 3, 4), "12:00", "14:00", "The Scott Jennings Show", "Weekdays noon to 2 PM Central."),
       ((0, 1, 2, 3, 4), "14:00", "17:00", "The Hugh Hewitt Show", "Weekdays 2 to 5 PM Central."),
-      ((0, 1, 2, 3, 4), "17:00", "18:00", "The Larry Elder Show", "Weekdays 5 PM Central."),
-      ((0, 1, 2, 3, 4), "18:00", "18:30", "The Alex Marlow Show", "Weekdays 6 PM Central."),
-      ((0, 1, 2, 3, 4), "18:30", "19:00", "The Right View With Lara Trump", "Weekdays 6:30 PM Central."),
-      ((0, 1, 2, 3, 4), "19:00", "21:00", "O'Connor Tonight", "Weekdays 7 to 9 PM Central."),
-      ((0, 1, 2, 3, 4), "21:00", "24:00", "The Scott Jennings Show", "Weekdays 11 AM to 2 PM Central; repeat.")],
+      ((0, 1, 2, 3, 4), "17:00", "20:00", "The Larry Elder Show", "Weekdays 5 to 8 PM Central."),
+      ((0, 1, 2, 3, 4), "20:00", "21:00", "The Alex Marlow Show", "Weekdays 8 PM Central."),
+      ((0, 1, 2, 3, 4), "21:00", "21:30", "The Right View With Lara Trump", "Weekdays 9 PM Central."),
+      ((0, 1, 2, 3, 4), "21:30", "22:00", "O'Connor Tonight", "Weekdays 9:30 PM Central."),
+      ((0, 1, 2, 3, 4), "22:00", "24:00", "The Scott Jennings Show", "Weekdays noon to 2 PM Central; repeat.")],
      ("Salem News Channel", "Weekend and overnight programming.")),
 ]
 
