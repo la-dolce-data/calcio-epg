@@ -150,6 +150,39 @@ WEB = [
     ("La7Cinema.custom", ["La7 Cinema", "LA7 CINEMA HD"], "Movie",
      "https://www.mymovies.it/tv/la7cinema/{day}", ["ieri/", "", "domani/", "dopodomani/"]),
 ]
+
+# Schwab Network added Dec 12, 2026: no guide source lists it (epgshare01's Schwab.Network.distro has no programmes;
+# TVLok's TDAmeritrade.us listing did not match what was on air). Today's lineup comes from the network's own schedule
+# (schwabnetwork.com/api/schedule, which answers for the current Central day only, with show names from /api/show).
+# Other days use the grids below: weekdays from the show pages' published times (live shows, 7 AM to 5 PM and The Wrap
+# at 6 PM Central), weekends from the network's own Saturday schedule read Dec 12, 2026 (all replays). Hours the grid
+# does not name get a plain "Schwab Network" block.
+SCHWAB_ID = "SchwabNetwork.custom"
+SCHWAB_NAMES = ["Schwab Network", "US: Schwab Network"]
+SCHWAB_API = "https://schwabnetwork.com/api/"
+SCHWAB_GAP = ("Schwab Network", "Replays of the network's market shows.")
+SCHWAB_WEEKDAY = [
+    ("07:00", "08:00", "Morning Movers", "live"), ("08:00", "09:00", "Opening Bell With Nicole Petallides", "live"),
+    ("09:00", "10:00", "Morning Trade Live", "live"), ("10:00", "11:00", "Trading 360", "live"),
+    ("11:00", "12:00", "Fast Market", "live"), ("12:00", "13:00", "Next Gen Investing", "live"),
+    ("13:00", "14:00", "The Watch List", "live"), ("14:00", "15:30", "Market On Close", "live"),
+    ("15:30", "16:00", "Market Overtime", "live"), ("16:00", "17:00", "Market Matters with Marley Kayden", "live"),
+    ("18:00", "19:00", "The Wrap", "live"),
+]
+SCHWAB_WEEKEND = [
+    ("00:00", "00:30", "Liz Ann Live", "replay"), ("00:30", "02:00", "Market On Close", "replay"),
+    ("02:00", "03:00", "Market Matters with Marley Kayden", "replay"), ("03:00", "04:00", "Trading 360", "replay"),
+    ("04:00", "05:00", "Fast Market", "replay"), ("05:00", "06:00", "Next Gen Investing", "replay"),
+    ("06:00", "06:30", "Liz Ann Live", "replay"), ("06:30", "08:00", "The Wrap", "replay"),
+    ("08:00", "09:00", "Market Matters with Marley Kayden", "replay"), ("09:00", "10:00", "Market Overtime", "replay"),
+    ("10:00", "11:00", "Market Matters with Marley Kayden", "replay"), ("11:00", "12:00", "Market Overtime", "replay"),
+    ("12:00", "13:00", "Trading 360", "replay"), ("13:00", "14:00", "Fast Market", "replay"),
+    ("14:00", "15:00", "Next Gen Investing", "replay"), ("15:00", "16:30", "Market On Close", "replay"),
+    ("16:30", "17:00", "Liz Ann Live", "replay"), ("17:00", "18:00", "Fast Market", "replay"),
+    ("18:00", "19:30", "The Wrap", "replay"), ("19:30", "20:00", "Market Overtime", "replay"),
+    ("20:00", "21:30", "Market On Close", "replay"), ("21:30", "22:00", "Market Overtime", "replay"),
+    ("22:00", "23:00", "Trading 360", "replay"), ("23:00", "24:00", "Next Gen Investing", "replay"),
+]
 ROME = ZoneInfo("Europe/Rome")
 BROWSER_UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 
@@ -177,6 +210,7 @@ CATEGORY.update({f[0]: f[5] for f in FILLERS})
 CATEGORY.update({w[0]: w[2] for w in WEEKLY})
 CATEGORY.update({w[0]: w[2] for w in WEB})
 CATEGORY.update({c[1]: c[3] for _, cl in COPIES for c in cl})
+CATEGORY[SCHWAB_ID] = "News"
 
 # ESPN league ids -> names (the all-soccer scoreboard gives only an id and a season slug).
 LEAGUES = {
@@ -475,6 +509,52 @@ def web_channel(gid, url, days, now):
     return progs
 
 
+def schwab_today():
+    """[(start "hh:mm AM", end, title, type)] for the current Central day from the network's own schedule, or []."""
+    try:
+        sched = json.loads(get(SCHWAB_API + "schedule", timeout=60, ua=BROWSER_UA))
+        names = {x["id"]: x["name"] for x in json.loads(get(SCHWAB_API + "show", timeout=60, ua=BROWSER_UA))}
+    except Exception as e:
+        print(f"WARN {SCHWAB_ID}: schedule unreadable ({e}); weekly grid used", file=sys.stderr)
+        return []
+    out = []
+    for x in sched:
+        t = lambda v: datetime.strptime(v.replace(" America/Chicago", ""), "%I:%M %p").strftime("%H:%M")
+        try:
+            a, b = t(x["startTime"]), t(x["endTime"])
+        except Exception:
+            continue
+        b = "24:00" if b in ("23:59", "00:00") else b
+        if x.get("showId") in names and a < b:
+            out.append((a, b, names[x["showId"]], x.get("type") or "replay"))
+    return out if len(out) >= 5 else []
+
+
+def schwab_channel(day_from, day_to):
+    """Programmes for Schwab Network across the window (Central days), today from the live schedule when readable."""
+    today = datetime.now(CT).date()
+    live_today = schwab_today()
+    progs, d = [], day_from
+    while d < day_to:
+        nxt = (d + timedelta(days=1, hours=2)).replace(hour=0)       # next CT midnight, safe across DST
+        grid = live_today if (d.date() == today and live_today) else (SCHWAB_WEEKEND if d.weekday() >= 5 else SCHWAB_WEEKDAY)
+        at = lambda hm: nxt if hm == "24:00" else d.replace(hour=int(hm[:2]), minute=int(hm[3:]))
+        cur = d
+        for a, b, title, kind in sorted(grid):
+            b0, b1 = at(a), at(b)
+            if b0 < cur:
+                continue
+            if b0 > cur:
+                progs.append((SCHWAB_ID, cur.astimezone(UTC), b0.astimezone(UTC), SCHWAB_GAP[0], None, SCHWAB_GAP[1], False, "en"))
+            progs.append((SCHWAB_ID, b0.astimezone(UTC), b1.astimezone(UTC), title, None,
+                          "Live." if kind == "live" else "Replay.", False, "en"))
+            cur = b1
+        if cur < nxt:
+            progs.append((SCHWAB_ID, cur.astimezone(UTC), nxt.astimezone(UTC), SCHWAB_GAP[0], None, SCHWAB_GAP[1], False, "en"))
+        d = nxt
+    return progs, bool(live_today)
+
+
 def render(chans, allprogs, now, source_info):
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
            f'<tv generator-info-name="bein-epg" source-info-name={quoteattr(source_info)} '
@@ -646,9 +726,14 @@ def main():
                 d = nxt
         allprogs.extend(progs)
 
+    # Schwab Network (business news; network's own schedule for today, weekly grid for other days).
+    chans.append((SCHWAB_ID, SCHWAB_NAMES, None))
+    sprogs, schwab_live = schwab_channel(day0 - timedelta(days=a.days_back), day0 + timedelta(days=min(a.days_ahead, 3) + 1))
+    allprogs.extend(sprogs)
+
     if not allprogs:
         raise SystemExit("no programmes; not writing")
-    data = render(chans, allprogs, now, "xmltvfr.fr (beIN SPORTS France, Ligue 1+), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove, Rai Premium, Rai Storia, Rai 2, Rai 5, Rai Movie, Sky TG24, Class CNBC), Plex via i.mjh.nz (Movieitaly Channel), Salem News Channel program guide")
+    data = render(chans, allprogs, now, "xmltvfr.fr (beIN SPORTS France, Ligue 1+), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove, Rai Premium, Rai Storia, Rai 2, Rai 5, Rai Movie, Sky TG24, Class CNBC), Plex via i.mjh.nz (Movieitaly Channel), Salem News Channel program guide, Schwab Network schedule")
     tmp = a.out + ".tmp"
     with open(tmp, "wb") as f:
         f.write(data)
@@ -660,7 +745,7 @@ def main():
     report = {"built_utc": now.isoformat(timespec="seconds"), "channels": len(chans), "programmes": len(allprogs),
               "bytes": len(data), "body_sha256": body_hash(data), "espn_games": len(fixtures),
               "live_games_titled": sum(r["live_games"] for r in rows), "divider_channel": DIVIDER_ID, "filler_channels": [f[0] for f in FILLERS],
-              "weekly_channels": [w[0] for w in WEEKLY], "web_channels": web_counts, "copied_channels": copy_counts,
+              "weekly_channels": [w[0] for w in WEEKLY], "schwab": {"programmes": len(sprogs), "today_from_schedule": schwab_live}, "web_channels": web_counts, "copied_channels": copy_counts,
               "channels_detail": rows}
     if a.report:
         with open(a.report, "w", encoding="utf-8") as f:
