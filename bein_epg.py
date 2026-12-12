@@ -134,7 +134,7 @@ COPIES = [
       ("Sky.Cinema.Comedy.it", "SkyCinemaComedy.custom", ["Sky Cinema Comedy (Italy)", "IT| SKY CINEMA COMEDY HD"],
        "Movie", "it")]),
     # Movieitaly Channel added Dec 11, 2026: a free Plex channel (Italian films, English titles). The only
-    # premium listing (Plex in OTG's guide) had one programme, so the TV showed "No information". Plex's own
+    # other listing found had one programme, so the TV showed "No information". Plex's own
     # schedule, as published in Matt Huisman's public Plex guide (about a day ahead, refreshed several times a
     # day). Plex lists the same schedule under several region ids; the first one is used.
     ("https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Plex/all.xml.gz",
