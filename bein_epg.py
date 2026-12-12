@@ -132,7 +132,10 @@ COPIES = [
       ("RaiMovie.it", "RaiMovie.custom", ["Rai Movie (Italy)", "IT| RAI MOVIE HD"], "Movie", "it"),
       # Sky Cinema Comedy added Dec 9, 2026: same problem (overnight hole in the premium listing).
       ("Sky.Cinema.Comedy.it", "SkyCinemaComedy.custom", ["Sky Cinema Comedy (Italy)", "IT| SKY CINEMA COMEDY HD"],
-       "Movie", "it")]),
+       "Movie", "it"),
+      # Sky Cinema Collection added Dec 12, 2026: same problem (afternoon and overnight holes in the premium listing).
+      ("Sky.Cinema.Collection.it", "SkyCinemaCollection.custom",
+       ["Sky Cinema Collection (Italy)", "IT| SKY CINEMA COLLECTION HD"], "Movie", "it")]),
     # Movieitaly Channel added Dec 11, 2026: a free Plex channel (Italian films, English titles). The only
     # other listing found had one programme, so the TV showed "No information". Plex's own
     # schedule, as published in Matt Huisman's public Plex guide (about a day ahead, refreshed several times a
