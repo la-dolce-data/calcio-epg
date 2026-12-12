@@ -133,6 +133,13 @@ COPIES = [
       # Sky Cinema Comedy added Dec 9, 2026: same problem (overnight hole in the premium listing).
       ("Sky.Cinema.Comedy.it", "SkyCinemaComedy.custom", ["Sky Cinema Comedy (Italy)", "IT| SKY CINEMA COMEDY HD"],
        "Movie", "it")]),
+    # Movieitaly Channel added Dec 11, 2026: a free Plex channel (Italian films, English titles). The only
+    # premium listing (Plex in OTG's guide) had one programme, so the TV showed "No information". Plex's own
+    # schedule, as published in Matt Huisman's public Plex guide (about a day ahead, refreshed several times a
+    # day). Plex lists the same schedule under several region ids; the first one is used.
+    ("https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Plex/all.xml.gz",
+     [("5e20b730f2f8d5003d739db7-65d90ec99c7a6da8c3ce57eb", "MovieItaly.custom",
+       ["Movieitaly Channel", "Movieitaly Channel (Plex)"], "Movie", "it")]),
 ]
 
 # Channels whose daily schedule is read from a public TV listings page (Italian TV day, Rome time).
@@ -641,7 +648,7 @@ def main():
 
     if not allprogs:
         raise SystemExit("no programmes; not writing")
-    data = render(chans, allprogs, now, "xmltvfr.fr (beIN SPORTS France, Ligue 1+), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove, Rai Premium, Rai Storia, Rai 2, Rai 5, Rai Movie, Sky TG24, Class CNBC), Salem News Channel program guide")
+    data = render(chans, allprogs, now, "xmltvfr.fr (beIN SPORTS France, Ligue 1+), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove, Rai Premium, Rai Storia, Rai 2, Rai 5, Rai Movie, Sky TG24, Class CNBC), Plex via i.mjh.nz (Movieitaly Channel), Salem News Channel program guide")
     tmp = a.out + ".tmp"
     with open(tmp, "wb") as f:
         f.write(data)
