@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-12T13:57:11+00:00",
+ "built_utc": "2026-12-12T16:31:47+00:00",
  "channels": 77,
  "programmes": 5822,
- "bytes": 2388122,
- "body_sha256": "703a1daf549b3a7896ef62ddada9a88c75cbd65579fe7cae95bae07d15197c07",
+ "bytes": 2397965,
+ "body_sha256": "a57a719f905549ccd10ca58c52c8fc324f06640064ac22dc372fe1e25b0e4e0e",
  "unknown_teams": [],
  "missing_known_teams": [],
  "teams_with_no_upcoming": [],
@@ -33,7 +33,7 @@
    "name": "Cagliari",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 24
+   "upcoming_in_season": 23
   },
   {
    "espn_id": "2572",
@@ -186,7 +186,7 @@
    "name": "Venezia",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 24
+   "upcoming_in_season": 23
   },
   {
    "espn_id": "3345",
@@ -204,7 +204,7 @@
    "name": "Ascoli",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 22
+   "upcoming_in_season": 21
   },
   {
    "espn_id": "4055",
@@ -222,7 +222,7 @@
    "name": "Benevento",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 22
+   "upcoming_in_season": 21
   },
   {
    "espn_id": "3988",
@@ -249,7 +249,7 @@
    "name": "Cesena",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 22
+   "upcoming_in_season": 21
   },
   {
    "espn_id": "4050",
@@ -285,7 +285,7 @@
    "name": "Juve Stabia",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 22
+   "upcoming_in_season": 21
   },
   {
    "espn_id": "3991",
@@ -294,7 +294,7 @@
    "name": "Mantova",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 22
+   "upcoming_in_season": 21
   },
   {
    "espn_id": "2573",
@@ -312,7 +312,7 @@
    "name": "Padova",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 22
+   "upcoming_in_season": 21
   },
   {
    "espn_id": "2923",
@@ -321,7 +321,7 @@
    "name": "Palermo",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 22
+   "upcoming_in_season": 21
   },
   {
    "espn_id": "3956",
@@ -330,7 +330,7 @@
    "name": "Pisa",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 22
+   "upcoming_in_season": 21
   },
   {
    "espn_id": "2734",
