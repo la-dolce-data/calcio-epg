@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="bein-epg" source-info-name="xmltvfr.fr (beIN SPORTS France, Ligue 1+), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove, Rai Premium, Rai Storia, Rai 2, Rai 5, Rai Movie, Sky TG24, Class CNBC), Plex via i.mjh.nz (Movieitaly Channel), Salem News Channel program guide" date="20261212041140 +0000">
+<tv generator-info-name="bein-epg" source-info-name="xmltvfr.fr (beIN SPORTS France, Ligue 1+), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove, Rai Premium, Rai Storia, Rai 2, Rai 5, Rai Movie, Sky TG24, Class CNBC), Plex via i.mjh.nz (Movieitaly Channel), Salem News Channel program guide" date="20261212080540 +0000">
   <channel id="beIN_SPORTS_1_FR.custom">
     <display-name lang="en">beIN SPORTS 1 (France)</display-name>
   </channel>
@@ -123,28 +123,6 @@
     <display-name lang="en">La7 Cinema</display-name>
     <display-name lang="en">LA7 CINEMA HD</display-name>
   </channel>
-  <programme start="20261210233000 +0000" stop="20261211003000 +0000" channel="beIN_SPORTS_1_FR.custom">
-    <title lang="fr">A point</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211003000 +0000" stop="20261211031500 +0000" channel="beIN_SPORTS_1_FR.custom">
-    <title lang="fr">Basket-ball : NBA</title>
-    <sub-title lang="fr">Miami Heat / Cleveland Cavaliers. NBA. Saison régulière.</sub-title>
-    <desc lang="fr">NBA. Saison régulière. Miami Heat / Cleveland Cavaliers.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211031500 +0000" stop="20261211033000 +0000" channel="beIN_SPORTS_1_FR.custom">
-    <title lang="fr">Ça se passe sur beIN SPORTS</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211033000 +0000" stop="20261211040000 +0000" channel="beIN_SPORTS_1_FR.custom">
-    <title lang="fr">Raid des Alizées</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211040000 +0000" stop="20261211050000 +0000" channel="beIN_SPORTS_1_FR.custom">
-    <title lang="fr">Pourquoi moi ?</title>
-    <category lang="en">Sports</category>
-  </programme>
   <programme start="20261211050000 +0000" stop="20261211070000 +0000" channel="beIN_SPORTS_1_FR.custom">
     <title lang="fr">Galatasaray / Rizespor</title>
     <sub-title lang="fr">Football. Süper Lig. 14e journée.</sub-title>
@@ -1002,30 +980,132 @@
     <desc lang="fr">Retransmission d'un match du championnat de Turquie de football, appelé Süper Lig. La plus haute compétition de football de Turquie. Cette compétition professionnelle, placée sous la supervision de la Fédération de Turquie de football, a été fondée en 1959.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261211000000 +0000" stop="20261211003000 +0000" channel="beIN_SPORTS_2_FR.custom">
+  <programme start="20261219070000 +0000" stop="20261219090000 +0000" channel="beIN_SPORTS_1_FR.custom">
+    <title lang="fr">Football : Coupe de France</title>
+    <desc lang="fr">Retransmission d'un match de la Coupe de France de football. La Coupe de France a été créée en 1917, et offre depuis 1961 une place en Coupe d'Europe ainsi qu'au Trophée des Champions. Le Paris Saint-Germain est le club le plus titré de la compétition.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219090000 +0000" stop="20261219093000 +0000" channel="beIN_SPORTS_1_FR.custom">
+    <title lang="fr">beIN Zap</title>
+    <desc lang="fr">Les images de sport les plus marquantes des derniers jours dans toutes les disciplines sur les antennes de beIN SPORTS, sous la forme d'un zapping.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219093000 +0000" stop="20261219094500 +0000" channel="beIN_SPORTS_1_FR.custom">
+    <title lang="fr">Ça se passe sur beIN SPORTS</title>
+    <desc lang="fr">Ça se passe sur beIN SPORTS est un condensé de l'actualité sportive, des résultats et des meilleures images des derniers jours : football, tennis, basket, rugby, handball ou encore les sports US (NBA, MLB, NFL), toutes les compétitions sont passées en revue.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219094500 +0000" stop="20261219114500 +0000" channel="beIN_SPORTS_1_FR.custom">
+    <title lang="fr">Basket-ball : Euroligue masculine</title>
+    <desc lang="fr">A suivre des matchs de la prestigieuse EuroLigue de basket-ball, officiellement appelée EuroLeague. Cette prestigieuse compétition européenne de basket-ball masculin a été fondée en 1958 et elle est maintenant organisée par l'Euroleague Basketball, la société privée gérant l'EuroLigue et l'EuroCoupe. Chaque année 20 équipes se battent pour devenir la meilleure équipe en Europe.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219114500 +0000" stop="20261219123000 +0000" channel="beIN_SPORTS_1_FR.custom">
+    <title lang="fr">NBA Extra</title>
+    <desc lang="fr">Toute l'actualité de la NBA, les résultats de la nuit et le Top 10. NBA Extra est le rendez-vous incontournable des fans de basket proposé du lundi au vendredi à 12h45 sur beIN SPORTS. L'équipe composée de Mary Patrux, Xavier Vaution, Rémi Reverchon, Jacques Monclar, Eric Micoud et Chris Singleton décrypte l'actualité NBA.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219123000 +0000" stop="20261219124500 +0000" channel="beIN_SPORTS_1_FR.custom">
+    <title lang="fr">Ça se passe sur beIN SPORTS</title>
+    <desc lang="fr">Ça se passe sur beIN SPORTS est un condensé de l'actualité sportive, des résultats et des meilleures images des derniers jours : football, tennis, basket, rugby, handball ou encore les sports US (NBA, MLB, NFL), toutes les compétitions sont passées en revue.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219124500 +0000" stop="20261219130000 +0000" channel="beIN_SPORTS_1_FR.custom">
+    <title lang="fr">Ça se passe sur beIN SPORTS</title>
+    <desc lang="fr">Ça se passe sur beIN SPORTS est un condensé de l'actualité sportive, des résultats et des meilleures images des derniers jours : football, tennis, basket, rugby, handball ou encore les sports US (NBA, MLB, NFL), toutes les compétitions sont passées en revue.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219130000 +0000" stop="20261219133000 +0000" channel="beIN_SPORTS_1_FR.custom">
+    <title lang="fr">Salon VIP</title>
+    <desc lang="fr">Dans le Salon VIP de beIN SPORTS, Clara Paban accueille un invité, sportif ou non, qui fait partager sa passion du sport. Dans une ambiance décontractée, les dernières news de l'actualité sportive sont passées en revue, ainsi que les résultats marquants des jours précédents.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219133000 +0000" stop="20261219140000 +0000" channel="beIN_SPORTS_1_FR.custom">
+    <title lang="fr">This is Paris</title>
+    <desc lang="fr">This is Paris est le magazine dédié à toute l'actualité du Paris Saint-Germain : dernières news des vestiaires, reportages et interviews de ceux qui font le club, tout est passé en revue ainsi que les derniers résultats et les prochaines échéances à venir.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219140000 +0000" stop="20261219143000 +0000" channel="beIN_SPORTS_1_FR.custom">
+    <title lang="fr">Avant-match : Coupe de France</title>
+    <desc lang="fr">Les dernières informations en provenance de la pelouse avant le début de la rencontre de Coupe de France, avec les compositions d'équipes.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219143000 +0000" stop="20261219163000 +0000" channel="beIN_SPORTS_1_FR.custom">
+    <title lang="fr">Football : Coupe de France</title>
+    <desc lang="fr">Retransmission d'un match de la Coupe de France de football. La Coupe de France a été créée en 1917, et offre depuis 1961 une place en Coupe d'Europe ainsi qu'au Trophée des Champions. Le Paris Saint-Germain est le club le plus titré de la compétition.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219163000 +0000" stop="20261219164500 +0000" channel="beIN_SPORTS_1_FR.custom">
+    <title lang="fr">Après-match : Coupe de France</title>
+    <desc lang="fr">Retour sur le match de Coupe de France, avec les réactions à chaud des joueurs et des entraîneurs, ainsi que les temps forts de la rencontre.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219164500 +0000" stop="20261219170000 +0000" channel="beIN_SPORTS_1_FR.custom">
+    <title lang="fr">Avant-match : Coupe de France</title>
+    <desc lang="fr">Les dernières informations en provenance de la pelouse avant le début de la rencontre de Coupe de France, avec les compositions d'équipes.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219170000 +0000" stop="20261219190000 +0000" channel="beIN_SPORTS_1_FR.custom">
+    <title lang="fr">Football : Coupe de France</title>
+    <desc lang="fr">Retransmission d'un match de la Coupe de France de football. La Coupe de France a été créée en 1917, et offre depuis 1961 une place en Coupe d'Europe ainsi qu'au Trophée des Champions. Le Paris Saint-Germain est le club le plus titré de la compétition.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219190000 +0000" stop="20261219191500 +0000" channel="beIN_SPORTS_1_FR.custom">
+    <title lang="fr">Après-match : Coupe de France</title>
+    <desc lang="fr">Retour sur le match de Coupe de France, avec les réactions à chaud des joueurs et des entraîneurs, ainsi que les temps forts de la rencontre.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219191500 +0000" stop="20261219200000 +0000" channel="beIN_SPORTS_1_FR.custom">
+    <title lang="fr">Avant-match : Coupe de France</title>
+    <desc lang="fr">Les dernières informations en provenance de la pelouse avant le début de la rencontre de Coupe de France, avec les compositions d'équipes.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219200000 +0000" stop="20261219220000 +0000" channel="beIN_SPORTS_1_FR.custom">
+    <title lang="fr">Football : Coupe de France</title>
+    <desc lang="fr">Avec l'entrée en lice des clubs de Ligue 1, les choses sérieuses commencent pour ces 32e de finale de Coupe de France. Eliminé de manière précoce la saison dernière, le Paris-SG souhaite remporter à nouveau un trophée qui lui tient à coeur et dont il détient le record de victoires, avec 16 titres.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219220000 +0000" stop="20261219223000 +0000" channel="beIN_SPORTS_1_FR.custom">
+    <title lang="fr">Après-match : Coupe de France</title>
+    <desc lang="fr">Retour sur le match de Coupe de France, avec les réactions à chaud des joueurs et des entraîneurs, ainsi que les temps forts de la rencontre.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219223000 +0000" stop="20261219224500 +0000" channel="beIN_SPORTS_1_FR.custom">
+    <title lang="fr">Ça se passe sur beIN SPORTS</title>
+    <desc lang="fr">Ça se passe sur beIN SPORTS est un condensé de l'actualité sportive, des résultats et des meilleures images des derniers jours : football, tennis, basket, rugby, handball ou encore les sports US (NBA, MLB, NFL), toutes les compétitions sont passées en revue.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219224500 +0000" stop="20261219230000 +0000" channel="beIN_SPORTS_1_FR.custom">
+    <title lang="fr">Ça se passe sur beIN SPORTS</title>
+    <desc lang="fr">Ça se passe sur beIN SPORTS est un condensé de l'actualité sportive, des résultats et des meilleures images des derniers jours : football, tennis, basket, rugby, handball ou encore les sports US (NBA, MLB, NFL), toutes les compétitions sont passées en revue.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220003000 +0000" stop="20261220004500 +0000" channel="beIN_SPORTS_1_FR.custom">
     <title lang="fr">Ça se passe sur beIN SPORTS</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261211003000 +0000" stop="20261211011500 +0000" channel="beIN_SPORTS_2_FR.custom">
-    <title lang="fr">NFL Extra</title>
+  <programme start="20261220004500 +0000" stop="20261220010000 +0000" channel="beIN_SPORTS_1_FR.custom">
+    <title lang="fr">Ça se passe sur beIN SPORTS</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261211011500 +0000" stop="20261211041500 +0000" channel="beIN_SPORTS_2_FR.custom">
+  <programme start="20261220010000 +0000" stop="20261220013000 +0000" channel="beIN_SPORTS_1_FR.custom">
+    <title lang="fr">Salon VIP</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220013000 +0000" stop="20261220023000 +0000" channel="beIN_SPORTS_1_FR.custom">
+    <title lang="fr">A point</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220023000 +0000" stop="20261220050000 +0000" channel="beIN_SPORTS_1_FR.custom">
     <title lang="fr">Football américain : NFL</title>
-    <sub-title lang="fr">Los Angeles Rams / Kansas City Chiefs. NFL. 13e journée.</sub-title>
-    <desc lang="fr">NFL. 13e journée. Los Angeles Rams / Kansas City Chiefs.</desc>
+    <sub-title lang="fr">Buffalo Bills / Kansas City Chiefs. NFL. 12e journée.</sub-title>
+    <desc lang="fr">NFL. 12e journée. Buffalo Bills / Kansas City Chiefs.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261211041500 +0000" stop="20261211043000 +0000" channel="beIN_SPORTS_2_FR.custom">
-    <title lang="fr">Ça se passe sur beIN SPORTS</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211043000 +0000" stop="20261211044500 +0000" channel="beIN_SPORTS_2_FR.custom">
-    <title lang="fr">Ça se passe sur beIN SPORTS</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211044500 +0000" stop="20261211050000 +0000" channel="beIN_SPORTS_2_FR.custom">
-    <title lang="fr">Ça se passe sur beIN SPORTS</title>
+  <programme start="20261220050000 +0000" stop="20261220070000 +0000" channel="beIN_SPORTS_1_FR.custom">
+    <title lang="fr">Stuttgart / Eintracht Francfort</title>
+    <sub-title lang="fr">Football. Bundesliga. 11e journée.</sub-title>
+    <desc lang="fr">Bundesliga. 11e journée. Stuttgart / Eintracht Francfort.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211050000 +0000" stop="20261211070000 +0000" channel="beIN_SPORTS_2_FR.custom">
@@ -1784,15 +1864,128 @@
     <desc lang="fr">La Coupe de France accueille les équipes de Ligue 1 lors de ces 32e de finale. Tenant du titre, le RC Lens remet son titre en jeu, malgré une saison compliquée et déjà trois entraîneurs depuis le début de la saison. Mais cette compétition peut permettre aux Lensois de sortir la tête de l'eau.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261211000000 +0000" stop="20261211013000 +0000" channel="beIN_SPORTS_3_FR.custom">
-    <title lang="fr">Handball : Euro féminin</title>
-    <sub-title lang="fr">3e journée. Groupe E : Ukraine / France</sub-title>
-    <desc lang="fr">La 3e journée du groupe E de cet Euro féminin oppose l'Ukraine à la France. Les Françaises de Sarah Bouktit partent largement favorites de ce duel, face à une sélection qui s'est difficilement qualifiée pour la compétition, et dont le meilleur classement remonte à 2003 avec une 4e place.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211013000 +0000" stop="20261211050000 +0000" channel="beIN_SPORTS_3_FR.custom">
+  <programme start="20261219073000 +0000" stop="20261219074500 +0000" channel="beIN_SPORTS_2_FR.custom">
     <title lang="fr">Ça se passe sur beIN SPORTS</title>
     <desc lang="fr">Ça se passe sur beIN SPORTS est un condensé de l'actualité sportive, des résultats et des meilleures images des derniers jours : football, tennis, basket, rugby, handball ou encore les sports US (NBA, MLB, NFL), toutes les compétitions sont passées en revue.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219074500 +0000" stop="20261219080000 +0000" channel="beIN_SPORTS_2_FR.custom">
+    <title lang="fr">Ça se passe sur beIN SPORTS</title>
+    <desc lang="fr">Ça se passe sur beIN SPORTS est un condensé de l'actualité sportive, des résultats et des meilleures images des derniers jours : football, tennis, basket, rugby, handball ou encore les sports US (NBA, MLB, NFL), toutes les compétitions sont passées en revue.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219080000 +0000" stop="20261219090000 +0000" channel="beIN_SPORTS_2_FR.custom">
+    <title lang="fr">beIN STORY</title>
+    <sub-title lang="fr">Golfs municipaux (1re partie)</sub-title>
+    <desc lang="fr">beIN STORY est un rendez-vous documentaire, de 70 à 90 minutes, revenant sur un moment clé de l'histoire du sport ou sur une légende des stades. L'émission est présentée par le ou la journaliste et l'un(e) des consultant(e)s du sport concerné. Evènement imprévu, athlète au destin tragique ou moment crucial qui a changé pour toujours une discipline sportive, beIN STORY présente de grands documentaires, dont certains seront des créations originales de la rédaction de beIN SPORTS, le tout avec l'analyse des spécialistes de la chaîne.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219090000 +0000" stop="20261219100000 +0000" channel="beIN_SPORTS_2_FR.custom">
+    <title lang="fr">Foot fauteuil électrique : Championnat de France Division 1</title>
+    <desc lang="fr">Une immersion dans les compétitions nationales de foot-fauteuil, mettant en lumière les performances des équipes engagées, les enjeux sportifs, et les histoires des joueurs.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219100000 +0000" stop="20261219110000 +0000" channel="beIN_SPORTS_2_FR.custom">
+    <title lang="fr">beIN STORY</title>
+    <sub-title lang="fr">Golfs municipaux (2e partie)</sub-title>
+    <desc lang="fr">beIN STORY est un rendez-vous documentaire, de 70 à 90 minutes, revenant sur un moment clé de l'histoire du sport ou sur une légende des stades. L'émission est présentée par le ou la journaliste et l'un(e) des consultant(e)s du sport concerné. Evènement imprévu, athlète au destin tragique ou moment crucial qui a changé pour toujours une discipline sportive, beIN STORY présente de grands documentaires, dont certains seront des créations originales de la rédaction de beIN SPORTS, le tout avec l'analyse des spécialistes de la chaîne.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219110000 +0000" stop="20261219113000 +0000" channel="beIN_SPORTS_2_FR.custom">
+    <title lang="fr">Salon VIP</title>
+    <desc lang="fr">Dans le Salon VIP de beIN SPORTS, Clara Paban accueille un invité, sportif ou non, qui fait partager sa passion du sport. Dans une ambiance décontractée, les dernières news de l'actualité sportive sont passées en revue, ainsi que les résultats marquants des jours précédents.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219113000 +0000" stop="20261219114500 +0000" channel="beIN_SPORTS_2_FR.custom">
+    <title lang="fr">Ça se passe sur beIN SPORTS</title>
+    <desc lang="fr">Ça se passe sur beIN SPORTS est un condensé de l'actualité sportive, des résultats et des meilleures images des derniers jours : football, tennis, basket, rugby, handball ou encore les sports US (NBA, MLB, NFL), toutes les compétitions sont passées en revue.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219114500 +0000" stop="20261219120000 +0000" channel="beIN_SPORTS_2_FR.custom">
+    <title lang="fr">Ça se passe sur beIN SPORTS</title>
+    <desc lang="fr">Ça se passe sur beIN SPORTS est un condensé de l'actualité sportive, des résultats et des meilleures images des derniers jours : football, tennis, basket, rugby, handball ou encore les sports US (NBA, MLB, NFL), toutes les compétitions sont passées en revue.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219120000 +0000" stop="20261219140000 +0000" channel="beIN_SPORTS_2_FR.custom">
+    <title lang="fr">Football : Bundesliga</title>
+    <desc lang="fr">Suivez les plus belles affiches de la Bundesliga, le championnat de football allemand. C'est la plus haute compétition de football d'Allemagne. Cette compétition professionnelle, placée sous la supervision de la Fédération allemande de football, a été fondée en 1903.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219140000 +0000" stop="20261219143000 +0000" channel="beIN_SPORTS_2_FR.custom">
+    <title lang="fr">Europe Arena</title>
+    <desc lang="fr">Analyses tactiques, décryptages des performances et coulisses des plus grands matchs, "Europe Arena" est le rendez-vous de tous les fans de football européen.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219143000 +0000" stop="20261219163000 +0000" channel="beIN_SPORTS_2_FR.custom">
+    <title lang="fr">Football : Bundesliga</title>
+    <desc lang="fr">Suivez les plus belles affiches de la Bundesliga, le championnat de football allemand. C'est la plus haute compétition de football d'Allemagne. Cette compétition professionnelle, placée sous la supervision de la Fédération allemande de football, a été fondée en 1903.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219163000 +0000" stop="20261219164500 +0000" channel="beIN_SPORTS_2_FR.custom">
+    <title lang="fr">Europe Arena</title>
+    <desc lang="fr">Analyses tactiques, décryptages des performances et coulisses des plus grands matchs, "Europe Arena" est le rendez-vous de tous les fans de football européen.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219164500 +0000" stop="20261219170000 +0000" channel="beIN_SPORTS_2_FR.custom">
+    <title lang="fr">Ça se passe sur beIN SPORTS</title>
+    <desc lang="fr">Ça se passe sur beIN SPORTS est un condensé de l'actualité sportive, des résultats et des meilleures images des derniers jours : football, tennis, basket, rugby, handball ou encore les sports US (NBA, MLB, NFL), toutes les compétitions sont passées en revue.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219170000 +0000" stop="20261219173000 +0000" channel="beIN_SPORTS_2_FR.custom">
+    <title lang="fr">Europe Arena</title>
+    <desc lang="fr">Analyses tactiques, décryptages des performances et coulisses des plus grands matchs, "Europe Arena" est le rendez-vous de tous les fans de football européen.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219173000 +0000" stop="20261219193000 +0000" channel="beIN_SPORTS_2_FR.custom">
+    <title lang="fr">Football : Bundesliga</title>
+    <desc lang="fr">Suivez les plus belles affiches de la Bundesliga, le championnat de football allemand. C'est la plus haute compétition de football d'Allemagne. Cette compétition professionnelle, placée sous la supervision de la Fédération allemande de football, a été fondée en 1903.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219193000 +0000" stop="20261219194500 +0000" channel="beIN_SPORTS_2_FR.custom">
+    <title lang="fr">Europe Arena</title>
+    <desc lang="fr">Analyses tactiques, décryptages des performances et coulisses des plus grands matchs, "Europe Arena" est le rendez-vous de tous les fans de football européen.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219194500 +0000" stop="20261219214500 +0000" channel="beIN_SPORTS_2_FR.custom">
+    <title lang="fr">Football : Bundesliga</title>
+    <desc lang="fr">Suivez les plus belles affiches de la Bundesliga, le championnat de football allemand. C'est la plus haute compétition de football d'Allemagne. Cette compétition professionnelle, placée sous la supervision de la Fédération allemande de football, a été fondée en 1903.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219214500 +0000" stop="20261219220000 +0000" channel="beIN_SPORTS_2_FR.custom">
+    <title lang="fr">Ça se passe sur beIN SPORTS</title>
+    <desc lang="fr">Ça se passe sur beIN SPORTS est un condensé de l'actualité sportive, des résultats et des meilleures images des derniers jours : football, tennis, basket, rugby, handball ou encore les sports US (NBA, MLB, NFL), toutes les compétitions sont passées en revue.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219220000 +0000" stop="20261220010000 +0000" channel="beIN_SPORTS_2_FR.custom">
+    <title lang="fr">Football américain : NFL</title>
+    <desc lang="fr">Diffusion d'un match de la NFL (National Football League), championnat de football américain se déroulant aux Etats-Unis et s'achevant par un événement majeur : le Super Bowl. La première saison de cette ligue a été jouée en 1920.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220010000 +0000" stop="20261220011500 +0000" channel="beIN_SPORTS_2_FR.custom">
+    <title lang="fr">Ça se passe sur beIN SPORTS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220011500 +0000" stop="20261220041500 +0000" channel="beIN_SPORTS_2_FR.custom">
+    <title lang="fr">Football américain : NFL</title>
+    <sub-title lang="fr">Buffalo Bills / Chicago Bears. NFL. 15e journée.</sub-title>
+    <desc lang="fr">NFL. 15e journée. Buffalo Bills / Chicago Bears.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220041500 +0000" stop="20261220043000 +0000" channel="beIN_SPORTS_2_FR.custom">
+    <title lang="fr">Ça se passe sur beIN SPORTS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220043000 +0000" stop="20261220044500 +0000" channel="beIN_SPORTS_2_FR.custom">
+    <title lang="fr">Ça se passe sur beIN SPORTS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220044500 +0000" stop="20261220050000 +0000" channel="beIN_SPORTS_2_FR.custom">
+    <title lang="fr">Ça se passe sur beIN SPORTS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220050000 +0000" stop="20261220060000 +0000" channel="beIN_SPORTS_2_FR.custom">
+    <title lang="fr">Passion sous pression</title>
+    <desc lang="fr">Les arbitres de Ligue 1 ou de Ligue 2 sont souvent sous le feu des critiques en France. Alexandre Carré et Guillaume Truillet sont partis à leur rencontre pour comprendre comment ils vivent malgré tout leur passion.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211050000 +0000" stop="20261211070000 +0000" channel="beIN_SPORTS_3_FR.custom">
@@ -2508,14 +2701,90 @@
     <desc lang="fr">Ça se passe sur beIN SPORTS est un condensé de l'actualité sportive, des résultats et des meilleures images des derniers jours : football, tennis, basket, rugby, handball ou encore les sports US (NBA, MLB, NFL), toutes les compétitions sont passées en revue.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261211000000 +0000" stop="20261211030000 +0000" channel="beIN_SPORTS_MAX_4_FR.custom">
-    <title lang="fr">Hockey sur glace : NHL</title>
-    <sub-title lang="fr">Montréal Canadiens / Anaheim Ducks. NHL. Saison régulière.</sub-title>
-    <desc lang="fr">NHL. Saison régulière. Montréal Canadiens / Anaheim Ducks.</desc>
+  <programme start="20261219070000 +0000" stop="20261219083000 +0000" channel="beIN_SPORTS_3_FR.custom">
+    <title lang="fr">Handball : Ligue des champions</title>
+    <sub-title lang="fr">Tour principal. 4e journée. Groupe I : Paris-SG / Veszprem</sub-title>
+    <desc lang="fr">Dans le cadre de la 4e journée de la Ligue des champions, le Paris-SG affronte les Hongrois de Veszprem, dans son enceinte du stade Pierre-de-Coubertin. Avec un Elohim Prandi en pleine forme, les Parisiens comptent sur leur public pour remporter une victoire importante face à un concurrent au titre.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261211030000 +0000" stop="20261211040000 +0000" channel="beIN_SPORTS_MAX_4_FR.custom">
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
+  <programme start="20261219083000 +0000" stop="20261219100000 +0000" channel="beIN_SPORTS_3_FR.custom">
+    <title lang="fr">Handball : Euro féminin</title>
+    <sub-title lang="fr">Tour principal</sub-title>
+    <desc lang="fr">Retransmission d'un match de l'Euro féminin de handball. Cette compétition placée sous l'égide de l'EHF se déroule généralement tous les deux ans, et réunit les meilleures nations européennes qui y accèdent après des cycles de qualifications. La première édition a eu lieu en 1994 en Allemagne.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219100000 +0000" stop="20261219101500 +0000" channel="beIN_SPORTS_3_FR.custom">
+    <title lang="fr">Ça se passe sur beIN SPORTS</title>
+    <desc lang="fr">Ça se passe sur beIN SPORTS est un condensé de l'actualité sportive, des résultats et des meilleures images des derniers jours : football, tennis, basket, rugby, handball ou encore les sports US (NBA, MLB, NFL), toutes les compétitions sont passées en revue.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219101500 +0000" stop="20261219103000 +0000" channel="beIN_SPORTS_3_FR.custom">
+    <title lang="fr">Ça se passe sur beIN SPORTS</title>
+    <desc lang="fr">Ça se passe sur beIN SPORTS est un condensé de l'actualité sportive, des résultats et des meilleures images des derniers jours : football, tennis, basket, rugby, handball ou encore les sports US (NBA, MLB, NFL), toutes les compétitions sont passées en revue.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219103000 +0000" stop="20261219123000 +0000" channel="beIN_SPORTS_3_FR.custom">
+    <title lang="fr">Volley-ball : Alterna VOLSTAR</title>
+    <sub-title lang="fr">10e journée  : Nice / Saint-Nazaire</sub-title>
+    <desc lang="fr">Suivez les rencontres de l'Alterna VOLSTAR, la première division masculine de volley-ball. Fondée en 1938 et organisée par la LNV (la Ligue nationale de volley-ball), l'Alterna VOLSTAR, nouveau nom de la Ligue A, est composée depuis 2019 de quatorze équipes qui luttent tout au long de la saison régulière afin de se qualifier pour les play-offs et espérer ensuite remporter le titre en fin de saison.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219123000 +0000" stop="20261219150000 +0000" channel="beIN_SPORTS_3_FR.custom">
+    <title lang="fr">Football américain : NFL</title>
+    <sub-title lang="fr">14e journée  : New England Patriots / Minnesota Viking</sub-title>
+    <desc lang="fr">Diffusion d'un match de la NFL (National Football League), championnat de football américain se déroulant aux Etats-Unis et s'achevant par un événement majeur : le Super Bowl. La première saison de cette ligue a été jouée en 1920.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219150000 +0000" stop="20261219170000 +0000" channel="beIN_SPORTS_3_FR.custom">
+    <title lang="fr">Basket-ball : NBA</title>
+    <sub-title lang="fr">Saison régulière : Miami Heat / Cleveland Cavaliers</sub-title>
+    <desc lang="fr">Diffusion d'un match de NBA (National Basketball Association), la ligue américaine de basketball. Depuis 1946, les parquets américains et canadiens voient s'affronter des franchises de légende comme les Lakers, les Bulls, les Celtics ou bien encore les Spurs. Des joueurs NBA sont entrés au panthéon du basket mondial à l'image de Michael Jordan, LeBron James, Shaquille O'Neal ou plus récemment les Français Tony Parker et Victor Wembanyama.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219170000 +0000" stop="20261219174500 +0000" channel="beIN_SPORTS_3_FR.custom">
+    <title lang="fr">NBA Extra</title>
+    <desc lang="fr">Toute l'actualité de la NBA, les résultats de la nuit et le Top 10. NBA Extra est le rendez-vous incontournable des fans de basket proposé du lundi au vendredi à 12h45 sur beIN SPORTS. L'équipe composée de Mary Patrux, Xavier Vaution, Rémi Reverchon, Jacques Monclar, Eric Micoud et Chris Singleton décrypte l'actualité NBA.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219174500 +0000" stop="20261219180000 +0000" channel="beIN_SPORTS_3_FR.custom">
+    <title lang="fr">Ça se passe sur beIN SPORTS</title>
+    <desc lang="fr">Ça se passe sur beIN SPORTS est un condensé de l'actualité sportive, des résultats et des meilleures images des derniers jours : football, tennis, basket, rugby, handball ou encore les sports US (NBA, MLB, NFL), toutes les compétitions sont passées en revue.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219180000 +0000" stop="20261219193000 +0000" channel="beIN_SPORTS_3_FR.custom">
+    <title lang="fr">Handball : Ligue des champions</title>
+    <sub-title lang="fr">Tour principal. 4e journée. Groupe I : Paris-SG / Veszprem</sub-title>
+    <desc lang="fr">Dans le cadre de la 4e journée de la Ligue des champions, le Paris-SG affronte les Hongrois de Veszprem, dans son enceinte du stade Pierre-de-Coubertin. Avec un Elohim Prandi en pleine forme, les Parisiens comptent sur leur public pour remporter une victoire importante face à un concurrent au titre.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219193000 +0000" stop="20261219194500 +0000" channel="beIN_SPORTS_3_FR.custom">
+    <title lang="fr">Ça se passe sur beIN SPORTS</title>
+    <desc lang="fr">Ça se passe sur beIN SPORTS est un condensé de l'actualité sportive, des résultats et des meilleures images des derniers jours : football, tennis, basket, rugby, handball ou encore les sports US (NBA, MLB, NFL), toutes les compétitions sont passées en revue.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219194500 +0000" stop="20261219200000 +0000" channel="beIN_SPORTS_3_FR.custom">
+    <title lang="fr">Ça se passe sur beIN SPORTS</title>
+    <desc lang="fr">Ça se passe sur beIN SPORTS est un condensé de l'actualité sportive, des résultats et des meilleures images des derniers jours : football, tennis, basket, rugby, handball ou encore les sports US (NBA, MLB, NFL), toutes les compétitions sont passées en revue.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219200000 +0000" stop="20261219220000 +0000" channel="beIN_SPORTS_3_FR.custom">
+    <title lang="fr">Rugby : Champions Cup</title>
+    <sub-title lang="fr">2e journée. Groupe 1 : Glasgow Warriors / Pau</sub-title>
+    <desc lang="fr">Retransmission d'un match de Champions Cup de rugby à XV. L'European Rugby Champions Cup est une compétition annuelle interclubs de rugby à XV disputée par les meilleures équipes en Europe. Jusqu'en 2014, cette compétition s'appelait Heineken Cup, ou H Cup, et était sous l'égide de l'ERC, et depuis cette date l'EPRC lui a succédé. La première édition s'est déroulée en 1995.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219220000 +0000" stop="20261220000000 +0000" channel="beIN_SPORTS_3_FR.custom">
+    <title lang="fr">Basket-ball : Euroligue masculine</title>
+    <sub-title lang="fr">16e journée : Panathinaïkos / Olympiakos</sub-title>
+    <desc lang="fr">A suivre des matchs de la prestigieuse EuroLigue de basket-ball, officiellement appelée EuroLeague. Cette prestigieuse compétition européenne de basket-ball masculin a été fondée en 1958 et elle est maintenant organisée par l'Euroleague Basketball, la société privée gérant l'EuroLigue et l'EuroCoupe. Chaque année 20 équipes se battent pour devenir la meilleure équipe en Europe.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220000000 +0000" stop="20261220050000 +0000" channel="beIN_SPORTS_3_FR.custom">
+    <title lang="fr">Ça se passe sur beIN SPORTS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220050000 +0000" stop="20261220070000 +0000" channel="beIN_SPORTS_3_FR.custom">
+    <title lang="fr">Ça se passe sur beIN SPORTS</title>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211040000 +0000" stop="20261211080000 +0000" channel="beIN_SPORTS_MAX_4_FR.custom">
@@ -2822,7 +3091,50 @@
     <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261211000000 +0000" stop="20261211040000 +0000" channel="beIN_SPORTS_MAX_5_FR.custom">
+  <programme start="20261219080000 +0000" stop="20261219125300 +0000" channel="beIN_SPORTS_MAX_4_FR.custom">
+    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219125300 +0000" stop="20261219150000 +0000" channel="beIN_SPORTS_MAX_4_FR.custom">
+    <title lang="fr">Red Star / Grenoble</title>
+    <sub-title lang="fr">Football. Ligue 2 BKT. 15e journée.</sub-title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219150000 +0000" stop="20261219172400 +0000" channel="beIN_SPORTS_MAX_4_FR.custom">
+    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219172400 +0000" stop="20261219193000 +0000" channel="beIN_SPORTS_MAX_4_FR.custom">
+    <title lang="fr">Borussia Mönchengladbach / Eintracht Francfort</title>
+    <sub-title lang="fr">Football. Bundesliga. 13e journée.</sub-title>
+    <desc lang="fr">Bundesliga. 13e journée. Borussia Mönchengladbach / Eintracht Francfort.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219193000 +0000" stop="20261219202500 +0000" channel="beIN_SPORTS_MAX_4_FR.custom">
+    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219202500 +0000" stop="20261219223000 +0000" channel="beIN_SPORTS_MAX_4_FR.custom">
+    <title lang="fr">Gil Vicente / Sporting Club Portugal</title>
+    <sub-title lang="fr">Football. Championnat du Portugal. 14e journée.</sub-title>
+    <desc lang="fr">Championnat du Portugal. 14e journée. Gil Vicente / Sporting Club Portugal.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219223000 +0000" stop="20261220000000 +0000" channel="beIN_SPORTS_MAX_4_FR.custom">
+    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220000000 +0000" stop="20261220030000 +0000" channel="beIN_SPORTS_MAX_4_FR.custom">
+    <title lang="fr">Hockey sur glace : NHL</title>
+    <sub-title lang="fr">Ottawa Senators / Edmonton Oilers. NHL. Saison régulière.</sub-title>
+    <desc lang="fr">NHL. Saison régulière. Ottawa Senators / Edmonton Oilers.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220030000 +0000" stop="20261220040000 +0000" channel="beIN_SPORTS_MAX_4_FR.custom">
+    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220040000 +0000" stop="20261220080000 +0000" channel="beIN_SPORTS_MAX_4_FR.custom">
     <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
     <category lang="en">Sports</category>
   </programme>
@@ -3084,8 +3396,54 @@
     <desc lang="fr">Profitez des grands championnats et les meilleurs événements sportifs sur beIN Sports, la chaîne qui couvre toutes sortes de disciplines avec un accent particulier sur les sports d'équipe.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261211000000 +0000" stop="20261211040000 +0000" channel="beIN_SPORTS_MAX_6_FR.custom">
+  <programme start="20261219080000 +0000" stop="20261219115300 +0000" channel="beIN_SPORTS_MAX_5_FR.custom">
     <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
+    <desc lang="fr">Profitez des grands championnats et les meilleurs événements sportifs sur beIN Sports, la chaîne qui couvre toutes sortes de disciplines avec un accent particulier sur les sports d'équipe.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219115300 +0000" stop="20261219140000 +0000" channel="beIN_SPORTS_MAX_5_FR.custom">
+    <title lang="fr">Football : Coupe de France</title>
+    <desc lang="fr">Retransmission d'un match de la Coupe de France de football. La Coupe de France a été créée en 1917, et offre depuis 1961 une place en Coupe d'Europe ainsi qu'au Trophée des Champions. Le Paris Saint-Germain est le club le plus titré de la compétition.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219140000 +0000" stop="20261219142300 +0000" channel="beIN_SPORTS_MAX_5_FR.custom">
+    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
+    <desc lang="fr">Profitez des grands championnats et les meilleurs événements sportifs sur beIN Sports, la chaîne qui couvre toutes sortes de disciplines avec un accent particulier sur les sports d'équipe.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219142300 +0000" stop="20261219163000 +0000" channel="beIN_SPORTS_MAX_5_FR.custom">
+    <title lang="fr">Football : Coupe de France</title>
+    <desc lang="fr">Retransmission d'un match de la Coupe de France de football. La Coupe de France a été créée en 1917, et offre depuis 1961 une place en Coupe d'Europe ainsi qu'au Trophée des Champions. Le Paris Saint-Germain est le club le plus titré de la compétition.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219163000 +0000" stop="20261219165300 +0000" channel="beIN_SPORTS_MAX_5_FR.custom">
+    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
+    <desc lang="fr">Profitez des grands championnats et les meilleurs événements sportifs sur beIN Sports, la chaîne qui couvre toutes sortes de disciplines avec un accent particulier sur les sports d'équipe.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219165300 +0000" stop="20261219185500 +0000" channel="beIN_SPORTS_MAX_5_FR.custom">
+    <title lang="fr">Football : Coupe de France</title>
+    <desc lang="fr">Retransmission d'un match de la Coupe de France de football. La Coupe de France a été créée en 1917, et offre depuis 1961 une place en Coupe d'Europe ainsi qu'au Trophée des Champions. Le Paris Saint-Germain est le club le plus titré de la compétition.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219185500 +0000" stop="20261219210000 +0000" channel="beIN_SPORTS_MAX_5_FR.custom">
+    <title lang="fr">Football : Coupe de la Confédération de la CAF</title>
+    <desc lang="fr">Diffusion de matchs de la Coupe de la Confédération de la CAF. Née en 2004 de la fusion entre la Coupe d'Afrique des vainqueurs de coupe et de la Coupe de la CAF, elle est disputée par les clubs vainqueurs de leurs coupes nationales respectives. Le gagnant de cette compétition obtient le droit de participer à la Supercoupe de la CAF.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219210000 +0000" stop="20261220000000 +0000" channel="beIN_SPORTS_MAX_5_FR.custom">
+    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
+    <desc lang="fr">Profitez des grands championnats et les meilleurs événements sportifs sur beIN Sports, la chaîne qui couvre toutes sortes de disciplines avec un accent particulier sur les sports d'équipe.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220000000 +0000" stop="20261220040000 +0000" channel="beIN_SPORTS_MAX_5_FR.custom">
+    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
+    <desc lang="fr">Profitez des grands championnats et les meilleurs événements sportifs sur beIN Sports, la chaîne qui couvre toutes sortes de disciplines avec un accent particulier sur les sports d'équipe.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220040000 +0000" stop="20261220080000 +0000" channel="beIN_SPORTS_MAX_5_FR.custom">
+    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
+    <desc lang="fr">Profitez des grands championnats et les meilleurs événements sportifs sur beIN Sports, la chaîne qui couvre toutes sortes de disciplines avec un accent particulier sur les sports d'équipe.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211040000 +0000" stop="20261211080000 +0000" channel="beIN_SPORTS_MAX_6_FR.custom">
@@ -3352,8 +3710,49 @@
     <desc lang="fr">Profitez des grands championnats et les meilleurs événements sportifs sur beIN Sports, la chaîne qui couvre toutes sortes de disciplines avec un accent particulier sur les sports d'équipe.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261211000000 +0000" stop="20261211040000 +0000" channel="beIN_SPORTS_MAX_7_FR.custom">
+  <programme start="20261219080000 +0000" stop="20261219115500 +0000" channel="beIN_SPORTS_MAX_6_FR.custom">
     <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
+    <desc lang="fr">Profitez des grands championnats et les meilleurs événements sportifs sur beIN Sports, la chaîne qui couvre toutes sortes de disciplines avec un accent particulier sur les sports d'équipe.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219115500 +0000" stop="20261219140000 +0000" channel="beIN_SPORTS_MAX_6_FR.custom">
+    <title lang="fr">Football : Bundesliga 2</title>
+    <desc lang="fr">Diffusion de matchs de Bundesliga 2, championnat antichambre de l'élite du football en Allemagne. Apparue en 1974 après une profonde réforme de l'organisation des divisions, la Bundesliga 2 offre un ticket d'accession immédiate à la prestigieuse Bundesliga aux deux clubs les mieux classés en fin de saison, ainsi qu'une relégation instantanée aux deux derniers de ce classement.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219140000 +0000" stop="20261219142300 +0000" channel="beIN_SPORTS_MAX_6_FR.custom">
+    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
+    <desc lang="fr">Profitez des grands championnats et les meilleurs événements sportifs sur beIN Sports, la chaîne qui couvre toutes sortes de disciplines avec un accent particulier sur les sports d'équipe.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219142300 +0000" stop="20261219163000 +0000" channel="beIN_SPORTS_MAX_6_FR.custom">
+    <title lang="fr">Football : Coupe de France</title>
+    <desc lang="fr">Retransmission d'un match de la Coupe de France de football. La Coupe de France a été créée en 1917, et offre depuis 1961 une place en Coupe d'Europe ainsi qu'au Trophée des Champions. Le Paris Saint-Germain est le club le plus titré de la compétition.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219163000 +0000" stop="20261219165300 +0000" channel="beIN_SPORTS_MAX_6_FR.custom">
+    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
+    <desc lang="fr">Profitez des grands championnats et les meilleurs événements sportifs sur beIN Sports, la chaîne qui couvre toutes sortes de disciplines avec un accent particulier sur les sports d'équipe.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219165300 +0000" stop="20261219185500 +0000" channel="beIN_SPORTS_MAX_6_FR.custom">
+    <title lang="fr">Football : Coupe de France</title>
+    <desc lang="fr">Retransmission d'un match de la Coupe de France de football. La Coupe de France a été créée en 1917, et offre depuis 1961 une place en Coupe d'Europe ainsi qu'au Trophée des Champions. Le Paris Saint-Germain est le club le plus titré de la compétition.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219185500 +0000" stop="20261220000000 +0000" channel="beIN_SPORTS_MAX_6_FR.custom">
+    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
+    <desc lang="fr">Profitez des grands championnats et les meilleurs événements sportifs sur beIN Sports, la chaîne qui couvre toutes sortes de disciplines avec un accent particulier sur les sports d'équipe.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220000000 +0000" stop="20261220040000 +0000" channel="beIN_SPORTS_MAX_6_FR.custom">
+    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
+    <desc lang="fr">Profitez des grands championnats et les meilleurs événements sportifs sur beIN Sports, la chaîne qui couvre toutes sortes de disciplines avec un accent particulier sur les sports d'équipe.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220040000 +0000" stop="20261220080000 +0000" channel="beIN_SPORTS_MAX_6_FR.custom">
+    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
+    <desc lang="fr">Profitez des grands championnats et les meilleurs événements sportifs sur beIN Sports, la chaîne qui couvre toutes sortes de disciplines avec un accent particulier sur les sports d'équipe.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211040000 +0000" stop="20261211080000 +0000" channel="beIN_SPORTS_MAX_7_FR.custom">
@@ -3606,8 +4005,44 @@
     <desc lang="fr">Profitez des grands championnats et les meilleurs événements sportifs sur beIN Sports, la chaîne qui couvre toutes sortes de disciplines avec un accent particulier sur les sports d'équipe.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261211000000 +0000" stop="20261211040000 +0000" channel="beIN_SPORTS_MAX_8_FR.custom">
+  <programme start="20261219090000 +0000" stop="20261219125500 +0000" channel="beIN_SPORTS_MAX_7_FR.custom">
     <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
+    <desc lang="fr">Profitez des grands championnats et les meilleurs événements sportifs sur beIN Sports, la chaîne qui couvre toutes sortes de disciplines avec un accent particulier sur les sports d'équipe.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219125500 +0000" stop="20261219140000 +0000" channel="beIN_SPORTS_MAX_7_FR.custom">
+    <title lang="fr">Foot fauteuil électrique : Championnat de France Division 1</title>
+    <desc lang="fr">Une immersion dans les compétitions nationales de foot-fauteuil, mettant en lumière les performances des équipes engagées, les enjeux sportifs, et les histoires des joueurs.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219140000 +0000" stop="20261219142300 +0000" channel="beIN_SPORTS_MAX_7_FR.custom">
+    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
+    <desc lang="fr">Profitez des grands championnats et les meilleurs événements sportifs sur beIN Sports, la chaîne qui couvre toutes sortes de disciplines avec un accent particulier sur les sports d'équipe.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219142300 +0000" stop="20261219163000 +0000" channel="beIN_SPORTS_MAX_7_FR.custom">
+    <title lang="fr">Football : Coupe de France</title>
+    <desc lang="fr">Retransmission d'un match de la Coupe de France de football. La Coupe de France a été créée en 1917, et offre depuis 1961 une place en Coupe d'Europe ainsi qu'au Trophée des Champions. Le Paris Saint-Germain est le club le plus titré de la compétition.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219163000 +0000" stop="20261219165300 +0000" channel="beIN_SPORTS_MAX_7_FR.custom">
+    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
+    <desc lang="fr">Profitez des grands championnats et les meilleurs événements sportifs sur beIN Sports, la chaîne qui couvre toutes sortes de disciplines avec un accent particulier sur les sports d'équipe.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219165300 +0000" stop="20261219190000 +0000" channel="beIN_SPORTS_MAX_7_FR.custom">
+    <title lang="fr">Football : Coupe de France</title>
+    <desc lang="fr">Retransmission d'un match de la Coupe de France de football. La Coupe de France a été créée en 1917, et offre depuis 1961 une place en Coupe d'Europe ainsi qu'au Trophée des Champions. Le Paris Saint-Germain est le club le plus titré de la compétition.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219190000 +0000" stop="20261220000000 +0000" channel="beIN_SPORTS_MAX_7_FR.custom">
+    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
+    <desc lang="fr">Profitez des grands championnats et les meilleurs événements sportifs sur beIN Sports, la chaîne qui couvre toutes sortes de disciplines avec un accent particulier sur les sports d'équipe.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220000000 +0000" stop="20261220040000 +0000" channel="beIN_SPORTS_MAX_7_FR.custom">
+    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
+    <desc lang="fr">Profitez des grands championnats et les meilleurs événements sportifs sur beIN Sports, la chaîne qui couvre toutes sortes de disciplines avec un accent particulier sur les sports d'équipe.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211040000 +0000" stop="20261211080000 +0000" channel="beIN_SPORTS_MAX_8_FR.custom">
@@ -3860,7 +4295,41 @@
     <desc lang="fr">Profitez des grands championnats et les meilleurs événements sportifs sur beIN Sports, la chaîne qui couvre toutes sortes de disciplines avec un accent particulier sur les sports d'équipe.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261211000000 +0000" stop="20261211040000 +0000" channel="beIN_SPORTS_MAX_9_FR.custom">
+  <programme start="20261219080000 +0000" stop="20261219120000 +0000" channel="beIN_SPORTS_MAX_8_FR.custom">
+    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
+    <desc lang="fr">Profitez des grands championnats et les meilleurs événements sportifs sur beIN Sports, la chaîne qui couvre toutes sortes de disciplines avec un accent particulier sur les sports d'équipe.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219120000 +0000" stop="20261219142300 +0000" channel="beIN_SPORTS_MAX_8_FR.custom">
+    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
+    <desc lang="fr">Profitez des grands championnats et les meilleurs événements sportifs sur beIN Sports, la chaîne qui couvre toutes sortes de disciplines avec un accent particulier sur les sports d'équipe.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219142300 +0000" stop="20261219163000 +0000" channel="beIN_SPORTS_MAX_8_FR.custom">
+    <title lang="fr">Football : Coupe de France</title>
+    <desc lang="fr">Retransmission d'un match de la Coupe de France de football. La Coupe de France a été créée en 1917, et offre depuis 1961 une place en Coupe d'Europe ainsi qu'au Trophée des Champions. Le Paris Saint-Germain est le club le plus titré de la compétition.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219163000 +0000" stop="20261219165300 +0000" channel="beIN_SPORTS_MAX_8_FR.custom">
+    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
+    <desc lang="fr">Profitez des grands championnats et les meilleurs événements sportifs sur beIN Sports, la chaîne qui couvre toutes sortes de disciplines avec un accent particulier sur les sports d'équipe.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219165300 +0000" stop="20261219190000 +0000" channel="beIN_SPORTS_MAX_8_FR.custom">
+    <title lang="fr">Football : Coupe de France</title>
+    <desc lang="fr">Retransmission d'un match de la Coupe de France de football. La Coupe de France a été créée en 1917, et offre depuis 1961 une place en Coupe d'Europe ainsi qu'au Trophée des Champions. Le Paris Saint-Germain est le club le plus titré de la compétition.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219190000 +0000" stop="20261220000000 +0000" channel="beIN_SPORTS_MAX_8_FR.custom">
+    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
+    <desc lang="fr">Profitez des grands championnats et les meilleurs événements sportifs sur beIN Sports, la chaîne qui couvre toutes sortes de disciplines avec un accent particulier sur les sports d'équipe.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220000000 +0000" stop="20261220040000 +0000" channel="beIN_SPORTS_MAX_8_FR.custom">
+    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220040000 +0000" stop="20261220080000 +0000" channel="beIN_SPORTS_MAX_8_FR.custom">
     <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
     <category lang="en">Sports</category>
   </programme>
@@ -4093,8 +4562,44 @@
     <desc lang="fr">Profitez des grands championnats et les meilleurs événements sportifs sur beIN Sports, la chaîne qui couvre toutes sortes de disciplines avec un accent particulier sur les sports d'équipe.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261211000000 +0000" stop="20261211040000 +0000" channel="beIN_SPORTS_MAX_10_FR.custom">
+  <programme start="20261219080000 +0000" stop="20261219120000 +0000" channel="beIN_SPORTS_MAX_9_FR.custom">
     <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
+    <desc lang="fr">Profitez des grands championnats et les meilleurs événements sportifs sur beIN Sports, la chaîne qui couvre toutes sortes de disciplines avec un accent particulier sur les sports d'équipe.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219120000 +0000" stop="20261219142400 +0000" channel="beIN_SPORTS_MAX_9_FR.custom">
+    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
+    <desc lang="fr">Profitez des grands championnats et les meilleurs événements sportifs sur beIN Sports, la chaîne qui couvre toutes sortes de disciplines avec un accent particulier sur les sports d'équipe.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219142400 +0000" stop="20261219163000 +0000" channel="beIN_SPORTS_MAX_9_FR.custom">
+    <title lang="fr">Football : Bundesliga</title>
+    <desc lang="fr">Suivez les plus belles affiches de la Bundesliga, le championnat de football allemand. C'est la plus haute compétition de football d'Allemagne. Cette compétition professionnelle, placée sous la supervision de la Fédération allemande de football, a été fondée en 1903.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219163000 +0000" stop="20261219165300 +0000" channel="beIN_SPORTS_MAX_9_FR.custom">
+    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
+    <desc lang="fr">Profitez des grands championnats et les meilleurs événements sportifs sur beIN Sports, la chaîne qui couvre toutes sortes de disciplines avec un accent particulier sur les sports d'équipe.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219165300 +0000" stop="20261219190000 +0000" channel="beIN_SPORTS_MAX_9_FR.custom">
+    <title lang="fr">Football : Coupe de France</title>
+    <desc lang="fr">Retransmission d'un match de la Coupe de France de football. La Coupe de France a été créée en 1917, et offre depuis 1961 une place en Coupe d'Europe ainsi qu'au Trophée des Champions. Le Paris Saint-Germain est le club le plus titré de la compétition.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219190000 +0000" stop="20261220000000 +0000" channel="beIN_SPORTS_MAX_9_FR.custom">
+    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
+    <desc lang="fr">Profitez des grands championnats et les meilleurs événements sportifs sur beIN Sports, la chaîne qui couvre toutes sortes de disciplines avec un accent particulier sur les sports d'équipe.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220000000 +0000" stop="20261220040000 +0000" channel="beIN_SPORTS_MAX_9_FR.custom">
+    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
+    <desc lang="fr">Profitez des grands championnats et les meilleurs événements sportifs sur beIN Sports, la chaîne qui couvre toutes sortes de disciplines avec un accent particulier sur les sports d'équipe.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220040000 +0000" stop="20261220080000 +0000" channel="beIN_SPORTS_MAX_9_FR.custom">
+    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
+    <desc lang="fr">Profitez des grands championnats et les meilleurs événements sportifs sur beIN Sports, la chaîne qui couvre toutes sortes de disciplines avec un accent particulier sur les sports d'équipe.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211040000 +0000" stop="20261211080000 +0000" channel="beIN_SPORTS_MAX_10_FR.custom">
@@ -4330,6 +4835,44 @@
   <programme start="20261219040000 +0000" stop="20261219090000 +0000" channel="beIN_SPORTS_MAX_10_FR.custom">
     <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
     <desc lang="fr">Profitez des grands championnats et les meilleurs événements sportifs sur beIN Sports, la chaîne qui couvre toutes sortes de disciplines avec un accent particulier sur les sports d'équipe.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219090000 +0000" stop="20261219130000 +0000" channel="beIN_SPORTS_MAX_10_FR.custom">
+    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
+    <desc lang="fr">Profitez des grands championnats et les meilleurs événements sportifs sur beIN Sports, la chaîne qui couvre toutes sortes de disciplines avec un accent particulier sur les sports d'équipe.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219130000 +0000" stop="20261219165500 +0000" channel="beIN_SPORTS_MAX_10_FR.custom">
+    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
+    <desc lang="fr">Profitez des grands championnats et les meilleurs événements sportifs sur beIN Sports, la chaîne qui couvre toutes sortes de disciplines avec un accent particulier sur les sports d'équipe.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219165500 +0000" stop="20261219180000 +0000" channel="beIN_SPORTS_MAX_10_FR.custom">
+    <title lang="fr">Foot fauteuil électrique : Championnat de France Division 1</title>
+    <desc lang="fr">Une immersion dans les compétitions nationales de foot-fauteuil, mettant en lumière les performances des équipes engagées, les enjeux sportifs, et les histoires des joueurs.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219180000 +0000" stop="20261219185500 +0000" channel="beIN_SPORTS_MAX_10_FR.custom">
+    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
+    <desc lang="fr">Profitez des grands championnats et les meilleurs événements sportifs sur beIN Sports, la chaîne qui couvre toutes sortes de disciplines avec un accent particulier sur les sports d'équipe.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219185500 +0000" stop="20261219210000 +0000" channel="beIN_SPORTS_MAX_10_FR.custom">
+    <title lang="fr">Football : Ligue des champions de la CAF</title>
+    <desc lang="fr">Découvrez les plus belles affiches de la Ligue des champions de la CAF, la plus fameuse des coupes africaines de clubs. C'est l'équivalent de la ligue des champions européenne pour l'Afrique. Sa première édition s'est déroulée pendant la saison 1964/1965.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219210000 +0000" stop="20261220000000 +0000" channel="beIN_SPORTS_MAX_10_FR.custom">
+    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
+    <desc lang="fr">Profitez des grands championnats et les meilleurs événements sportifs sur beIN Sports, la chaîne qui couvre toutes sortes de disciplines avec un accent particulier sur les sports d'équipe.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220000000 +0000" stop="20261220040000 +0000" channel="beIN_SPORTS_MAX_10_FR.custom">
+    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220040000 +0000" stop="20261220080000 +0000" channel="beIN_SPORTS_MAX_10_FR.custom">
+    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212001000 +0000" stop="20261212002000 +0000" channel="Ligue1Plus_FR.custom">
@@ -5343,31 +5886,6 @@
     <desc lang="fr">Retrouvez les 30 plus beaux buts de Djibril Cissé en Ligue 1 McDonald's</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261210060000 +0000" stop="20261210120000 +0000" channel="Ligue1Plus_2_FR.custom">
-    <title lang="en">No match on this channel</title>
-    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261210120000 +0000" stop="20261210180000 +0000" channel="Ligue1Plus_2_FR.custom">
-    <title lang="en">No match on this channel</title>
-    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261210180000 +0000" stop="20261210230000 +0000" channel="Ligue1Plus_2_FR.custom">
-    <title lang="en">No match on this channel</title>
-    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261210230000 +0000" stop="20261211020000 +0000" channel="Ligue1Plus_2_FR.custom">
-    <title lang="en">No match on this channel</title>
-    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211020000 +0000" stop="20261211050000 +0000" channel="Ligue1Plus_2_FR.custom">
-    <title lang="en">No match on this channel</title>
-    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
-    <category lang="en">Sports</category>
-  </programme>
   <programme start="20261211050000 +0000" stop="20261211080000 +0000" channel="Ligue1Plus_2_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
@@ -5684,27 +6202,27 @@
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261219050000 +0000" stop="20261219060000 +0000" channel="Ligue1Plus_2_FR.custom">
+  <programme start="20261219050000 +0000" stop="20261219110000 +0000" channel="Ligue1Plus_2_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261210060000 +0000" stop="20261210120000 +0000" channel="Ligue1Plus_3_FR.custom">
+  <programme start="20261219110000 +0000" stop="20261219170000 +0000" channel="Ligue1Plus_2_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261210120000 +0000" stop="20261210180000 +0000" channel="Ligue1Plus_3_FR.custom">
+  <programme start="20261219170000 +0000" stop="20261219230000 +0000" channel="Ligue1Plus_2_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261210180000 +0000" stop="20261211000000 +0000" channel="Ligue1Plus_3_FR.custom">
+  <programme start="20261219230000 +0000" stop="20261220050000 +0000" channel="Ligue1Plus_2_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261211000000 +0000" stop="20261211060000 +0000" channel="Ligue1Plus_3_FR.custom">
+  <programme start="20261220050000 +0000" stop="20261220060000 +0000" channel="Ligue1Plus_2_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
@@ -6009,27 +6527,27 @@
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261219050000 +0000" stop="20261219060000 +0000" channel="Ligue1Plus_3_FR.custom">
+  <programme start="20261219050000 +0000" stop="20261219110000 +0000" channel="Ligue1Plus_3_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261210060000 +0000" stop="20261210120000 +0000" channel="Ligue1Plus_4_FR.custom">
+  <programme start="20261219110000 +0000" stop="20261219170000 +0000" channel="Ligue1Plus_3_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261210120000 +0000" stop="20261210180000 +0000" channel="Ligue1Plus_4_FR.custom">
+  <programme start="20261219170000 +0000" stop="20261219230000 +0000" channel="Ligue1Plus_3_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261210180000 +0000" stop="20261211000000 +0000" channel="Ligue1Plus_4_FR.custom">
+  <programme start="20261219230000 +0000" stop="20261220050000 +0000" channel="Ligue1Plus_3_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261211000000 +0000" stop="20261211060000 +0000" channel="Ligue1Plus_4_FR.custom">
+  <programme start="20261220050000 +0000" stop="20261220060000 +0000" channel="Ligue1Plus_3_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
@@ -6334,27 +6852,27 @@
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261219050000 +0000" stop="20261219060000 +0000" channel="Ligue1Plus_4_FR.custom">
+  <programme start="20261219050000 +0000" stop="20261219110000 +0000" channel="Ligue1Plus_4_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261210060000 +0000" stop="20261210120000 +0000" channel="Ligue1Plus_5_FR.custom">
+  <programme start="20261219110000 +0000" stop="20261219170000 +0000" channel="Ligue1Plus_4_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261210120000 +0000" stop="20261210180000 +0000" channel="Ligue1Plus_5_FR.custom">
+  <programme start="20261219170000 +0000" stop="20261219230000 +0000" channel="Ligue1Plus_4_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261210180000 +0000" stop="20261211000000 +0000" channel="Ligue1Plus_5_FR.custom">
+  <programme start="20261219230000 +0000" stop="20261220050000 +0000" channel="Ligue1Plus_4_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261211000000 +0000" stop="20261211060000 +0000" channel="Ligue1Plus_5_FR.custom">
+  <programme start="20261220050000 +0000" stop="20261220060000 +0000" channel="Ligue1Plus_4_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
@@ -6652,27 +7170,27 @@
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261219050000 +0000" stop="20261219060000 +0000" channel="Ligue1Plus_5_FR.custom">
+  <programme start="20261219050000 +0000" stop="20261219110000 +0000" channel="Ligue1Plus_5_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261210060000 +0000" stop="20261210120000 +0000" channel="Ligue1Plus_6_FR.custom">
+  <programme start="20261219110000 +0000" stop="20261219170000 +0000" channel="Ligue1Plus_5_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261210120000 +0000" stop="20261210180000 +0000" channel="Ligue1Plus_6_FR.custom">
+  <programme start="20261219170000 +0000" stop="20261219230000 +0000" channel="Ligue1Plus_5_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261210180000 +0000" stop="20261211000000 +0000" channel="Ligue1Plus_6_FR.custom">
+  <programme start="20261219230000 +0000" stop="20261220050000 +0000" channel="Ligue1Plus_5_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261211000000 +0000" stop="20261211060000 +0000" channel="Ligue1Plus_6_FR.custom">
+  <programme start="20261220050000 +0000" stop="20261220060000 +0000" channel="Ligue1Plus_5_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
@@ -6970,27 +7488,27 @@
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261219050000 +0000" stop="20261219060000 +0000" channel="Ligue1Plus_6_FR.custom">
+  <programme start="20261219050000 +0000" stop="20261219110000 +0000" channel="Ligue1Plus_6_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261210060000 +0000" stop="20261210120000 +0000" channel="Ligue1Plus_7_FR.custom">
+  <programme start="20261219110000 +0000" stop="20261219170000 +0000" channel="Ligue1Plus_6_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261210120000 +0000" stop="20261210180000 +0000" channel="Ligue1Plus_7_FR.custom">
+  <programme start="20261219170000 +0000" stop="20261219230000 +0000" channel="Ligue1Plus_6_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261210180000 +0000" stop="20261211000000 +0000" channel="Ligue1Plus_7_FR.custom">
+  <programme start="20261219230000 +0000" stop="20261220050000 +0000" channel="Ligue1Plus_6_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261211000000 +0000" stop="20261211060000 +0000" channel="Ligue1Plus_7_FR.custom">
+  <programme start="20261220050000 +0000" stop="20261220060000 +0000" channel="Ligue1Plus_6_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
@@ -7281,27 +7799,27 @@
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261219050000 +0000" stop="20261219060000 +0000" channel="Ligue1Plus_7_FR.custom">
+  <programme start="20261219050000 +0000" stop="20261219110000 +0000" channel="Ligue1Plus_7_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261210060000 +0000" stop="20261210120000 +0000" channel="Ligue1Plus_8_FR.custom">
+  <programme start="20261219110000 +0000" stop="20261219170000 +0000" channel="Ligue1Plus_7_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261210120000 +0000" stop="20261210180000 +0000" channel="Ligue1Plus_8_FR.custom">
+  <programme start="20261219170000 +0000" stop="20261219230000 +0000" channel="Ligue1Plus_7_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261210180000 +0000" stop="20261211000000 +0000" channel="Ligue1Plus_8_FR.custom">
+  <programme start="20261219230000 +0000" stop="20261220050000 +0000" channel="Ligue1Plus_7_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261211000000 +0000" stop="20261211060000 +0000" channel="Ligue1Plus_8_FR.custom">
+  <programme start="20261220050000 +0000" stop="20261220060000 +0000" channel="Ligue1Plus_7_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
@@ -7592,27 +8110,27 @@
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261219050000 +0000" stop="20261219060000 +0000" channel="Ligue1Plus_8_FR.custom">
+  <programme start="20261219050000 +0000" stop="20261219110000 +0000" channel="Ligue1Plus_8_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261210060000 +0000" stop="20261210120000 +0000" channel="Ligue1Plus_9_FR.custom">
+  <programme start="20261219110000 +0000" stop="20261219170000 +0000" channel="Ligue1Plus_8_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261210120000 +0000" stop="20261210180000 +0000" channel="Ligue1Plus_9_FR.custom">
+  <programme start="20261219170000 +0000" stop="20261219230000 +0000" channel="Ligue1Plus_8_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261210180000 +0000" stop="20261211000000 +0000" channel="Ligue1Plus_9_FR.custom">
+  <programme start="20261219230000 +0000" stop="20261220050000 +0000" channel="Ligue1Plus_8_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261211000000 +0000" stop="20261211060000 +0000" channel="Ligue1Plus_9_FR.custom">
+  <programme start="20261220050000 +0000" stop="20261220060000 +0000" channel="Ligue1Plus_8_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
@@ -7903,32 +8421,27 @@
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261219050000 +0000" stop="20261219060000 +0000" channel="Ligue1Plus_9_FR.custom">
+  <programme start="20261219050000 +0000" stop="20261219110000 +0000" channel="Ligue1Plus_9_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261210060000 +0000" stop="20261210120000 +0000" channel="Ligue1Plus_10_FR.custom">
+  <programme start="20261219110000 +0000" stop="20261219170000 +0000" channel="Ligue1Plus_9_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261210120000 +0000" stop="20261210180000 +0000" channel="Ligue1Plus_10_FR.custom">
+  <programme start="20261219170000 +0000" stop="20261219230000 +0000" channel="Ligue1Plus_9_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261210180000 +0000" stop="20261210230000 +0000" channel="Ligue1Plus_10_FR.custom">
+  <programme start="20261219230000 +0000" stop="20261220050000 +0000" channel="Ligue1Plus_9_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261210230000 +0000" stop="20261211020000 +0000" channel="Ligue1Plus_10_FR.custom">
-    <title lang="en">No match on this channel</title>
-    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211020000 +0000" stop="20261211050000 +0000" channel="Ligue1Plus_10_FR.custom">
+  <programme start="20261220050000 +0000" stop="20261220060000 +0000" channel="Ligue1Plus_9_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
@@ -8271,80 +8784,30 @@
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261219050000 +0000" stop="20261219060000 +0000" channel="Ligue1Plus_10_FR.custom">
+  <programme start="20261219050000 +0000" stop="20261219110000 +0000" channel="Ligue1Plus_10_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261210230000 +0000" stop="20261210233000 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Smart Bourse</title>
-    <desc lang="fr">L'émission à l'écoute des marchés Actualité boursière, macroéconomie, stratégies d'entreprise, finances personnelles : Smart Bourse, c'est l'émission qui vous permet de suivre les mouvements de la Planète Marchés chaque jour à 20h30.</desc>
-    <category lang="en">News</category>
+  <programme start="20261219110000 +0000" stop="20261219170000 +0000" channel="Ligue1Plus_10_FR.custom">
+    <title lang="en">No match on this channel</title>
+    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
+    <category lang="en">Sports</category>
   </programme>
-  <programme start="20261210233000 +0000" stop="20261211000000 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Smart patrimoine</title>
-    <desc lang="fr">Le rendez-vous de vos finances personnelles Trente minutes pour mieux comprendre comment faire fructifier vos placements. Immobilier, fiscalité du patrimoine, ISR, cryptomonnaies, marché de l'art : les meilleurs spécialistes répondent à vos interrogations.</desc>
-    <category lang="en">News</category>
+  <programme start="20261219170000 +0000" stop="20261219230000 +0000" channel="Ligue1Plus_10_FR.custom">
+    <title lang="en">No match on this channel</title>
+    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
+    <category lang="en">Sports</category>
   </programme>
-  <programme start="20261211000000 +0000" stop="20261211003000 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Smart Job</title>
-    <desc lang="fr">Le premier programme court dédié à la transformation digitale de l'industrie La gestion des données est un enjeu crucial au cœur de la transformation digitale du secteur industriel. Rencontre avec des industriels qui ont accompli cette transformation : témoignages, décryptages et analyses, pour mieux comprendre les enjeux de cette transition inédite.</desc>
-    <category lang="en">News</category>
+  <programme start="20261219230000 +0000" stop="20261220050000 +0000" channel="Ligue1Plus_10_FR.custom">
+    <title lang="en">No match on this channel</title>
+    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
+    <category lang="en">Sports</category>
   </programme>
-  <programme start="20261211003000 +0000" stop="20261211004500 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Art et marché</title>
-    <desc lang="fr">Art et Marché vous emmène toutes les semaines à la rencontre des acteurs du marché de l'art. Tendances, fiscalité, règlementation... quinze minutes pour comprendre comment développer son patrimoine artistique.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211004500 +0000" stop="20261211013000 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Smart Tech</title>
-    <desc lang="fr">Le magazine quotidien de l'innovation présenté par Delphine Sabattier. De la recherche médicale à l'éducation en passant par la cybersécurité, la mobilité ou encore la finance, tout ce qu'il faut savoir pour rester à la pointe des innovations numériques et mieux comprendre le monde de demain. Du lundi au vendredi à 12h et 19h.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211013000 +0000" stop="20261211020000 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Smart éco</title>
-    <desc lang="fr">Smart ECO l'émission phare de B SMART dédiée à l'actualité économique. Croissance, rachat, levée de fonds, innovation, expansion ou transformation : l'émission met chaque jour en perspective les faits économiques marquants pour éclairer les décideurs.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211020000 +0000" stop="20261211023000 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Lex inside</title>
-    <desc lang="fr">L'émission qui donne du sens à l'actualité juridique Chaque semaine, Lex Inside, animé par Arnaud Dumourier, analyse l'actualité juridique avec des experts. A travers des interviews et des analyses, l'émission décrypte les évolutions législatives et jurisprudentielles, offrant une perspective unique sur le droit.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211023000 +0000" stop="20261211030000 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Smart Bourse</title>
-    <desc lang="fr">L'émission à l'écoute des marchés Actualité boursière, macroéconomie, stratégies d'entreprise, finances personnelles : Smart Bourse, c'est l'émission qui vous permet de suivre les mouvements de la Planète Marchés chaque jour à 20h30.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211030000 +0000" stop="20261211033000 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Smart patrimoine</title>
-    <desc lang="fr">Le rendez-vous de vos finances personnelles Trente minutes pour mieux comprendre comment faire fructifier vos placements. Immobilier, fiscalité du patrimoine, ISR, cryptomonnaies, marché de l'art : les meilleurs spécialistes répondent à vos interrogations.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211033000 +0000" stop="20261211040000 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Smart Job</title>
-    <desc lang="fr">Le premier programme court dédié à la transformation digitale de l'industrie La gestion des données est un enjeu crucial au cœur de la transformation digitale du secteur industriel. Rencontre avec des industriels qui ont accompli cette transformation : témoignages, décryptages et analyses, pour mieux comprendre les enjeux de cette transition inédite.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211040000 +0000" stop="20261211041500 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Art et marché</title>
-    <desc lang="fr">Art et Marché vous emmène toutes les semaines à la rencontre des acteurs du marché de l'art. Tendances, fiscalité, règlementation... quinze minutes pour comprendre comment développer son patrimoine artistique.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211041500 +0000" stop="20261211050000 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Smart Tech</title>
-    <desc lang="fr">Le magazine quotidien de l'innovation présenté par Delphine Sabattier. De la recherche médicale à l'éducation en passant par la cybersécurité, la mobilité ou encore la finance, tout ce qu'il faut savoir pour rester à la pointe des innovations numériques et mieux comprendre le monde de demain. Du lundi au vendredi à 12h et 19h.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211050000 +0000" stop="20261211053000 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Smart éco</title>
-    <desc lang="fr">Smart ECO l'émission phare de B SMART dédiée à l'actualité économique. Croissance, rachat, levée de fonds, innovation, expansion ou transformation : l'émission met chaque jour en perspective les faits économiques marquants pour éclairer les décideurs.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211053000 +0000" stop="20261211060000 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Lex inside</title>
-    <desc lang="fr">L'émission qui donne du sens à l'actualité juridique Chaque semaine, Lex Inside, animé par Arnaud Dumourier, analyse l'actualité juridique avec des experts. A travers des interviews et des analyses, l'émission décrypte les évolutions législatives et jurisprudentielles, offrant une perspective unique sur le droit.</desc>
-    <category lang="en">News</category>
+  <programme start="20261220050000 +0000" stop="20261220060000 +0000" channel="Ligue1Plus_10_FR.custom">
+    <title lang="en">No match on this channel</title>
+    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
+    <category lang="en">Sports</category>
   </programme>
   <programme start="20261211060000 +0000" stop="20261211063000 +0000" channel="BSmartTV.fr">
     <title lang="fr">Smart patrimoine</title>
@@ -10416,10 +10879,230 @@
     <desc lang="fr">La santé a de l'avenir. Chaque mois, pendant une heure, Alix Nguyen et des leaders de la Santé explorent des thèmes comme l'IA, les déserts médicaux et l'accès aux médicaments. L'émission dévoile tendances, innovations et solutions.</desc>
     <category lang="en">News</category>
   </programme>
-  <programme start="20261210060000 +0000" stop="20261211060000 +0000" channel="Divider.custom">
-    <title lang="en">Category divider</title>
-    <desc lang="en">This row only separates channel groups in the list. It is not a channel and has no programmes.</desc>
-    <category lang="en">Other</category>
+  <programme start="20261219060000 +0000" stop="20261219063000 +0000" channel="BSmartTV.fr">
+    <title lang="fr">Smart Job</title>
+    <desc lang="fr">Une émission de solutions animée par Thomas Hugues. Chaque jour, des témoignages d'entrepreneurs et d'experts autour de la transition écologique, et des enjeux RSE. Smart Impact, le magazine de l'économie responsable et durable.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219063000 +0000" stop="20261219064500 +0000" channel="BSmartTV.fr">
+    <title lang="fr">Art et marché</title>
+    <desc lang="fr">Art et Marché vous emmène toutes les semaines à la rencontre des acteurs du marché de l'art. Tendances, fiscalité, règlementation... quinze minutes pour comprendre comment développer son patrimoine artistique.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219064500 +0000" stop="20261219070000 +0000" channel="BSmartTV.fr">
+    <title lang="fr">Smart Tech</title>
+    <desc lang="fr">Le magazine quotidien de l'innovation présenté par Delphine Sabattier. De la recherche médicale à l'éducation en passant par la cybersécurité, la mobilité ou encore la finance, tout ce qu'il faut savoir pour rester à la pointe des innovations numériques et mieux comprendre le monde de demain. Du lundi au vendredi à 12h et 19h.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219070000 +0000" stop="20261219073000 +0000" channel="BSmartTV.fr">
+    <title lang="fr">Face à Thomas Hugues</title>
+    <desc lang="fr">Face à Thomas Hugues, c'est le rendez-vous des décideurs qui font l'économie d'aujourd'hui et de demain. Chaque semaine, Thomas Hugues recevra un dirigeant pour décrypter son actualité, sa stratégie, les défis de son secteur et dévoiler les perspectives de son entreprise. Un entretien qui va droit au but.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219073000 +0000" stop="20261219080000 +0000" channel="BSmartTV.fr">
+    <title lang="fr">Santé future</title>
+    <desc lang="fr">La santé a de l'avenir. Chaque mois, pendant une heure, Alix Nguyen et des leaders de la Santé explorent des thèmes comme l'IA, les déserts médicaux et l'accès aux médicaments. L'émission dévoile tendances, innovations et solutions.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219080000 +0000" stop="20261219083000 +0000" channel="BSmartTV.fr">
+    <title lang="fr">Smart Politique</title>
+    <desc lang="fr">Thomas Hugues reçoit un dirigeant politique pour une demi-heure d'échange exigeant sur les programmes économiques, en cette année d'élection présidentielle qui engage l'avenir des entreprises françaises.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219083000 +0000" stop="20261219090000 +0000" channel="BSmartTV.fr">
+    <title lang="fr">Smart éco</title>
+    <desc lang="fr">Smart ECO l'émission phare de B SMART dédiée à l'actualité économique. Croissance, rachat, levée de fonds, innovation, expansion ou transformation : l'émission met chaque jour en perspective les faits économiques marquants pour éclairer les décideurs.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219090000 +0000" stop="20261219091500 +0000" channel="BSmartTV.fr">
+    <title lang="fr">Art et marché</title>
+    <desc lang="fr">Art et Marché vous emmène toutes les semaines à la rencontre des acteurs du marché de l'art. Tendances, fiscalité, règlementation... quinze minutes pour comprendre comment développer son patrimoine artistique.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219091500 +0000" stop="20261219094500 +0000" channel="BSmartTV.fr">
+    <title lang="fr">Smart Women</title>
+    <desc lang="fr">L'émission qui donne le pouvoir aux femmes Découvrez des personnalités qui incarnent ou accompagnent l'accomplissement professionnel des femmes. Que ce soit dans les réseaux, les collectifs ou au sein des entreprises, les initiatives se multiplient pour faire émerger des rôles-modèles et donner aux femmes leur juste place dans le monde du travail.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219094500 +0000" stop="20261219101500 +0000" channel="BSmartTV.fr">
+    <title lang="fr">Private equity exchange</title>
+    <desc lang="fr">Le Private Equity Exchange (PEX) est le seul grand rendez-vous annuel de l'industrie du Capital Investissement qui réunit à la fois investisseurs en capital, investisseurs institutionnels, professionnels de la gestion de patrimoine, dirigeants d'entreprises et entrepreneurs, et tous leurs conseils.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219101500 +0000" stop="20261219111500 +0000" channel="BSmartTV.fr">
+    <title lang="fr">Lex inside</title>
+    <desc lang="fr">L'émission qui donne du sens à l'actualité juridique Chaque semaine, Lex Inside, animé par Arnaud Dumourier, analyse l'actualité juridique avec des experts. A travers des interviews et des analyses, l'émission décrypte les évolutions législatives et jurisprudentielles, offrant une perspective unique sur le droit.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219111500 +0000" stop="20261219113000 +0000" channel="BSmartTV.fr">
+    <title lang="fr">Art et marché</title>
+    <desc lang="fr">Art et Marché vous emmène toutes les semaines à la rencontre des acteurs du marché de l'art. Tendances, fiscalité, règlementation... quinze minutes pour comprendre comment développer son patrimoine artistique.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219113000 +0000" stop="20261219120000 +0000" channel="BSmartTV.fr">
+    <title lang="fr">Face à Thomas Hugues</title>
+    <desc lang="fr">Face à Thomas Hugues, c'est le rendez-vous des décideurs qui font l'économie d'aujourd'hui et de demain. Chaque semaine, Thomas Hugues recevra un dirigeant pour décrypter son actualité, sa stratégie, les défis de son secteur et dévoiler les perspectives de son entreprise. Un entretien qui va droit au but.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219120000 +0000" stop="20261219124500 +0000" channel="BSmartTV.fr">
+    <title lang="fr">Smart Space</title>
+    <desc lang="fr">Une plongée dans l'univers du secteur spatial Toutes les semaines, embarquez pour 28min dédiées à l'Espace. Un rendez-vous pour suivre toute l'actualité d'un secteur en pleine mutation, avec Cécilia Severi et ses invités. Découvertes scientifiques, nouveaux acteurs, partenariats économiques et nouveaux horizons technologiques sont au programme de SMART SPACE.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219124500 +0000" stop="20261219133000 +0000" channel="BSmartTV.fr">
+    <title lang="fr">Art de vivre</title>
+    <desc lang="fr">Quelle sera votre prochaine aventure culturelle ? Chaque mois, embarquez avec nos invités et chroniqueurs pour une heure d'immersion au cœur du luxe, la littérature et l'art de vivre. Tendances et inspirations… découvrez de nouvelles manières de vivre la culture.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219133000 +0000" stop="20261219140000 +0000" channel="BSmartTV.fr">
+    <title lang="fr">Santé future</title>
+    <desc lang="fr">La santé a de l'avenir. Chaque mois, pendant une heure, Alix Nguyen et des leaders de la Santé explorent des thèmes comme l'IA, les déserts médicaux et l'accès aux médicaments. L'émission dévoile tendances, innovations et solutions.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219140000 +0000" stop="20261219143000 +0000" channel="BSmartTV.fr">
+    <title lang="fr">Smart patrimoine</title>
+    <desc lang="fr">Le rendez-vous de vos finances personnelles Trente minutes pour mieux comprendre comment faire fructifier vos placements. Immobilier, fiscalité du patrimoine, ISR, cryptomonnaies, marché de l'art : les meilleurs spécialistes répondent à vos interrogations.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219143000 +0000" stop="20261219144500 +0000" channel="BSmartTV.fr">
+    <title lang="fr">Art et marché</title>
+    <desc lang="fr">Art et Marché vous emmène toutes les semaines à la rencontre des acteurs du marché de l'art. Tendances, fiscalité, règlementation... quinze minutes pour comprendre comment développer son patrimoine artistique.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219144500 +0000" stop="20261219151500 +0000" channel="BSmartTV.fr">
+    <title lang="fr">Private equity exchange</title>
+    <desc lang="fr">Le Private Equity Exchange (PEX) est le seul grand rendez-vous annuel de l'industrie du Capital Investissement qui réunit à la fois investisseurs en capital, investisseurs institutionnels, professionnels de la gestion de patrimoine, dirigeants d'entreprises et entrepreneurs, et tous leurs conseils.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219151500 +0000" stop="20261219154500 +0000" channel="BSmartTV.fr">
+    <title lang="fr">Smart éco</title>
+    <desc lang="fr">Smart ECO l'émission phare de B SMART dédiée à l'actualité économique. Croissance, rachat, levée de fonds, innovation, expansion ou transformation : l'émission met chaque jour en perspective les faits économiques marquants pour éclairer les décideurs.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219154500 +0000" stop="20261219161500 +0000" channel="BSmartTV.fr">
+    <title lang="fr">Smart Women</title>
+    <desc lang="fr">L'émission qui donne le pouvoir aux femmes Découvrez des personnalités qui incarnent ou accompagnent l'accomplissement professionnel des femmes. Que ce soit dans les réseaux, les collectifs ou au sein des entreprises, les initiatives se multiplient pour faire émerger des rôles-modèles et donner aux femmes leur juste place dans le monde du travail.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219161500 +0000" stop="20261219164500 +0000" channel="BSmartTV.fr">
+    <title lang="fr">Smart Job</title>
+    <desc lang="fr">Une émission de solutions animée par Thomas Hugues. Chaque jour, des témoignages d'entrepreneurs et d'experts autour de la transition écologique, et des enjeux RSE. Smart Impact, le magazine de l'économie responsable et durable.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219164500 +0000" stop="20261219174500 +0000" channel="BSmartTV.fr">
+    <title lang="fr">Lex inside</title>
+    <desc lang="fr">L'émission qui donne du sens à l'actualité juridique Chaque semaine, Lex Inside, animé par Arnaud Dumourier, analyse l'actualité juridique avec des experts. A travers des interviews et des analyses, l'émission décrypte les évolutions législatives et jurisprudentielles, offrant une perspective unique sur le droit.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219174500 +0000" stop="20261219181500 +0000" channel="BSmartTV.fr">
+    <title lang="fr">Smart Politique</title>
+    <desc lang="fr">Thomas Hugues reçoit un dirigeant politique pour une demi-heure d'échange exigeant sur les programmes économiques, en cette année d'élection présidentielle qui engage l'avenir des entreprises françaises.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219181500 +0000" stop="20261219183000 +0000" channel="BSmartTV.fr">
+    <title lang="fr">Art et marché</title>
+    <desc lang="fr">Art et Marché vous emmène toutes les semaines à la rencontre des acteurs du marché de l'art. Tendances, fiscalité, règlementation... quinze minutes pour comprendre comment développer son patrimoine artistique.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219183000 +0000" stop="20261219190000 +0000" channel="BSmartTV.fr">
+    <title lang="fr">Smart Women</title>
+    <desc lang="fr">L'émission qui donne le pouvoir aux femmes Découvrez des personnalités qui incarnent ou accompagnent l'accomplissement professionnel des femmes. Que ce soit dans les réseaux, les collectifs ou au sein des entreprises, les initiatives se multiplient pour faire émerger des rôles-modèles et donner aux femmes leur juste place dans le monde du travail.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219190000 +0000" stop="20261219193000 +0000" channel="BSmartTV.fr">
+    <title lang="fr">Smart éco</title>
+    <desc lang="fr">Smart ECO l'émission phare de B SMART dédiée à l'actualité économique. Croissance, rachat, levée de fonds, innovation, expansion ou transformation : l'émission met chaque jour en perspective les faits économiques marquants pour éclairer les décideurs.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219193000 +0000" stop="20261219200000 +0000" channel="BSmartTV.fr">
+    <title lang="fr">Face à Thomas Hugues</title>
+    <desc lang="fr">Face à Thomas Hugues, c'est le rendez-vous des décideurs qui font l'économie d'aujourd'hui et de demain. Chaque semaine, Thomas Hugues recevra un dirigeant pour décrypter son actualité, sa stratégie, les défis de son secteur et dévoiler les perspectives de son entreprise. Un entretien qui va droit au but.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219200000 +0000" stop="20261219204500 +0000" channel="BSmartTV.fr">
+    <title lang="fr">Smart Space</title>
+    <desc lang="fr">Une plongée dans l'univers du secteur spatial Toutes les semaines, embarquez pour 28min dédiées à l'Espace. Un rendez-vous pour suivre toute l'actualité d'un secteur en pleine mutation, avec Cécilia Severi et ses invités. Découvertes scientifiques, nouveaux acteurs, partenariats économiques et nouveaux horizons technologiques sont au programme de SMART SPACE.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219204500 +0000" stop="20261219213000 +0000" channel="BSmartTV.fr">
+    <title lang="fr">Art de vivre</title>
+    <desc lang="fr">Quelle sera votre prochaine aventure culturelle ? Chaque mois, embarquez avec nos invités et chroniqueurs pour une heure d'immersion au cœur du luxe, la littérature et l'art de vivre. Tendances et inspirations… découvrez de nouvelles manières de vivre la culture.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219213000 +0000" stop="20261219223000 +0000" channel="BSmartTV.fr">
+    <title lang="fr">Lex inside</title>
+    <desc lang="fr">L'émission qui donne du sens à l'actualité juridique Chaque semaine, Lex Inside, animé par Arnaud Dumourier, analyse l'actualité juridique avec des experts. A travers des interviews et des analyses, l'émission décrypte les évolutions législatives et jurisprudentielles, offrant une perspective unique sur le droit.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219223000 +0000" stop="20261219230000 +0000" channel="BSmartTV.fr">
+    <title lang="fr">Smart éco</title>
+    <desc lang="fr">Smart ECO l'émission phare de B SMART dédiée à l'actualité économique. Croissance, rachat, levée de fonds, innovation, expansion ou transformation : l'émission met chaque jour en perspective les faits économiques marquants pour éclairer les décideurs.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219230000 +0000" stop="20261219233000 +0000" channel="BSmartTV.fr">
+    <title lang="fr">Smart patrimoine</title>
+    <desc lang="fr">Le rendez-vous de vos finances personnelles Trente minutes pour mieux comprendre comment faire fructifier vos placements. Immobilier, fiscalité du patrimoine, ISR, cryptomonnaies, marché de l'art : les meilleurs spécialistes répondent à vos interrogations.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219233000 +0000" stop="20261220000000 +0000" channel="BSmartTV.fr">
+    <title lang="fr">Smart Impact</title>
+    <desc lang="fr">L'émission qui donne du sens à l'actualité juridique Chaque semaine, Lex Inside, animé par Arnaud Dumourier, analyse l'actualité juridique avec des experts. À travers des interviews et des analyses, l'émission décrypte les évolutions législatives et jurisprudentielles, offrant une perspective unique sur le droit.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261220000000 +0000" stop="20261220003000 +0000" channel="BSmartTV.fr">
+    <title lang="fr">Smart Job</title>
+    <desc lang="fr">Le premier programme court dédié à la transformation digitale de l'industrie La gestion des données est un enjeu crucial au cœur de la transformation digitale du secteur industriel. Rencontre avec des industriels qui ont accompli cette transformation : témoignages, décryptages et analyses, pour mieux comprendre les enjeux de cette transition inédite.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261220003000 +0000" stop="20261220010000 +0000" channel="BSmartTV.fr">
+    <title lang="fr">Smart Politique</title>
+    <desc lang="fr">Thomas Hugues reçoit un dirigeant politique pour une demi-heure d'échange exigeant sur les programmes économiques, en cette année d'élection présidentielle qui engage l'avenir des entreprises françaises.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261220010000 +0000" stop="20261220013000 +0000" channel="BSmartTV.fr">
+    <title lang="fr">Smart éco</title>
+    <desc lang="fr">Smart ECO l'émission phare de B SMART dédiée à l'actualité économique. Croissance, rachat, levée de fonds, innovation, expansion ou transformation : l'émission met chaque jour en perspective les faits économiques marquants pour éclairer les décideurs.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261220013000 +0000" stop="20261220020000 +0000" channel="BSmartTV.fr">
+    <title lang="fr">Smart Women</title>
+    <desc lang="fr">L'émission qui donne le pouvoir aux femmes Découvrez des personnalités qui incarnent ou accompagnent l'accomplissement professionnel des femmes. Que ce soit dans les réseaux, les collectifs ou au sein des entreprises, les initiatives se multiplient pour faire émerger des rôles-modèles et donner aux femmes leur juste place dans le monde du travail.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261220020000 +0000" stop="20261220023000 +0000" channel="BSmartTV.fr">
+    <title lang="fr">Face à Thomas Hugues</title>
+    <desc lang="fr">Face à Thomas Hugues, c'est le rendez-vous des décideurs qui font l'économie d'aujourd'hui et de demain. Chaque semaine, Thomas Hugues recevra un dirigeant pour décrypter son actualité, sa stratégie, les défis de son secteur et dévoiler les perspectives de son entreprise. Un entretien qui va droit au but.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261220023000 +0000" stop="20261220030000 +0000" channel="BSmartTV.fr">
+    <title lang="fr">Smart patrimoine</title>
+    <desc lang="fr">Le rendez-vous de vos finances personnelles Trente minutes pour mieux comprendre comment faire fructifier vos placements. Immobilier, fiscalité du patrimoine, ISR, cryptomonnaies, marché de l'art : les meilleurs spécialistes répondent à vos interrogations.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261220030000 +0000" stop="20261220034500 +0000" channel="BSmartTV.fr">
+    <title lang="fr">Smart Space</title>
+    <desc lang="fr">Une plongée dans l'univers du secteur spatial Toutes les semaines, embarquez pour 28min dédiées à l'Espace. Un rendez-vous pour suivre toute l'actualité d'un secteur en pleine mutation, avec Cécilia Severi et ses invités. Découvertes scientifiques, nouveaux acteurs, partenariats économiques et nouveaux horizons technologiques sont au programme de SMART SPACE.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261220034500 +0000" stop="20261220043000 +0000" channel="BSmartTV.fr">
+    <title lang="fr">Art de vivre</title>
+    <desc lang="fr">Quelle sera votre prochaine aventure culturelle ? Chaque mois, embarquez avec nos invités et chroniqueurs pour une heure d'immersion au cœur du luxe, la littérature et l'art de vivre. Tendances et inspirations… découvrez de nouvelles manières de vivre la culture.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261220043000 +0000" stop="20261220050000 +0000" channel="BSmartTV.fr">
+    <title lang="fr">Smart Politique</title>
+    <desc lang="fr">Thomas Hugues reçoit un dirigeant politique pour une demi-heure d'échange exigeant sur les programmes économiques, en cette année d'élection présidentielle qui engage l'avenir des entreprises françaises.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261220050000 +0000" stop="20261220053000 +0000" channel="BSmartTV.fr">
+    <title lang="fr">Smart éco</title>
+    <desc lang="fr">Smart ECO l'émission phare de B SMART dédiée à l'actualité économique. Croissance, rachat, levée de fonds, innovation, expansion ou transformation : l'émission met chaque jour en perspective les faits économiques marquants pour éclairer les décideurs.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261220053000 +0000" stop="20261220060000 +0000" channel="BSmartTV.fr">
+    <title lang="fr">Smart Women</title>
+    <desc lang="fr">L'émission qui donne le pouvoir aux femmes Découvrez des personnalités qui incarnent ou accompagnent l'accomplissement professionnel des femmes. Que ce soit dans les réseaux, les collectifs ou au sein des entreprises, les initiatives se multiplient pour faire émerger des rôles-modèles et donner aux femmes leur juste place dans le monde du travail.</desc>
+    <category lang="en">News</category>
   </programme>
   <programme start="20261211060000 +0000" stop="20261212060000 +0000" channel="Divider.custom">
     <title lang="en">Category divider</title>
@@ -10461,125 +11144,10 @@
     <desc lang="en">This row only separates channel groups in the list. It is not a channel and has no programmes.</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261210060000 +0000" stop="20261210070000 +0000" channel="KissKissTV.custom">
-    <title lang="en">Music Videos</title>
-    <desc lang="en">Italian and international music videos.</desc>
-    <category lang="en">Music</category>
-  </programme>
-  <programme start="20261210070000 +0000" stop="20261210080000 +0000" channel="KissKissTV.custom">
-    <title lang="en">Music Videos</title>
-    <desc lang="en">Italian and international music videos.</desc>
-    <category lang="en">Music</category>
-  </programme>
-  <programme start="20261210080000 +0000" stop="20261210090000 +0000" channel="KissKissTV.custom">
-    <title lang="en">Music Videos</title>
-    <desc lang="en">Italian and international music videos.</desc>
-    <category lang="en">Music</category>
-  </programme>
-  <programme start="20261210090000 +0000" stop="20261210100000 +0000" channel="KissKissTV.custom">
-    <title lang="en">Music Videos</title>
-    <desc lang="en">Italian and international music videos.</desc>
-    <category lang="en">Music</category>
-  </programme>
-  <programme start="20261210100000 +0000" stop="20261210110000 +0000" channel="KissKissTV.custom">
-    <title lang="en">Music Videos</title>
-    <desc lang="en">Italian and international music videos.</desc>
-    <category lang="en">Music</category>
-  </programme>
-  <programme start="20261210110000 +0000" stop="20261210120000 +0000" channel="KissKissTV.custom">
-    <title lang="en">Music Videos</title>
-    <desc lang="en">Italian and international music videos.</desc>
-    <category lang="en">Music</category>
-  </programme>
-  <programme start="20261210120000 +0000" stop="20261210130000 +0000" channel="KissKissTV.custom">
-    <title lang="en">Music Videos</title>
-    <desc lang="en">Italian and international music videos.</desc>
-    <category lang="en">Music</category>
-  </programme>
-  <programme start="20261210130000 +0000" stop="20261210140000 +0000" channel="KissKissTV.custom">
-    <title lang="en">Music Videos</title>
-    <desc lang="en">Italian and international music videos.</desc>
-    <category lang="en">Music</category>
-  </programme>
-  <programme start="20261210140000 +0000" stop="20261210150000 +0000" channel="KissKissTV.custom">
-    <title lang="en">Music Videos</title>
-    <desc lang="en">Italian and international music videos.</desc>
-    <category lang="en">Music</category>
-  </programme>
-  <programme start="20261210150000 +0000" stop="20261210160000 +0000" channel="KissKissTV.custom">
-    <title lang="en">Music Videos</title>
-    <desc lang="en">Italian and international music videos.</desc>
-    <category lang="en">Music</category>
-  </programme>
-  <programme start="20261210160000 +0000" stop="20261210170000 +0000" channel="KissKissTV.custom">
-    <title lang="en">Music Videos</title>
-    <desc lang="en">Italian and international music videos.</desc>
-    <category lang="en">Music</category>
-  </programme>
-  <programme start="20261210170000 +0000" stop="20261210180000 +0000" channel="KissKissTV.custom">
-    <title lang="en">Music Videos</title>
-    <desc lang="en">Italian and international music videos.</desc>
-    <category lang="en">Music</category>
-  </programme>
-  <programme start="20261210180000 +0000" stop="20261210190000 +0000" channel="KissKissTV.custom">
-    <title lang="en">Music Videos</title>
-    <desc lang="en">Italian and international music videos.</desc>
-    <category lang="en">Music</category>
-  </programme>
-  <programme start="20261210190000 +0000" stop="20261210200000 +0000" channel="KissKissTV.custom">
-    <title lang="en">Music Videos</title>
-    <desc lang="en">Italian and international music videos.</desc>
-    <category lang="en">Music</category>
-  </programme>
-  <programme start="20261210200000 +0000" stop="20261210210000 +0000" channel="KissKissTV.custom">
-    <title lang="en">Music Videos</title>
-    <desc lang="en">Italian and international music videos.</desc>
-    <category lang="en">Music</category>
-  </programme>
-  <programme start="20261210210000 +0000" stop="20261210220000 +0000" channel="KissKissTV.custom">
-    <title lang="en">Music Videos</title>
-    <desc lang="en">Italian and international music videos.</desc>
-    <category lang="en">Music</category>
-  </programme>
-  <programme start="20261210220000 +0000" stop="20261210230000 +0000" channel="KissKissTV.custom">
-    <title lang="en">Music Videos</title>
-    <desc lang="en">Italian and international music videos.</desc>
-    <category lang="en">Music</category>
-  </programme>
-  <programme start="20261210230000 +0000" stop="20261211000000 +0000" channel="KissKissTV.custom">
-    <title lang="en">Music Videos</title>
-    <desc lang="en">Italian and international music videos.</desc>
-    <category lang="en">Music</category>
-  </programme>
-  <programme start="20261211000000 +0000" stop="20261211010000 +0000" channel="KissKissTV.custom">
-    <title lang="en">Music Videos</title>
-    <desc lang="en">Italian and international music videos.</desc>
-    <category lang="en">Music</category>
-  </programme>
-  <programme start="20261211010000 +0000" stop="20261211020000 +0000" channel="KissKissTV.custom">
-    <title lang="en">Music Videos</title>
-    <desc lang="en">Italian and international music videos.</desc>
-    <category lang="en">Music</category>
-  </programme>
-  <programme start="20261211020000 +0000" stop="20261211030000 +0000" channel="KissKissTV.custom">
-    <title lang="en">Music Videos</title>
-    <desc lang="en">Italian and international music videos.</desc>
-    <category lang="en">Music</category>
-  </programme>
-  <programme start="20261211030000 +0000" stop="20261211040000 +0000" channel="KissKissTV.custom">
-    <title lang="en">Music Videos</title>
-    <desc lang="en">Italian and international music videos.</desc>
-    <category lang="en">Music</category>
-  </programme>
-  <programme start="20261211040000 +0000" stop="20261211050000 +0000" channel="KissKissTV.custom">
-    <title lang="en">Music Videos</title>
-    <desc lang="en">Italian and international music videos.</desc>
-    <category lang="en">Music</category>
-  </programme>
-  <programme start="20261211050000 +0000" stop="20261211060000 +0000" channel="KissKissTV.custom">
-    <title lang="en">Music Videos</title>
-    <desc lang="en">Italian and international music videos.</desc>
-    <category lang="en">Music</category>
+  <programme start="20261219060000 +0000" stop="20261220060000 +0000" channel="Divider.custom">
+    <title lang="en">Category divider</title>
+    <desc lang="en">This row only separates channel groups in the list. It is not a channel and has no programmes.</desc>
+    <category lang="en">Other</category>
   </programme>
   <programme start="20261211060000 +0000" stop="20261211070000 +0000" channel="KissKissTV.custom">
     <title lang="en">Music Videos</title>
@@ -11541,20 +12109,125 @@
     <desc lang="en">Italian and international music videos.</desc>
     <category lang="en">Music</category>
   </programme>
-  <programme start="20261210060000 +0000" stop="20261210170000 +0000" channel="AlexJonesNetwork.custom">
-    <title lang="en">The Alex Jones Network</title>
-    <desc lang="en">Rebroadcasts and news reports between the live shows.</desc>
-    <category lang="en">News</category>
+  <programme start="20261219060000 +0000" stop="20261219070000 +0000" channel="KissKissTV.custom">
+    <title lang="en">Music Videos</title>
+    <desc lang="en">Italian and international music videos.</desc>
+    <category lang="en">Music</category>
   </programme>
-  <programme start="20261210170000 +0000" stop="20261210210000 +0000" channel="AlexJonesNetwork.custom">
-    <title lang="en">The Alex Jones Show</title>
-    <desc lang="en">Live, weekdays 11 AM to 3 PM Central.</desc>
-    <category lang="en">News</category>
+  <programme start="20261219070000 +0000" stop="20261219080000 +0000" channel="KissKissTV.custom">
+    <title lang="en">Music Videos</title>
+    <desc lang="en">Italian and international music videos.</desc>
+    <category lang="en">Music</category>
   </programme>
-  <programme start="20261210210000 +0000" stop="20261211060000 +0000" channel="AlexJonesNetwork.custom">
-    <title lang="en">The Alex Jones Network</title>
-    <desc lang="en">Rebroadcasts and news reports between the live shows.</desc>
-    <category lang="en">News</category>
+  <programme start="20261219080000 +0000" stop="20261219090000 +0000" channel="KissKissTV.custom">
+    <title lang="en">Music Videos</title>
+    <desc lang="en">Italian and international music videos.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261219090000 +0000" stop="20261219100000 +0000" channel="KissKissTV.custom">
+    <title lang="en">Music Videos</title>
+    <desc lang="en">Italian and international music videos.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261219100000 +0000" stop="20261219110000 +0000" channel="KissKissTV.custom">
+    <title lang="en">Music Videos</title>
+    <desc lang="en">Italian and international music videos.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261219110000 +0000" stop="20261219120000 +0000" channel="KissKissTV.custom">
+    <title lang="en">Music Videos</title>
+    <desc lang="en">Italian and international music videos.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261219120000 +0000" stop="20261219130000 +0000" channel="KissKissTV.custom">
+    <title lang="en">Music Videos</title>
+    <desc lang="en">Italian and international music videos.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261219130000 +0000" stop="20261219140000 +0000" channel="KissKissTV.custom">
+    <title lang="en">Music Videos</title>
+    <desc lang="en">Italian and international music videos.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261219140000 +0000" stop="20261219150000 +0000" channel="KissKissTV.custom">
+    <title lang="en">Music Videos</title>
+    <desc lang="en">Italian and international music videos.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261219150000 +0000" stop="20261219160000 +0000" channel="KissKissTV.custom">
+    <title lang="en">Music Videos</title>
+    <desc lang="en">Italian and international music videos.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261219160000 +0000" stop="20261219170000 +0000" channel="KissKissTV.custom">
+    <title lang="en">Music Videos</title>
+    <desc lang="en">Italian and international music videos.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261219170000 +0000" stop="20261219180000 +0000" channel="KissKissTV.custom">
+    <title lang="en">Music Videos</title>
+    <desc lang="en">Italian and international music videos.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261219180000 +0000" stop="20261219190000 +0000" channel="KissKissTV.custom">
+    <title lang="en">Music Videos</title>
+    <desc lang="en">Italian and international music videos.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261219190000 +0000" stop="20261219200000 +0000" channel="KissKissTV.custom">
+    <title lang="en">Music Videos</title>
+    <desc lang="en">Italian and international music videos.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261219200000 +0000" stop="20261219210000 +0000" channel="KissKissTV.custom">
+    <title lang="en">Music Videos</title>
+    <desc lang="en">Italian and international music videos.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261219210000 +0000" stop="20261219220000 +0000" channel="KissKissTV.custom">
+    <title lang="en">Music Videos</title>
+    <desc lang="en">Italian and international music videos.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261219220000 +0000" stop="20261219230000 +0000" channel="KissKissTV.custom">
+    <title lang="en">Music Videos</title>
+    <desc lang="en">Italian and international music videos.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261219230000 +0000" stop="20261220000000 +0000" channel="KissKissTV.custom">
+    <title lang="en">Music Videos</title>
+    <desc lang="en">Italian and international music videos.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261220000000 +0000" stop="20261220010000 +0000" channel="KissKissTV.custom">
+    <title lang="en">Music Videos</title>
+    <desc lang="en">Italian and international music videos.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261220010000 +0000" stop="20261220020000 +0000" channel="KissKissTV.custom">
+    <title lang="en">Music Videos</title>
+    <desc lang="en">Italian and international music videos.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261220020000 +0000" stop="20261220030000 +0000" channel="KissKissTV.custom">
+    <title lang="en">Music Videos</title>
+    <desc lang="en">Italian and international music videos.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261220030000 +0000" stop="20261220040000 +0000" channel="KissKissTV.custom">
+    <title lang="en">Music Videos</title>
+    <desc lang="en">Italian and international music videos.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261220040000 +0000" stop="20261220050000 +0000" channel="KissKissTV.custom">
+    <title lang="en">Music Videos</title>
+    <desc lang="en">Italian and international music videos.</desc>
+    <category lang="en">Music</category>
+  </programme>
+  <programme start="20261220050000 +0000" stop="20261220060000 +0000" channel="KissKissTV.custom">
+    <title lang="en">Music Videos</title>
+    <desc lang="en">Italian and international music videos.</desc>
+    <category lang="en">Music</category>
   </programme>
   <programme start="20261211060000 +0000" stop="20261211170000 +0000" channel="AlexJonesNetwork.custom">
     <title lang="en">The Alex Jones Network</title>
@@ -11666,69 +12339,9 @@
     <desc lang="en">Rebroadcasts and news reports between the live shows.</desc>
     <category lang="en">News</category>
   </programme>
-  <programme start="20261210060000 +0000" stop="20261210070000 +0000" channel="SalemNewsChannel.custom">
-    <title lang="en">The Larry Elder Show</title>
-    <desc lang="en">Weekdays 5 PM Central; repeat.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261210070000 +0000" stop="20261210080000 +0000" channel="SalemNewsChannel.custom">
-    <title lang="en">The Alex Marlow Show</title>
-    <desc lang="en">Weekdays 6 PM Central; repeat.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261210080000 +0000" stop="20261210110000 +0000" channel="SalemNewsChannel.custom">
-    <title lang="en">The Scott Jennings Show</title>
-    <desc lang="en">Weekdays 11 AM to 2 PM Central; repeat.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261210110000 +0000" stop="20261210140000 +0000" channel="SalemNewsChannel.custom">
-    <title lang="en">O'Connor &amp; Company</title>
-    <desc lang="en">Larry O'Connor, weekday mornings.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261210140000 +0000" stop="20261210150000 +0000" channel="SalemNewsChannel.custom">
-    <title lang="en">The Mike Gallagher Show</title>
-    <desc lang="en">Weekdays 8 AM Central.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261210150000 +0000" stop="20261210170000 +0000" channel="SalemNewsChannel.custom">
-    <title lang="en">Sekulow</title>
-    <desc lang="en">Jay Sekulow, weekdays 9 to 11 AM Central.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261210170000 +0000" stop="20261210200000 +0000" channel="SalemNewsChannel.custom">
-    <title lang="en">The Scott Jennings Show</title>
-    <desc lang="en">Weekdays 11 AM to 2 PM Central.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261210200000 +0000" stop="20261210230000 +0000" channel="SalemNewsChannel.custom">
-    <title lang="en">The Hugh Hewitt Show</title>
-    <desc lang="en">Weekdays 2 to 5 PM Central.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261210230000 +0000" stop="20261211000000 +0000" channel="SalemNewsChannel.custom">
-    <title lang="en">The Larry Elder Show</title>
-    <desc lang="en">Weekdays 5 PM Central.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211000000 +0000" stop="20261211003000 +0000" channel="SalemNewsChannel.custom">
-    <title lang="en">The Alex Marlow Show</title>
-    <desc lang="en">Weekdays 6 PM Central.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211003000 +0000" stop="20261211010000 +0000" channel="SalemNewsChannel.custom">
-    <title lang="en">The Right View With Lara Trump</title>
-    <desc lang="en">Weekdays 6:30 PM Central.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211010000 +0000" stop="20261211030000 +0000" channel="SalemNewsChannel.custom">
-    <title lang="en">O'Connor Tonight</title>
-    <desc lang="en">Weekdays 7 to 9 PM Central.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211030000 +0000" stop="20261211060000 +0000" channel="SalemNewsChannel.custom">
-    <title lang="en">The Scott Jennings Show</title>
-    <desc lang="en">Weekdays 11 AM to 2 PM Central; repeat.</desc>
+  <programme start="20261219060000 +0000" stop="20261220060000 +0000" channel="AlexJonesNetwork.custom">
+    <title lang="en">The Alex Jones Network</title>
+    <desc lang="en">Rebroadcasts and news reports between the live shows.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261211060000 +0000" stop="20261211070000 +0000" channel="SalemNewsChannel.custom">
@@ -12136,47 +12749,20 @@
     <desc lang="en">Weekdays 11 AM to 2 PM Central; repeat.</desc>
     <category lang="en">News</category>
   </programme>
-  <programme start="20261210230500 +0000" stop="20261211010500 +0000" channel="Nove.custom">
-    <title lang="it">Comedy Match</title>
-    <sub-title lang="it">St.4 Ep.5</sub-title>
-    <desc lang="it">St.4 Ep.5 - Alcuni comedians si sfidano a colpi di risate!</desc>
-    <category lang="en">Entertainment</category>
+  <programme start="20261219060000 +0000" stop="20261219070000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Larry Elder Show</title>
+    <desc lang="en">Weekdays 5 PM Central; repeat.</desc>
+    <category lang="en">News</category>
   </programme>
-  <programme start="20261211010500 +0000" stop="20261211030000 +0000" channel="Nove.custom">
-    <title lang="it">Nudi e crudi</title>
-    <sub-title lang="it">Paure</sub-title>
-    <desc lang="it">Paure - Quattro survivalisti, che si erano ritirati, tornano in Sud Africa.</desc>
-    <category lang="en">Entertainment</category>
+  <programme start="20261219070000 +0000" stop="20261219080000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">The Alex Marlow Show</title>
+    <desc lang="en">Weekdays 6 PM Central; repeat.</desc>
+    <category lang="en">News</category>
   </programme>
-  <programme start="20261211030000 +0000" stop="20261211035000 +0000" channel="Nove.custom">
-    <title lang="it">Nudi e crudi</title>
-    <sub-title lang="it">St.9 Ep.12</sub-title>
-    <desc lang="it">St.9 Ep.12 - Due sconosciuti devono sopravvivere in un luogo ostile.</desc>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20261211035000 +0000" stop="20261211041500 +0000" channel="Nove.custom">
-    <title lang="it">Appuntamenti da incubo</title>
-    <sub-title lang="it">L'uomo sbagliato</sub-title>
-    <desc lang="it">L'uomo sbagliato - Dopo un matrimonio finito male, Catherine entra nel mondo degli appuntamenti on line per trovare la sua anima gemella. Ma incontrera' l'uomo sbagliato che le dara' una crudele lezione.</desc>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20261211041500 +0000" stop="20261211043500 +0000" channel="Nove.custom">
-    <title lang="it">Appuntamenti da incubo</title>
-    <sub-title lang="it">Notte oscura</sub-title>
-    <desc lang="it">Notte oscura - Jansen ha perso la testa per Jon, affascinante veterano della Marina. Ma un uomo con un piano folle trasforma un appuntamento speciale in una spaventosa tragedia.</desc>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20261211043500 +0000" stop="20261211050000 +0000" channel="Nove.custom">
-    <title lang="it">Appuntamenti da incubo</title>
-    <sub-title lang="it">Un incubo affascinante</sub-title>
-    <desc lang="it">Un incubo affascinante - Una mamma alle prese con il divorzio si concede una notte in citta' con un nuovo uomo. Riuscira' a sfuggirgli quando lui iniziera' a comportarsi in modo strano?</desc>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20261211050000 +0000" stop="20261211060000 +0000" channel="Nove.custom">
-    <title lang="it">Il delitto della porta accanto</title>
-    <sub-title lang="it">Inganno mortale</sub-title>
-    <desc lang="it">Inganno mortale - Statesboro, Georgia. Una diciannovenne viene trovata morta nel suo appartamento al college, strangolata col filo del suo laptop. La polizia sa di dover far presto a capire chi sia il killer.</desc>
-    <category lang="en">Entertainment</category>
+  <programme start="20261219080000 +0000" stop="20261220060000 +0000" channel="SalemNewsChannel.custom">
+    <title lang="en">Salem News Channel</title>
+    <desc lang="en">Weekend and overnight programming.</desc>
+    <category lang="en">News</category>
   </programme>
   <programme start="20261211060000 +0000" stop="20261211063000 +0000" channel="Nove.custom">
     <title lang="it">Alta infedelta'</title>
@@ -12700,34 +13286,6 @@
     <desc lang="it">Malta - Francesco Panella scopre i migliori ristoranti italiani all'estero.</desc>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20261211004000 +0000" stop="20261211013000 +0000" channel="RaiPremium.custom">
-    <title lang="it">Il commissario Rex</title>
-    <sub-title lang="it">Piccoli fuggiaschi</sub-title>
-    <desc lang="it">Un uomo della vigilanza viene sorpreso dal capo a bere. Così lo manda a casa, dove Kathy, la figlia, e la moglie lo aspettavano per festeggiare il suo compleanno. Becker, il capo-famiglia, ormai schiavo dell'alcool, picchia la moglie perché quest'ultima, per il suo bene, aveva buttato via birra e vodka. Un uomo della vigilanza viene sorpreso dal capo a bere. Così lo manda a casa, dove Kathy, la figlia, e la moglie lo aspettavano per festeggiare il suo compleanno. Becker, il capo-famiglia, ormai schiavo dell'alcool, picchia la moglie perché quest'ultima, per il suo bene, aveva buttato via birra e vodka.</desc>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20261211013000 +0000" stop="20261211032500 +0000" channel="RaiPremium.custom">
-    <title lang="it">Storie italiane</title>
-    <sub-title lang="it">Puntata del 10/12/2026</sub-title>
-    <desc lang="it">Eleonora Daniele conduce il programma dedicato ai temi di stretta attualità e ai principali casi di cronaca. In studio storie e protagonisti che raccontano in prima persona le loro esperienze. Eleonora Daniele conduce il programma dedicato ai temi di stretta attualità e ai principali casi di cronaca. In studio storie e protagonisti che raccontano in prima persona le loro esperienze.</desc>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20261211032500 +0000" stop="20261211040000 +0000" channel="RaiPremium.custom">
-    <title lang="it">Zoom</title>
-    <sub-title lang="it">La satira in TV: Quelli che scherzano</sub-title>
-    <desc lang="it">Sei puntate su sei argomenti e come sono stati trattati nei programmi Rai: dal cibo ai quiz, dalla satira ai libri passando per la musica e la Tv che prende in giro se stessa. Sei puntate su sei argomenti e come sono stati trattati nei programmi Rai: dal cibo ai quiz, dalla satira ai libri passando per la musica e la Tv che prende in giro se stessa.</desc>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20261211040000 +0000" stop="20261211043000 +0000" channel="RaiPremium.custom">
-    <title lang="it">Sottocasa</title>
-    <desc lang="it">Una piazza di un quartiere cittadino è il luogo dove si intrecciano le vite e gli "affari" di quattro famiglie. Una piazza di un quartiere cittadino è il luogo dove si intrecciano le vite e gli \"affari\" di quattro famiglie.</desc>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20261211043000 +0000" stop="20261211050000 +0000" channel="RaiPremium.custom">
-    <title lang="it">Sottocasa</title>
-    <desc lang="it">Una piazza di un quartiere cittadino è il luogo dove si intrecciano le vite e gli "affari" di quattro famiglie. Una piazza di un quartiere cittadino è il luogo dove si intrecciano le vite e gli \"affari\" di quattro famiglie.</desc>
-    <category lang="en">Entertainment</category>
-  </programme>
   <programme start="20261211050000 +0000" stop="20261211063000 +0000" channel="RaiPremium.custom">
     <title lang="it">Terapia d'urgenza</title>
     <sub-title lang="it">Morire d'amore</sub-title>
@@ -13188,74 +13746,6 @@
   <programme start="20261214202000 +0000" stop="20261214215000 +0000" channel="RaiPremium.custom">
     <title lang="it">Natale ai Caraibi</title>
     <desc lang="it">Rachel, abbandonata all'altare, decide di non rinunciare alla luna di miele ai Caraibi. Con le sue due damigelle, trasforma una vacanza nata male in un'avventura all'insegna dell'amore e della scoperta.</desc>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20261210231000 +0000" stop="20261210231500 +0000" channel="RaiStoria.custom">
-    <title lang="it">RaiNews</title>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20261210231500 +0000" stop="20261210233500 +0000" channel="RaiStoria.custom">
-    <title lang="it">Il giorno e la storia</title>
-    <sub-title lang="it">11 dicembre 2026</sub-title>
-    <desc lang="it">Persone, eventi e ricorrenze dell'11 dicembre 2026. Persone, eventi e ricorrenze dell'11 dicembre 2026.</desc>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20261210233500 +0000" stop="20261211001000 +0000" channel="RaiStoria.custom">
-    <title lang="it">Passato e Presente</title>
-    <sub-title lang="it">I capi e la folla</sub-title>
-    <desc lang="it">Nell'Ottocento si diceva "sono i capi che fanno la Storia". Nel Novecento, al contrario, si disse che a farla erano le masse. Per secoli la memoria è appartenuta solo ai re, ai ministri, agli imperatori. I loro nomi sono stati impressi sui libri, sul marmo dei monumenti, sui colori dei dipinti. Dei sudditi e dei popoli sono restate poche tracce. Un'umanità indistinta, privata dell'identità. Un destino scritto nell'etimologia stessa delle parole: folla, dal latino fullare, pigiare l'uva o pressare un tessuto; massa, che, letteralmente, significa pasta. Materia informe che i leader hanno da sempre plasmato a proprio piacimento, ergendosi a eroi solitari capaci di mutare il corso degli eventi. Ma le rivoluzioni americana e francese hanno spezzato quest'equilibrio: le masse hanno fatto irruzione nella scena politica e hanno preteso di esserne protagoniste. Da allora i capi, per governare, devono avere il loro consenso. Alcuni lo useranno per demolire la democrazia, altri per difenderla e consolidarne le istituzioni. Governanti e governati. Capi e folle. Un corpo a corpo incessante che continua ancor oggi a decidere la Storia. Un percorso avvincente che indaga il rapporto dei capi e le masse. In studio con Paolo Mieli, il prof. Emilio Gentile. Nell'Ottocento si diceva \"sono i capi che fanno la Storia\". Nel Novecento, al contrario, si disse che a farla erano le masse. Per secoli la memoria è appartenuta solo ai re, ai ministri, agli imperatori. I loro nomi sono stati impressi sui libri, sul marmo dei monumenti, sui colori dei dipinti. Dei sudditi e dei popoli sono restate poche tracce. Un'umanità indistinta, privata dell'identità. Un destino scritto nell'etimologia stessa delle parole: folla, dal latino fullare, pigiare l'uva o pressare un tessuto; massa, che, letteralmente, significa pasta. Materia informe che i leader hanno da sempre plasmato a proprio piacimento, ergendosi a eroi solitari capaci di mutare il corso degli eventi. Ma le rivoluzioni americana e francese hanno spezzato quest'equilibrio: le masse hanno fatto irruzione nella scena politica e hanno preteso di esserne protagoniste. Da allora i capi, per governare, devono avere il loro consenso. Alcuni lo useranno per demolire la democrazia, altri per difenderla e consolidarne le istituzioni. Governanti e governati. Capi e folle. Un corpo a corpo incessante che continua ancor oggi a decidere la Storia. Un percorso avvincente che indaga il rapporto dei capi e le masse. In studio con Paolo Mieli, il prof. Emilio Gentile.</desc>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20261211001000 +0000" stop="20261211004500 +0000" channel="RaiStoria.custom">
-    <title lang="it">Sguardi in camera</title>
-    <desc lang="it">Narrata da Milena Vukotic, Sguardi in camera è una serie documentaria che racconta la storia italiana attraverso immagini ed emozioni, mostrandoci piccoli spaccati di grandi storie del cinema in formato ridotto. È il racconto di speranze e delusioni, di utopie e disincanti, filmata da sorprendenti narratori: gli italiani con la macchina da presa, spesso inconsapevoli protagonisti e testimoni del loro tempo. Questa serie di racconti è frutto di un'esperienza collettiva e corale di chi ha guardato la realtà attraverso gli obiettivi delle cineprese amatoriali: sguardi nei quali ritrovare in primo piano o sullo sfondo momenti e aspetti cruciali della storia del nostro Paese. Negli anni Sessanta, le cineprese seguono un paese proiettato vero il futuro: migrazioni, vacanze e nuove autostrade. Ma il benessere nasconde inquietudini, tragedie e costi ambientali. I giovani filmano la contestazione, le ragazze viaggiano da sole e glia artisti sperimentano. Fino all'allunaggio del 1969: con il super 8, il cinema diventa più accessibile e si apre a nuovi sogni di libertà.</desc>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20261211004500 +0000" stop="20261211011500 +0000" channel="RaiStoria.custom">
-    <title lang="it">Radix</title>
-    <sub-title lang="it">Sorrento, la città che canta - 25/09/2026</sub-title>
-    <desc lang="it">Edoardo Sylos Labini racconta l'identità musicale di Sorrento attraverso due grandi parolieri e compositori della canzone napoletana: Aniello Califano, autore di "'O surdato 'nnammurato", e Salve D'Esposito, autore di "Anema e core" e maestro di Ennio Morricone, Armando Trovajoli e Sofia Loren. Edoardo Sylos Labini racconta l'identità musicale di Sorrento attraverso due grandi parolieri e compositori della canzone napoletana: Aniello Califano, autore di \"'O surdato 'nnammurato\.</desc>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20261211011500 +0000" stop="20261211021500 +0000" channel="RaiStoria.custom">
-    <title lang="it">Festa barocca</title>
-    <sub-title lang="it">Impero barocco</sub-title>
-    <desc lang="it">Il grande patrimonio di uno stile e di un'epoca in una serie in sei puntate, con la consulenza artistica di Paolo Portoghesi e Luca Quattrocchi. Premio della Critica televisiva Italiana (1983). Il grande patrimonio di uno stile e di un'epoca in una serie in sei puntate, con la consulenza artistica di Paolo Portoghesi e Luca Quattrocchi. Premio della Critica televisiva Italiana (1983).</desc>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20261211021500 +0000" stop="20261211031000 +0000" channel="RaiStoria.custom">
-    <title lang="it">1919-1922. Cento anni dopo</title>
-    <sub-title lang="it">Il raid Roma-Tokyo</sub-title>
-    <desc lang="it">A cento anni di distanza una panoramica degli eventi più significativi del quadriennio 1919- 1922, raccontati con gli occhi dei nostri avi, attraverso diari e memorie fotografiche private, storie personali che si fondono con la Storia d'Italia. In questa puntata la micidiale febbre spagnola, l'invisibile nemico che nella primavera 1918, nel corso del quarto anno della Prima Guerra Mondiale, provocò mezzo miliardo di contagi e circa 50 milioni di vittime, propagandosi rapidamente dalle trincee alla popolazione civile. Ancora oggi, ad un secolo di distanza, non è chiaro come e dove il virus della Spagnola abbia avuto origine. A cento anni di distanza una panoramica degli eventi più significativi del quadriennio 1919- 1922, raccontati con gli occhi dei nostri avi, attraverso diari e memorie fotografiche private, storie personali che si fondono con la Storia d'Italia. In questa puntata la micidiale febbre spagnola, l'invisibile nemico che nella primavera 1918, nel corso del quarto anno della Prima Guerra Mondiale, provocò mezzo miliardo di contagi e circa 50 milioni di vittime, propagandosi rapidamente dalle trincee alla popolazione civile. Ancora oggi, ad un secolo di distanza, non è chiaro come e dove il virus della Spagnola abbia avuto origine...</desc>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20261211031000 +0000" stop="20261211032000 +0000" channel="RaiStoria.custom">
-    <title lang="it">Come eravamo - Giovani</title>
-    <desc lang="it">Giovani, moda, canzoni e cronaca negli Sessanta, quando gli italiani abbandonano le piazze e ricercano 'l'evasione.</desc>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20261211032000 +0000" stop="20261211034500 +0000" channel="RaiStoria.custom">
-    <title lang="it">W la Storia</title>
-    <sub-title lang="it">Scrivere</sub-title>
-    <desc lang="it">Tablet, smartphone e computer hanno trasformato il nostro modo di scrivere e comunicare. In questa puntata di Viva la Storia le curiosità dei ragazzi dei tre scuole italiane, ci accompagneranno in un fantastico viaggio alla scoperta della storia della scrittura. Dalla scrittura cuneiforme ai geroglifici, dall'invenzione della stampa al misterioso mondo della crittografia, in un affascinante percorso nel bisogno più antico dell'uomo: lasciare traccia del proprio passaggio sulla Terra. Tablet, smartphone e computer hanno trasformato il nostro modo di scrivere e comunicare. In questa puntata di Viva la Storia le curiosità dei ragazzi dei tre scuole italiane, ci accompagneranno in un fantastico viaggio alla scoperta della storia della scrittura. Dalla scrittura cuneiforme ai geroglifici, dall'invenzione della stampa al misterioso mondo della crittografia, in un affascinante percorso nel bisogno più antico dell'uomo: lasciare traccia del proprio passaggio sulla Terra.</desc>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20261211034500 +0000" stop="20261211044000 +0000" channel="RaiStoria.custom">
-    <title lang="it">Automobili</title>
-    <sub-title lang="it">Puntata del 22/02/1977</sub-title>
-    <desc lang="it">Dalla apre la puntata rievocando l'epica "Mille Miglia" del 1947, poi presenta il brano "L'ingorgo" accompagnato dai disegni del fumettista Bonvi. Il secondo ospite è Antonello Venditti, che invita Lucio a Torino per un suo concerto. La conclusione è affidata alla canzone "Anidride solforosa. Dalla apre la puntata rievocando l'epica \"Mille Miglia\" del 1947, poi presenta il brano \"L'ingorgo\" accompagnato dai disegni del fumettista Bonvi. Il secondo ospite è Antonello Venditti, che invita Lucio a Torino per un suo concerto. La conclusione è affidata alla canzone \"Anidride solforosa\".</desc>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20261211044000 +0000" stop="20261211050000 +0000" channel="RaiStoria.custom">
-    <title lang="it">Il giorno e la storia</title>
-    <sub-title lang="it">11 dicembre 2026</sub-title>
-    <desc lang="it">Persone, eventi e ricorrenze dell'11 dicembre 2026. Persone, eventi e ricorrenze dell'11 dicembre 2026.</desc>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20261211050000 +0000" stop="20261211054000 +0000" channel="RaiStoria.custom">
-    <title lang="it">Passato e Presente</title>
-    <sub-title lang="it">I capi e la folla</sub-title>
-    <desc lang="it">Nell'Ottocento si diceva "sono i capi che fanno la Storia". Nel Novecento, al contrario, si disse che a farla erano le masse. Per secoli la memoria è appartenuta solo ai re, ai ministri, agli imperatori. I loro nomi sono stati impressi sui libri, sul marmo dei monumenti, sui colori dei dipinti. Dei sudditi e dei popoli sono restate poche tracce. Un'umanità indistinta, privata dell'identità. Un destino scritto nell'etimologia stessa delle parole: folla, dal latino fullare, pigiare l'uva o pressare un tessuto; massa, che, letteralmente, significa pasta. Materia informe che i leader hanno da sempre plasmato a proprio piacimento, ergendosi a eroi solitari capaci di mutare il corso degli eventi. Ma le rivoluzioni americana e francese hanno spezzato quest'equilibrio: le masse hanno fatto irruzione nella scena politica e hanno preteso di esserne protagoniste. Da allora i capi, per governare, devono avere il loro consenso. Alcuni lo useranno per demolire la democrazia, altri per difenderla e consolidarne le istituzioni. Governanti e governati. Capi e folle. Un corpo a corpo incessante che continua ancor oggi a decidere la Storia. Un percorso avvincente che indaga il rapporto dei capi e le masse. In studio con Paolo Mieli, il prof. Emilio Gentile. Nell'Ottocento si diceva \"sono i capi che fanno la Storia\". Nel Novecento, al contrario, si disse che a farla erano le masse. Per secoli la memoria è appartenuta solo ai re, ai ministri, agli imperatori. I loro nomi sono stati impressi sui libri, sul marmo dei monumenti, sui colori dei dipinti. Dei sudditi e dei popoli sono restate poche tracce. Un'umanità indistinta, privata dell'identità. Un destino scritto nell'etimologia stessa delle parole: folla, dal latino fullare, pigiare l'uva o pressare un tessuto; massa, che, letteralmente, significa pasta. Materia informe che i leader hanno da sempre plasmato a proprio piacimento, ergendosi a eroi solitari capaci di mutare il corso degli eventi. Ma le rivoluzioni americana e francese hanno spezzato quest'equilibrio: le masse hanno fatto irruzione nella scena politica e hanno preteso di esserne protagoniste. Da allora i capi, per governare, devono avere il loro consenso. Alcuni lo useranno per demolire la democrazia, altri per difenderla e consolidarne le istituzioni. Governanti e governati. Capi e folle. Un corpo a corpo incessante che continua ancor oggi a decidere la Storia. Un percorso avvincente che indaga il rapporto dei capi e le masse. In studio con Paolo Mieli, il prof. Emilio Gentile.</desc>
     <category lang="en">Entertainment</category>
   </programme>
   <programme start="20261211054000 +0000" stop="20261211062000 +0000" channel="RaiStoria.custom">
@@ -14062,21 +14552,6 @@
     <sub-title lang="it">La ferrovia sotterranea</sub-title>
     <desc lang="it">La Ferrovia sotterranea di Colson Whitehead racconta la violenza dell'America schiavista, il coraggio di chi cercava la libertà e la solidarietà di chi rischiava tutto per aiutarlo. Un'opera che intreccia storia e invenzione per restituire voce a vite dimenticate.</desc>
     <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20261211050000 +0000" stop="20261211052500 +0000" channel="Sky.TG24.it">
-    <title lang="it">TG24 Pagine</title>
-    <desc lang="it">I quotidiani italiani e stranieri, i siti e i social nella rassegna di Sky TG24. Disponibile anche sul sito e su tutte le piattaforme.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211052500 +0000" stop="20261211053000 +0000" channel="Sky.TG24.it">
-    <title lang="it">TG24 Preview</title>
-    <desc lang="it">TG24 Preview.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211053000 +0000" stop="20261211060000 +0000" channel="Sky.TG24.it">
-    <title lang="it">TG24 Buongiorno</title>
-    <desc lang="it">Le notizie in primo piano, dall'Italia e dal mondo. Approfondimenti, giornali, web, meteo, traffico: tutto live.</desc>
-    <category lang="en">News</category>
   </programme>
   <programme start="20261211060000 +0000" stop="20261211062000 +0000" channel="Sky.TG24.it">
     <title lang="it">TG24 Buongiorno</title>
@@ -15986,69 +16461,6 @@
     <desc lang="it">Il Tg della finanza - Notize e avvenimenti di giornata analizzati con ospiti in studio.</desc>
     <category lang="en">News</category>
   </programme>
-  <programme start="20261210231500 +0000" stop="20261211003800 +0000" channel="Rai2.custom">
-    <title lang="it">Prigioniero della mia libertà</title>
-    <desc lang="it">Alejandro Torres, giovane architetto, vede la sua vita andare in pezzi quando viene coinvolto in un complotto che lo porta a perdere tutto. Determinato a scoprire la verità, intraprende un percorso di riscatto tra tradimenti, segreti e vecchi legami riemersi dal passato. Alejandro Torres, giovane architetto, vede la sua vita andare in pezzi quando viene coinvolto in un complotto che lo porta a perdere tutto. Determinato a scoprire la verità, intraprende un percorso di riscatto tra tradimenti, segreti e vecchi legami riemersi dal passato.</desc>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20261211003800 +0000" stop="20261211004500 +0000" channel="Rai2.custom">
-    <title lang="it">Meteo 2</title>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20261211004500 +0000" stop="20261211010000 +0000" channel="Rai2.custom">
-    <title lang="it">Skam Italia</title>
-    <sub-title lang="it">Perché mi hai fatto una cosa del genere</sub-title>
-    <desc lang="it">Eva vuole a tutti i costi parlare con Martino e gli manda continui messaggi ai quali però lui non risponde. Decide così di presentarsi sotto casa sua, ma quando citofona a rispondere è Giovanni. Nonostante quello che è successo tra loro, il ragazzo decide di scendere per spiegarle la situazione. Eva vuole a tutti i costi parlare con Martino e gli manda continui messaggi ai quali però lui non risponde. Decide così di presentarsi sotto casa sua, ma quando citofona a rispondere è Giovanni. Nonostante quello che è successo tra loro, il ragazzo decide di scendere per spiegarle la situazione.</desc>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20261211010000 +0000" stop="20261211013000 +0000" channel="Rai2.custom">
-    <title lang="it">Skam Italia</title>
-    <sub-title lang="it">Una scelta stupida</sub-title>
-    <desc lang="it">Eleonora e Eva sono in cortile quando vengono raggiunte prima dai ragazzi del teatro, che le invitano al saggio di fine anno, e poi da Edoardo; ancora una volta Eleonora si prende gioco del ragazzo, sbagliando appositamente il suo nome. Eleonora e Eva sono in cortile quando vengono raggiunte prima dai ragazzi del teatro, che le invitano al saggio di fine anno, e poi da Edoardo; ancora una volta Eleonora si prende gioco del ragazzo, sbagliando appositamente il suo nome.</desc>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20261211013000 +0000" stop="20261211020500 +0000" channel="Rai2.custom">
-    <title lang="it">Skam Italia</title>
-    <sub-title lang="it">Non ti ho mai visto</sub-title>
-    <desc lang="it">L'episodio si apre con tre racconti riguardanti il tema dell'omosessualità e la non accettazione che si può riscontrare in determinati casi da parte della società. È il compleanno di Federica, che decide di organizzare una festa a casa sua. La serata sembra andare nel migliore dei modi, eccetto per Silvia, invidiosa della bellezza di alcune ragazze. L'episodio si apre con tre racconti riguardanti il tema dell'omosessualità e la non accettazione che si può riscontrare in determinati casi da parte della società. È il compleanno di Federica, che decide di organizzare una festa a casa sua. La serata sembra andare nel migliore dei modi, eccetto per Silvia, invidiosa della bellezza di alcune ragazze.</desc>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20261211020500 +0000" stop="20261211025000 +0000" channel="Rai2.custom">
-    <title lang="it">Rex</title>
-    <sub-title lang="it">Il pettirosso fantasma</sub-title>
-    <desc lang="it">La squadra omicidi indaga sulla morte di Matteo, un graffitaro esperto di parkour caduto dal terrazzo di una palazzina, e scopre che ha visto un famoso giornalista accettare dei soldi per non rivelare le proprie scoperte. La squadra omicidi indaga sulla morte di Matteo, un graffitaro esperto di parkour caduto dal terrazzo di una palazzina, e scopre che ha visto un famoso giornalista accettare dei soldi per non rivelare le proprie scoperte.</desc>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20261211025000 +0000" stop="20261211030000 +0000" channel="Rai2.custom">
-    <title lang="it">Zio Gianni</title>
-    <sub-title lang="it">Il sosia</sub-title>
-    <desc lang="it">I coinquilini di Zio Gianni hanno chiamato il muratore per rimediare al danno causato al soffitto dall'esplosione della caffettiera. Appena arrivato, Gianni lo scambia per il famoso attore Claudio Amendola. I coinquilini di Zio Gianni hanno chiamato il muratore per rimediare al danno causato al soffitto dall'esplosione della caffettiera. Appena arrivato, Gianni lo scambia per il famoso attore Claudio Amendola.</desc>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20261211030000 +0000" stop="20261211031000 +0000" channel="Rai2.custom">
-    <title lang="it">Zio Gianni</title>
-    <sub-title lang="it">Fulvio e il malocchio</sub-title>
-    <desc lang="it">Zio Gianni, appena scopre che Fulvio dovrà sostenere un esame, istintivamente gli rivolge degli auguri in previsione di un ottimo risultato, ma Fulvio, molto superstizioso. Zio Gianni, appena scopre che Fulvio dovrà sostenere un esame, istintivamente gli rivolge degli auguri in previsione di un ottimo risultato, ma Fulvio, molto superstizioso.</desc>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20261211031000 +0000" stop="20261211032000 +0000" channel="Rai2.custom">
-    <title lang="it">Impazienti</title>
-    <sub-title lang="it">Il grande primario - Il terzo incomodo - Rincorsa - Sogni</sub-title>
-    <desc lang="it">Un nuovo arrivo in stanza scombussola gli equilibri. Un nuovo arrivo in stanza scombussola gli equilibri.</desc>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20261211032000 +0000" stop="20261211041000 +0000" channel="Rai2.custom">
-    <title lang="it">Medici in corsia</title>
-    <sub-title lang="it">Rinascere</sub-title>
-    <desc lang="it">Ben Ahlbeck e Julia Berger devono affrontare una prova difficile, quando in clinica viene portato un paziente gravemente ferito, privo di sensi, ma con la carta d'identità nel portafoglio. Ben Ahlbeck e Julia Berger devono affrontare una prova difficile, quando in clinica viene portato un paziente gravemente ferito, privo di sensi, ma con la carta d'identità nel portafoglio.</desc>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20261211041000 +0000" stop="20261211050000 +0000" channel="Rai2.custom">
-    <title lang="it">La Grande Vallata</title>
-    <sub-title lang="it">Tre squaw in pericolo</sub-title>
-    <desc lang="it">Victoria, con l'aiuto di Simon Carter, cerca di proteggere tre indiane Yaqui da spietati cacciatori senza scrupoli che mirano al loro scalpo. Episodio 62. Victoria, con l'aiuto di Simon Carter, cerca di proteggere tre indiane Yaqui da spietati cacciatori senza scrupoli che mirano al loro scalpo. Episodio 62.</desc>
-    <category lang="en">Entertainment</category>
-  </programme>
   <programme start="20261211050000 +0000" stop="20261211060500 +0000" channel="Rai2.custom">
     <title lang="it">Radio2 Social Club</title>
     <sub-title lang="it">Puntata del 10/12/2026</sub-title>
@@ -16719,47 +17131,6 @@
     <desc lang="it">Dopo la separazione, Anna e Russ continuano a occuparsi dell'amato cane Merv, che sembra soffrire per la fine della loro storia. Per aiutarlo, partono per una vacanza in Florida. Tra spiagge, ricordi e sentimenti mai del tutto spenti, il viaggio riserva più di una sorpresa. Disponibile anche in lingua originale.</desc>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20261211010700 +0000" stop="20261211010900 +0000" channel="Rai5.custom">
-    <title lang="it">RaiNews</title>
-    <desc lang="it">Cronaca, politica, economia, cultura, spettacolo e sport dall'Italia e dal mondo. I fatti del giorno in tre minuti a cura di Rai News, il canale all news della Rai.. - 2026 ITA. NOTIZIARIO - Cronaca, politica, economia, cultura, spettacolo e sport dall'Italia e dal mondo. I fatti del giorno in tre minuti a cura di Rai News, il canale all news della Rai.. -  2026 ITA.</desc>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20261211010900 +0000" stop="20261211020200 +0000" channel="Rai5.custom">
-    <title lang="it">Overland</title>
-    <sub-title lang="it">Galapagos: il più incredibile esperimento della natura - 03/09/2024</sub-title>
-    <desc lang="it">Veniamo catapultati nell'incredibile biodiversità delle Isole Galapagos, un arcipelago noto per la sua straordinaria fauna e flora uniche al mondo. Tantissime sono le domande a cui Filippo cerca di dare risposta osservando con i propri occhi "il più incredibile esperimento che la natura abbia mai compiuto". Supportato da guide locali e biologi marini, Filippo esplora l'arcipelago dalle sue viscere, percorrendo tunnel scavati dalla lava, alle vette dei suoi vulcani, fino alle profondità marine che lo circondano. Un ambiente naturale affascinante da ogni punto di vista. Veniamo catapultati nell'incredibile biodiversità delle Isole Galapagos, un arcipelago noto per la sua straordinaria fauna e flora uniche al mondo. Tantissime sono le domande a cui Filippo cerca di dare risposta osservando con i propri occhi \"il più incredibile esperimento che la natura abbia mai compiuto\". Supportato da guide locali e biologi marini, Filippo esplora l'arcipelago dalle sue viscere, percorrendo tunnel scavati dalla lava, alle vette dei suoi vulcani, fino alle profondità marine che lo circondano. Un ambiente naturale affascinante da ogni punto di vista.</desc>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20261211020200 +0000" stop="20261211030100 +0000" channel="Rai5.custom">
-    <title lang="it">Ordine e Disordine</title>
-    <sub-title lang="it">L'energia</sub-title>
-    <desc lang="it">Il fisico Jim Al-Khalili rivela come l'umanità ha scoperto le regole che guidano l'universo e ha padroneggiato i due concetti più importanti dell'era moderna: l'energia e l'informazione. L'energia è vitale per tutti noi, ma cos'è esattamente l'energia? Nel tentativo di rispondere a questa domanda, Al-Khalili indaga. Il fisico Jim Al-Khalili rivela come l'umanità ha scoperto le regole che guidano l'universo e ha padroneggiato i due concetti più importanti dell'era moderna: l'energia e l'informazione. L'energia è vitale per tutti noi, ma cos'è esattamente l'energia? Nel tentativo di rispondere a questa domanda, Al-Khalili indaga.</desc>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20261211030100 +0000" stop="20261211034200 +0000" channel="Rai5.custom">
-    <title lang="it">Arabesque</title>
-    <sub-title lang="it">Arabesque Lo Schiaccianoci - Teatro dell'Opera di Roma</sub-title>
-    <desc lang="it">Al Teatro Nazionale di Roma, Lo Schiaccianoci di Tchajkovskij torna in scena nella coreografia di Paul Chalmer, affidato agli allievi della Scuola di Danza del Teatro dell'Opera di Roma. Arabesque entra nel lavoro quotidiano dei giovani danzatori e racconta il momento in cui lo studio, la disciplina e gli anni di ... - 2026 ITA. Al Teatro Nazionale di Roma, Lo Schiaccianoci di Tchajkovskij torna in scena nella coreografia di Paul Chalmer, affidato agli allievi della Scuola di Danza del Teatro dell'Opera di Roma. Arabesque entra nel lavoro quotidiano dei giovani danzatori e racconta il momento in cui lo studio, la disciplina e gli anni di formazione si trasformano in spettacolo. Un grande titolo del repertorio classico diventa così anche il racconto di una nuova generazione che si prepara a entrare nel mondo professionale.</desc>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20261211034200 +0000" stop="20261211040000 +0000" channel="Rai5.custom">
-    <title lang="it">Geo</title>
-    <sub-title lang="it">Gli chef di Varsavia</sub-title>
-    <desc lang="it">Ci sono dei giovani chef che stanno riscoprendo la tradizione gastronomica della cucina nobiliare polacca per orientarsi verso l'utilizzo di cibi sottaceto e di cibi fermentati. Siamo a Varsavia, dove nacque Chopin ed ogni angolo lo ricorda. Una tra le città europee più colpite dall'invasione nazista e in seguito dall'oppressione del comunismo, Varsavia oggi guarda al futuro. Entriamo in una delle migliori cioccolaterie per approfondire la filiera dei prodotti e le storie delle famiglie impegnate a mantenere le loro piccole aziende. Ci sono dei giovani chef che stanno riscoprendo la tradizione gastronomica della cucina nobiliare polacca per orientarsi verso l'utilizzo di cibi sottaceto e di cibi fermentati.  Siamo a Varsavia, dove nacque Chopin ed ogni angolo lo ricorda. Una tra le città europee più colpite dall'invasione nazista e in seguito dall'oppressione del comunismo, Varsavia oggi guarda al futuro. Entriamo in una delle migliori cioccolaterie per approfondire la filiera dei prodotti e le storie delle famiglie impegnate a mantenere le loro piccole aziende.</desc>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20261211040000 +0000" stop="20261211050000 +0000" channel="Rai5.custom">
-    <title lang="it">La caccia (Doc)</title>
-    <sub-title lang="it">Giocare a nascondino</sub-title>
-    <desc lang="it">In questa puntata seguiremo i vari predatori mentre cacciano nella foresta, un mondo tridimensionale denso e confuso, in cui il fatto stesso di individuare la preda è un'attività logorante. Il premio per chi vince a questo gioco è di enorme valore. Le foreste coprono un terzo della superficie terrestre, e nascosta al loro interno si trova oltre la metà delle specie terrestri.</desc>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20261211050000 +0000" stop="20261211060000 +0000" channel="Rai5.custom">
-    <title lang="it">Ordine e Disordine</title>
-    <sub-title lang="it">L'energia</sub-title>
-    <desc lang="it">Il fisico Jim Al-Khalili rivela come l'umanità ha scoperto le regole che guidano l'universo e ha padroneggiato i due concetti più importanti dell'era moderna: l'energia e l'informazione. L'energia è vitale per tutti noi, ma cos'è esattamente l'energia? Nel tentativo di rispondere a questa domanda, Al-Khalili indaga. Il fisico Jim Al-Khalili rivela come l'umanità ha scoperto le regole che guidano l'universo e ha padroneggiato i due concetti più importanti dell'era moderna: l'energia e l'informazione. L'energia è vitale per tutti noi, ma cos'è esattamente l'energia? Nel tentativo di rispondere a questa domanda, Al-Khalili indaga.</desc>
-    <category lang="en">Entertainment</category>
-  </programme>
   <programme start="20261211060000 +0000" stop="20261211063600 +0000" channel="Rai5.custom">
     <title lang="it">Un giorno per</title>
     <sub-title lang="it">La biodiversità</sub-title>
@@ -17344,21 +17715,6 @@
     <desc lang="it">Un viaggio visivo attraverso la storia dell'universo e della Terra, dalle origini delle stelle alla comparsa dell'umanità. Tra immagini spettacolari e musica evocativa, il film esplora la forza della natura, l'evoluzione della vita e il legame profondo tra l'uomo e il cosmo.</desc>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20261211001000 +0000" stop="20261211001500 +0000" channel="RaiMovie.custom">
-    <title lang="it">Appuntamento al cinema</title>
-    <desc lang="it">RUBRICA - Rubrica per la promozione della cultura cinematografica in Italia.. - 2026 ITA. RUBRICA - Rubrica per la promozione della cultura cinematografica in Italia.. -  2026 ITA.</desc>
-    <category lang="en">Movie</category>
-  </programme>
-  <programme start="20261211001500 +0000" stop="20261211013500 +0000" channel="RaiMovie.custom">
-    <title lang="it">Stai lontana da me</title>
-    <desc lang="it">Jacopo è un terapista di coppia ma la sua vita sentimentale è a pezzi: ogni volta che prova ad avvicinarsi ad una donna la sorte si accanisce contro di lei. Quando incontra Sara, quella che sembra finalmente la donna giusta, il copione si ripete inevitabilmente. Jacopo è un terapista di coppia ma la sua vita sentimentale è a pezzi: ogni volta che prova ad avvicinarsi ad una donna la sorte si accanisce contro di lei. Quando incontra Sara, quella che sembra finalmente la donna giusta, il copione si ripete inevitabilmente.</desc>
-    <category lang="en">Movie</category>
-  </programme>
-  <programme start="20261211013500 +0000" stop="20261211040000 +0000" channel="RaiMovie.custom">
-    <title lang="it">Le crociate - Kingdom Of Heaven</title>
-    <desc lang="it">Nel 1158, il maniscalco Baliano ha perso la moglie e la fede. Quando il crociato Goffredo di Ibelin gli rivela di essere suo padre, decide di seguirlo in Oriente. Tra guerre, intrighi e ideali, intraprende un viaggio che cambierà per sempre il suo destino. Disponibile anche in lingua originale. Nel 1158, il maniscalco Baliano ha perso la moglie e la fede. Quando il crociato Goffredo di Ibelin gli rivela di essere suo padre, decide di seguirlo in Oriente. Tra guerre, intrighi e ideali, intraprende un viaggio che cambierà per sempre il suo destino. Disponibile anche in lingua originale.</desc>
-    <category lang="en">Movie</category>
-  </programme>
   <programme start="20261211040000 +0000" stop="20261211060500 +0000" channel="RaiMovie.custom">
     <title lang="it">I compagni</title>
     <desc lang="it">A Torino all'inizio del secolo gli operai di una fabbrica sono in urto con i padroni. Ci vuole uno sciopero ad oltranza. Per organizzarlo arriva da Roma il socialista professor Sinigaglia, ma lo sciopero è spento nel sangue. Ma intanto i lavoratori hanno imparato a battersi per i loro diritti. A Torino all'inizio del secolo gli operai di una fabbrica sono in urto con i padroni. Ci vuole uno sciopero ad oltranza. Per organizzarlo arriva da Roma il socialista professor Sinigaglia, ma lo sciopero è spento nel sangue. Ma intanto i lavoratori hanno imparato a battersi per i loro diritti.</desc>
@@ -17602,11 +17958,6 @@
   <programme start="20261214201000 +0000" stop="20261214215000 +0000" channel="RaiMovie.custom">
     <title lang="it">Stella di fuoco</title>
     <desc lang="it">Texas, 1878. Una guerra tra coloni e Kiowa travolge la famiglia Burton. Pacer, il fratellastro Clint, i genitori Sam e Neddy e Rosa restano divisi tra due mondi in un dramma di vendetta e lealtà. Disponibile anche in lingua originale.</desc>
-    <category lang="en">Movie</category>
-  </programme>
-  <programme start="20261211050000 +0000" stop="20261211052000 +0000" channel="SkyCinemaComedy.custom">
-    <title lang="it">Speciale - I delitti del Barlume - Le nuove storie</title>
-    <desc lang="it">Una giornata sul set con il cast tra prove, risate, aneddoti e retroscena che raccontano il mondo del Barlume e i nuovi misteri da risolvere.</desc>
     <category lang="en">Movie</category>
   </programme>
   <programme start="20261211052000 +0000" stop="20261211070000 +0000" channel="SkyCinemaComedy.custom">
