@@ -136,13 +136,22 @@ COPIES = [
       # Sky Cinema Collection added Dec 12, 2026: same problem (afternoon and overnight holes in the premium listing).
       ("Sky.Cinema.Collection.it", "SkyCinemaCollection.custom",
        ["Sky Cinema Collection (Italy)", "IT| SKY CINEMA COLLECTION HD"], "Movie", "it")]),
-    # Movieitaly Channel added Dec 11, 2026: a free Plex channel (Italian films, English titles). The only
-    # other listing found had one programme, so the TV showed "No information". Plex's own
-    # schedule, as published in Matt Huisman's public Plex guide (about a day ahead, refreshed several times a
-    # day). Plex lists the same schedule under several region ids; the first one is used.
-    ("https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Plex/all.xml.gz",
-     [("5e20b730f2f8d5003d739db7-65d90ec99c7a6da8c3ce57eb", "MovieItaly.custom",
-       ["Movieitaly Channel", "Movieitaly Channel (Plex)"], "Movie", "it")]),
+]
+
+# Channels built from more than one public guide, in order of trust. The first source that lists a time wins; a
+# later source only adds programmes for times the earlier ones leave empty, so one source going stale or short
+# never empties the channel. Holes left between real programmes get a plain labelled block.
+# (guide id, names, category, language, [(source url, source channel id)], (hole title, hole description)).
+# Movieitaly Channel (a free Plex channel: Italian films, English titles), added Dec 11, 2026 from Matt Huisman's
+# Plex guide alone. That file carries one day at a time and ends in the early afternoon US Central, so the TV
+# went back to "No information" every afternoon (seen Dec 12). Since Dec 12, 2026 the first source is
+# epgshare01's Plex file: the same Plex schedule, minute for minute, about 3 days ahead, with descriptions.
+MERGED = [
+    ("MovieItaly.custom", ["Movieitaly Channel", "Movieitaly Channel (Plex)"], "Movie", "it",
+     [("https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz", "plex.tv.Movieitaly.Channel.plex"),
+      ("https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Plex/all.xml.gz",
+       "5e20b730f2f8d5003d739db7-65d90ec99c7a6da8c3ce57eb")],
+     ("Movieitaly Channel", "Italian film. The title for this time has not been published.")),
 ]
 
 # Channels whose daily schedule is read from a public TV listings page (Italian TV day, Rome time).
@@ -213,6 +222,7 @@ CATEGORY.update({f[0]: f[5] for f in FILLERS})
 CATEGORY.update({w[0]: w[2] for w in WEEKLY})
 CATEGORY.update({w[0]: w[2] for w in WEB})
 CATEGORY.update({c[1]: c[3] for _, cl in COPIES for c in cl})
+CATEGORY.update({m[0]: m[2] for m in MERGED})
 CATEGORY[SCHWAB_ID] = "News"
 
 # ESPN league ids -> names (the all-soccer scoreboard gives only an id and a season slug).
@@ -465,6 +475,25 @@ def copy_channel(progs, name, keep_from, keep_to, lang="fr"):
     return out
 
 
+def merge_sources(lists):
+    """Programmes from several sources, most trusted first: a later source only fills times nobody has yet.
+    Sources round times differently, so overlaps of up to 2 minutes are trimmed, not treated as a clash."""
+    tol, out = timedelta(minutes=2), []
+    for progs in lists:
+        have = list(out)
+        for p in sorted(progs):
+            if p[1] <= p[0] or any(p[0] < q[1] - tol and p[1] > q[0] + tol for q in have):
+                continue
+            out.append(p)
+    out.sort()
+    fixed = []
+    for p in out:
+        if fixed and p[0] < fixed[-1][1]:
+            fixed[-1] = (fixed[-1][0], p[0]) + tuple(fixed[-1][2:])
+        fixed.append(p)
+    return fixed
+
+
 def nice_title(t):
     """MYmovies titles are upper case: "L'OMBRA DEL DIAVOLO" -> "L'Ombra Del Diavolo"."""
     t = re.sub(r"\s+", " ", t).strip()
@@ -715,6 +744,33 @@ def main():
             chans.append((gid, names, None))
             allprogs += [(gid,) + p for p in built]
 
+    # Channels merged from several guides (see MERGED). A source that fails is skipped; the others still count.
+    merged_report, src_cache = {}, {}
+    for gid, names, _, lang, sources, (hole_title, hole_desc) in MERGED:
+        lists, per_source = [], []
+        for url, src in sources:
+            try:
+                if url not in src_cache:
+                    src_cache[url] = get(url, timeout=120)
+                got = parse_xmltv(src_cache[url], {src})[0].get(src, [])
+            except Exception as e:
+                print(f"note: {url} unreadable ({e}); skipped for {gid}", file=sys.stderr)
+                got = []
+            lists.append(got)
+            per_source.append(len(got))
+        built = copy_channel(merge_sources(lists), names[0], keep_from, keep_to, lang)
+        real = len(built)
+        if built:
+            built = fill_gaps(built, built[0][0], built[-1][1], hole_title, hole_desc, lang)
+        ahead = round((built[-1][1] - now).total_seconds() / 3600, 1) if built else 0
+        merged_report[gid] = {"programmes": real, "hole_blocks": len(built) - real, "hours_ahead": ahead,
+                              "from_each_source": per_source}
+        if not built:
+            print(f"note: no programmes for {gid} from any source; left out", file=sys.stderr)
+            continue
+        chans.append((gid, names, None))
+        allprogs += [(gid,) + p for p in built]
+
     # Web-listing channels (Italian TV day from a public listings page); plain "Film" blocks if unreadable.
     web_counts = {}
     for gid, names, _, url, days in WEB:
@@ -736,7 +792,7 @@ def main():
 
     if not allprogs:
         raise SystemExit("no programmes; not writing")
-    data = render(chans, allprogs, now, "xmltvfr.fr (beIN SPORTS France, Ligue 1+), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove, Rai Premium, Rai Storia, Rai 2, Rai 5, Rai Movie, Sky TG24, Class CNBC), Plex via i.mjh.nz (Movieitaly Channel), Salem News Channel program guide, Schwab Network schedule")
+    data = render(chans, allprogs, now, "xmltvfr.fr (beIN SPORTS France, Ligue 1+), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove, Rai Premium, Rai Storia, Rai 2, Rai 5, Rai Movie, Sky TG24, Class CNBC), Plex via epgshare01 and i.mjh.nz (Movieitaly Channel), Salem News Channel program guide, Schwab Network schedule")
     tmp = a.out + ".tmp"
     with open(tmp, "wb") as f:
         f.write(data)
@@ -748,7 +804,7 @@ def main():
     report = {"built_utc": now.isoformat(timespec="seconds"), "channels": len(chans), "programmes": len(allprogs),
               "bytes": len(data), "body_sha256": body_hash(data), "espn_games": len(fixtures),
               "live_games_titled": sum(r["live_games"] for r in rows), "divider_channel": DIVIDER_ID, "filler_channels": [f[0] for f in FILLERS],
-              "weekly_channels": [w[0] for w in WEEKLY], "schwab": {"programmes": len(sprogs), "today_from_schedule": schwab_live}, "web_channels": web_counts, "copied_channels": copy_counts,
+              "weekly_channels": [w[0] for w in WEEKLY], "schwab": {"programmes": len(sprogs), "today_from_schedule": schwab_live}, "web_channels": web_counts, "copied_channels": copy_counts, "merged_channels": merged_report,
               "channels_detail": rows}
     if a.report:
         with open(a.report, "w", encoding="utf-8") as f:
