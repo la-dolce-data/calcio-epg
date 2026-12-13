@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261213003720 +0000">
+<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261213052803 +0000">
   <channel id="Calcio_Atalanta.custom">
     <display-name lang="it">IT| DAZN : SERIE A 8 Atalanta</display-name>
     <display-name lang="en">Atalanta (Serie A)</display-name>
@@ -10746,82 +10746,6 @@
     <desc lang="en">Next Serie B game: Benevento at Virtus Entella on Sunday, December 27, 2026 at 8:00 AM CT (15:00 in Italy). Comunale Aldo Gastaldi, Chiavari.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261211050000 +0000" stop="20261211070000 +0000" channel="beIN_SPORTS_1_FR.custom">
-    <title lang="fr">Galatasaray / Rizespor</title>
-    <sub-title lang="fr">Football. Süper Lig. 14e journée.</sub-title>
-    <desc lang="fr">Süper Lig. 14e journée. Galatasaray / Rizespor.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211070000 +0000" stop="20261211073000 +0000" channel="beIN_SPORTS_1_FR.custom">
-    <title lang="fr">Made in England</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211073000 +0000" stop="20261211074500 +0000" channel="beIN_SPORTS_1_FR.custom">
-    <title lang="fr">Ça se passe sur beIN SPORTS</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211074500 +0000" stop="20261211094500 +0000" channel="beIN_SPORTS_1_FR.custom">
-    <title lang="fr">Basket-ball : Euroligue masculine</title>
-    <sub-title lang="fr">Paris Basketball / Real Madrid. Euroligue masculine. 16e journée.</sub-title>
-    <desc lang="fr">Euroligue masculine. 16e journée. Paris Basketball / Real Madrid.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211094500 +0000" stop="20261211114500 +0000" channel="beIN_SPORTS_1_FR.custom">
-    <title lang="fr">Basket-ball : NBA</title>
-    <sub-title lang="fr">Miami Heat / Cleveland Cavaliers. NBA. Saison régulière.</sub-title>
-    <desc lang="fr">NBA. Saison régulière. Miami Heat / Cleveland Cavaliers.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211114500 +0000" stop="20261211123000 +0000" channel="beIN_SPORTS_1_FR.custom">
-    <title lang="fr">NBA Extra</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211123000 +0000" stop="20261211140000 +0000" channel="beIN_SPORTS_1_FR.custom">
-    <title lang="fr">Handball : Euro féminin</title>
-    <sub-title lang="fr">Ukraine / France. Euro féminin. 3e journée. Groupe E.</sub-title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211140000 +0000" stop="20261211153000 +0000" channel="beIN_SPORTS_1_FR.custom">
-    <title lang="fr">Handball : Euro féminin</title>
-    <sub-title lang="fr">Danemark / Roumanie. Euro féminin. Tour principal. 1re journée. Groupe I.</sub-title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211153000 +0000" stop="20261211170000 +0000" channel="beIN_SPORTS_1_FR.custom">
-    <title lang="fr">Handball : Euro féminin</title>
-    <sub-title lang="fr">Iles Féroé / Pologne. Euro féminin. 3e journée. Groupe E.</sub-title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211170000 +0000" stop="20261211184500 +0000" channel="beIN_SPORTS_1_FR.custom">
-    <title lang="fr">Handball : Euro féminin</title>
-    <sub-title lang="fr">Allemagne / Pologne. Euro féminin. Tour principal. 1re journée. Groupe II.</sub-title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211184500 +0000" stop="20261211193000 +0000" channel="beIN_SPORTS_1_FR.custom">
-    <title lang="fr">Handball : avant-match</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211193000 +0000" stop="20261211211500 +0000" channel="beIN_SPORTS_1_FR.custom">
-    <title lang="fr">Handball : Euro féminin</title>
-    <sub-title lang="fr">Pays-Bas / France. Euro féminin. Tour principal. 1re journée. Groupe II.</sub-title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211211500 +0000" stop="20261211213000 +0000" channel="beIN_SPORTS_1_FR.custom">
-    <title lang="fr">Handball : après-match</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211213000 +0000" stop="20261211214500 +0000" channel="beIN_SPORTS_1_FR.custom">
-    <title lang="fr">Ça se passe sur beIN SPORTS</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211214500 +0000" stop="20261211220000 +0000" channel="beIN_SPORTS_1_FR.custom">
-    <title lang="fr">Ça se passe sur beIN SPORTS</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211220000 +0000" stop="20261212000000 +0000" channel="beIN_SPORTS_1_FR.custom">
-    <title lang="fr">Basket-ball : Euroligue masculine</title>
-    <sub-title lang="fr">Panathinaïkos / Olympiakos. Euroligue masculine. 16e journée.</sub-title>
-    <category lang="en">Sports</category>
-  </programme>
   <programme start="20261212000000 +0000" stop="20261212004500 +0000" channel="beIN_SPORTS_1_FR.custom">
     <title lang="fr">NFL Extra</title>
     <category lang="en">Sports</category>
@@ -10959,13 +10883,12 @@
     <desc lang="fr">Retransmission d'une rencontre disputée dans le cadre de la Ligue 2, la deuxième division du championnat de football professionnel en France.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261213090000 +0000" stop="20261213093000 +0000" channel="beIN_SPORTS_1_FR.custom">
-    <title lang="fr">beIN Zap</title>
+  <programme start="20261213090000 +0000" stop="20261213091500 +0000" channel="beIN_SPORTS_1_FR.custom">
+    <title lang="fr">Ça se passe sur beIN SPORTS</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261213093000 +0000" stop="20261213094500 +0000" channel="beIN_SPORTS_1_FR.custom">
-    <title lang="fr">Ça se passe sur beIN SPORTS</title>
-    <sub-title lang="fr">NBA</sub-title>
+  <programme start="20261213091500 +0000" stop="20261213094500 +0000" channel="beIN_SPORTS_1_FR.custom">
+    <title lang="fr">Entretien Gabby Williams</title>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213094500 +0000" stop="20261213114500 +0000" channel="beIN_SPORTS_1_FR.custom">
@@ -10982,11 +10905,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213133000 +0000" stop="20261213140000 +0000" channel="beIN_SPORTS_1_FR.custom">
-    <title lang="fr">This is Paris</title>
+    <title lang="fr">Entretien Gabby Williams</title>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213140000 +0000" stop="20261213143000 +0000" channel="beIN_SPORTS_1_FR.custom">
-    <title lang="fr">Salon VIP</title>
+    <title lang="fr">Champions Cup</title>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213143000 +0000" stop="20261213151500 +0000" channel="beIN_SPORTS_1_FR.custom">
@@ -10995,7 +10918,7 @@
   </programme>
   <programme start="20261213151500 +0000" stop="20261213171500 +0000" channel="beIN_SPORTS_1_FR.custom">
     <title lang="fr">Rugby : Champions Cup | Bordeaux-Bègles / Stormers</title>
-    <desc lang="fr">Retransmission d'un match de Champions Cup de rugby à XV.</desc>
+    <desc lang="fr">L'Union Bordeaux-Bègles, double championne d'Europe en titre, reçoit les DHL Stormers, au stade Chaban-Delmas, pour la 2e journée de Champions Cup. Le club girondin sera porté par le retour de ses internationaux français, à l'exception de Louis Bielle-Biarrey, blessé, avec l'obligation de s'imposer, après son match nul inaugural à Gloucester (36-36).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213171500 +0000" stop="20261213173000 +0000" channel="beIN_SPORTS_1_FR.custom">
@@ -11231,10 +11154,6 @@
     <title lang="fr">Ça se passe sur beIN SPORTS</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261215234500 +0000" stop="20261216000000 +0000" channel="beIN_SPORTS_1_FR.custom">
-    <title lang="fr">Ça se passe sur beIN SPORTS</title>
-    <category lang="en">Sports</category>
-  </programme>
   <programme start="20261216000000 +0000" stop="20261216001500 +0000" channel="beIN_SPORTS_1_FR.custom">
     <title lang="fr">Ça se passe sur beIN SPORTS</title>
     <category lang="en">Sports</category>
@@ -11244,8 +11163,8 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216010000 +0000" stop="20261216034500 +0000" channel="beIN_SPORTS_1_FR.custom">
-    <title lang="fr">Basket-ball : NBA</title>
-    <sub-title lang="fr">Cleveland Cavaliers / San Antonio Spurs. NBA. Saison régulière.</sub-title>
+    <title lang="fr">Basket-ball : NBA | Cleveland Cavaliers / San Antonio Spurs</title>
+    <desc lang="fr">Diffusion d'un match de la NBA (National Basketball Association), la prestigieuse ligue américaine de basketball.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216034500 +0000" stop="20261216040000 +0000" channel="beIN_SPORTS_1_FR.custom">
@@ -11254,8 +11173,8 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216040000 +0000" stop="20261216064500 +0000" channel="beIN_SPORTS_1_FR.custom">
-    <title lang="fr">Basket-ball : NBA</title>
-    <sub-title lang="fr">Portland Trail Blazers / Denver Nuggets. NBA. Saison régulière.</sub-title>
+    <title lang="fr">Basket-ball : NBA | Portland Trail Blazers / Denver Nuggets</title>
+    <desc lang="fr">Diffusion d'un match de la NBA (National Basketball Association), la prestigieuse ligue américaine de basketball.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216064500 +0000" stop="20261216070000 +0000" channel="beIN_SPORTS_1_FR.custom">
@@ -11271,13 +11190,13 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216081500 +0000" stop="20261216100000 +0000" channel="beIN_SPORTS_1_FR.custom">
-    <title lang="fr">Basket-ball : NBA</title>
-    <sub-title lang="fr">Cleveland Cavaliers / San Antonio Spurs. NBA. Saison régulière.</sub-title>
+    <title lang="fr">Basket-ball : NBA | Cleveland Cavaliers / San Antonio Spurs</title>
+    <desc lang="fr">Diffusion d'un match de la NBA (National Basketball Association), la prestigieuse ligue américaine de basketball.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216100000 +0000" stop="20261216114500 +0000" channel="beIN_SPORTS_1_FR.custom">
-    <title lang="fr">Basket-ball : NBA</title>
-    <sub-title lang="fr">Portland Trail Blazers / Denver Nuggets. NBA. Saison régulière.</sub-title>
+    <title lang="fr">Basket-ball : NBA | Portland Trail Blazers / Denver Nuggets</title>
+    <desc lang="fr">Diffusion d'un match de la NBA (National Basketball Association), la prestigieuse ligue américaine de basketball.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216114500 +0000" stop="20261216123000 +0000" channel="beIN_SPORTS_1_FR.custom">
@@ -11287,13 +11206,11 @@
   <programme start="20261216123000 +0000" stop="20261216133000 +0000" channel="beIN_SPORTS_1_FR.custom">
     <title lang="fr">beIN STORY</title>
     <sub-title lang="fr">Golfs municipaux (1re partie)</sub-title>
-    <desc lang="fr">beIN STORY est un rendez-vous documentaire, de 70 à 90 minutes, revenant sur un moment clé de l'histoire du sport ou sur une légende des stades. L'émission est présentée par le ou la journaliste et l'un(e) des consultant(e)s du sport concerné. Evènement imprévu, athlète au destin tragique ou moment crucial qui a changé pour toujours une discipline sportive, beIN STORY présente de grands documentaires, dont certains seront des créations originales de la rédaction de beIN SPORTS, le tout avec l'analyse des spécialistes de la chaîne.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216133000 +0000" stop="20261216153000 +0000" channel="beIN_SPORTS_1_FR.custom">
-    <title lang="fr">Manchester City / Bradford</title>
-    <sub-title lang="fr">Football. Coupe de la Ligue anglaise. Quart de finale.</sub-title>
-    <desc lang="fr">Coupe de la Ligue anglaise. Quart de finale. Manchester City / Bradford.</desc>
+    <title lang="fr">Football : Coupe de la Ligue anglaise | Manchester City / Bradford City</title>
+    <desc lang="fr">Retransmission d'un match de la Coupe de la Ligue anglaise de football.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216153000 +0000" stop="20261216160000 +0000" channel="beIN_SPORTS_1_FR.custom">
@@ -11301,8 +11218,8 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216160000 +0000" stop="20261216180000 +0000" channel="beIN_SPORTS_1_FR.custom">
-    <title lang="fr">Paris-SG - Adversaire à déterminer</title>
-    <sub-title lang="fr">Football. Coupe intercontinentale de la FIFA. Finale.</sub-title>
+    <title lang="fr">Football : Coupe intercontinentale de la FIFA | Paris-SG / Adversaire à déterminer</title>
+    <desc lang="fr">Retransmission d'une rencontre de la Coupe intercontinentale de la FIFA.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216180000 +0000" stop="20261216183000 +0000" channel="beIN_SPORTS_1_FR.custom">
@@ -11325,7 +11242,7 @@
   <programme start="20261216200000 +0000" stop="20261216220000 +0000" channel="beIN_SPORTS_1_FR.custom">
     <title lang="en">AFC Bournemouth at Liverpool</title>
     <sub-title lang="en">English Carabao Cup, live on beIN SPORTS 1</sub-title>
-    <desc lang="en">Liverpool vs AFC Bournemouth. Kickoff Wed Dec 16, 2:00 PM CT. At Anfield. Listed as: Liverpool / Bournemouth / Football. Coupe de la Ligue anglaise. Quart de finale.. Coupe de la Ligue anglaise. Quart de finale. Liverpool / Bournemouth.</desc>
+    <desc lang="en">Liverpool vs AFC Bournemouth. Kickoff Wed Dec 16, 2:00 PM CT. At Anfield. Listed as: Football : Coupe de la Ligue anglaise | Liverpool / Bournemouth. Ce quart de finale de la Coupe de la Ligue anglaise propose une affiche alléchante entre Liverpool et Bournemouth. Avec un Florian Wirtz retrouvé, les Reds partent favoris même si face à eux se dresse une équipe qui ne cesse de surprendre les fans de football.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Soccer</category>
   </programme>
@@ -11335,7 +11252,7 @@
   </programme>
   <programme start="20261216223000 +0000" stop="20261216230000 +0000" channel="beIN_SPORTS_1_FR.custom">
     <title lang="fr">Gardien ou rien du tout</title>
-    <desc lang="fr">En football, le poste de gardien de but demeure un rôle particulier, à part. Dernier rempart de la défense, le portier peut faire basculer une rencontre. Luca Zidane, Benjamin Lecomte, Elie Baup, Djibril Cissé et Nicolas Douchez apportent leur expérience avec forces anecdotes.</desc>
+    <desc lang="fr">Plongée au coeur d'un monde à part : celui de gardien de but. Un documentaire réalisé avec Luca Zidane, Benjamin Lecomte, Elie Baup, Djibril Cissé et Nicolas Douchez.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216230000 +0000" stop="20261217010000 +0000" channel="beIN_SPORTS_1_FR.custom">
@@ -11731,78 +11648,6 @@
     <desc lang="fr">Bundesliga. 11e journée. Stuttgart / Eintracht Francfort.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261211050000 +0000" stop="20261211070000 +0000" channel="beIN_SPORTS_2_FR.custom">
-    <title lang="fr">FC Porto / Sporting Club Portugal</title>
-    <sub-title lang="fr">Football. Championnat du Portugal. 12e journée.</sub-title>
-    <desc lang="fr">Championnat du Portugal. 12e journée. FC Porto / Sporting Club Portugal.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211070000 +0000" stop="20261211090000 +0000" channel="beIN_SPORTS_2_FR.custom">
-    <title lang="fr">Fenerbahçe / Erzurumspor</title>
-    <sub-title lang="fr">Football. Süper Lig. 13e journée.</sub-title>
-    <desc lang="fr">Süper Lig. 13e journée. Fenerbahçe / Erzurumspor.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211090000 +0000" stop="20261211110000 +0000" channel="beIN_SPORTS_2_FR.custom">
-    <title lang="fr">Bayern Munich / Hertha Berlin</title>
-    <sub-title lang="fr">Football. Coupe d'Allemagne. 8e de finale.</sub-title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211110000 +0000" stop="20261211113000 +0000" channel="beIN_SPORTS_2_FR.custom">
-    <title lang="fr">Michael Olise, When the Game Speaks</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211113000 +0000" stop="20261211120000 +0000" channel="beIN_SPORTS_2_FR.custom">
-    <title lang="fr">This is Paris</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211120000 +0000" stop="20261211130000 +0000" channel="beIN_SPORTS_2_FR.custom">
-    <title lang="fr">A point</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211130000 +0000" stop="20261211150000 +0000" channel="beIN_SPORTS_2_FR.custom">
-    <title lang="fr">Bayer Leverkusen / Leipzig</title>
-    <sub-title lang="fr">Football. Coupe d'Allemagne. 8e de finale.</sub-title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211150000 +0000" stop="20261211170000 +0000" channel="beIN_SPORTS_2_FR.custom">
-    <title lang="fr">Eintracht Francfort / Borussia Dortmund</title>
-    <sub-title lang="fr">Football. Coupe d'Allemagne. 8e de finale.</sub-title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211170000 +0000" stop="20261211180000 +0000" channel="beIN_SPORTS_2_FR.custom">
-    <title lang="fr">beIN STORY</title>
-    <sub-title lang="fr">Golfs municipaux (1re partie)</sub-title>
-    <desc lang="fr">beIN STORY est un rendez-vous documentaire, de 70 à 90 minutes, revenant sur un moment clé de l'histoire du sport ou sur une légende des stades. L'émission est présentée par le ou la journaliste et l'un(e) des consultant(e)s du sport concerné. Evènement imprévu, athlète au destin tragique ou moment crucial qui a changé pour toujours une discipline sportive, beIN STORY présente de grands documentaires, dont certains seront des créations originales de la rédaction de beIN SPORTS, le tout avec l'analyse des spécialistes de la chaîne.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211180000 +0000" stop="20261211181500 +0000" channel="beIN_SPORTS_2_FR.custom">
-    <title lang="fr">Ça se passe sur beIN SPORTS</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211181500 +0000" stop="20261211190000 +0000" channel="beIN_SPORTS_2_FR.custom">
-    <title lang="fr">Multiligue 2</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211190000 +0000" stop="20261211210000 +0000" channel="beIN_SPORTS_2_FR.custom">
-    <title lang="fr">Multiplex</title>
-    <sub-title lang="fr">Football. Ligue 2 BKT. 14e journée.</sub-title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211210000 +0000" stop="20261211213000 +0000" channel="beIN_SPORTS_2_FR.custom">
-    <title lang="fr">Football : après-match Ligue 2</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211213000 +0000" stop="20261211223000 +0000" channel="beIN_SPORTS_2_FR.custom">
-    <title lang="fr">A point</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211223000 +0000" stop="20261212003000 +0000" channel="beIN_SPORTS_2_FR.custom">
-    <title lang="fr">Sporting Club Portugal / Maritimo</title>
-    <sub-title lang="fr">Football. Championnat du Portugal. 13e journée.</sub-title>
-    <desc lang="fr">Championnat du Portugal. 13e journée. Sporting Club Portugal / Maritimo.</desc>
-    <category lang="en">Sports</category>
-  </programme>
   <programme start="20261212013000 +0000" stop="20261212033000 +0000" channel="beIN_SPORTS_2_FR.custom">
     <title lang="fr">Football : Championnat du Portugal | Sporting Club Portugal / Maritimo</title>
     <desc lang="fr">Retransmission d'un match du Championnat du Portugal de football. Fondée en 1934, il s'agit de la plus haute compétition de football du Portugal.</desc>
@@ -11908,11 +11753,6 @@
     <desc lang="fr">Suivez les plus belles affiches de la Bundesliga, le championnat de football allemand. C'est la plus haute compétition de football d'Allemagne.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261212233000 +0000" stop="20261213013000 +0000" channel="beIN_SPORTS_2_FR.custom">
-    <title lang="fr">Football : Ligue 2 BKT | Red Star / Grenoble</title>
-    <desc lang="fr">Retransmission d'une rencontre disputée dans le cadre de la Ligue 2, la deuxième division du championnat de football professionnel en France.</desc>
-    <category lang="en">Sports</category>
-  </programme>
   <programme start="20261213013000 +0000" stop="20261213033000 +0000" channel="beIN_SPORTS_2_FR.custom">
     <title lang="fr">Football : Ligue 2 BKT | Nancy / Clermont</title>
     <desc lang="fr">Retransmission d'une rencontre disputée dans le cadre de la Ligue 2, la deuxième division du championnat de football professionnel en France.</desc>
@@ -11932,8 +11772,8 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213050000 +0000" stop="20261213070000 +0000" channel="beIN_SPORTS_2_FR.custom">
-    <title lang="fr">Football : Championnat du Portugal | Gil Vicente / Sporting Club Portugal</title>
-    <desc lang="fr">Retransmission d'un match du Championnat du Portugal de football. Fondée en 1934, il s'agit de la plus haute compétition de football du Portugal.</desc>
+    <title lang="fr">Football : Ligue 2 BKT | Pau / Saint-Etienne</title>
+    <desc lang="fr">Retransmission d'une rencontre disputée dans le cadre de la Ligue 2, la deuxième division du championnat de football professionnel en France.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213070000 +0000" stop="20261213090000 +0000" channel="beIN_SPORTS_2_FR.custom">
@@ -11967,30 +11807,31 @@
     <title lang="fr">Ça se passe sur beIN SPORTS</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261213144500 +0000" stop="20261213150000 +0000" channel="beIN_SPORTS_2_FR.custom">
-    <title lang="fr">Ça se passe sur beIN SPORTS</title>
+  <programme start="20261213144500 +0000" stop="20261213161500 +0000" channel="beIN_SPORTS_2_FR.custom">
+    <title lang="fr">Handball : Euro féminin | Pays-Bas / France</title>
+    <desc lang="fr">Avec trois victoires en autant de rencontres dans le groupe E, les Françaises se sont brillamment qualifiées pour le tour principal de cet Euro féminin. Elles entament cette seconde phase face aux Pays-Bas, qui ont déjà connu la défaite au tour précédent.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261213150000 +0000" stop="20261213171500 +0000" channel="beIN_SPORTS_2_FR.custom">
-    <title lang="fr">Rugby : Challenge Cup | Perpignan / Parme</title>
-    <desc lang="fr">Retransmission d'un match de Challenge Cup de rugby à XV.</desc>
+  <programme start="20261213161500 +0000" stop="20261213170000 +0000" channel="beIN_SPORTS_2_FR.custom">
+    <title lang="fr">Handball : avant-match</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261213171500 +0000" stop="20261213193000 +0000" channel="beIN_SPORTS_2_FR.custom">
-    <title lang="fr">Rugby : Champions Cup | Racing 92 / Gloucester</title>
-    <desc lang="fr">Retransmission d'un match de Champions Cup de rugby à XV.</desc>
+  <programme start="20261213170000 +0000" stop="20261213184500 +0000" channel="beIN_SPORTS_2_FR.custom">
+    <title lang="fr">Handball : Euro féminin | Allemagne / France</title>
+    <desc lang="fr">Retransmission de matchs de l'Euro féminin de handball.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261213193000 +0000" stop="20261213200000 +0000" channel="beIN_SPORTS_2_FR.custom">
+  <programme start="20261213184500 +0000" stop="20261213190000 +0000" channel="beIN_SPORTS_2_FR.custom">
+    <title lang="fr">Handball : après-match</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213190000 +0000" stop="20261213193000 +0000" channel="beIN_SPORTS_2_FR.custom">
     <title lang="fr">This is Paris</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261213200000 +0000" stop="20261213201500 +0000" channel="beIN_SPORTS_2_FR.custom">
-    <title lang="fr">Ça se passe sur beIN SPORTS</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213201500 +0000" stop="20261213203000 +0000" channel="beIN_SPORTS_2_FR.custom">
-    <title lang="fr">Ça se passe sur beIN SPORTS</title>
+  <programme start="20261213193000 +0000" stop="20261213203000 +0000" channel="beIN_SPORTS_2_FR.custom">
+    <title lang="fr">A point</title>
+    <desc lang="fr">Champion olympique en 2021 à Tokyo, puis en 2024 à Paris avec l'équipe de France, Earvin N'Gapeth est une figure marquante du volley-ball français, et du sport français au sens large. Pensionnaire du Tours Volley-Ball depuis cette saison, le natif de Saint-Raphaël fait l'objet de ce documentaire qui retrace sa carrière.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213203000 +0000" stop="20261213223000 +0000" channel="beIN_SPORTS_2_FR.custom">
@@ -12002,7 +11843,7 @@
   </programme>
   <programme start="20261213223000 +0000" stop="20261214003000 +0000" channel="beIN_SPORTS_2_FR.custom">
     <title lang="fr">Football : Bundesliga | Hoffenheim / Bayern Munich</title>
-    <desc lang="fr">Suivez les plus belles affiches de la Bundesliga, le championnat de football allemand. C'est la plus haute compétition de football d'Allemagne.</desc>
+    <desc lang="fr">Le match entre le TSG 1899 Hoffenheim et le Bayern Munich se joue à la PreZero Arena de Sinsheim, dans le cadre de la 13e journée de Bundesliga. Toujours invaincus en championnat, les Bavarois n'ont qu'un point de retard sur le leader, le Borussia Dortmund. Une victoire à l'extérieur est indispensable au Bayern, pour rester au contact ou reprendre la tête du classement.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214003000 +0000" stop="20261214023000 +0000" channel="beIN_SPORTS_2_FR.custom">
@@ -12170,122 +12011,100 @@
   </programme>
   <programme start="20261216000000 +0000" stop="20261216003000 +0000" channel="beIN_SPORTS_2_FR.custom">
     <title lang="fr">This is Paris</title>
-    <desc lang="fr">This is Paris est le magazine dédié à toute l'actualité du Paris Saint-Germain : dernières news des vestiaires, reportages et interviews de ceux qui font le club, tout est passé en revue ainsi que les derniers résultats et les prochaines échéances à venir.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216003000 +0000" stop="20261216010000 +0000" channel="beIN_SPORTS_2_FR.custom">
     <title lang="fr">Made in England</title>
-    <desc lang="fr">Darren Tulett et Richard Sette présentent Made in England, le magazine du football anglais, qui fait le tour de l'actualité de la Sky Bet Championship, de la League One, de la League Two, et même des divisions inférieures !</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216010000 +0000" stop="20261216030000 +0000" channel="beIN_SPORTS_2_FR.custom">
-    <title lang="fr">Football : Süper Lig</title>
-    <desc lang="fr">Retransmission d'un match du championnat de Turquie de football, appelé Süper Lig. La plus haute compétition de football de Turquie. Cette compétition professionnelle, placée sous la supervision de la Fédération de Turquie de football, a été fondée en 1959.</desc>
+    <title lang="fr">Football : Süper Lig | Eyupspor / Galatasaray</title>
+    <desc lang="fr">Retransmission d'un match du championnat de Turquie de football, appelé Süper Lig.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216030000 +0000" stop="20261216050000 +0000" channel="beIN_SPORTS_2_FR.custom">
-    <title lang="fr">Football : Ligue 2 BKT</title>
-    <desc lang="fr">Retransmission d'une rencontre disputée dans le cadre de la Ligue 2, la deuxième division du championnat de football professionnel en France, créée en 1933 et placée sous l'égide de la Ligue de football professionnel (LFP). Clubs relégués, promus, adeptes de l'ascenseur et pensionnaires de longue date, tous visent un seul et même objectif : glaner un des précieux sésames pour la Ligue 1.</desc>
+    <title lang="fr">Football : Ligue 2 BKT | Pau / Saint-Etienne</title>
+    <desc lang="fr">Retransmission d'une rencontre disputée dans le cadre de la Ligue 2, la deuxième division du championnat de football professionnel en France.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216050000 +0000" stop="20261216070000 +0000" channel="beIN_SPORTS_2_FR.custom">
-    <title lang="fr">Football : Championnat du Portugal</title>
-    <desc lang="fr">Retransmission d'un match du Championnat du Portugal de football. C'est la plus haute compétition de football du Portugal. Cette compétition professionnelle, placée sous la supervision de la Fédération portugaise de football, a été fondée en 1934. En 1999, le championnat s'appelle Primeira Liga. Depuis 2002, le nom change régulièrement à cause du sponsoring. Depuis 2021, il se nomme Liga Portugal Bwin.</desc>
+    <title lang="fr">Football : Championnat du Portugal | FC Porto / Estrela Amadora</title>
+    <desc lang="fr">Retransmission d'un match du Championnat du Portugal de football. Fondée en 1934, il s'agit de la plus haute compétition de football du Portugal.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216070000 +0000" stop="20261216090000 +0000" channel="beIN_SPORTS_2_FR.custom">
-    <title lang="fr">Football : Coupe de la Ligue anglaise</title>
-    <desc lang="fr">Retransmission d'un match de la Coupe de la Ligue anglaise de football. Cette prestigieuse compétition se déroule en Angleterre et au Pays de Galles. Seulement les équipes de quatre premières divisons peuvent participer. Sa première édition a été en 1960. Le vainqueur est qualifié pour la Ligue Europa.</desc>
+    <title lang="fr">Football : Coupe de la Ligue anglaise | Manchester City / Bradford City</title>
+    <desc lang="fr">Retransmission d'un match de la Coupe de la Ligue anglaise de football.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216090000 +0000" stop="20261216110000 +0000" channel="beIN_SPORTS_2_FR.custom">
-    <title lang="fr">Football : Ligue 2 BKT</title>
+    <title lang="fr">Football : Ligue 2 BKT | Sochaux / Montpellier</title>
     <desc lang="fr">Relégable après 13 journées, et dans une crise de résultats, Sochaux reçoit Montpellier à Bonal dans le cadre de la 15e journée de Ligue 2 BKT. Les Sochaliens se doivent de prendre des points face à la pépite Laciné Megnan-Pavé et ses compères d'attaque.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216110000 +0000" stop="20261216130000 +0000" channel="beIN_SPORTS_2_FR.custom">
-    <title lang="fr">Football : Bundesliga</title>
-    <desc lang="fr">Suivez les plus belles affiches de la Bundesliga, le championnat de football allemand. C'est la plus haute compétition de football d'Allemagne. Cette compétition professionnelle, placée sous la supervision de la Fédération allemande de football, a été fondée en 1903.</desc>
+    <title lang="fr">Football : Bundesliga | Hoffenheim / Bayern Munich</title>
+    <desc lang="fr">Le match entre le TSG 1899 Hoffenheim et le Bayern Munich se joue à la PreZero Arena de Sinsheim, dans le cadre de la 13e journée de Bundesliga. Toujours invaincus en championnat, les Bavarois n'ont qu'un point de retard sur le leader, le Borussia Dortmund. Une victoire à l'extérieur est indispensable au Bayern, pour rester au contact ou reprendre la tête du classement.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216130000 +0000" stop="20261216133000 +0000" channel="beIN_SPORTS_2_FR.custom">
     <title lang="fr">Made in England</title>
-    <desc lang="fr">Darren Tulett et Richard Sette présentent Made in England, le magazine du football anglais, qui fait le tour de l'actualité de la Sky Bet Championship, de la League One, de la League Two, et même des divisions inférieures !</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261216133000 +0000" stop="20261216140000 +0000" channel="beIN_SPORTS_2_FR.custom">
-    <title lang="fr">This is Paris</title>
-    <desc lang="fr">This is Paris est le magazine dédié à toute l'actualité du Paris Saint-Germain : dernières news des vestiaires, reportages et interviews de ceux qui font le club, tout est passé en revue ainsi que les derniers résultats et les prochaines échéances à venir.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261216140000 +0000" stop="20261216141500 +0000" channel="beIN_SPORTS_2_FR.custom">
+  <programme start="20261216133000 +0000" stop="20261216134500 +0000" channel="beIN_SPORTS_2_FR.custom">
     <title lang="fr">Ça se passe sur beIN SPORTS</title>
-    <desc lang="fr">Ça se passe sur beIN SPORTS est un condensé de l'actualité sportive, des résultats et des meilleures images des derniers jours : football, tennis, basket, rugby, handball ou encore les sports US (NBA, MLB, NFL), toutes les compétitions sont passées en revue.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261216141500 +0000" stop="20261216143000 +0000" channel="beIN_SPORTS_2_FR.custom">
-    <title lang="fr">Ça se passe sur beIN SPORTS</title>
-    <desc lang="fr">Ça se passe sur beIN SPORTS est un condensé de l'actualité sportive, des résultats et des meilleures images des derniers jours : football, tennis, basket, rugby, handball ou encore les sports US (NBA, MLB, NFL), toutes les compétitions sont passées en revue.</desc>
+  <programme start="20261216134500 +0000" stop="20261216143000 +0000" channel="beIN_SPORTS_2_FR.custom">
+    <title lang="fr">Handball : avant-match</title>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216143000 +0000" stop="20261216161500 +0000" channel="beIN_SPORTS_2_FR.custom">
-    <title lang="fr">Handball : Euro féminin</title>
-    <desc lang="fr">Retransmission d'un match de l'Euro féminin de handball. Cette compétition placée sous l'égide de l'EHF se déroule généralement tous les deux ans, et réunit les meilleures nations européennes qui y accèdent après des cycles de qualifications. La première édition a eu lieu en 1994 en Allemagne.</desc>
+    <title lang="fr">Handball : Euro féminin | Croatie / France</title>
+    <desc lang="fr">Retransmission de matchs de l'Euro féminin de handball.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216161500 +0000" stop="20261216163000 +0000" channel="beIN_SPORTS_2_FR.custom">
-    <title lang="fr">Ça se passe sur beIN SPORTS</title>
-    <desc lang="fr">Ça se passe sur beIN SPORTS est un condensé de l'actualité sportive, des résultats et des meilleures images des derniers jours : football, tennis, basket, rugby, handball ou encore les sports US (NBA, MLB, NFL), toutes les compétitions sont passées en revue.</desc>
+    <title lang="fr">Handball : après-match</title>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216163000 +0000" stop="20261216164500 +0000" channel="beIN_SPORTS_2_FR.custom">
     <title lang="fr">Ça se passe sur beIN SPORTS</title>
-    <desc lang="fr">Ça se passe sur beIN SPORTS est un condensé de l'actualité sportive, des résultats et des meilleures images des derniers jours : football, tennis, basket, rugby, handball ou encore les sports US (NBA, MLB, NFL), toutes les compétitions sont passées en revue.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216164500 +0000" stop="20261216170000 +0000" channel="beIN_SPORTS_2_FR.custom">
-    <title lang="fr">Handball : après-match</title>
-    <desc lang="fr">Retour sur la rencontre de handball, les résultats, les statistiques, et les réactions à chaud des sportifs ou des coachs au sortir du terrain.</desc>
+    <title lang="fr">Ça se passe sur beIN SPORTS</title>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216170000 +0000" stop="20261216184500 +0000" channel="beIN_SPORTS_2_FR.custom">
-    <title lang="fr">Handball : Euro féminin</title>
-    <desc lang="fr">Retransmission d'un match de l'Euro féminin de handball. Cette compétition placée sous l'égide de l'EHF se déroule généralement tous les deux ans, et réunit les meilleures nations européennes qui y accèdent après des cycles de qualifications. La première édition a eu lieu en 1994 en Allemagne.</desc>
+    <title lang="fr">Handball : Euro féminin | Pays-Bas / Allemagne</title>
+    <desc lang="fr">Retransmission de matchs de l'Euro féminin de handball.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216184500 +0000" stop="20261216190000 +0000" channel="beIN_SPORTS_2_FR.custom">
     <title lang="fr">Ça se passe sur beIN SPORTS</title>
-    <desc lang="fr">Ça se passe sur beIN SPORTS est un condensé de l'actualité sportive, des résultats et des meilleures images des derniers jours : football, tennis, basket, rugby, handball ou encore les sports US (NBA, MLB, NFL), toutes les compétitions sont passées en revue.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261216190000 +0000" stop="20261216191500 +0000" channel="beIN_SPORTS_2_FR.custom">
+  <programme start="20261216190000 +0000" stop="20261216210000 +0000" channel="beIN_SPORTS_2_FR.custom">
+    <title lang="fr">Football : Ligue 2 BKT | Metz / Reims</title>
+    <desc lang="fr">Retransmission d'une rencontre disputée dans le cadre de la Ligue 2, la deuxième division du championnat de football professionnel en France.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261216210000 +0000" stop="20261216211500 +0000" channel="beIN_SPORTS_2_FR.custom">
     <title lang="fr">Ça se passe sur beIN SPORTS</title>
-    <desc lang="fr">Ça se passe sur beIN SPORTS est un condensé de l'actualité sportive, des résultats et des meilleures images des derniers jours : football, tennis, basket, rugby, handball ou encore les sports US (NBA, MLB, NFL), toutes les compétitions sont passées en revue.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261216191500 +0000" stop="20261216193000 +0000" channel="beIN_SPORTS_2_FR.custom">
-    <title lang="fr">Handball : après-match</title>
-    <desc lang="fr">Retour sur la rencontre de handball, les résultats, les statistiques, et les réactions à chaud des sportifs ou des coachs au sortir du terrain.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261216193000 +0000" stop="20261216211500 +0000" channel="beIN_SPORTS_2_FR.custom">
-    <title lang="fr">Handball : Euro féminin</title>
-    <desc lang="fr">Retransmission d'un match de l'Euro féminin de handball. Cette compétition placée sous l'égide de l'EHF se déroule généralement tous les deux ans, et réunit les meilleures nations européennes qui y accèdent après des cycles de qualifications. La première édition a eu lieu en 1994 en Allemagne.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216211500 +0000" stop="20261216214500 +0000" channel="beIN_SPORTS_2_FR.custom">
     <title lang="fr">beIN Zap</title>
-    <desc lang="fr">Les images de sport les plus marquantes des derniers jours dans toutes les disciplines sur les antennes de beIN SPORTS, sous la forme d'un zapping.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216214500 +0000" stop="20261216220000 +0000" channel="beIN_SPORTS_2_FR.custom">
     <title lang="fr">Ça se passe sur beIN SPORTS</title>
-    <desc lang="fr">Ça se passe sur beIN SPORTS est un condensé de l'actualité sportive, des résultats et des meilleures images des derniers jours : football, tennis, basket, rugby, handball ou encore les sports US (NBA, MLB, NFL), toutes les compétitions sont passées en revue.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216220000 +0000" stop="20261217000000 +0000" channel="beIN_SPORTS_2_FR.custom">
-    <title lang="fr">Football : Süper Lig</title>
-    <desc lang="fr">Retransmission d'un match du championnat de Turquie de football, appelé Süper Lig. La plus haute compétition de football de Turquie. Cette compétition professionnelle, placée sous la supervision de la Fédération de Turquie de football, a été fondée en 1959.</desc>
+    <title lang="fr">Football : Süper Lig | Fenerbahçe / Trabzonspor</title>
+    <desc lang="fr">Retransmission d'un match du championnat de Turquie de football, appelé Süper Lig.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261217000000 +0000" stop="20261217020000 +0000" channel="beIN_SPORTS_2_FR.custom">
@@ -12611,102 +12430,6 @@
     <desc lang="fr">Les arbitres de Ligue 1 ou de Ligue 2 sont souvent sous le feu des critiques en France. Alexandre Carré et Guillaume Truillet sont partis à leur rencontre pour comprendre comment ils vivent malgré tout leur passion.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261211050000 +0000" stop="20261211070000 +0000" channel="beIN_SPORTS_3_FR.custom">
-    <title lang="fr">Ça se passe sur beIN SPORTS</title>
-    <desc lang="fr">Ça se passe sur beIN SPORTS est un condensé de l'actualité sportive, des résultats et des meilleures images des derniers jours : football, tennis, basket, rugby, handball ou encore les sports US (NBA, MLB, NFL), toutes les compétitions sont passées en revue.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211070000 +0000" stop="20261211080000 +0000" channel="beIN_SPORTS_3_FR.custom">
-    <title lang="fr">A point</title>
-    <desc lang="fr">A Point est le nouveau rendez-vous des légendes du sport présenté par Vanessa Lemoigne. Au programme : discussions, confessions et reportages.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211080000 +0000" stop="20261211083000 +0000" channel="beIN_SPORTS_3_FR.custom">
-    <title lang="fr">Salon VIP</title>
-    <desc lang="fr">Dans le Salon VIP de beIN SPORTS, Clara Paban accueille un invité, sportif ou non, qui fait partager sa passion du sport. Dans une ambiance décontractée, les dernières news de l'actualité sportive sont passées en revue, ainsi que les résultats marquants des jours précédents.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211083000 +0000" stop="20261211100000 +0000" channel="beIN_SPORTS_3_FR.custom">
-    <title lang="fr">Handball : Ligue des champions</title>
-    <sub-title lang="fr">Tour principal. 4e journée. Groupe II : FC Barcelone / Magdebourg</sub-title>
-    <desc lang="fr">Retransmission des matchs de la Ligue des Champions de handball masculin, compétition de clubs de handball la plus importante en Europe. Organisée par la Fédération européenne de handball, la première saison de cette compétition a été jouée en 1956/1957.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211100000 +0000" stop="20261211101500 +0000" channel="beIN_SPORTS_3_FR.custom">
-    <title lang="fr">Ça se passe sur beIN SPORTS</title>
-    <desc lang="fr">Ça se passe sur beIN SPORTS est un condensé de l'actualité sportive, des résultats et des meilleures images des derniers jours : football, tennis, basket, rugby, handball ou encore les sports US (NBA, MLB, NFL), toutes les compétitions sont passées en revue.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211101500 +0000" stop="20261211103000 +0000" channel="beIN_SPORTS_3_FR.custom">
-    <title lang="fr">Ça se passe sur beIN SPORTS</title>
-    <desc lang="fr">Ça se passe sur beIN SPORTS est un condensé de l'actualité sportive, des résultats et des meilleures images des derniers jours : football, tennis, basket, rugby, handball ou encore les sports US (NBA, MLB, NFL), toutes les compétitions sont passées en revue.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211103000 +0000" stop="20261211123000 +0000" channel="beIN_SPORTS_3_FR.custom">
-    <title lang="fr">Volley-ball : Alterna VOLSTAR</title>
-    <sub-title lang="fr">10e journée  : Nice / Saint-Nazaire</sub-title>
-    <desc lang="fr">Suivez les rencontres de l'Alterna VOLSTAR, la première division masculine de volley-ball. Fondée en 1938 et organisée par la LNV (la Ligue nationale de volley-ball), l'Alterna VOLSTAR, nouveau nom de la Ligue A, est composée depuis 2019 de quatorze équipes qui luttent tout au long de la saison régulière afin de se qualifier pour les play-offs et espérer ensuite remporter le titre en fin de saison.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211123000 +0000" stop="20261211150000 +0000" channel="beIN_SPORTS_3_FR.custom">
-    <title lang="fr">Football américain : NFL</title>
-    <sub-title lang="fr">14e journée  : New England Patriots / Minnesota Viking</sub-title>
-    <desc lang="fr">Diffusion d'un match de la NFL (National Football League), championnat de football américain se déroulant aux Etats-Unis et s'achevant par un événement majeur : le Super Bowl. La première saison de cette ligue a été jouée en 1920.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211150000 +0000" stop="20261211170000 +0000" channel="beIN_SPORTS_3_FR.custom">
-    <title lang="fr">Basket-ball : NBA</title>
-    <sub-title lang="fr">Saison régulière : Miami Heat / Cleveland Cavaliers</sub-title>
-    <desc lang="fr">Diffusion d'un match de NBA (National Basketball Association), la ligue américaine de basketball. Depuis 1946, les parquets américains et canadiens voient s'affronter des franchises de légende comme les Lakers, les Bulls, les Celtics ou bien encore les Spurs. Des joueurs NBA sont entrés au panthéon du basket mondial à l'image de Michael Jordan, LeBron James, Shaquille O'Neal ou plus récemment les Français Tony Parker et Victor Wembanyama.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211170000 +0000" stop="20261211174500 +0000" channel="beIN_SPORTS_3_FR.custom">
-    <title lang="fr">NBA Extra</title>
-    <desc lang="fr">Toute l'actualité de la NBA, les résultats de la nuit et le Top 10. NBA Extra est le rendez-vous incontournable des fans de basket proposé du lundi au vendredi à 12h45 sur beIN SPORTS. L'équipe composée de Mary Patrux, Xavier Vaution, Rémi Reverchon, Jacques Monclar, Eric Micoud et Chris Singleton décrypte l'actualité NBA.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211174500 +0000" stop="20261211184500 +0000" channel="beIN_SPORTS_3_FR.custom">
-    <title lang="fr">beIN STORY</title>
-    <sub-title lang="fr">Golfs municipaux (2e partie)</sub-title>
-    <desc lang="fr">beIN STORY est un rendez-vous documentaire, de 70 à 90 minutes, revenant sur un moment clé de l'histoire du sport ou sur une légende des stades. L'émission est présentée par le ou la journaliste et l'un(e) des consultant(e)s du sport concerné. Evènement imprévu, athlète au destin tragique ou moment crucial qui a changé pour toujours une discipline sportive, beIN STORY présente de grands documentaires, dont certains seront des créations originales de la rédaction de beIN SPORTS, le tout avec l'analyse des spécialistes de la chaîne.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211184500 +0000" stop="20261211190000 +0000" channel="beIN_SPORTS_3_FR.custom">
-    <title lang="fr">Ça se passe sur beIN SPORTS</title>
-    <desc lang="fr">Ça se passe sur beIN SPORTS est un condensé de l'actualité sportive, des résultats et des meilleures images des derniers jours : football, tennis, basket, rugby, handball ou encore les sports US (NBA, MLB, NFL), toutes les compétitions sont passées en revue.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211190000 +0000" stop="20261211193000 +0000" channel="beIN_SPORTS_3_FR.custom">
-    <title lang="fr">Champions Cup</title>
-    <desc lang="fr">Le point sur le déroulement de la Champions Cup de rugby à XV, une compétition annuelle interclubs disputée par les meilleures équipes européennes.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211193000 +0000" stop="20261211200000 +0000" channel="beIN_SPORTS_3_FR.custom">
-    <title lang="fr">Rugby Pack</title>
-    <desc lang="fr">Rugby Pack est le magazine du rugby à XV et du rugby à XIII de beIN SPORTS. Avant-match, debriefs après les rencontres, dernières news et toute l'actualité de la Champions Cup, de la Challenge Cup, de la Super League ou de la NRL, sont autant de sujets abordés dans l'émission.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211200000 +0000" stop="20261211220000 +0000" channel="beIN_SPORTS_3_FR.custom">
-    <title lang="fr">Rugby : Champions Cup</title>
-    <sub-title lang="fr">2e journée. Groupe 4 : Stade Français Paris / Northampton</sub-title>
-    <desc lang="fr">Sévèrement battus par les Bulls lors de la 1re journée de Champions Cup, les Parisiens reçoivent les Anglais de Northampton. Louis Carbonel et les siens se doivent de remporter cette rencontre devant leur public s'ils souhaitent avoir une chance de se qualifier au prochain tour.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211220000 +0000" stop="20261211221500 +0000" channel="beIN_SPORTS_3_FR.custom">
-    <title lang="fr">Rugby Pack</title>
-    <desc lang="fr">Rugby Pack est le magazine du rugby à XV et du rugby à XIII de beIN SPORTS. Avant-match, debriefs après les rencontres, dernières news et toute l'actualité de la Champions Cup, de la Challenge Cup, de la Super League ou de la NRL, sont autant de sujets abordés dans l'émission.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211221500 +0000" stop="20261211224500 +0000" channel="beIN_SPORTS_3_FR.custom">
-    <title lang="fr">Afrique du Sud : Le rugby dans la peau</title>
-    <desc lang="fr">Coup de projecteur sur l'histoire et le développement du rugby en Afrique du Sud, une nation qui porte haut ses couleurs sur les terrains du monde entier.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211224500 +0000" stop="20261211234500 +0000" channel="beIN_SPORTS_3_FR.custom">
-    <title lang="fr">A point</title>
-    <desc lang="fr">A Point est le nouveau rendez-vous des légendes du sport présenté par Vanessa Lemoigne. Au programme : discussions, confessions et reportages.</desc>
-    <category lang="en">Sports</category>
-  </programme>
   <programme start="20261212001500 +0000" stop="20261212014500 +0000" channel="beIN_SPORTS_3_FR.custom">
     <title lang="fr">Basket-ball : NCAA | Houston / Alabama</title>
     <desc lang="fr">Diffusion d'un match de NCAA, le championnat universitaire américain de Basket-ball.</desc>
@@ -12791,12 +12514,7 @@
     <desc lang="fr">Avec trois victoires en autant de rencontres dans le groupe E, les Françaises se sont brillamment qualifiées pour le tour principal de cet Euro féminin. Elles entament cette seconde phase face aux Pays-Bas, qui ont déjà connu la défaite au tour précédent.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261213003000 +0000" stop="20261213020000 +0000" channel="beIN_SPORTS_3_FR.custom">
-    <title lang="fr">Handball : Daikin StarLigue | Saran / Chartres</title>
-    <desc lang="fr">Retransmission d'un match de la Daikin StarLigue, la plus haute division du handball professionnel masculin en France.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213020000 +0000" stop="20261213050000 +0000" channel="beIN_SPORTS_3_FR.custom">
+  <programme start="20261213014500 +0000" stop="20261213050000 +0000" channel="beIN_SPORTS_3_FR.custom">
     <title lang="fr">Ça se passe sur beIN SPORTS</title>
     <category lang="en">Sports</category>
   </programme>
@@ -12804,27 +12522,19 @@
     <title lang="fr">Ça se passe sur beIN SPORTS</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261213070000 +0000" stop="20261213083000 +0000" channel="beIN_SPORTS_3_FR.custom">
-    <title lang="fr">Handball : Euro féminin | Tour principal</title>
-    <desc lang="fr">Retransmission de matchs de l'Euro féminin de handball.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213083000 +0000" stop="20261213084500 +0000" channel="beIN_SPORTS_3_FR.custom">
-    <title lang="fr">Ça se passe sur beIN SPORTS</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213084500 +0000" stop="20261213090000 +0000" channel="beIN_SPORTS_3_FR.custom">
-    <title lang="fr">Ça se passe sur beIN SPORTS</title>
+  <programme start="20261213070000 +0000" stop="20261213090000 +0000" channel="beIN_SPORTS_3_FR.custom">
+    <title lang="fr">Volley-ball : Alterna VOLSTAR | Nice / Saint-Nazaire</title>
+    <desc lang="fr">Suivez les rencontres de l'Alterna VOLSTAR, le championnat de France masculin de volley-ball.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213090000 +0000" stop="20261213110000 +0000" channel="beIN_SPORTS_3_FR.custom">
     <title lang="fr">Rugby : Champions Cup | Saracens / La Rochelle</title>
-    <desc lang="fr">Retransmission d'un match de Champions Cup de rugby à XV.</desc>
+    <desc lang="fr">Les Saracens reçoivent le Stade Rochelais, au StoneX Stadium de Londres, pour le compte de la 2e journée du groupe 2 de la Champions Cup. Battus d'entrée sur la pelouse du Connacht (45-36), sans ramener le moindre point de bonus, les Londoniens n'ont plus le droit à l'erreur à domicile.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213110000 +0000" stop="20261213130000 +0000" channel="beIN_SPORTS_3_FR.custom">
     <title lang="fr">Rugby : Champions Cup | Lions / Toulouse</title>
-    <desc lang="fr">Retransmission d'un match de Champions Cup de rugby à XV.</desc>
+    <desc lang="fr">Le Stade Toulousain affronte les Lions, à l'Ellis Park Stadium de Johannesburg, à l'occasion de la 2e journée du groupe 2 de la Champions Cup. Antoine Dupont et les siens arrivent en pleine confiance, co-leaders du Top 14 et vainqueurs avec bonus du Racing 92 le week-end dernier. Lors de la 1re journée européenne en octobre, ils se sont imposés sur le fil face aux Exeter Chiefs (43-40).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213130000 +0000" stop="20261213150000 +0000" channel="beIN_SPORTS_3_FR.custom">
@@ -12859,21 +12569,13 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213193000 +0000" stop="20261213211500 +0000" channel="beIN_SPORTS_3_FR.custom">
-    <title lang="fr">Handball : Euro féminin | Tour principal</title>
-    <desc lang="fr">Retransmission de matchs de l'Euro féminin de handball.</desc>
+    <title lang="fr">Handball : Euro féminin | Pays-Bas / Suède</title>
+    <desc lang="fr">Les Pays-Bas affrontent la Suède, à la Spodek Arena de Katowice, en Pologne, pour le compte de la 2e journée du tour principal de l'Euro féminin de handball. Ce duel oppose deux prétendantes au dernier carré, qui jouent déjà leur survie dans la course aux demi-finales.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261213211500 +0000" stop="20261213214500 +0000" channel="beIN_SPORTS_3_FR.custom">
-    <title lang="fr">beIN Zap</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213214500 +0000" stop="20261213220000 +0000" channel="beIN_SPORTS_3_FR.custom">
-    <title lang="fr">Ça se passe sur beIN SPORTS</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213220000 +0000" stop="20261213230000 +0000" channel="beIN_SPORTS_3_FR.custom">
-    <title lang="fr">Passion sous pression</title>
-    <desc lang="fr">Ils sont souvent critiqués mais sont ils sont nombreux en France. Qui sont les arbitres amateurs ou internationaux, qui sont avant tout des passionnés du jeu et du sport ?</desc>
+  <programme start="20261213211500 +0000" stop="20261213231500 +0000" channel="beIN_SPORTS_3_FR.custom">
+    <title lang="fr">Rugby : Champions Cup | Bordeaux-Bègles / Stormers</title>
+    <desc lang="fr">L'Union Bordeaux-Bègles, double championne d'Europe en titre, reçoit les DHL Stormers, au stade Chaban-Delmas, pour la 2e journée de Champions Cup. Le club girondin sera porté par le retour de ses internationaux français, à l'exception de Louis Bielle-Biarrey, blessé, avec l'obligation de s'imposer, après son match nul inaugural à Gloucester (36-36).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213231500 +0000" stop="20261214000000 +0000" channel="beIN_SPORTS_3_FR.custom">
@@ -13076,32 +12778,33 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216070000 +0000" stop="20261216083000 +0000" channel="beIN_SPORTS_3_FR.custom">
-    <title lang="fr">Handball : Daikin StarLigue</title>
-    <sub-title lang="fr">Nantes / Paris-SG. Daikin StarLigue. 14e journée.</sub-title>
+    <title lang="fr">Handball : Daikin StarLigue | Nantes / Paris-SG</title>
+    <desc lang="fr">Retransmission d'un match de la Daikin StarLigue, la plus haute division du handball professionnel masculin en France.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216083000 +0000" stop="20261216103000 +0000" channel="beIN_SPORTS_3_FR.custom">
-    <title lang="fr">Lions / Toulouse</title>
-    <sub-title lang="fr">Rugby. Champions Cup. 2e journée. Groupe 2.</sub-title>
+    <title lang="fr">Rugby : Champions Cup | Lions / Toulouse</title>
+    <desc lang="fr">Le Stade Toulousain affronte les Lions, à l'Ellis Park Stadium de Johannesburg, à l'occasion de la 2e journée du groupe 2 de la Champions Cup. Antoine Dupont et les siens arrivent en pleine confiance, co-leaders du Top 14 et vainqueurs avec bonus du Racing 92 le week-end dernier. Lors de la 1re journée européenne en octobre, ils se sont imposés sur le fil face aux Exeter Chiefs (43-40).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216103000 +0000" stop="20261216123000 +0000" channel="beIN_SPORTS_3_FR.custom">
-    <title lang="fr">Toulon / Black Lion</title>
-    <sub-title lang="fr">Rugby. Challenge Cup. 2e journée. Poule 3.</sub-title>
+    <title lang="fr">Rugby : Challenge Cup | Toulon / Black Lion</title>
+    <desc lang="fr">Après sa victoire à Edimbourg lors de la 1re journée, Toulon reçoit Black Lion, pour le compte de la 2e journée. Melvyn Jaminet et ses coéquipiers enchaînent les bons résultats ces derniers temps, et comptent sur cette confiance pour surclasser un adversaire qui a perdu son premier match en Challenge Cup.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216123000 +0000" stop="20261216133000 +0000" channel="beIN_SPORTS_3_FR.custom">
     <title lang="fr">A point</title>
+    <desc lang="fr">Retour sur la carrière de l'ancien international de rugby Mathieu Bastareaud, avec des reportages, des confessions et surtout des discussions animées.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216133000 +0000" stop="20261216151500 +0000" channel="beIN_SPORTS_3_FR.custom">
-    <title lang="fr">Basket-ball : NBA</title>
-    <sub-title lang="fr">Cleveland Cavaliers / San Antonio Spurs. NBA. Saison régulière.</sub-title>
+    <title lang="fr">Basket-ball : NBA | Cleveland Cavaliers / San Antonio Spurs</title>
+    <desc lang="fr">Diffusion d'un match de la NBA (National Basketball Association), la prestigieuse ligue américaine de basketball.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216151500 +0000" stop="20261216170000 +0000" channel="beIN_SPORTS_3_FR.custom">
-    <title lang="fr">Basket-ball : NBA</title>
-    <sub-title lang="fr">Portland Trail Blazers / Denver Nuggets. NBA. Saison régulière.</sub-title>
+    <title lang="fr">Basket-ball : NBA | Portland Trail Blazers / Denver Nuggets</title>
+    <desc lang="fr">Diffusion d'un match de la NBA (National Basketball Association), la prestigieuse ligue américaine de basketball.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216170000 +0000" stop="20261216174500 +0000" channel="beIN_SPORTS_3_FR.custom">
@@ -13118,6 +12821,7 @@
   </programme>
   <programme start="20261216183000 +0000" stop="20261216190000 +0000" channel="beIN_SPORTS_3_FR.custom">
     <title lang="fr">Sport 50</title>
+    <desc lang="fr">Nicolas et Julia, deux athlètes engagés, ont parcouru près de 1000 kilomètres entre Paris et Chamonix, à raison de 50 kilomètres par jour pendant 20 jours. Leur objectif : aller à la rencontre de clubs sportifs, d'associations, d'élus locaux et d'experts afin de comprendre concrètement comment le changement climatique impacte la pratique du sport et comment les acteurs du secteur s'adaptent au quotidien.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216190000 +0000" stop="20261216191500 +0000" channel="beIN_SPORTS_3_FR.custom">
@@ -13125,15 +12829,13 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216191500 +0000" stop="20261216211500 +0000" channel="beIN_SPORTS_3_FR.custom">
-    <title lang="fr">Basket-ball : Euroligue masculine</title>
-    <sub-title lang="fr">Panathinaïkos / Etoile Rouge Belgrade. Euroligue masculine. 17e journée.</sub-title>
-    <desc lang="fr">Euroligue masculine. 17e journée. Panathinaïkos / Etoile Rouge Belgrade.</desc>
+    <title lang="fr">Basket-ball : Euroligue masculine | Panathinaïkos / Etoile Rouge Belgrade</title>
+    <desc lang="fr">A suivre des matchs de la prestigieuse EuroLigue de basket-ball, officiellement appelée EuroLeague.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216211500 +0000" stop="20261216231500 +0000" channel="beIN_SPORTS_3_FR.custom">
-    <title lang="fr">Basket-ball : Euroligue masculine</title>
-    <sub-title lang="fr">Paris Basketball / Olympiakos. Euroligue masculine. 17e journée.</sub-title>
-    <desc lang="fr">Euroligue masculine. 17e journée. Paris Basketball / Olympiakos.</desc>
+    <title lang="fr">Basket-ball : Euroligue masculine | Paris Basketball / Olympiakos</title>
+    <desc lang="fr">A suivre des matchs de la prestigieuse EuroLigue de basket-ball, officiellement appelée EuroLeague.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216231500 +0000" stop="20261217004500 +0000" channel="beIN_SPORTS_3_FR.custom">
@@ -13414,33 +13116,6 @@
     <title lang="fr">Ça se passe sur beIN SPORTS</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261211040000 +0000" stop="20261211080000 +0000" channel="beIN_SPORTS_MAX_4_FR.custom">
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211080000 +0000" stop="20261211120000 +0000" channel="beIN_SPORTS_MAX_4_FR.custom">
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211120000 +0000" stop="20261211160000 +0000" channel="beIN_SPORTS_MAX_4_FR.custom">
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211160000 +0000" stop="20261211185300 +0000" channel="beIN_SPORTS_MAX_4_FR.custom">
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211185300 +0000" stop="20261211210000 +0000" channel="beIN_SPORTS_MAX_4_FR.custom">
-    <title lang="en">Dijon FCO at Guingamp</title>
-    <sub-title lang="en">French Ligue 2, live on beIN SPORTS MAX 4</sub-title>
-    <desc lang="en">Guingamp vs Dijon FCO. Kickoff Fri Dec 11, 1:00 PM CT. At Stade Municipal de Roudourou. Listed as: Guingamp / Dijon / Football. Ligue 2 BKT. 15e journée.. Ligue 2 BKT. 15e journée. Guingamp / Dijon.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Soccer</category>
-  </programme>
-  <programme start="20261211210000 +0000" stop="20261212000000 +0000" channel="beIN_SPORTS_MAX_4_FR.custom">
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-    <category lang="en">Sports</category>
-  </programme>
   <programme start="20261212000000 +0000" stop="20261212030000 +0000" channel="beIN_SPORTS_MAX_4_FR.custom">
     <title lang="fr">Hockey sur glace : NHL | Carolina Hurricanes / New York Islanders</title>
     <desc lang="fr">Retransmission d'un match de NHL, la prestigieuse ligue nord-américaine de hockey sur glace.</desc>
@@ -13599,9 +13274,8 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216000000 +0000" stop="20261216030000 +0000" channel="beIN_SPORTS_MAX_4_FR.custom">
-    <title lang="fr">Hockey sur glace : NHL</title>
-    <sub-title lang="fr">Boston Bruins / Florida Panthers. NHL. Saison régulière.</sub-title>
-    <desc lang="fr">NHL. Saison régulière. Boston Bruins / Florida Panthers.</desc>
+    <title lang="fr">Hockey sur glace : NHL | Boston Bruins / Florida Panthers</title>
+    <desc lang="fr">Retransmission d'un match de NHL, la prestigieuse ligue nord-américaine de hockey sur glace.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216030000 +0000" stop="20261216040000 +0000" channel="beIN_SPORTS_MAX_4_FR.custom">
@@ -13627,7 +13301,7 @@
   <programme start="20261216192500 +0000" stop="20261216213000 +0000" channel="beIN_SPORTS_MAX_4_FR.custom">
     <title lang="en">Sunderland at Crystal Palace</title>
     <sub-title lang="en">English Carabao Cup, live on beIN SPORTS MAX 4</sub-title>
-    <desc lang="en">Crystal Palace vs Sunderland. Kickoff Wed Dec 16, 1:30 PM CT. At Selhurst Park. Listed as: Crystal Palace / Sunderland / Football. Coupe de la Ligue anglaise. Quart de finale.. Coupe de la Ligue anglaise. Quart de finale. Crystal Palace / Sunderland.</desc>
+    <desc lang="en">Crystal Palace vs Sunderland. Kickoff Wed Dec 16, 1:30 PM CT. At Selhurst Park. Listed as: Football : Coupe de la Ligue anglaise | Crystal Palace / Sunderland. Retransmission d'un match de la Coupe de la Ligue anglaise de football.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Soccer</category>
   </programme>
@@ -13765,33 +13439,6 @@
     <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261211040000 +0000" stop="20261211080000 +0000" channel="beIN_SPORTS_MAX_5_FR.custom">
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211080000 +0000" stop="20261211120000 +0000" channel="beIN_SPORTS_MAX_5_FR.custom">
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211120000 +0000" stop="20261211160000 +0000" channel="beIN_SPORTS_MAX_5_FR.custom">
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211160000 +0000" stop="20261211185300 +0000" channel="beIN_SPORTS_MAX_5_FR.custom">
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211185300 +0000" stop="20261211210000 +0000" channel="beIN_SPORTS_MAX_5_FR.custom">
-    <title lang="en">Clermont Foot at AS Nancy Lorraine</title>
-    <sub-title lang="en">French Ligue 2, live on beIN SPORTS MAX 5</sub-title>
-    <desc lang="en">AS Nancy Lorraine vs Clermont Foot. Kickoff Fri Dec 11, 1:00 PM CT. At Stade Marcel-Picot. Listed as: Nancy / Clermont / Football. Ligue 2 BKT. 15e journée.. Ligue 2 BKT. 15e journée. Nancy / Clermont.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Soccer</category>
-  </programme>
-  <programme start="20261211210000 +0000" stop="20261212000000 +0000" channel="beIN_SPORTS_MAX_5_FR.custom">
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-    <category lang="en">Sports</category>
-  </programme>
   <programme start="20261212000000 +0000" stop="20261212053000 +0000" channel="beIN_SPORTS_MAX_5_FR.custom">
     <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
     <category lang="en">Sports</category>
@@ -13860,7 +13507,7 @@
   <programme start="20261213162400 +0000" stop="20261213183000 +0000" channel="beIN_SPORTS_MAX_5_FR.custom">
     <title lang="en">Bayern Munich at TSG Hoffenheim</title>
     <sub-title lang="en">German Bundesliga, live on beIN SPORTS MAX 5</sub-title>
-    <desc lang="en">TSG Hoffenheim vs Bayern Munich. Kickoff Sun Dec 13, 10:30 AM CT. At PreZero Arena. Listed as: Football : Bundesliga | Hoffenheim / Bayern Munich. Suivez les plus belles affiches de la Bundesliga, le championnat de football allemand. C'est la plus haute compétition de football d'Allemagne.</desc>
+    <desc lang="en">TSG Hoffenheim vs Bayern Munich. Kickoff Sun Dec 13, 10:30 AM CT. At PreZero Arena. Listed as: Football : Bundesliga | Hoffenheim / Bayern Munich. Le match entre le TSG 1899 Hoffenheim et le Bayern Munich se joue à la PreZero Arena de Sinsheim, dans le cadre de la 13e journée de Bundesliga. Toujours invaincus en championnat, les Bavarois n'ont qu'un point de retard sur le leader, le Borussia Dortmund. Une victoire à l'extérieur est indispensable au Bayern, pour rester au contact ou reprendre la tête du classement.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Soccer</category>
   </programme>
@@ -14073,33 +13720,6 @@
     <desc lang="fr">Profitez des grands championnats et les meilleurs événements sportifs sur beIN Sports, la chaîne qui couvre toutes sortes de disciplines avec un accent particulier sur les sports d'équipe.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261211040000 +0000" stop="20261211080000 +0000" channel="beIN_SPORTS_MAX_6_FR.custom">
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211080000 +0000" stop="20261211120000 +0000" channel="beIN_SPORTS_MAX_6_FR.custom">
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211120000 +0000" stop="20261211160000 +0000" channel="beIN_SPORTS_MAX_6_FR.custom">
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211160000 +0000" stop="20261211185300 +0000" channel="beIN_SPORTS_MAX_6_FR.custom">
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211185300 +0000" stop="20261211210000 +0000" channel="beIN_SPORTS_MAX_6_FR.custom">
-    <title lang="en">Rodez Aveyron at Boulogne</title>
-    <sub-title lang="en">French Ligue 2, live on beIN SPORTS MAX 6</sub-title>
-    <desc lang="en">Boulogne vs Rodez Aveyron. Kickoff Fri Dec 11, 1:00 PM CT. At Stade de la Libération. Listed as: Boulogne-sur-Mer / Rodez / Football. Ligue 2 BKT. 15e journée.. Ligue 2 BKT. 15e journée. Boulogne-sur-Mer / Rodez.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Soccer</category>
-  </programme>
-  <programme start="20261211210000 +0000" stop="20261212000000 +0000" channel="beIN_SPORTS_MAX_6_FR.custom">
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-    <category lang="en">Sports</category>
-  </programme>
   <programme start="20261212000000 +0000" stop="20261212053000 +0000" channel="beIN_SPORTS_MAX_6_FR.custom">
     <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
     <category lang="en">Sports</category>
@@ -14231,32 +13851,26 @@
   </programme>
   <programme start="20261216000000 +0000" stop="20261216040000 +0000" channel="beIN_SPORTS_MAX_6_FR.custom">
     <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-    <desc lang="fr">Profitez des grands championnats et les meilleurs événements sportifs sur beIN Sports, la chaîne qui couvre toutes sortes de disciplines avec un accent particulier sur les sports d'équipe.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216040000 +0000" stop="20261216080000 +0000" channel="beIN_SPORTS_MAX_6_FR.custom">
     <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-    <desc lang="fr">Profitez des grands championnats et les meilleurs événements sportifs sur beIN Sports, la chaîne qui couvre toutes sortes de disciplines avec un accent particulier sur les sports d'équipe.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216080000 +0000" stop="20261216120000 +0000" channel="beIN_SPORTS_MAX_6_FR.custom">
     <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-    <desc lang="fr">Profitez des grands championnats et les meilleurs événements sportifs sur beIN Sports, la chaîne qui couvre toutes sortes de disciplines avec un accent particulier sur les sports d'équipe.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216120000 +0000" stop="20261216160000 +0000" channel="beIN_SPORTS_MAX_6_FR.custom">
     <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-    <desc lang="fr">Profitez des grands championnats et les meilleurs événements sportifs sur beIN Sports, la chaîne qui couvre toutes sortes de disciplines avec un accent particulier sur les sports d'équipe.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216160000 +0000" stop="20261216200000 +0000" channel="beIN_SPORTS_MAX_6_FR.custom">
     <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-    <desc lang="fr">Profitez des grands championnats et les meilleurs événements sportifs sur beIN Sports, la chaîne qui couvre toutes sortes de disciplines avec un accent particulier sur les sports d'équipe.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216200000 +0000" stop="20261217000000 +0000" channel="beIN_SPORTS_MAX_6_FR.custom">
     <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-    <desc lang="fr">Profitez des grands championnats et les meilleurs événements sportifs sur beIN Sports, la chaîne qui couvre toutes sortes de disciplines avec un accent particulier sur les sports d'équipe.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261217000000 +0000" stop="20261217040000 +0000" channel="beIN_SPORTS_MAX_6_FR.custom">
@@ -14380,32 +13994,6 @@
   <programme start="20261220040000 +0000" stop="20261220080000 +0000" channel="beIN_SPORTS_MAX_6_FR.custom">
     <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
     <desc lang="fr">Profitez des grands championnats et les meilleurs événements sportifs sur beIN Sports, la chaîne qui couvre toutes sortes de disciplines avec un accent particulier sur les sports d'équipe.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211040000 +0000" stop="20261211080000 +0000" channel="beIN_SPORTS_MAX_7_FR.custom">
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211080000 +0000" stop="20261211120000 +0000" channel="beIN_SPORTS_MAX_7_FR.custom">
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211120000 +0000" stop="20261211142400 +0000" channel="beIN_SPORTS_MAX_7_FR.custom">
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211142400 +0000" stop="20261211163000 +0000" channel="beIN_SPORTS_MAX_7_FR.custom">
-    <title lang="fr">Paderborn / Schalke</title>
-    <sub-title lang="fr">Football. Bundesliga. 11e journée.</sub-title>
-    <desc lang="fr">Bundesliga. 11e journée. Paderborn / Schalke.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211163000 +0000" stop="20261211203000 +0000" channel="beIN_SPORTS_MAX_7_FR.custom">
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211203000 +0000" stop="20261212000000 +0000" channel="beIN_SPORTS_MAX_7_FR.custom">
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212000000 +0000" stop="20261212040000 +0000" channel="beIN_SPORTS_MAX_7_FR.custom">
@@ -14672,33 +14260,6 @@
     <desc lang="fr">Profitez des grands championnats et les meilleurs événements sportifs sur beIN Sports, la chaîne qui couvre toutes sortes de disciplines avec un accent particulier sur les sports d'équipe.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261211040000 +0000" stop="20261211080000 +0000" channel="beIN_SPORTS_MAX_8_FR.custom">
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211080000 +0000" stop="20261211120000 +0000" channel="beIN_SPORTS_MAX_8_FR.custom">
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211120000 +0000" stop="20261211160000 +0000" channel="beIN_SPORTS_MAX_8_FR.custom">
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211160000 +0000" stop="20261211185300 +0000" channel="beIN_SPORTS_MAX_8_FR.custom">
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211185300 +0000" stop="20261211210000 +0000" channel="beIN_SPORTS_MAX_8_FR.custom">
-    <title lang="en">Dunkerque at Stade Laval</title>
-    <sub-title lang="en">French Ligue 2, live on beIN SPORTS MAX 8</sub-title>
-    <desc lang="en">Stade Laval vs Dunkerque. Kickoff Fri Dec 11, 1:00 PM CT. At Stade Francis Le Basser. Listed as: Laval / Dunkerque / Football. Ligue 2 BKT. 15e journée.. Ligue 2 BKT. 15e journée. Laval / Dunkerque.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Soccer</category>
-  </programme>
-  <programme start="20261211210000 +0000" stop="20261212000000 +0000" channel="beIN_SPORTS_MAX_8_FR.custom">
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-    <category lang="en">Sports</category>
-  </programme>
   <programme start="20261212000000 +0000" stop="20261212040000 +0000" channel="beIN_SPORTS_MAX_8_FR.custom">
     <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
     <category lang="en">Sports</category>
@@ -14747,22 +14308,18 @@
     <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261213120000 +0000" stop="20261213142000 +0000" channel="beIN_SPORTS_MAX_8_FR.custom">
+  <programme start="20261213120000 +0000" stop="20261213150500 +0000" channel="beIN_SPORTS_MAX_8_FR.custom">
     <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261213142000 +0000" stop="20261213161500 +0000" channel="beIN_SPORTS_MAX_8_FR.custom">
-    <title lang="fr">Handball : Euro féminin | Tour principal</title>
-    <desc lang="fr">Retransmission de matchs de l'Euro féminin de handball.</desc>
+  <programme start="20261213150500 +0000" stop="20261213171500 +0000" channel="beIN_SPORTS_MAX_8_FR.custom">
+    <title lang="fr">Rugby : Challenge Cup | Perpignan / Parme</title>
+    <desc lang="fr">Retransmission d'un match de Challenge Cup de rugby à XV.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261213161500 +0000" stop="20261213165000 +0000" channel="beIN_SPORTS_MAX_8_FR.custom">
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213165000 +0000" stop="20261213184500 +0000" channel="beIN_SPORTS_MAX_8_FR.custom">
-    <title lang="fr">Handball : Euro féminin | Tour principal</title>
-    <desc lang="fr">Retransmission de matchs de l'Euro féminin de handball.</desc>
+  <programme start="20261213171500 +0000" stop="20261213184500 +0000" channel="beIN_SPORTS_MAX_8_FR.custom">
+    <title lang="fr">Rugby : Champions Cup | Racing 92 / Gloucester</title>
+    <desc lang="fr">Le Racing 92 reçoit Gloucester, à la Plenitude Arena de Nanterre, pour une affiche européenne inédite comptant pour la 2e journée de la Champions Cup.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213184500 +0000" stop="20261214000000 +0000" channel="beIN_SPORTS_MAX_8_FR.custom">
@@ -14960,38 +14517,6 @@
     <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261211040000 +0000" stop="20261211080000 +0000" channel="beIN_SPORTS_MAX_9_FR.custom">
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211080000 +0000" stop="20261211120000 +0000" channel="beIN_SPORTS_MAX_9_FR.custom">
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211120000 +0000" stop="20261211165500 +0000" channel="beIN_SPORTS_MAX_9_FR.custom">
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211165500 +0000" stop="20261211190000 +0000" channel="beIN_SPORTS_MAX_9_FR.custom">
-    <title lang="fr">Galatasaray / Rizespor</title>
-    <sub-title lang="fr">Football. Süper Lig. 14e journée.</sub-title>
-    <desc lang="fr">Süper Lig. 14e journée. Galatasaray / Rizespor.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211190000 +0000" stop="20261211190500 +0000" channel="beIN_SPORTS_MAX_9_FR.custom">
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211190500 +0000" stop="20261211211500 +0000" channel="beIN_SPORTS_MAX_9_FR.custom">
-    <title lang="fr">Basket-ball : Euroligue masculine</title>
-    <sub-title lang="fr">Olympiakos / ASVEL Lyon-Villeurbanne. Euroligue masculine. 15e journée.</sub-title>
-    <desc lang="fr">Euroligue masculine. 15e journée. Olympiakos / ASVEL Lyon-Villeurbanne.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211211500 +0000" stop="20261212000000 +0000" channel="beIN_SPORTS_MAX_9_FR.custom">
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-    <category lang="en">Sports</category>
-  </programme>
   <programme start="20261212000000 +0000" stop="20261212040000 +0000" channel="beIN_SPORTS_MAX_9_FR.custom">
     <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
     <category lang="en">Sports</category>
@@ -15032,23 +14557,29 @@
     <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261213040000 +0000" stop="20261213080000 +0000" channel="beIN_SPORTS_MAX_9_FR.custom">
+  <programme start="20261213040000 +0000" stop="20261213090000 +0000" channel="beIN_SPORTS_MAX_9_FR.custom">
     <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261213080000 +0000" stop="20261213120000 +0000" channel="beIN_SPORTS_MAX_9_FR.custom">
+  <programme start="20261213090000 +0000" stop="20261213142000 +0000" channel="beIN_SPORTS_MAX_9_FR.custom">
     <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261213120000 +0000" stop="20261213160000 +0000" channel="beIN_SPORTS_MAX_9_FR.custom">
+  <programme start="20261213142000 +0000" stop="20261213161500 +0000" channel="beIN_SPORTS_MAX_9_FR.custom">
+    <title lang="fr">Handball : Euro féminin | Croatie / Pologne</title>
+    <desc lang="fr">Retransmission de matchs de l'Euro féminin de handball.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213161500 +0000" stop="20261213171500 +0000" channel="beIN_SPORTS_MAX_9_FR.custom">
     <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261213160000 +0000" stop="20261213183000 +0000" channel="beIN_SPORTS_MAX_9_FR.custom">
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
+  <programme start="20261213171500 +0000" stop="20261213193000 +0000" channel="beIN_SPORTS_MAX_9_FR.custom">
+    <title lang="fr">Rugby : Champions Cup | Racing 92 / Gloucester</title>
+    <desc lang="fr">Le Racing 92 reçoit Gloucester, à la Plenitude Arena de Nanterre, pour une affiche européenne inédite comptant pour la 2e journée de la Champions Cup.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261213183000 +0000" stop="20261214000000 +0000" channel="beIN_SPORTS_MAX_9_FR.custom">
+  <programme start="20261213193000 +0000" stop="20261214000000 +0000" channel="beIN_SPORTS_MAX_9_FR.custom">
     <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
     <category lang="en">Sports</category>
   </programme>
@@ -15229,42 +14760,6 @@
     <desc lang="fr">Profitez des grands championnats et les meilleurs événements sportifs sur beIN Sports, la chaîne qui couvre toutes sortes de disciplines avec un accent particulier sur les sports d'équipe.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261211040000 +0000" stop="20261211080000 +0000" channel="beIN_SPORTS_MAX_10_FR.custom">
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211080000 +0000" stop="20261211122500 +0000" channel="beIN_SPORTS_MAX_10_FR.custom">
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211122500 +0000" stop="20261211143000 +0000" channel="beIN_SPORTS_MAX_10_FR.custom">
-    <title lang="fr">Bolton / Blackburn</title>
-    <sub-title lang="fr">Football. Championship. 19e journée.</sub-title>
-    <desc lang="fr">Championship. 19e journée. Bolton / Blackburn.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211143000 +0000" stop="20261211152000 +0000" channel="beIN_SPORTS_MAX_10_FR.custom">
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211152000 +0000" stop="20261211171500 +0000" channel="beIN_SPORTS_MAX_10_FR.custom">
-    <title lang="fr">Handball : Euro féminin</title>
-    <sub-title lang="fr">Espagne / Grèce. Euro féminin. 2e journée. Groupe C.</sub-title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211171500 +0000" stop="20261211175000 +0000" channel="beIN_SPORTS_MAX_10_FR.custom">
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211175000 +0000" stop="20261211194500 +0000" channel="beIN_SPORTS_MAX_10_FR.custom">
-    <title lang="fr">Handball : Euro féminin</title>
-    <sub-title lang="fr">Danemark / Turquie. Euro féminin. 2e journée. Groupe C.</sub-title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211194500 +0000" stop="20261212000000 +0000" channel="beIN_SPORTS_MAX_10_FR.custom">
-    <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
-    <category lang="en">Sports</category>
-  </programme>
   <programme start="20261212000000 +0000" stop="20261212040000 +0000" channel="beIN_SPORTS_MAX_10_FR.custom">
     <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
     <category lang="en">Sports</category>
@@ -15311,11 +14806,11 @@
     <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261213120000 +0000" stop="20261213160000 +0000" channel="beIN_SPORTS_MAX_10_FR.custom">
+  <programme start="20261213120000 +0000" stop="20261213161500 +0000" channel="beIN_SPORTS_MAX_10_FR.custom">
     <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261213160000 +0000" stop="20261213193000 +0000" channel="beIN_SPORTS_MAX_10_FR.custom">
+  <programme start="20261213161500 +0000" stop="20261213193000 +0000" channel="beIN_SPORTS_MAX_10_FR.custom">
     <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
     <category lang="en">Sports</category>
   </programme>
@@ -15666,12 +15161,6 @@
     <desc lang="fr">90+1 - Journée 14 du Championnat de France de Ligue 1 McDonald's 2026/27 - Partie 2</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261212230000 +0000" stop="20261213005000 +0000" channel="Ligue1Plus_FR.custom">
-    <title lang="fr">Paris-SG vs Paris FC</title>
-    <sub-title lang="fr">Ligue 1 McDonald's</sub-title>
-    <desc lang="fr">1ère période du match de la Journée 14 du Championnat de France de Ligue 1 McDonald's 2026/27 opposant Paris Saint-Germain et Paris FC</desc>
-    <category lang="en">Sports</category>
-  </programme>
   <programme start="20261213005000 +0000" stop="20261213010000 +0000" channel="Ligue1Plus_FR.custom">
     <title lang="fr">Joueurs de légende</title>
     <sub-title lang="fr">Yoann Gourcuff</sub-title>
@@ -15704,7 +15193,7 @@
   </programme>
   <programme start="20261213060000 +0000" stop="20261213062300 +0000" channel="Ligue1Plus_FR.custom">
     <title lang="fr">Ma super Ligue 1</title>
-    <desc lang="fr">Ma Super Ligue 1 - Saison 2 Episode 13</desc>
+    <desc lang="fr">Ma Super Ligue 1 - Saison 2 Episode 3</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213062300 +0000" stop="20261213064400 +0000" channel="Ligue1Plus_FR.custom">
@@ -15719,7 +15208,7 @@
   </programme>
   <programme start="20261213070300 +0000" stop="20261213072600 +0000" channel="Ligue1Plus_FR.custom">
     <title lang="fr">Ma super Ligue 1</title>
-    <desc lang="fr">Ma Super Ligue 1 - Saison 2 Episode 13</desc>
+    <desc lang="fr">Ma Super Ligue 1 - Saison 2 Episode 4</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213072600 +0000" stop="20261213074500 +0000" channel="Ligue1Plus_FR.custom">
@@ -15734,7 +15223,7 @@
   </programme>
   <programme start="20261213080800 +0000" stop="20261213083100 +0000" channel="Ligue1Plus_FR.custom">
     <title lang="fr">Ma super Ligue 1</title>
-    <desc lang="fr">Ma Super Ligue 1 - Saison 2 Episode 13</desc>
+    <desc lang="fr">Ma Super Ligue 1 - Saison 2 Episode 5</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213083100 +0000" stop="20261213085000 +0000" channel="Ligue1Plus_FR.custom">
@@ -15749,7 +15238,7 @@
   </programme>
   <programme start="20261213091000 +0000" stop="20261213093300 +0000" channel="Ligue1Plus_FR.custom">
     <title lang="fr">Ma super Ligue 1</title>
-    <desc lang="fr">Ma Super Ligue 1 - Saison 2 Episode 13</desc>
+    <desc lang="fr">Ma Super Ligue 1 - Saison 2 Episode 6</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213093300 +0000" stop="20261213095300 +0000" channel="Ligue1Plus_FR.custom">
@@ -15764,7 +15253,7 @@
   </programme>
   <programme start="20261213101300 +0000" stop="20261213103600 +0000" channel="Ligue1Plus_FR.custom">
     <title lang="fr">Ma super Ligue 1</title>
-    <desc lang="fr">Ma Super Ligue 1 - Saison 2 Episode 13</desc>
+    <desc lang="fr">Ma Super Ligue 1 - Saison 2 Episode 7</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213103600 +0000" stop="20261213104000 +0000" channel="Ligue1Plus_FR.custom">
@@ -15785,21 +15274,9 @@
     <desc lang="fr">1ère période du match de la Journée 14 du Championnat de France de Ligue 1 McDonald's 2026/27 opposant Paris Saint-Germain et Paris FC</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261213125500 +0000" stop="20261213125900 +0000" channel="Ligue1Plus_FR.custom">
-    <title lang="fr">Askou veut secouer Toulouse</title>
-    <desc lang="fr">Portrait du nouvel entraîneur toulousain, aux principes (et au discours) très offensifs.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213125900 +0000" stop="20261213130500 +0000" channel="Ligue1Plus_FR.custom">
-    <title lang="fr">Matchs de légende</title>
-    <sub-title lang="fr">Marseille - Lyon 2009 (5-5)</sub-title>
-    <desc lang="fr">Revivez le match de légende Marseille - Lyon 2009 (5-5)</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213130500 +0000" stop="20261213133000 +0000" channel="Ligue1Plus_FR.custom">
-    <title lang="fr">Ligue 1 Show</title>
-    <sub-title lang="fr">13e journée</sub-title>
-    <desc lang="fr">Ligue 1 Show - Journée 13 du Championnat de France de Ligue 1 McDonald's 2026/27</desc>
+  <programme start="20261213125500 +0000" stop="20261213133000 +0000" channel="Ligue1Plus_FR.custom">
+    <title lang="fr">Noah Cadiou, la folle ascension</title>
+    <desc lang="fr">Des échecs aux arnaques, des petits boulots à joueur de Ligue 1 à 27 ans, découvrez la folle ascension de Noah Cadiou, révélation du milieu de terrain du FC Lorient, avec Colin.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213133000 +0000" stop="20261213160600 +0000" channel="Ligue1Plus_FR.custom">
@@ -15872,12 +15349,12 @@
   </programme>
   <programme start="20261214060000 +0000" stop="20261214062000 +0000" channel="Ligue1Plus_FR.custom">
     <title lang="fr">Ma super Ligue 1</title>
-    <desc lang="fr">Ma Super Ligue 1 - Saison 2 Episode 13</desc>
+    <desc lang="fr">Ma Super Ligue 1 - Saison 2 Episode 12</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214062000 +0000" stop="20261214064000 +0000" channel="Ligue1Plus_FR.custom">
     <title lang="fr">Ma super Ligue 1</title>
-    <desc lang="fr">Ma Super Ligue 1 - Saison 2 Episode 12</desc>
+    <desc lang="fr">Ma Super Ligue 1 - Saison 2 Episode 11</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214064000 +0000" stop="20261214070500 +0000" channel="Ligue1Plus_FR.custom">
@@ -15907,7 +15384,7 @@
   </programme>
   <programme start="20261214083200 +0000" stop="20261214085200 +0000" channel="Ligue1Plus_FR.custom">
     <title lang="fr">Ma super Ligue 1</title>
-    <desc lang="fr">Ma Super Ligue 1 - Saison 2 Episode 13</desc>
+    <desc lang="fr">Ma Super Ligue 1 - Saison 2 Episode 12</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214085200 +0000" stop="20261214090000 +0000" channel="Ligue1Plus_FR.custom">
@@ -16003,22 +15480,26 @@
     <desc lang="fr">Smail Bouabdellah s'est entretenu avec l'attaquant de l'OM pour revenir avec lui sur le début de saison marseillais, des remous de l'été jusqu'à la belle série en cours de 4 succès, et sur son rôle prépondérant dans le renouveau du club.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261214190000 +0000" stop="20261214202800 +0000" channel="Ligue1Plus_FR.custom">
-    <title lang="fr">Le Club</title>
-    <sub-title lang="fr">14e journée (1re partie)</sub-title>
-    <desc lang="fr">Le Club - Journée 14 du Championnat de France de Ligue 1 McDonald's 2026/27 - Partie 1</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261214202800 +0000" stop="20261214221800 +0000" channel="Ligue1Plus_FR.custom">
+  <programme start="20261214190000 +0000" stop="20261214205000 +0000" channel="Ligue1Plus_FR.custom">
     <title lang="fr">Lyon vs Marseille</title>
     <sub-title lang="fr">Ligue 1 McDonald's</sub-title>
     <desc lang="fr">1ère période du match de la Journée 14 du Championnat de France de Ligue 1 McDonald's 2026/27 opposant Olympique Lyonnais et Olympique de Marseille</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261214221800 +0000" stop="20261214235000 +0000" channel="Ligue1Plus_FR.custom">
-    <title lang="fr">Le Club</title>
-    <sub-title lang="fr">14e journée (2e partie)</sub-title>
-    <desc lang="fr">Le Club - Journée 14 du Championnat de France de Ligue 1 McDonald's 2026/27 - Partie 2</desc>
+  <programme start="20261214205000 +0000" stop="20261214210000 +0000" channel="Ligue1Plus_FR.custom">
+    <title lang="fr">Best of Ligue 1</title>
+    <sub-title lang="fr">Top 30 buts Kylian Mbappé</sub-title>
+    <desc lang="fr">Retrouvez les 30 plus beaux buts de Kylian Mbappé en Ligue 1 McDonald's</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214210000 +0000" stop="20261214223900 +0000" channel="Ligue1Plus_FR.custom">
+    <title lang="fr">Esport : eLigue 1</title>
+    <desc lang="fr">1er match de la 1ère journée jour 1 du eChampionnat de France de eLigue 1 McDonald's 2026/27 opposant ESTAC TROYES et FC NANTES.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214223900 +0000" stop="20261215001500 +0000" channel="Ligue1Plus_FR.custom">
+    <title lang="fr">Esport : eLigue 1</title>
+    <desc lang="fr">2ème match de la 1ère journée jour 1 du eChampionnat de France de eLigue 1 McDonald's 2026/27 opposant PARIS SAINT-GERMAIN et ANGERS SCO.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216005000 +0000" stop="20261216005500 +0000" channel="Ligue1Plus_FR.custom">
@@ -16533,44 +16014,234 @@
     <desc lang="fr">Retrouvez les 30 plus beaux buts de Djibril Cissé en Ligue 1 McDonald's</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261211050000 +0000" stop="20261211080000 +0000" channel="Ligue1Plus_2_FR.custom">
+  <programme start="20261218230000 +0000" stop="20261219005000 +0000" channel="Ligue1Plus_FR.custom">
+    <title lang="fr">Auxerre vs Toulouse</title>
+    <sub-title lang="fr">Ligue 1 McDonald's</sub-title>
+    <desc lang="fr">1ère période du match de la Journée 14 du Championnat de France de Ligue 1 McDonald's 2026/27 opposant AJ Auxerre et Toulouse FC</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219005000 +0000" stop="20261219010000 +0000" channel="Ligue1Plus_FR.custom">
+    <title lang="fr">Best of Ligue 1</title>
+    <sub-title lang="fr">Top 30 buts Pedro Miguel Pauleta</sub-title>
+    <desc lang="fr">Retrouvez les 30 plus beaux buts de Pauleta en Ligue 1 McDonald's</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219010000 +0000" stop="20261219025000 +0000" channel="Ligue1Plus_FR.custom">
+    <title lang="fr">Paris-SG vs Paris FC</title>
+    <sub-title lang="fr">Ligue 1 McDonald's</sub-title>
+    <desc lang="fr">1ère période du match de la Journée 14 du Championnat de France de Ligue 1 McDonald's 2026/27 opposant Paris Saint-Germain et Paris FC</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219025000 +0000" stop="20261219040000 +0000" channel="Ligue1Plus_FR.custom">
+    <title lang="fr">Lassine Sinayoko, là où tout (re)commence</title>
+    <desc lang="fr">Lassine Sinayoko est de retour au Stade Déjerine, berceau historique du Paris FC. Plus d'une décennie plus tard, l'histoire les réunit à nouveau. Entre-temps, le club et le joueur ont changé de dimension et nourrissent de grandes ambitions. Sinayoko raconte tout à Colin.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219040000 +0000" stop="20261219055000 +0000" channel="Ligue1Plus_FR.custom">
+    <title lang="fr">Brest vs Troyes</title>
+    <sub-title lang="fr">Ligue 1 McDonald's</sub-title>
+    <desc lang="fr">1ère période du match de la Journée 14 du Championnat de France de Ligue 1 McDonald's 2026/27 opposant Stade Brestois 29 et ESTAC Troyes</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219055000 +0000" stop="20261219060000 +0000" channel="Ligue1Plus_FR.custom">
+    <title lang="fr">La révélation Antoine Mille par Benjamin Nivet</title>
+    <desc lang="fr">Benjamin Nivet, ancien capitaine de Troyes, est parti à la rencontre d'Antoine Mille, révélation de l'Estac cette saison. L'élégant milieu de terrain nous raconte son parcours et détaille son jeu.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219060000 +0000" stop="20261219062000 +0000" channel="Ligue1Plus_FR.custom">
+    <title lang="fr">Ma super Ligue 1</title>
+    <desc lang="fr">Ma Super Ligue 1 - Saison 2 Episode 10</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219062000 +0000" stop="20261219064000 +0000" channel="Ligue1Plus_FR.custom">
+    <title lang="fr">Ma super Ligue 1</title>
+    <desc lang="fr">Ma Super Ligue 1 est une plongée au cœur de l'univers de la Ligue 1 McDonald's, spécialement imaginée pour les plus jeunes et construite avec leur regard. Chaque semaine, SoAnne entrainera les enfants au cœur du championnat de France et leur fera rencontrer des joueurs et équipes exceptionnels. Une fenêtre unique pour découvrir les coulisses du championnat, à hauteur d'enfants !</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219064000 +0000" stop="20261219070000 +0000" channel="Ligue1Plus_FR.custom">
+    <title lang="fr">Ma super Ligue 1</title>
+    <desc lang="fr">Ma Super Ligue 1 est une plongée au cœur de l'univers de la Ligue 1 McDonald's, spécialement imaginée pour les plus jeunes et construite avec leur regard. Chaque semaine, SoAnne entrainera les enfants au cœur du championnat de France et leur fera rencontrer des joueurs et équipes exceptionnels. Une fenêtre unique pour découvrir les coulisses du championnat, à hauteur d'enfants !</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219070000 +0000" stop="20261219072000 +0000" channel="Ligue1Plus_FR.custom">
+    <title lang="fr">Ma super Ligue 1</title>
+    <desc lang="fr">Ma Super Ligue 1 - Saison 2 Episode 11</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219072000 +0000" stop="20261219074100 +0000" channel="Ligue1Plus_FR.custom">
+    <title lang="fr">Ma super Ligue 1</title>
+    <desc lang="fr">Ma Super Ligue 1 est une plongée au cœur de l'univers de la Ligue 1 McDonald's, spécialement imaginée pour les plus jeunes et construite avec leur regard. Chaque semaine, SoAnne entrainera les enfants au cœur du championnat de France et leur fera rencontrer des joueurs et équipes exceptionnels. Une fenêtre unique pour découvrir les coulisses du championnat, à hauteur d'enfants !</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219074100 +0000" stop="20261219080100 +0000" channel="Ligue1Plus_FR.custom">
+    <title lang="fr">Ma super Ligue 1</title>
+    <desc lang="fr">Ma Super Ligue 1 est une plongée au cœur de l'univers de la Ligue 1 McDonald's, spécialement imaginée pour les plus jeunes et construite avec leur regard. Chaque semaine, SoAnne entrainera les enfants au cœur du championnat de France et leur fera rencontrer des joueurs et équipes exceptionnels. Une fenêtre unique pour découvrir les coulisses du championnat, à hauteur d'enfants !</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219080100 +0000" stop="20261219082100 +0000" channel="Ligue1Plus_FR.custom">
+    <title lang="fr">Ma super Ligue 1</title>
+    <desc lang="fr">Ma Super Ligue 1 - Saison 2 Episode 12</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219082100 +0000" stop="20261219084000 +0000" channel="Ligue1Plus_FR.custom">
+    <title lang="fr">Ma super Ligue 1</title>
+    <desc lang="fr">Ma Super Ligue 1 est une plongée au cœur de l'univers de la Ligue 1 McDonald's, spécialement imaginée pour les plus jeunes et construite avec leur regard. Chaque semaine, SoAnne entrainera les enfants au cœur du championnat de France et leur fera rencontrer des joueurs et équipes exceptionnels. Une fenêtre unique pour découvrir les coulisses du championnat, à hauteur d'enfants !</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219084000 +0000" stop="20261219090300 +0000" channel="Ligue1Plus_FR.custom">
+    <title lang="fr">Ma super Ligue 1</title>
+    <desc lang="fr">Ma Super Ligue 1 est une plongée au cœur de l'univers de la Ligue 1 McDonald's, spécialement imaginée pour les plus jeunes et construite avec leur regard. Chaque semaine, SoAnne entrainera les enfants au cœur du championnat de France et leur fera rencontrer des joueurs et équipes exceptionnels. Une fenêtre unique pour découvrir les coulisses du championnat, à hauteur d'enfants !</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219090300 +0000" stop="20261219092000 +0000" channel="Ligue1Plus_FR.custom">
+    <title lang="fr">Ma super Ligue 1</title>
+    <desc lang="fr">Ma Super Ligue 1 - Saison 2 Episode 1</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219092000 +0000" stop="20261219094000 +0000" channel="Ligue1Plus_FR.custom">
+    <title lang="fr">Ma super Ligue 1</title>
+    <desc lang="fr">Ma Super Ligue 1 - Saison 2 Episode 12</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219094000 +0000" stop="20261219100000 +0000" channel="Ligue1Plus_FR.custom">
+    <title lang="fr">Ma super Ligue 1</title>
+    <desc lang="fr">Ma Super Ligue 1 - Saison 2 Episode 11</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219100000 +0000" stop="20261219102300 +0000" channel="Ligue1Plus_FR.custom">
+    <title lang="fr">Ma super Ligue 1</title>
+    <desc lang="fr">Ma Super Ligue 1 - Saison 2 Episode 2</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219102300 +0000" stop="20261219102700 +0000" channel="Ligue1Plus_FR.custom">
+    <title lang="fr">Best of Ligue 1</title>
+    <sub-title lang="fr">Top 10 buts Frédéric Da Rocha</sub-title>
+    <desc lang="fr">Retrouvez les 10 plus beaux buts de Frédéric Da Rocha en Ligue 1 McDonald's</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219102700 +0000" stop="20261219103000 +0000" channel="Ligue1Plus_FR.custom">
+    <title lang="fr">Best of Ligue 1</title>
+    <sub-title lang="fr">Top 10 buts Benjamin Nivet</sub-title>
+    <desc lang="fr">Retrouvez les 10 plus beaux buts de Benjamin Nivet en Ligue 1 McDonald's</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219103000 +0000" stop="20261219103400 +0000" channel="Ligue1Plus_FR.custom">
+    <title lang="fr">Best of Ligue 1</title>
+    <sub-title lang="fr">Top 10 buts Frédéric Piquionne</sub-title>
+    <desc lang="fr">Retrouvez les 10 plus beaux buts de Frédéric Piquionne en Ligue 1 McDonald's</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219103400 +0000" stop="20261219103700 +0000" channel="Ligue1Plus_FR.custom">
+    <title lang="fr">Best of Ligue 1</title>
+    <sub-title lang="fr">Top 10 buts Tony Vairelles</sub-title>
+    <desc lang="fr">Retrouvez les 10 plus beaux buts de Tony Vairelles en Ligue 1 McDonald's</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219103700 +0000" stop="20261219104000 +0000" channel="Ligue1Plus_FR.custom">
+    <title lang="fr">Best of Ligue 1</title>
+    <sub-title lang="fr">Top arrêts Anthony Lopes</sub-title>
+    <desc lang="fr">Les 10 plus beaux arrêts en Ligue 1 d'Anthony Lopes</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219104000 +0000" stop="20261219110600 +0000" channel="Ligue1Plus_FR.custom">
+    <title lang="fr">Ligue 1 Show</title>
+    <sub-title lang="fr">11e journée</sub-title>
+    <desc lang="fr">Ligue 1 Show - Journée 11 du Championnat de France de Ligue 1 McDonald's 2026/27</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219110600 +0000" stop="20261219125600 +0000" channel="Ligue1Plus_FR.custom">
+    <title lang="fr">Angers vs Strasbourg</title>
+    <sub-title lang="fr">Ligue 1 McDonald's</sub-title>
+    <desc lang="fr">1ère période du match de la Journée 14 du Championnat de France de Ligue 1 McDonald's 2026/27 opposant Angers SCO et RC Strasbourg Alsace</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219125600 +0000" stop="20261219130300 +0000" channel="Ligue1Plus_FR.custom">
+    <title lang="fr">Joueurs de légende</title>
+    <sub-title lang="fr">Falcao</sub-title>
+    <desc lang="fr">Revivez les grandes soirées de Radamel Falcao en Ligue 1 McDonald's</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219130300 +0000" stop="20261219133000 +0000" channel="Ligue1Plus_FR.custom">
+    <title lang="fr">Ligue 1 Show</title>
+    <sub-title lang="fr">12e journée</sub-title>
+    <desc lang="fr">Ligue 1 Show - Journée 12 du Championnat de France de Ligue 1 McDonald's 2026/27</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219133000 +0000" stop="20261219152000 +0000" channel="Ligue1Plus_FR.custom">
+    <title lang="fr">Rennes vs Lille</title>
+    <sub-title lang="fr">Ligue 1 McDonald's</sub-title>
+    <desc lang="fr">1ère période du match de la Journée 10 du Championnat de France de Ligue 1 McDonald's 2026/27 opposant Stade Rennais FC et LOSC Lille</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219152000 +0000" stop="20261219153000 +0000" channel="Ligue1Plus_FR.custom">
+    <title lang="fr">Best of Ligue 1</title>
+    <sub-title lang="fr">Top 30 buts Sidney Govou</sub-title>
+    <desc lang="fr">Retrouvez les 30 plus beaux buts de Sidney Govou en Ligue 1 McDonald's</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219153000 +0000" stop="20261219171800 +0000" channel="Ligue1Plus_FR.custom">
+    <title lang="fr">Brest vs Lyon</title>
+    <sub-title lang="fr">Ligue 1 McDonald's</sub-title>
+    <desc lang="fr">1ère période du match de la Journée 10 du Championnat de France de Ligue 1 McDonald's 2026/27 opposant Stade Brestois 29 et Olympique Lyonnais</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219171800 +0000" stop="20261219173000 +0000" channel="Ligue1Plus_FR.custom">
+    <title lang="fr">Club profile</title>
+    <sub-title lang="fr">Paris Saint-Germain</sub-title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219173000 +0000" stop="20261219191500 +0000" channel="Ligue1Plus_FR.custom">
+    <title lang="fr">Paris-SG vs Troyes</title>
+    <sub-title lang="fr">Ligue 1 McDonald's</sub-title>
+    <desc lang="fr">1ère période du match de la Journée 10 du Championnat de France de Ligue 1 McDonald's 2026/27 opposant Paris Saint-Germain et ESTAC Troyes</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219191500 +0000" stop="20261219193000 +0000" channel="Ligue1Plus_FR.custom">
+    <title lang="fr">Epopées de légende</title>
+    <sub-title lang="fr">Nantes 2000/2001</sub-title>
+    <desc lang="fr">Revivez l'épopée de légende Nantes 2000-01</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219193000 +0000" stop="20261219195500 +0000" channel="Ligue1Plus_FR.custom">
+    <title lang="fr">Ligue 3 : Avant-match</title>
+    <sub-title lang="fr">15e journée : Multiplex</sub-title>
+    <desc lang="fr">Avant-match du multiplex de la Journée 15 du Championnat de France de Ligue 3 2026/27</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219195500 +0000" stop="20261219215500 +0000" channel="Ligue1Plus_FR.custom">
+    <title lang="fr">Football : Ligue 3</title>
+    <sub-title lang="fr">Multiplex</sub-title>
+    <desc lang="fr">Ligue 3. 1ère période du multiplex de la Journée 15 du Championnat de France de Ligue 3 2026/27</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219215500 +0000" stop="20261219221500 +0000" channel="Ligue1Plus_FR.custom">
+    <title lang="fr">Ligue 3 : Après-match</title>
+    <sub-title lang="fr">15e journée : Multiplex</sub-title>
+    <desc lang="fr">Après-match du multiplex de la Journée 15 du Championnat de France de Ligue 3 2026/27</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219221500 +0000" stop="20261219231500 +0000" channel="Ligue1Plus_FR.custom">
+    <title lang="fr">90+1</title>
+    <sub-title lang="fr">14e journée. 1re partie</sub-title>
+    <desc lang="fr">90+1 - Journée 14 du Championnat de France de Ligue 1 McDonald's 2026/27 - Partie 1</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261211060000 +0000" stop="20261211120000 +0000" channel="Ligue1Plus_2_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261211080000 +0000" stop="20261211110000 +0000" channel="Ligue1Plus_2_FR.custom">
+  <programme start="20261211120000 +0000" stop="20261211180000 +0000" channel="Ligue1Plus_2_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261211110000 +0000" stop="20261211140000 +0000" channel="Ligue1Plus_2_FR.custom">
+  <programme start="20261211180000 +0000" stop="20261212000000 +0000" channel="Ligue1Plus_2_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261211140000 +0000" stop="20261211170000 +0000" channel="Ligue1Plus_2_FR.custom">
-    <title lang="en">No match on this channel</title>
-    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211170000 +0000" stop="20261211184500 +0000" channel="Ligue1Plus_2_FR.custom">
-    <title lang="en">No match on this channel</title>
-    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211184500 +0000" stop="20261211221500 +0000" channel="Ligue1Plus_2_FR.custom">
-    <title lang="en">Toulouse at AJ Auxerre</title>
-    <sub-title lang="en">French Ligue 1, live on Ligue 1+ 2</sub-title>
-    <desc lang="en">AJ Auxerre vs Toulouse. Kickoff Fri Dec 11, 1:45 PM CT. At Stade de l'Abbé-Deschamps. Listed as: Football : Ligue 1 McDonald's / Auxerre / Toulouse. Match de la Journée 14 du Championnat de France de Ligue 1 McDonald's 2026/27 opposant AJ Auxerre et Toulouse FC</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Soccer</category>
-  </programme>
-  <programme start="20261211221500 +0000" stop="20261211230000 +0000" channel="Ligue1Plus_2_FR.custom">
-    <title lang="en">No match on this channel</title>
-    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211230000 +0000" stop="20261212020000 +0000" channel="Ligue1Plus_2_FR.custom">
+  <programme start="20261212000000 +0000" stop="20261212020000 +0000" channel="Ligue1Plus_2_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
@@ -16844,22 +16515,42 @@
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261218230000 +0000" stop="20261219050000 +0000" channel="Ligue1Plus_2_FR.custom">
+  <programme start="20261218230000 +0000" stop="20261219020000 +0000" channel="Ligue1Plus_2_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261219050000 +0000" stop="20261219110000 +0000" channel="Ligue1Plus_2_FR.custom">
+  <programme start="20261219020000 +0000" stop="20261219050000 +0000" channel="Ligue1Plus_2_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261219110000 +0000" stop="20261219170000 +0000" channel="Ligue1Plus_2_FR.custom">
+  <programme start="20261219050000 +0000" stop="20261219080000 +0000" channel="Ligue1Plus_2_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261219170000 +0000" stop="20261219230000 +0000" channel="Ligue1Plus_2_FR.custom">
+  <programme start="20261219080000 +0000" stop="20261219110000 +0000" channel="Ligue1Plus_2_FR.custom">
+    <title lang="en">No match on this channel</title>
+    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219110000 +0000" stop="20261219140000 +0000" channel="Ligue1Plus_2_FR.custom">
+    <title lang="en">No match on this channel</title>
+    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219140000 +0000" stop="20261219170000 +0000" channel="Ligue1Plus_2_FR.custom">
+    <title lang="en">No match on this channel</title>
+    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219170000 +0000" stop="20261219200000 +0000" channel="Ligue1Plus_2_FR.custom">
+    <title lang="en">No match on this channel</title>
+    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219200000 +0000" stop="20261219230000 +0000" channel="Ligue1Plus_2_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
@@ -17169,22 +16860,42 @@
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261218230000 +0000" stop="20261219050000 +0000" channel="Ligue1Plus_3_FR.custom">
+  <programme start="20261218230000 +0000" stop="20261219020000 +0000" channel="Ligue1Plus_3_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261219050000 +0000" stop="20261219110000 +0000" channel="Ligue1Plus_3_FR.custom">
+  <programme start="20261219020000 +0000" stop="20261219050000 +0000" channel="Ligue1Plus_3_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261219110000 +0000" stop="20261219170000 +0000" channel="Ligue1Plus_3_FR.custom">
+  <programme start="20261219050000 +0000" stop="20261219080000 +0000" channel="Ligue1Plus_3_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261219170000 +0000" stop="20261219230000 +0000" channel="Ligue1Plus_3_FR.custom">
+  <programme start="20261219080000 +0000" stop="20261219110000 +0000" channel="Ligue1Plus_3_FR.custom">
+    <title lang="en">No match on this channel</title>
+    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219110000 +0000" stop="20261219140000 +0000" channel="Ligue1Plus_3_FR.custom">
+    <title lang="en">No match on this channel</title>
+    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219140000 +0000" stop="20261219170000 +0000" channel="Ligue1Plus_3_FR.custom">
+    <title lang="en">No match on this channel</title>
+    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219170000 +0000" stop="20261219200000 +0000" channel="Ligue1Plus_3_FR.custom">
+    <title lang="en">No match on this channel</title>
+    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219200000 +0000" stop="20261219230000 +0000" channel="Ligue1Plus_3_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
@@ -17494,22 +17205,42 @@
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261218230000 +0000" stop="20261219050000 +0000" channel="Ligue1Plus_4_FR.custom">
+  <programme start="20261218230000 +0000" stop="20261219020000 +0000" channel="Ligue1Plus_4_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261219050000 +0000" stop="20261219110000 +0000" channel="Ligue1Plus_4_FR.custom">
+  <programme start="20261219020000 +0000" stop="20261219050000 +0000" channel="Ligue1Plus_4_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261219110000 +0000" stop="20261219170000 +0000" channel="Ligue1Plus_4_FR.custom">
+  <programme start="20261219050000 +0000" stop="20261219080000 +0000" channel="Ligue1Plus_4_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261219170000 +0000" stop="20261219230000 +0000" channel="Ligue1Plus_4_FR.custom">
+  <programme start="20261219080000 +0000" stop="20261219110000 +0000" channel="Ligue1Plus_4_FR.custom">
+    <title lang="en">No match on this channel</title>
+    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219110000 +0000" stop="20261219140000 +0000" channel="Ligue1Plus_4_FR.custom">
+    <title lang="en">No match on this channel</title>
+    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219140000 +0000" stop="20261219170000 +0000" channel="Ligue1Plus_4_FR.custom">
+    <title lang="en">No match on this channel</title>
+    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219170000 +0000" stop="20261219200000 +0000" channel="Ligue1Plus_4_FR.custom">
+    <title lang="en">No match on this channel</title>
+    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219200000 +0000" stop="20261219230000 +0000" channel="Ligue1Plus_4_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
@@ -17812,22 +17543,42 @@
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261218230000 +0000" stop="20261219050000 +0000" channel="Ligue1Plus_5_FR.custom">
+  <programme start="20261218230000 +0000" stop="20261219020000 +0000" channel="Ligue1Plus_5_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261219050000 +0000" stop="20261219110000 +0000" channel="Ligue1Plus_5_FR.custom">
+  <programme start="20261219020000 +0000" stop="20261219050000 +0000" channel="Ligue1Plus_5_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261219110000 +0000" stop="20261219170000 +0000" channel="Ligue1Plus_5_FR.custom">
+  <programme start="20261219050000 +0000" stop="20261219080000 +0000" channel="Ligue1Plus_5_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261219170000 +0000" stop="20261219230000 +0000" channel="Ligue1Plus_5_FR.custom">
+  <programme start="20261219080000 +0000" stop="20261219110000 +0000" channel="Ligue1Plus_5_FR.custom">
+    <title lang="en">No match on this channel</title>
+    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219110000 +0000" stop="20261219140000 +0000" channel="Ligue1Plus_5_FR.custom">
+    <title lang="en">No match on this channel</title>
+    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219140000 +0000" stop="20261219170000 +0000" channel="Ligue1Plus_5_FR.custom">
+    <title lang="en">No match on this channel</title>
+    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219170000 +0000" stop="20261219200000 +0000" channel="Ligue1Plus_5_FR.custom">
+    <title lang="en">No match on this channel</title>
+    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219200000 +0000" stop="20261219230000 +0000" channel="Ligue1Plus_5_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
@@ -18130,22 +17881,42 @@
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261218230000 +0000" stop="20261219050000 +0000" channel="Ligue1Plus_6_FR.custom">
+  <programme start="20261218230000 +0000" stop="20261219020000 +0000" channel="Ligue1Plus_6_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261219050000 +0000" stop="20261219110000 +0000" channel="Ligue1Plus_6_FR.custom">
+  <programme start="20261219020000 +0000" stop="20261219050000 +0000" channel="Ligue1Plus_6_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261219110000 +0000" stop="20261219170000 +0000" channel="Ligue1Plus_6_FR.custom">
+  <programme start="20261219050000 +0000" stop="20261219080000 +0000" channel="Ligue1Plus_6_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261219170000 +0000" stop="20261219230000 +0000" channel="Ligue1Plus_6_FR.custom">
+  <programme start="20261219080000 +0000" stop="20261219110000 +0000" channel="Ligue1Plus_6_FR.custom">
+    <title lang="en">No match on this channel</title>
+    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219110000 +0000" stop="20261219140000 +0000" channel="Ligue1Plus_6_FR.custom">
+    <title lang="en">No match on this channel</title>
+    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219140000 +0000" stop="20261219170000 +0000" channel="Ligue1Plus_6_FR.custom">
+    <title lang="en">No match on this channel</title>
+    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219170000 +0000" stop="20261219200000 +0000" channel="Ligue1Plus_6_FR.custom">
+    <title lang="en">No match on this channel</title>
+    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219200000 +0000" stop="20261219230000 +0000" channel="Ligue1Plus_6_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
@@ -18441,22 +18212,42 @@
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261218230000 +0000" stop="20261219050000 +0000" channel="Ligue1Plus_7_FR.custom">
+  <programme start="20261218230000 +0000" stop="20261219020000 +0000" channel="Ligue1Plus_7_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261219050000 +0000" stop="20261219110000 +0000" channel="Ligue1Plus_7_FR.custom">
+  <programme start="20261219020000 +0000" stop="20261219050000 +0000" channel="Ligue1Plus_7_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261219110000 +0000" stop="20261219170000 +0000" channel="Ligue1Plus_7_FR.custom">
+  <programme start="20261219050000 +0000" stop="20261219080000 +0000" channel="Ligue1Plus_7_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261219170000 +0000" stop="20261219230000 +0000" channel="Ligue1Plus_7_FR.custom">
+  <programme start="20261219080000 +0000" stop="20261219110000 +0000" channel="Ligue1Plus_7_FR.custom">
+    <title lang="en">No match on this channel</title>
+    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219110000 +0000" stop="20261219140000 +0000" channel="Ligue1Plus_7_FR.custom">
+    <title lang="en">No match on this channel</title>
+    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219140000 +0000" stop="20261219170000 +0000" channel="Ligue1Plus_7_FR.custom">
+    <title lang="en">No match on this channel</title>
+    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219170000 +0000" stop="20261219200000 +0000" channel="Ligue1Plus_7_FR.custom">
+    <title lang="en">No match on this channel</title>
+    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219200000 +0000" stop="20261219230000 +0000" channel="Ligue1Plus_7_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
@@ -18752,22 +18543,42 @@
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261218230000 +0000" stop="20261219050000 +0000" channel="Ligue1Plus_8_FR.custom">
+  <programme start="20261218230000 +0000" stop="20261219020000 +0000" channel="Ligue1Plus_8_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261219050000 +0000" stop="20261219110000 +0000" channel="Ligue1Plus_8_FR.custom">
+  <programme start="20261219020000 +0000" stop="20261219050000 +0000" channel="Ligue1Plus_8_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261219110000 +0000" stop="20261219170000 +0000" channel="Ligue1Plus_8_FR.custom">
+  <programme start="20261219050000 +0000" stop="20261219080000 +0000" channel="Ligue1Plus_8_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261219170000 +0000" stop="20261219230000 +0000" channel="Ligue1Plus_8_FR.custom">
+  <programme start="20261219080000 +0000" stop="20261219110000 +0000" channel="Ligue1Plus_8_FR.custom">
+    <title lang="en">No match on this channel</title>
+    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219110000 +0000" stop="20261219140000 +0000" channel="Ligue1Plus_8_FR.custom">
+    <title lang="en">No match on this channel</title>
+    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219140000 +0000" stop="20261219170000 +0000" channel="Ligue1Plus_8_FR.custom">
+    <title lang="en">No match on this channel</title>
+    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219170000 +0000" stop="20261219200000 +0000" channel="Ligue1Plus_8_FR.custom">
+    <title lang="en">No match on this channel</title>
+    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219200000 +0000" stop="20261219230000 +0000" channel="Ligue1Plus_8_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
@@ -19063,22 +18874,42 @@
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261218230000 +0000" stop="20261219050000 +0000" channel="Ligue1Plus_9_FR.custom">
+  <programme start="20261218230000 +0000" stop="20261219020000 +0000" channel="Ligue1Plus_9_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261219050000 +0000" stop="20261219110000 +0000" channel="Ligue1Plus_9_FR.custom">
+  <programme start="20261219020000 +0000" stop="20261219050000 +0000" channel="Ligue1Plus_9_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261219110000 +0000" stop="20261219170000 +0000" channel="Ligue1Plus_9_FR.custom">
+  <programme start="20261219050000 +0000" stop="20261219080000 +0000" channel="Ligue1Plus_9_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261219170000 +0000" stop="20261219230000 +0000" channel="Ligue1Plus_9_FR.custom">
+  <programme start="20261219080000 +0000" stop="20261219110000 +0000" channel="Ligue1Plus_9_FR.custom">
+    <title lang="en">No match on this channel</title>
+    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219110000 +0000" stop="20261219140000 +0000" channel="Ligue1Plus_9_FR.custom">
+    <title lang="en">No match on this channel</title>
+    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219140000 +0000" stop="20261219170000 +0000" channel="Ligue1Plus_9_FR.custom">
+    <title lang="en">No match on this channel</title>
+    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219170000 +0000" stop="20261219200000 +0000" channel="Ligue1Plus_9_FR.custom">
+    <title lang="en">No match on this channel</title>
+    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219200000 +0000" stop="20261219230000 +0000" channel="Ligue1Plus_9_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
@@ -19093,37 +18924,22 @@
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261211050000 +0000" stop="20261211080000 +0000" channel="Ligue1Plus_10_FR.custom">
+  <programme start="20261211060000 +0000" stop="20261211120000 +0000" channel="Ligue1Plus_10_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261211080000 +0000" stop="20261211110000 +0000" channel="Ligue1Plus_10_FR.custom">
+  <programme start="20261211120000 +0000" stop="20261211180000 +0000" channel="Ligue1Plus_10_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261211110000 +0000" stop="20261211140000 +0000" channel="Ligue1Plus_10_FR.custom">
+  <programme start="20261211180000 +0000" stop="20261212000000 +0000" channel="Ligue1Plus_10_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261211140000 +0000" stop="20261211170000 +0000" channel="Ligue1Plus_10_FR.custom">
-    <title lang="en">No match on this channel</title>
-    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211170000 +0000" stop="20261211200000 +0000" channel="Ligue1Plus_10_FR.custom">
-    <title lang="en">No match on this channel</title>
-    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211200000 +0000" stop="20261211230000 +0000" channel="Ligue1Plus_10_FR.custom">
-    <title lang="en">No match on this channel</title>
-    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211230000 +0000" stop="20261212020000 +0000" channel="Ligue1Plus_10_FR.custom">
+  <programme start="20261212000000 +0000" stop="20261212020000 +0000" channel="Ligue1Plus_10_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
@@ -19332,7 +19148,7 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216183000 +0000" stop="20261216220000 +0000" channel="Ligue1Plus_10_FR.custom">
-    <title lang="fr">Esport : eLigue 1 - Multiplex</title>
+    <title lang="fr">Esport : eLigue 1 | Multiplex</title>
     <desc lang="fr">Soirée complète de la 2ème journée du eChampionnat de France de eLigue 1 McDonald's 2026/27.</desc>
     <category lang="en">Sports</category>
   </programme>
@@ -19426,22 +19242,42 @@
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261218230000 +0000" stop="20261219050000 +0000" channel="Ligue1Plus_10_FR.custom">
+  <programme start="20261218230000 +0000" stop="20261219020000 +0000" channel="Ligue1Plus_10_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261219050000 +0000" stop="20261219110000 +0000" channel="Ligue1Plus_10_FR.custom">
+  <programme start="20261219020000 +0000" stop="20261219050000 +0000" channel="Ligue1Plus_10_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261219110000 +0000" stop="20261219170000 +0000" channel="Ligue1Plus_10_FR.custom">
+  <programme start="20261219050000 +0000" stop="20261219080000 +0000" channel="Ligue1Plus_10_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261219170000 +0000" stop="20261219230000 +0000" channel="Ligue1Plus_10_FR.custom">
+  <programme start="20261219080000 +0000" stop="20261219110000 +0000" channel="Ligue1Plus_10_FR.custom">
+    <title lang="en">No match on this channel</title>
+    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219110000 +0000" stop="20261219140000 +0000" channel="Ligue1Plus_10_FR.custom">
+    <title lang="en">No match on this channel</title>
+    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219140000 +0000" stop="20261219170000 +0000" channel="Ligue1Plus_10_FR.custom">
+    <title lang="en">No match on this channel</title>
+    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219170000 +0000" stop="20261219200000 +0000" channel="Ligue1Plus_10_FR.custom">
+    <title lang="en">No match on this channel</title>
+    <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219200000 +0000" stop="20261219230000 +0000" channel="Ligue1Plus_10_FR.custom">
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
@@ -19455,196 +19291,6 @@
     <title lang="en">No match on this channel</title>
     <desc lang="en">Event channel. A match is listed here when one is scheduled on it.</desc>
     <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261211060000 +0000" stop="20261211063000 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Smart patrimoine</title>
-    <desc lang="fr">Le rendez-vous de vos finances personnelles Trente minutes pour mieux comprendre comment faire fructifier vos placements. Immobilier, fiscalité du patrimoine, ISR, cryptomonnaies, marché de l'art : les meilleurs spécialistes répondent à vos interrogations.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211063000 +0000" stop="20261211064500 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Art et marché</title>
-    <desc lang="fr">Art et Marché vous emmène toutes les semaines à la rencontre des acteurs du marché de l'art. Tendances, fiscalité, règlementation... quinze minutes pour comprendre comment développer son patrimoine artistique.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211064500 +0000" stop="20261211073000 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Smart Tech</title>
-    <desc lang="fr">Le magazine quotidien de l'innovation présenté par Delphine Sabattier. De la recherche médicale à l'éducation en passant par la cybersécurité, la mobilité ou encore la finance, tout ce qu'il faut savoir pour rester à la pointe des innovations numériques et mieux comprendre le monde de demain. Du lundi au vendredi à 12h et 19h.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211073000 +0000" stop="20261211080000 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Lex inside</title>
-    <desc lang="fr">L'émission qui donne du sens à l'actualité juridique Chaque semaine, Lex Inside, animé par Arnaud Dumourier, analyse l'actualité juridique avec des experts. A travers des interviews et des analyses, l'émission décrypte les évolutions législatives et jurisprudentielles, offrant une perspective unique sur le droit.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211080000 +0000" stop="20261211083000 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Face à Thomas Hugues</title>
-    <desc lang="fr">Face à Thomas Hugues, c'est le rendez-vous des décideurs qui font l'économie d'aujourd'hui et de demain. Chaque semaine, Thomas Hugues recevra un dirigeant pour décrypter son actualité, sa stratégie, les défis de son secteur et dévoiler les perspectives de son entreprise. Un entretien qui va droit au but.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211083000 +0000" stop="20261211090000 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Smart éco</title>
-    <desc lang="fr">Smart ECO l'émission phare de B SMART dédiée à l'actualité économique. Croissance, rachat, levée de fonds, innovation, expansion ou transformation : l'émission met chaque jour en perspective les faits économiques marquants pour éclairer les décideurs.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211090000 +0000" stop="20261211093000 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Smart Job</title>
-    <desc lang="fr">Une émission de solutions animée par Thomas Hugues. Chaque jour, des témoignages d'entrepreneurs et d'experts autour de la transition écologique, et des enjeux RSE. Smart Impact, le magazine de l'économie responsable et durable.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211093000 +0000" stop="20261211100000 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Santé future</title>
-    <desc lang="fr">Aucune description</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211100000 +0000" stop="20261211103000 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Emissions spéciales</title>
-    <desc lang="fr">Aucune description</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211103000 +0000" stop="20261211104500 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Smart Tech</title>
-    <desc lang="fr">La 1ère émission quotidienne entièrement consacrée à l'emploi. Chaque jour, Arnaud Ardoin vous aide à comprendre les évolutions du marché du travail, les nouvelles pratiques RH, les tendances en matière de formation.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211104500 +0000" stop="20261211111500 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Face à Thomas Hugues</title>
-    <desc lang="fr">Face à Thomas Hugues, c'est le rendez-vous des décideurs qui font l'économie d'aujourd'hui et de demain. Chaque semaine, Thomas Hugues recevra un dirigeant pour décrypter son actualité, sa stratégie, les défis de son secteur et dévoiler les perspectives de son entreprise. Un entretien qui va droit au but.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211111500 +0000" stop="20261211113000 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Art et marché</title>
-    <desc lang="fr">Art et Marché vous emmène toutes les semaines à la rencontre des acteurs du marché de l'art. Tendances, fiscalité, règlementation... quinze minutes pour comprendre comment développer son patrimoine artistique.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211113000 +0000" stop="20261211114500 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Smart Bourse</title>
-    <desc lang="fr">Actualité boursière, macroéconomie, stratégies d'entreprise, finances personnelles : Smart Bourse, c'est l'émission qui vous permet de suivre les mouvements de la Planète Marchés chaque jour en direct à 17h, et en supplément le lundi à 13h30 pour le Plan de Trading.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211114500 +0000" stop="20261211121500 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Smart Job</title>
-    <desc lang="fr">Une émission de solutions animée par Thomas Hugues. Chaque jour, des témoignages d'entrepreneurs et d'experts autour de la transition écologique, et des enjeux RSE. Smart Impact, le magazine de l'économie responsable et durable.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211121500 +0000" stop="20261211124500 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Smart éco</title>
-    <desc lang="fr">Smart ECO l'émission phare de B SMART dédiée à l'actualité économique. Croissance, rachat, levée de fonds, innovation, expansion ou transformation : l'émission met chaque jour en perspective les faits économiques marquants pour éclairer les décideurs.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211124500 +0000" stop="20261211131500 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Emissions spéciales</title>
-    <desc lang="fr">Aucune description</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211131500 +0000" stop="20261211134500 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Santé future</title>
-    <desc lang="fr">La santé a de l'avenir. Chaque mois, pendant une heure, Alix Nguyen et des leaders de la Santé explorent des thèmes comme l'IA, les déserts médicaux et l'accès aux médicaments. L'émission dévoile tendances, innovations et solutions.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211134500 +0000" stop="20261211140000 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Smart Tech</title>
-    <desc lang="fr">Le magazine quotidien de l'innovation présenté par Delphine Sabattier. De la recherche médicale à l'éducation en passant par la cybersécurité, la mobilité ou encore la finance, tout ce qu'il faut savoir pour rester à la pointe des innovations numériques et mieux comprendre le monde de demain. Du lundi au vendredi à 12h et 19h.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211140000 +0000" stop="20261211143000 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Face à Thomas Hugues</title>
-    <desc lang="fr">Face à Thomas Hugues, c'est le rendez-vous des décideurs qui font l'économie d'aujourd'hui et de demain. Chaque semaine, Thomas Hugues recevra un dirigeant pour décrypter son actualité, sa stratégie, les défis de son secteur et dévoiler les perspectives de son entreprise. Un entretien qui va droit au but.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211143000 +0000" stop="20261211144500 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Smart Bourse</title>
-    <desc lang="fr">L'émission à l'écoute des marchés Actualité boursière, macroéconomie, stratégies d'entreprise, finances personnelles : Smart Bourse, c'est l'émission qui vous permet de suivre les mouvements de la Planète Marchés chaque jour à 20h30.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211144500 +0000" stop="20261211151500 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Smart éco</title>
-    <desc lang="fr">Smart ECO l'émission phare de B SMART dédiée à l'actualité économique. Croissance, rachat, levée de fonds, innovation, expansion ou transformation : l'émission met chaque jour en perspective les faits économiques marquants pour éclairer les décideurs.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211151500 +0000" stop="20261211154500 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Santé future</title>
-    <desc lang="fr">La santé a de l'avenir. Chaque mois, pendant une heure, Alix Nguyen et des leaders de la Santé explorent des thèmes comme l'IA, les déserts médicaux et l'accès aux médicaments. L'émission dévoile tendances, innovations et solutions.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211154500 +0000" stop="20261211160000 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Art et marché</title>
-    <desc lang="fr">Art et Marché vous emmène toutes les semaines à la rencontre des acteurs du marché de l'art. Tendances, fiscalité, règlementation... quinze minutes pour comprendre comment développer son patrimoine artistique.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211160000 +0000" stop="20261211163000 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Smart Job</title>
-    <desc lang="fr">Une émission de solutions animée par Thomas Hugues. Chaque jour, des témoignages d'entrepreneurs et d'experts autour de la transition écologique, et des enjeux RSE. Smart Impact, le magazine de l'économie responsable et durable.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211163000 +0000" stop="20261211170000 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Smart Bourse</title>
-    <desc lang="fr">Actualité boursière, macroéconomie, stratégies d'entreprise, finances personnelles : Smart Bourse, c'est l'émission qui vous permet de suivre les mouvements de la Planète Marchés chaque jour en direct à 17h, et en supplément le lundi à 13h30 pour le Plan de Trading.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211170000 +0000" stop="20261211171500 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Smart Tech</title>
-    <desc lang="fr">Le magazine quotidien de l'innovation présenté par Delphine Sabattier. De la recherche médicale à l'éducation en passant par la cybersécurité, la mobilité ou encore la finance, tout ce qu'il faut savoir pour rester à la pointe des innovations numériques et mieux comprendre le monde de demain. Du lundi au vendredi à 12h et 19h.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211171500 +0000" stop="20261211174500 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Face à Thomas Hugues</title>
-    <desc lang="fr">Face à Thomas Hugues, c'est le rendez-vous des décideurs qui font l'économie d'aujourd'hui et de demain. Chaque semaine, Thomas Hugues recevra un dirigeant pour décrypter son actualité, sa stratégie, les défis de son secteur et dévoiler les perspectives de son entreprise. Un entretien qui va droit au but.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211174500 +0000" stop="20261211183000 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Emissions spéciales</title>
-    <desc lang="fr">Aucune description</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211183000 +0000" stop="20261211190000 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Santé future</title>
-    <desc lang="fr">Aucune description</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211190000 +0000" stop="20261211193000 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Smart éco</title>
-    <desc lang="fr">Smart ECO l'émission phare de B SMART dédiée à l'actualité économique. Croissance, rachat, levée de fonds, innovation, expansion ou transformation : l'émission met chaque jour en perspective les faits économiques marquants pour éclairer les décideurs.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211193000 +0000" stop="20261211200000 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Smart Bourse</title>
-    <desc lang="fr">L'émission à l'écoute des marchés Actualité boursière, macroéconomie, stratégies d'entreprise, finances personnelles : Smart Bourse, c'est l'émission qui vous permet de suivre les mouvements de la Planète Marchés chaque jour à 20h30.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211200000 +0000" stop="20261211203000 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Emissions spéciales</title>
-    <desc lang="fr">Aucune description</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211203000 +0000" stop="20261211210000 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Smart Job</title>
-    <desc lang="fr">Le premier programme court dédié à la transformation digitale de l'industrie La gestion des données est un enjeu crucial au cœur de la transformation digitale du secteur industriel. Rencontre avec des industriels qui ont accompli cette transformation : témoignages, décryptages et analyses, pour mieux comprendre les enjeux de cette transition inédite.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211210000 +0000" stop="20261211211500 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Smart Tech</title>
-    <desc lang="fr">La 1ère émission quotidienne entièrement consacrée à l'emploi. Chaque jour, Arnaud Ardoin vous aide à comprendre les évolutions du marché du travail, les nouvelles pratiques RH, les tendances en matière de formation.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211211500 +0000" stop="20261211214500 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Face à Thomas Hugues</title>
-    <desc lang="fr">Face à Thomas Hugues, c'est le rendez-vous des décideurs qui font l'économie d'aujourd'hui et de demain. Chaque semaine, Thomas Hugues recevra un dirigeant pour décrypter son actualité, sa stratégie, les défis de son secteur et dévoiler les perspectives de son entreprise. Un entretien qui va droit au but.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211214500 +0000" stop="20261211221500 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Smart éco</title>
-    <desc lang="fr">Smart ECO l'émission phare de B SMART dédiée à l'actualité économique. Croissance, rachat, levée de fonds, innovation, expansion ou transformation : l'émission met chaque jour en perspective les faits économiques marquants pour éclairer les décideurs.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211221500 +0000" stop="20261211224500 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Santé future</title>
-    <desc lang="fr">La santé a de l'avenir. Chaque mois, pendant une heure, Alix Nguyen et des leaders de la Santé explorent des thèmes comme l'IA, les déserts médicaux et l'accès aux médicaments. L'émission dévoile tendances, innovations et solutions.</desc>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211224500 +0000" stop="20261211230000 +0000" channel="BSmartTV.fr">
-    <title lang="fr">Art et marché</title>
-    <desc lang="fr">Art et Marché vous emmène toutes les semaines à la rencontre des acteurs du marché de l'art. Tendances, fiscalité, règlementation... quinze minutes pour comprendre comment développer son patrimoine artistique.</desc>
-    <category lang="en">News</category>
   </programme>
   <programme start="20261211230000 +0000" stop="20261211233000 +0000" channel="BSmartTV.fr">
     <title lang="fr">Smart Bourse</title>
@@ -29460,11 +29106,6 @@
   <programme start="20261216025500 +0000" stop="20261216042000 +0000" channel="SkyCinemaCollection.custom">
     <title lang="it">La vigilia di Natale nel Paese delle Meraviglie</title>
     <desc lang="it">La magia del Natale incontra il mondo di "Alice nel paese delle meraviglie" in un'animazione musicale targata Sky Original.</desc>
-    <category lang="en">Movie</category>
-  </programme>
-  <programme start="20261211230351 +0000" stop="20261212005600 +0000" channel="MovieItaly.custom">
-    <title lang="it">Eugenio, I Love You</title>
-    <desc lang="it">Giancarlo Giannini stars as a gentle, sheltered man whose life changes through an unexpected romance.</desc>
     <category lang="en">Movie</category>
   </programme>
   <programme start="20261212005600 +0000" stop="20261212025400 +0000" channel="MovieItaly.custom">
