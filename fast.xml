@@ -1,100 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="fast-epg" source-info-name="Gracenote TV listings" date="20261212134820 +0000">
+<tv generator-info-name="fast-epg" source-info-name="Gracenote TV listings" date="20261213003744 +0000">
   <channel id="RiffTrax_PrimeVideo.custom">
     <display-name lang="en">Amazon US: RiffTrax</display-name>
     <display-name lang="en">RiffTrax (Prime Video)</display-name>
     <icon src="https://m.media-amazon.com/images/G/01/digital/video/Linear_Clean_Slate/rifftrax.png" />
   </channel>
-  <programme start="20261211231600 +0000" stop="20261212010300 +0000" channel="RiffTrax_PrimeVideo.custom">
-    <title lang="en">Rifftrax: Icebreaker</title>
-    <desc lang="en">It's Die Hard on Skis starring the legendary Bruce Campbell!</desc>
-    <category lang="en">Comedy</category>
-    <icon src="https://dtil.tmsimg.com/assets/p20175753_b_v9_ab.jpg?w=480&amp;h=360" />
-  </programme>
-  <programme start="20261212010300 +0000" stop="20261212024900 +0000" channel="RiffTrax_PrimeVideo.custom">
-    <title lang="en">RiffTrax: Astro Zombies</title>
-    <desc lang="en">The original movie combined with a comedic commentary by Mike, Kevin and Bill from RiffTrax.</desc>
-    <category lang="en">Comedy</category>
-    <icon src="https://dtil.tmsimg.com/assets/p16979935_b_v13_ab.jpg?w=480&amp;h=360" />
-  </programme>
-  <programme start="20261212024900 +0000" stop="20261212041200 +0000" channel="RiffTrax_PrimeVideo.custom">
-    <title lang="en">RiffTrax: Santa's Summer House</title>
-    <desc lang="en">Original movie combined with comedic commentary by Mike, Kevin and Bill from RiffTrax.</desc>
-    <category lang="en">Comedy</category>
-    <icon src="https://dtil.tmsimg.com/assets/p16834707_b_v13_aa.jpg?w=480&amp;h=360" />
-  </programme>
-  <programme start="20261212041200 +0000" stop="20261212053900 +0000" channel="RiffTrax_PrimeVideo.custom">
-    <title lang="en">RiffTrax: Atomic Eden</title>
-    <desc lang="en">Inside Chernobyl, a ragtag group of stereotypes fend off Nazis; featuring the original movie combined with a comedic commentary by Mike, Kevin and Bill from MST3K.</desc>
-    <category lang="en">Comedy</category>
-    <icon src="https://dtil.tmsimg.com/assets/p21393264_b_v13_aa.jpg?w=480&amp;h=360" />
-  </programme>
-  <programme start="20261212053900 +0000" stop="20261212065700 +0000" channel="RiffTrax_PrimeVideo.custom">
-    <title lang="en">RiffTrax: Frozen Scream</title>
-    <desc lang="en">Original movie combined with comedic commentary by Mike, Kevin and Bill from RiffTrax.</desc>
-    <category lang="en">Comedy</category>
-    <icon src="https://dtil.tmsimg.com/assets/p27850625_b_v9_aa.jpg?w=480&amp;h=360" />
-  </programme>
-  <programme start="20261212065700 +0000" stop="20261212081700 +0000" channel="RiffTrax_PrimeVideo.custom">
-    <title lang="en">RiffTrax: Neutron the Atomic Superman Vs. the Death Robots</title>
-    <desc lang="en">1962's "Neutron the Atomic Superman Vs. the Death Robots."</desc>
-    <category lang="en">Comedy</category>
-    <icon src="https://dtil.tmsimg.com/assets/p10080677_b_v13_ab.jpg?w=480&amp;h=360" />
-  </programme>
-  <programme start="20261212081700 +0000" stop="20261212100100 +0000" channel="RiffTrax_PrimeVideo.custom">
-    <title lang="en">RiffTrax: Tourist Trap</title>
-    <desc lang="en">1979's "Tourist Trap."</desc>
-    <category lang="en">Comedy</category>
-    <icon src="https://dtil.tmsimg.com/assets/p21562180_b_v13_aa.jpg?w=480&amp;h=360" />
-  </programme>
-  <programme start="20261212100100 +0000" stop="20261212114100 +0000" channel="RiffTrax_PrimeVideo.custom">
-    <title lang="en">RiffTrax: The Apple</title>
-    <desc lang="en">The guys put on their boogie shoes and riff on the 1980s disco musical, "The Apple."</desc>
-    <category lang="en">Comedy</category>
-    <icon src="https://dtil.tmsimg.com/assets/p10080677_b_v13_ab.jpg?w=480&amp;h=360" />
-  </programme>
-  <programme start="20261212114100 +0000" stop="20261212131200 +0000" channel="RiffTrax_PrimeVideo.custom">
-    <title lang="en">RiffTrax: Plan 9 From Outer Space</title>
-    <desc lang="en">Aliens terrorize Earth by reanimating the dead to shock mankind into changing its ways.</desc>
-    <category lang="en">Comedy</category>
-    <icon src="https://dtil.tmsimg.com/assets/p10080678_e_v4_aa.jpg?w=480&amp;h=360" />
-  </programme>
-  <programme start="20261212131200 +0000" stop="20261212145600 +0000" channel="RiffTrax_PrimeVideo.custom">
-    <title lang="en">RiffTrax: Julie and Jack</title>
-    <desc lang="en">A parody with commentary by Mike, Kevin, and Bill.</desc>
-    <category lang="en">Comedy</category>
-    <icon src="https://dtil.tmsimg.com/assets/p19355179_b_v13_ab.jpg?w=480&amp;h=360" />
-  </programme>
-  <programme start="20261212145600 +0000" stop="20261212162500 +0000" channel="RiffTrax_PrimeVideo.custom">
-    <title lang="en">RiffTrax: The Last Man on Earth</title>
-    <desc lang="en">Mike Nelson, Kevin Murphy, and Bill Corbett riff on "The Last Man on Earth."</desc>
-    <category lang="en">Comedy</category>
-    <icon src="https://dtil.tmsimg.com/assets/p26447426_b_v13_ac.jpg?w=480&amp;h=360" />
-  </programme>
-  <programme start="20261212162500 +0000" stop="20261212180900 +0000" channel="RiffTrax_PrimeVideo.custom">
-    <title lang="en">RiffTrax: Alien Outlaw</title>
-    <desc lang="en">Aliens arrive in a small town during a gunfighting show, forcing the participants to put their talents to good use and drive the invaders off the planet.</desc>
-    <category lang="en">Comedy</category>
-    <icon src="https://dtil.tmsimg.com/assets/p10080677_b_v13_ab.jpg?w=480&amp;h=360" />
-  </programme>
-  <programme start="20261212180900 +0000" stop="20261212194800 +0000" channel="RiffTrax_PrimeVideo.custom">
-    <title lang="en">RiffTrax Presents: Mother of the Bride</title>
-    <desc lang="en">Mother to a baby and a family of grown children; a parody that contains the original movie combined with a comedic commentary by Mary Jo and Bridget from RiffTrax.</desc>
-    <category lang="en">Comedy</category>
-    <icon src="https://dtil.tmsimg.com/assets/p28118261_b_v9_aa.jpg?w=480&amp;h=360" />
-  </programme>
-  <programme start="20261212194800 +0000" stop="20261212211600 +0000" channel="RiffTrax_PrimeVideo.custom">
-    <title lang="en">RiffTrax: Missile to the Moon</title>
-    <desc lang="en">Two escaped cons stowaway on a flight to the moon and discover a race of alien women ruled by a fierce and sadistic queen.</desc>
-    <category lang="en">Comedy</category>
-    <icon src="https://dtil.tmsimg.com/assets/p19822016_b_v13_aa.jpg?w=480&amp;h=360" />
-  </programme>
-  <programme start="20261212211600 +0000" stop="20261212224600 +0000" channel="RiffTrax_PrimeVideo.custom">
-    <title lang="en">RiffTrax: Subspecies IV - The Awakening</title>
-    <desc lang="en">Whispery, ancient vampires fight for power and ownership of an artifact called the Bloodstone; the original movie combined with comedic commentary.</desc>
-    <category lang="en">Comedy</category>
-    <icon src="https://dtil.tmsimg.com/assets/p25850929_b_v13_aa.jpg?w=480&amp;h=360" />
-  </programme>
   <programme start="20261212224600 +0000" stop="20261213002400 +0000" channel="RiffTrax_PrimeVideo.custom">
     <title lang="en">RiffTrax Presents: Scared to Death</title>
     <desc lang="en">Matthew Elliott and Ian Potter riff on "Scared to Death."</desc>
@@ -1333,5 +1243,102 @@
     <desc lang="en">Original movie combined with comedic commentary by Mike, Kevin and Bill from RiffTrax.</desc>
     <category lang="en">Comedy</category>
     <icon src="https://dtil.tmsimg.com/assets/p16834707_b_v13_aa.jpg?w=480&amp;h=360" />
+  </programme>
+  <programme start="20261226002900 +0000" stop="20261226023100 +0000" channel="RiffTrax_PrimeVideo.custom">
+    <title lang="en">RiffTrax: It's a Wonderful Life</title>
+    <desc lang="en">Everyone can agree that It's a Wonderful Life is one of the most famous Christmas movies of all time. This feature is a parody and contains the original movie combined with a comedic commentary by Mike, Kevin and Bill from RiffTrax.</desc>
+    <category lang="en">Comedy</category>
+    <category lang="en">Movie</category>
+    <icon src="https://dtil.tmsimg.com/assets/p32818979_v_v9_ab.jpg?w=480&amp;h=360" />
+  </programme>
+  <programme start="20261226023100 +0000" stop="20261226033900 +0000" channel="RiffTrax_PrimeVideo.custom">
+    <title lang="en">Rifftrax: Aladdin</title>
+    <desc lang="en">Mike, Kevin and Bill riff about a lesser-known musical version of a Disney classic that tells the story of how a genie changed a poor young boy's life.</desc>
+    <category lang="en">Comedy</category>
+    <icon src="https://dtil.tmsimg.com/assets/p20684010_b_v9_ad.jpg?w=480&amp;h=360" />
+  </programme>
+  <programme start="20261226033900 +0000" stop="20261226045800 +0000" channel="RiffTrax_PrimeVideo.custom">
+    <title lang="en">Rifftrax: Jack Frost</title>
+    <desc lang="en">Original movie with commentary by Mike, Bill, and Kevin.</desc>
+    <category lang="en">Comedy</category>
+    <icon src="https://dtil.tmsimg.com/assets/p22760467_b_v13_ab.jpg?w=480&amp;h=360" />
+  </programme>
+  <programme start="20261226045800 +0000" stop="20261226062900 +0000" channel="RiffTrax_PrimeVideo.custom">
+    <title lang="en">RiffTrax: Mind Ripper</title>
+    <desc lang="en">Original movie combined with comedic commentary by Mike, Kevin and Bill from RiffTrax.</desc>
+    <category lang="en">Comedy</category>
+    <icon src="https://dtil.tmsimg.com/assets/p16834745_b_v9_ab.jpg?w=480&amp;h=360" />
+  </programme>
+  <programme start="20261226062900 +0000" stop="20261226081400 +0000" channel="RiffTrax_PrimeVideo.custom">
+    <title lang="en">RiffTrax: Grizzly</title>
+    <desc lang="en">Original movie combined with comedic commentary by Mike, Kevin and Bill from RiffTrax.</desc>
+    <category lang="en">Comedy</category>
+    <icon src="https://dtil.tmsimg.com/assets/p16834320_b_v13_ac.jpg?w=480&amp;h=360" />
+  </programme>
+  <programme start="20261226081400 +0000" stop="20261226100400 +0000" channel="RiffTrax_PrimeVideo.custom">
+    <title lang="en">RiffTrax: Kingdom of the Spiders</title>
+    <desc lang="en">People are dying of spider venom and only William Shatner can save them.</desc>
+    <category lang="en">Comedy</category>
+    <icon src="https://dtil.tmsimg.com/assets/p21592162_b_v13_ab.jpg?w=480&amp;h=360" />
+  </programme>
+  <programme start="20261226100400 +0000" stop="20261226112300 +0000" channel="RiffTrax_PrimeVideo.custom">
+    <title lang="en">RiffTrax: Ninja Warlord</title>
+    <desc lang="en">"Ninja Warlord" delivers exactly what's expected from a Kung Fu flick: Pink Floyd music and fish taxes; this feature is a parody and contains the original movie combined with a comedic commentary by Mike, Kevin and Bill from RiffTrax.</desc>
+    <category lang="en">Comedy</category>
+    <icon src="https://dtil.tmsimg.com/assets/p25839313_b_v13_aa.jpg?w=480&amp;h=360" />
+  </programme>
+  <programme start="20261226112300 +0000" stop="20261226130000 +0000" channel="RiffTrax_PrimeVideo.custom">
+    <title lang="en">RiffTrax</title>
+    <desc lang="en">A series of well-known comedians make fun of a selection of cheesy movies and comment on the details of these productions.</desc>
+    <category lang="en">Comedy</category>
+    <icon src="https://dtil.tmsimg.com/assets/p10080677_b_v13_ab.jpg?w=480&amp;h=360" />
+  </programme>
+  <programme start="20261226130000 +0000" stop="20261226143800 +0000" channel="RiffTrax_PrimeVideo.custom">
+    <title lang="en">RiffTrax</title>
+    <desc lang="en">A series of well-known comedians make fun of a selection of cheesy movies and comment on the details of these productions.</desc>
+    <category lang="en">Comedy</category>
+    <icon src="https://dtil.tmsimg.com/assets/p10080677_b_v13_ab.jpg?w=480&amp;h=360" />
+  </programme>
+  <programme start="20261226143800 +0000" stop="20261226155600 +0000" channel="RiffTrax_PrimeVideo.custom">
+    <title lang="en">RiffTrax Presents: Vacation Days</title>
+    <desc lang="en">Mary Jo and Bridget deliver a comedic riff on "Vacation Days."</desc>
+    <category lang="en">Comedy</category>
+    <icon src="https://dtil.tmsimg.com/assets/p26224062_b_v13_aa.jpg?w=480&amp;h=360" />
+  </programme>
+  <programme start="20261226155600 +0000" stop="20261226171900 +0000" channel="RiffTrax_PrimeVideo.custom">
+    <title lang="en">RiffTrax: Little Shop Of Horrors (Three Riffer Edition)</title>
+    <desc lang="en">Bill Corbett, Kevin Murphy and Mike Nelson riff about a film that features a bloodthirsty hybrid plant inadvertently created by an inept flower shop employee.</desc>
+    <category lang="en">Comedy</category>
+    <icon src="https://dtil.tmsimg.com/assets/p21660272_b_v13_ab.jpg?w=480&amp;h=360" />
+  </programme>
+  <programme start="20261226171900 +0000" stop="20261226183300 +0000" channel="RiffTrax_PrimeVideo.custom">
+    <title lang="en">RiffTrax: Hillbillys in a Haunted House</title>
+    <desc lang="en">The guys riff on three hillbillies on their way to Nashville who take a detour and end up in a haunted house.</desc>
+    <category lang="en">Comedy</category>
+    <icon src="https://dtil.tmsimg.com/assets/p20175547_b_v13_ac.jpg?w=480&amp;h=360" />
+  </programme>
+  <programme start="20261226183300 +0000" stop="20261226200800 +0000" channel="RiffTrax_PrimeVideo.custom">
+    <title lang="en">RiffTrax</title>
+    <desc lang="en">A series of well-known comedians make fun of a selection of cheesy movies and comment on the details of these productions.</desc>
+    <category lang="en">Comedy</category>
+    <icon src="https://dtil.tmsimg.com/assets/p10080677_b_v13_ab.jpg?w=480&amp;h=360" />
+  </programme>
+  <programme start="20261226200800 +0000" stop="20261226214600 +0000" channel="RiffTrax_PrimeVideo.custom">
+    <title lang="en">RiffTrax: A Talking Cat!?!</title>
+    <desc lang="en">2013's "A Talking Cat?"</desc>
+    <category lang="en">Comedy</category>
+    <icon src="https://dtil.tmsimg.com/assets/p19108604_b_v13_ab.jpg?w=480&amp;h=360" />
+  </programme>
+  <programme start="20261226214600 +0000" stop="20261226232400 +0000" channel="RiffTrax_PrimeVideo.custom">
+    <title lang="en">Movie</title>
+    <desc lang="en">Movie to be announced.</desc>
+    <category lang="en">Comedy</category>
+    <icon src="https://dtil.tmsimg.com/assets/p17723347_b_v13_aa.jpg?w=480&amp;h=360" />
+  </programme>
+  <programme start="20261226232400 +0000" stop="20261227005100 +0000" channel="RiffTrax_PrimeVideo.custom">
+    <title lang="en">RiffTrax: Invaders from Mars</title>
+    <desc lang="en">Original movie with comments.</desc>
+    <category lang="en">Comedy</category>
+    <icon src="https://dtil.tmsimg.com/assets/p27958202_b_v13_aa.jpg?w=480&amp;h=360" />
   </programme>
 </tv>
