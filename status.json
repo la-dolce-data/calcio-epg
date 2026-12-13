@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-13T13:51:48+00:00",
+ "built_utc": "2026-12-13T16:29:03+00:00",
  "channels": 78,
  "programmes": 5920,
- "bytes": 2466160,
- "body_sha256": "3ee45884e0a34bfc2299a6fe3bd690e50c116446c4caaba96609c9cfc9305207",
+ "bytes": 2475843,
+ "body_sha256": "aee2541d01352e30b3f02cca3d1ae25883ad5cf043fa6eed8f6efc6f4850504c",
  "unknown_teams": [],
  "missing_known_teams": [],
  "teams_with_no_upcoming": [],
@@ -78,7 +78,7 @@
    "name": "Inter",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 24
+   "upcoming_in_season": 23
   },
   {
    "espn_id": "111",
@@ -168,7 +168,7 @@
    "name": "Torino",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 24
+   "upcoming_in_season": 23
   },
   {
    "espn_id": "118",
@@ -195,7 +195,7 @@
    "name": "Arezzo",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 22
+   "upcoming_in_season": 21
   },
   {
    "espn_id": "3346",
@@ -213,7 +213,7 @@
    "name": "Avellino",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 22
+   "upcoming_in_season": 21
   },
   {
    "espn_id": "4059",
@@ -231,7 +231,7 @@
    "name": "Carrarese",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 22
+   "upcoming_in_season": 21
   },
   {
    "espn_id": "3257",
@@ -258,7 +258,7 @@
    "name": "Cremonese",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 22
+   "upcoming_in_season": 21
   },
   {
    "espn_id": "2574",
@@ -267,7 +267,7 @@
    "name": "Empoli",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 22
+   "upcoming_in_season": 21
   },
   {
    "espn_id": "119",
@@ -276,7 +276,7 @@
    "name": "Hellas Verona",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 22
+   "upcoming_in_season": 21
   },
   {
    "espn_id": "3975",
@@ -348,7 +348,7 @@
    "name": "Südtirol",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 22
+   "upcoming_in_season": 21
   },
   {
    "espn_id": "120",
@@ -366,7 +366,7 @@
    "name": "Virtus Entella",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 22
+   "upcoming_in_season": 21
   }
  ],
  "included": {
