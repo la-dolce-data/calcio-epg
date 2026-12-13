@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-13T08:28:24+00:00",
+ "built_utc": "2026-12-13T13:51:48+00:00",
  "channels": 78,
  "programmes": 5920,
- "bytes": 2464102,
- "body_sha256": "9d9287c8f3b402027330f8bd6784af7bdaa764e3066695f199fd076b8e14518e",
+ "bytes": 2466160,
+ "body_sha256": "3ee45884e0a34bfc2299a6fe3bd690e50c116446c4caaba96609c9cfc9305207",
  "unknown_teams": [],
  "missing_known_teams": [],
  "teams_with_no_upcoming": [],
@@ -96,7 +96,7 @@
    "name": "Lazio",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 24
+   "upcoming_in_season": 23
   },
   {
    "espn_id": "113",
@@ -150,7 +150,7 @@
    "name": "Roma",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 24
+   "upcoming_in_season": 23
   },
   {
    "espn_id": "3997",
