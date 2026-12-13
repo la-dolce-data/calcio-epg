@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-13T05:28:03+00:00",
+ "built_utc": "2026-12-13T08:28:24+00:00",
  "channels": 78,
- "programmes": 5874,
- "bytes": 2463659,
- "body_sha256": "0a63d948bb23d2c7609f84cd29fffb29d5b1a4b68028f5ff401bfb5e61a68318",
+ "programmes": 5920,
+ "bytes": 2464102,
+ "body_sha256": "9d9287c8f3b402027330f8bd6784af7bdaa764e3066695f199fd076b8e14518e",
  "unknown_teams": [],
  "missing_known_teams": [],
  "teams_with_no_upcoming": [],
@@ -59,7 +59,7 @@
    "league": "ita.1",
    "name": "Frosinone",
    "known": true,
-   "games_in_window": 2,
+   "games_in_window": 1,
    "upcoming_in_season": 23
   },
   {
@@ -176,7 +176,7 @@
    "league": "ita.1",
    "name": "Udinese",
    "known": true,
-   "games_in_window": 2,
+   "games_in_window": 1,
    "upcoming_in_season": 23
   },
   {
@@ -373,6 +373,6 @@
   "file": "bein.xml",
   "from_this_run": true,
   "channels": 38,
-  "programmes": 3823
+  "programmes": 3873
  }
 }
