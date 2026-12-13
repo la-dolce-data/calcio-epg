@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261213162903 +0000">
+<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261213181644 +0000">
   <channel id="Calcio_Atalanta.custom">
     <display-name lang="it">IT| DAZN : SERIE A 8 Atalanta</display-name>
     <display-name lang="en">Atalanta (Serie A)</display-name>
@@ -318,6 +318,18 @@
   <channel id="SkyCinemaCollection.custom">
     <display-name lang="en">Sky Cinema Collection (Italy)</display-name>
     <display-name lang="en">IT| SKY CINEMA COLLECTION HD</display-name>
+  </channel>
+  <channel id="SkySportUno.custom">
+    <display-name lang="en">Sky Sport Uno (Italy)</display-name>
+    <display-name lang="en">IT: SKY SPORT UNO FHD</display-name>
+  </channel>
+  <channel id="SkySportMax.custom">
+    <display-name lang="en">Sky Sport Max (Italy)</display-name>
+    <display-name lang="en">IT: SKY SPORT MAX FHD</display-name>
+  </channel>
+  <channel id="SkySportArena.custom">
+    <display-name lang="en">Sky Sport Arena (Italy)</display-name>
+    <display-name lang="en">IT: SKY SPORT ARENA FHD</display-name>
   </channel>
   <channel id="MovieItaly.custom">
     <display-name lang="en">Movieitaly Channel</display-name>
@@ -6041,160 +6053,160 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212060000 +0000" stop="20261212120000 +0000" channel="Calcio_Avellino.custom">
-    <title lang="en">Next game: Empoli at US Avellino, Sun 12/13 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Empoli at US Avellino on Sunday, December 13, 2026 at 10:15 AM CT (17:15 in Italy). Partenio, Avellino. Last game: Hellas Verona 1-0 US Avellino (Dec 9).</desc>
+    <title lang="en">Next game: US Avellino at Carrarese, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara. Last game: Hellas Verona 1-0 US Avellino (Dec 9).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212120000 +0000" stop="20261212180000 +0000" channel="Calcio_Avellino.custom">
-    <title lang="en">Next game: Empoli at US Avellino, Sun 12/13 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Empoli at US Avellino on Sunday, December 13, 2026 at 10:15 AM CT (17:15 in Italy). Partenio, Avellino. Last game: Hellas Verona 1-0 US Avellino (Dec 9).</desc>
+    <title lang="en">Next game: US Avellino at Carrarese, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara. Last game: Hellas Verona 1-0 US Avellino (Dec 9).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212180000 +0000" stop="20261213000000 +0000" channel="Calcio_Avellino.custom">
-    <title lang="en">Next game: Empoli at US Avellino, Sun 12/13 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Empoli at US Avellino on Sunday, December 13, 2026 at 10:15 AM CT (17:15 in Italy). Partenio, Avellino. Last game: Hellas Verona 1-0 US Avellino (Dec 9).</desc>
+    <title lang="en">Next game: US Avellino at Carrarese, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara. Last game: Hellas Verona 1-0 US Avellino (Dec 9).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213000000 +0000" stop="20261213060000 +0000" channel="Calcio_Avellino.custom">
-    <title lang="en">Next game: Empoli at US Avellino, Sun 12/13 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Empoli at US Avellino on Sunday, December 13, 2026 at 10:15 AM CT (17:15 in Italy). Partenio, Avellino. Last game: Hellas Verona 1-0 US Avellino (Dec 9).</desc>
+    <title lang="en">Next game: US Avellino at Carrarese, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara. Last game: Hellas Verona 1-0 US Avellino (Dec 9).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213060000 +0000" stop="20261213120000 +0000" channel="Calcio_Avellino.custom">
-    <title lang="en">Next game: Empoli at US Avellino, Sun 12/13 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Empoli at US Avellino on Sunday, December 13, 2026 at 10:15 AM CT (17:15 in Italy). Partenio, Avellino. Last game: Hellas Verona 1-0 US Avellino (Dec 9).</desc>
+    <title lang="en">Next game: US Avellino at Carrarese, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara. Last game: Hellas Verona 1-0 US Avellino (Dec 9).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213120000 +0000" stop="20261213161500 +0000" channel="Calcio_Avellino.custom">
-    <title lang="en">Next game: Empoli at US Avellino, Sun 12/13 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Empoli at US Avellino on Sunday, December 13, 2026 at 10:15 AM CT (17:15 in Italy). Partenio, Avellino. Last game: Hellas Verona 1-0 US Avellino (Dec 9).</desc>
+    <title lang="en">Next game: US Avellino at Carrarese, Sat 12/19 8:00 AM CT</title>
+    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara. Last game: Hellas Verona 1-0 US Avellino (Dec 9).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213161500 +0000" stop="20261213181500 +0000" channel="Calcio_Avellino.custom">
     <title lang="en">Empoli at US Avellino</title>
     <sub-title lang="en">Serie B, live on DAZN</sub-title>
-    <desc lang="en">Serie B. Empoli at US Avellino. Partenio, Avellino. Kickoff 10:15 AM CT (17:15 in Italy).</desc>
+    <desc lang="en">Serie B. Empoli at US Avellino. Partenio, Avellino. Kickoff 10:15 AM CT (17:15 in Italy). Final: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261213181500 +0000" stop="20261213221500 +0000" channel="Calcio_Avellino.custom">
     <title lang="en">Next game: US Avellino at Carrarese, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara.</desc>
+    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara. Last game: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213221500 +0000" stop="20261214041500 +0000" channel="Calcio_Avellino.custom">
     <title lang="en">Next game: US Avellino at Carrarese, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara.</desc>
+    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara. Last game: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214041500 +0000" stop="20261214101500 +0000" channel="Calcio_Avellino.custom">
     <title lang="en">Next game: US Avellino at Carrarese, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara.</desc>
+    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara. Last game: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214101500 +0000" stop="20261214161500 +0000" channel="Calcio_Avellino.custom">
     <title lang="en">Next game: US Avellino at Carrarese, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara.</desc>
+    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara. Last game: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214161500 +0000" stop="20261214221500 +0000" channel="Calcio_Avellino.custom">
     <title lang="en">Next game: US Avellino at Carrarese, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara.</desc>
+    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara. Last game: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214221500 +0000" stop="20261215041500 +0000" channel="Calcio_Avellino.custom">
     <title lang="en">Next game: US Avellino at Carrarese, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara.</desc>
+    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara. Last game: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261215041500 +0000" stop="20261215101500 +0000" channel="Calcio_Avellino.custom">
     <title lang="en">Next game: US Avellino at Carrarese, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara.</desc>
+    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara. Last game: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261215101500 +0000" stop="20261215161500 +0000" channel="Calcio_Avellino.custom">
     <title lang="en">Next game: US Avellino at Carrarese, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara.</desc>
+    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara. Last game: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261215161500 +0000" stop="20261215221500 +0000" channel="Calcio_Avellino.custom">
     <title lang="en">Next game: US Avellino at Carrarese, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara.</desc>
+    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara. Last game: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261215221500 +0000" stop="20261216041500 +0000" channel="Calcio_Avellino.custom">
     <title lang="en">Next game: US Avellino at Carrarese, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara.</desc>
+    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara. Last game: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216041500 +0000" stop="20261216101500 +0000" channel="Calcio_Avellino.custom">
     <title lang="en">Next game: US Avellino at Carrarese, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara.</desc>
+    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara. Last game: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216101500 +0000" stop="20261216161500 +0000" channel="Calcio_Avellino.custom">
     <title lang="en">Next game: US Avellino at Carrarese, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara.</desc>
+    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara. Last game: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216161500 +0000" stop="20261216221500 +0000" channel="Calcio_Avellino.custom">
     <title lang="en">Next game: US Avellino at Carrarese, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara.</desc>
+    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara. Last game: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216221500 +0000" stop="20261217041500 +0000" channel="Calcio_Avellino.custom">
     <title lang="en">Next game: US Avellino at Carrarese, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara.</desc>
+    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara. Last game: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261217041500 +0000" stop="20261217101500 +0000" channel="Calcio_Avellino.custom">
     <title lang="en">Next game: US Avellino at Carrarese, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara.</desc>
+    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara. Last game: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261217101500 +0000" stop="20261217161500 +0000" channel="Calcio_Avellino.custom">
     <title lang="en">Next game: US Avellino at Carrarese, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara.</desc>
+    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara. Last game: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261217161500 +0000" stop="20261217221500 +0000" channel="Calcio_Avellino.custom">
     <title lang="en">Next game: US Avellino at Carrarese, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara.</desc>
+    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara. Last game: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261217221500 +0000" stop="20261218041500 +0000" channel="Calcio_Avellino.custom">
     <title lang="en">Next game: US Avellino at Carrarese, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara.</desc>
+    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara. Last game: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261218041500 +0000" stop="20261218101500 +0000" channel="Calcio_Avellino.custom">
     <title lang="en">Next game: US Avellino at Carrarese, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara.</desc>
+    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara. Last game: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261218101500 +0000" stop="20261218161500 +0000" channel="Calcio_Avellino.custom">
     <title lang="en">Next game: US Avellino at Carrarese, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara.</desc>
+    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara. Last game: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261218161500 +0000" stop="20261218221500 +0000" channel="Calcio_Avellino.custom">
     <title lang="en">Next game: US Avellino at Carrarese, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara.</desc>
+    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara. Last game: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261218221500 +0000" stop="20261219041500 +0000" channel="Calcio_Avellino.custom">
     <title lang="en">Next game: US Avellino at Carrarese, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara.</desc>
+    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara. Last game: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219041500 +0000" stop="20261219101500 +0000" channel="Calcio_Avellino.custom">
     <title lang="en">Next game: US Avellino at Carrarese, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara.</desc>
+    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara. Last game: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219101500 +0000" stop="20261219140000 +0000" channel="Calcio_Avellino.custom">
     <title lang="en">Next game: US Avellino at Carrarese, Sat 12/19 8:00 AM CT</title>
-    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara.</desc>
+    <desc lang="en">Next Serie B game: US Avellino at Carrarese on Saturday, December 19, 2026 at 8:00 AM CT (15:00 in Italy). Dei Marmi, Carrara. Last game: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219140000 +0000" stop="20261219160000 +0000" channel="Calcio_Avellino.custom">
@@ -7600,160 +7612,160 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212060000 +0000" stop="20261212120000 +0000" channel="Calcio_Empoli.custom">
-    <title lang="en">Next game: Empoli at US Avellino, Sun 12/13 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Empoli at US Avellino on Sunday, December 13, 2026 at 10:15 AM CT (17:15 in Italy). Partenio, Avellino. Last game: Empoli 0-2 Sudtirol (Dec 9).</desc>
+    <title lang="en">Next game: Sampdoria at Empoli, Sat 12/19 10:15 AM CT</title>
+    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli. Last game: Empoli 0-2 Sudtirol (Dec 9).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212120000 +0000" stop="20261212180000 +0000" channel="Calcio_Empoli.custom">
-    <title lang="en">Next game: Empoli at US Avellino, Sun 12/13 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Empoli at US Avellino on Sunday, December 13, 2026 at 10:15 AM CT (17:15 in Italy). Partenio, Avellino. Last game: Empoli 0-2 Sudtirol (Dec 9).</desc>
+    <title lang="en">Next game: Sampdoria at Empoli, Sat 12/19 10:15 AM CT</title>
+    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli. Last game: Empoli 0-2 Sudtirol (Dec 9).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212180000 +0000" stop="20261213000000 +0000" channel="Calcio_Empoli.custom">
-    <title lang="en">Next game: Empoli at US Avellino, Sun 12/13 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Empoli at US Avellino on Sunday, December 13, 2026 at 10:15 AM CT (17:15 in Italy). Partenio, Avellino. Last game: Empoli 0-2 Sudtirol (Dec 9).</desc>
+    <title lang="en">Next game: Sampdoria at Empoli, Sat 12/19 10:15 AM CT</title>
+    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli. Last game: Empoli 0-2 Sudtirol (Dec 9).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213000000 +0000" stop="20261213060000 +0000" channel="Calcio_Empoli.custom">
-    <title lang="en">Next game: Empoli at US Avellino, Sun 12/13 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Empoli at US Avellino on Sunday, December 13, 2026 at 10:15 AM CT (17:15 in Italy). Partenio, Avellino. Last game: Empoli 0-2 Sudtirol (Dec 9).</desc>
+    <title lang="en">Next game: Sampdoria at Empoli, Sat 12/19 10:15 AM CT</title>
+    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli. Last game: Empoli 0-2 Sudtirol (Dec 9).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213060000 +0000" stop="20261213120000 +0000" channel="Calcio_Empoli.custom">
-    <title lang="en">Next game: Empoli at US Avellino, Sun 12/13 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Empoli at US Avellino on Sunday, December 13, 2026 at 10:15 AM CT (17:15 in Italy). Partenio, Avellino. Last game: Empoli 0-2 Sudtirol (Dec 9).</desc>
+    <title lang="en">Next game: Sampdoria at Empoli, Sat 12/19 10:15 AM CT</title>
+    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli. Last game: Empoli 0-2 Sudtirol (Dec 9).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213120000 +0000" stop="20261213161500 +0000" channel="Calcio_Empoli.custom">
-    <title lang="en">Next game: Empoli at US Avellino, Sun 12/13 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Empoli at US Avellino on Sunday, December 13, 2026 at 10:15 AM CT (17:15 in Italy). Partenio, Avellino. Last game: Empoli 0-2 Sudtirol (Dec 9).</desc>
+    <title lang="en">Next game: Sampdoria at Empoli, Sat 12/19 10:15 AM CT</title>
+    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli. Last game: Empoli 0-2 Sudtirol (Dec 9).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213161500 +0000" stop="20261213181500 +0000" channel="Calcio_Empoli.custom">
     <title lang="en">Empoli at US Avellino</title>
     <sub-title lang="en">Serie B, live on DAZN</sub-title>
-    <desc lang="en">Serie B. Empoli at US Avellino. Partenio, Avellino. Kickoff 10:15 AM CT (17:15 in Italy).</desc>
+    <desc lang="en">Serie B. Empoli at US Avellino. Partenio, Avellino. Kickoff 10:15 AM CT (17:15 in Italy). Final: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261213181500 +0000" stop="20261213221500 +0000" channel="Calcio_Empoli.custom">
     <title lang="en">Next game: Sampdoria at Empoli, Sat 12/19 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli.</desc>
+    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli. Last game: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213221500 +0000" stop="20261214041500 +0000" channel="Calcio_Empoli.custom">
     <title lang="en">Next game: Sampdoria at Empoli, Sat 12/19 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli.</desc>
+    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli. Last game: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214041500 +0000" stop="20261214101500 +0000" channel="Calcio_Empoli.custom">
     <title lang="en">Next game: Sampdoria at Empoli, Sat 12/19 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli.</desc>
+    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli. Last game: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214101500 +0000" stop="20261214161500 +0000" channel="Calcio_Empoli.custom">
     <title lang="en">Next game: Sampdoria at Empoli, Sat 12/19 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli.</desc>
+    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli. Last game: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214161500 +0000" stop="20261214221500 +0000" channel="Calcio_Empoli.custom">
     <title lang="en">Next game: Sampdoria at Empoli, Sat 12/19 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli.</desc>
+    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli. Last game: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214221500 +0000" stop="20261215041500 +0000" channel="Calcio_Empoli.custom">
     <title lang="en">Next game: Sampdoria at Empoli, Sat 12/19 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli.</desc>
+    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli. Last game: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261215041500 +0000" stop="20261215101500 +0000" channel="Calcio_Empoli.custom">
     <title lang="en">Next game: Sampdoria at Empoli, Sat 12/19 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli.</desc>
+    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli. Last game: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261215101500 +0000" stop="20261215161500 +0000" channel="Calcio_Empoli.custom">
     <title lang="en">Next game: Sampdoria at Empoli, Sat 12/19 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli.</desc>
+    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli. Last game: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261215161500 +0000" stop="20261215221500 +0000" channel="Calcio_Empoli.custom">
     <title lang="en">Next game: Sampdoria at Empoli, Sat 12/19 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli.</desc>
+    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli. Last game: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261215221500 +0000" stop="20261216041500 +0000" channel="Calcio_Empoli.custom">
     <title lang="en">Next game: Sampdoria at Empoli, Sat 12/19 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli.</desc>
+    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli. Last game: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216041500 +0000" stop="20261216101500 +0000" channel="Calcio_Empoli.custom">
     <title lang="en">Next game: Sampdoria at Empoli, Sat 12/19 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli.</desc>
+    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli. Last game: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216101500 +0000" stop="20261216161500 +0000" channel="Calcio_Empoli.custom">
     <title lang="en">Next game: Sampdoria at Empoli, Sat 12/19 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli.</desc>
+    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli. Last game: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216161500 +0000" stop="20261216221500 +0000" channel="Calcio_Empoli.custom">
     <title lang="en">Next game: Sampdoria at Empoli, Sat 12/19 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli.</desc>
+    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli. Last game: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216221500 +0000" stop="20261217041500 +0000" channel="Calcio_Empoli.custom">
     <title lang="en">Next game: Sampdoria at Empoli, Sat 12/19 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli.</desc>
+    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli. Last game: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261217041500 +0000" stop="20261217101500 +0000" channel="Calcio_Empoli.custom">
     <title lang="en">Next game: Sampdoria at Empoli, Sat 12/19 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli.</desc>
+    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli. Last game: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261217101500 +0000" stop="20261217161500 +0000" channel="Calcio_Empoli.custom">
     <title lang="en">Next game: Sampdoria at Empoli, Sat 12/19 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli.</desc>
+    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli. Last game: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261217161500 +0000" stop="20261217221500 +0000" channel="Calcio_Empoli.custom">
     <title lang="en">Next game: Sampdoria at Empoli, Sat 12/19 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli.</desc>
+    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli. Last game: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261217221500 +0000" stop="20261218041500 +0000" channel="Calcio_Empoli.custom">
     <title lang="en">Next game: Sampdoria at Empoli, Sat 12/19 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli.</desc>
+    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli. Last game: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261218041500 +0000" stop="20261218101500 +0000" channel="Calcio_Empoli.custom">
     <title lang="en">Next game: Sampdoria at Empoli, Sat 12/19 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli.</desc>
+    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli. Last game: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261218101500 +0000" stop="20261218161500 +0000" channel="Calcio_Empoli.custom">
     <title lang="en">Next game: Sampdoria at Empoli, Sat 12/19 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli.</desc>
+    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli. Last game: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261218161500 +0000" stop="20261218221500 +0000" channel="Calcio_Empoli.custom">
     <title lang="en">Next game: Sampdoria at Empoli, Sat 12/19 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli.</desc>
+    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli. Last game: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261218221500 +0000" stop="20261219041500 +0000" channel="Calcio_Empoli.custom">
     <title lang="en">Next game: Sampdoria at Empoli, Sat 12/19 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli.</desc>
+    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli. Last game: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219041500 +0000" stop="20261219101500 +0000" channel="Calcio_Empoli.custom">
     <title lang="en">Next game: Sampdoria at Empoli, Sat 12/19 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli.</desc>
+    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli. Last game: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219101500 +0000" stop="20261219161500 +0000" channel="Calcio_Empoli.custom">
     <title lang="en">Next game: Sampdoria at Empoli, Sat 12/19 10:15 AM CT</title>
-    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli.</desc>
+    <desc lang="en">Next Serie B game: Sampdoria at Empoli on Saturday, December 19, 2026 at 10:15 AM CT (17:15 in Italy). Stadio Carlo Castellani - Computer Gross Arena, Empoli. Last game: US Avellino 4-3 Empoli (Dec 13).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219161500 +0000" stop="20261219181500 +0000" channel="Calcio_Empoli.custom">
@@ -29290,6 +29302,1403 @@
     <title lang="it">La vigilia di Natale nel Paese delle Meraviglie</title>
     <desc lang="it">La magia del Natale incontra il mondo di "Alice nel paese delle meraviglie" in un'animazione musicale targata Sky Original.</desc>
     <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261212050000 +0000" stop="20261212070000 +0000" channel="SkySportUno.custom">
+    <title lang="it">Borussia Dortmund - Inter</title>
+    <desc lang="it">Tedeschi a quota 10 dopo l’1-1 con l’Arsenal. Inter con 9 punti dopo le 3 vittorie con Shakhtar, Feyenoord e Stoccarda. In vantaggio 4 a 2 in 7 sfide, un pari. TC: Davide Polizzi.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212070000 +0000" stop="20261212073000 +0000" channel="SkySportUno.custom">
+    <title lang="it">Ep.28</title>
+    <desc lang="it">Acun Ilicali ha rilevato l'Hull City nel gennaio del 2022. Imprenditore e produttore in campo televisivo, è il primo proprietario turco nella storia della Premier League.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212073000 +0000" stop="20261212075500 +0000" channel="SkySportUno.custom">
+    <title lang="it">L'intervista - Federica Brignone Raccontare Un'impresa</title>
+    <desc lang="it">Federica Brignone Raccontare Un'impresa.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212075500 +0000" stop="20261212082500 +0000" channel="SkySportUno.custom">
+    <title lang="it">Ep.8</title>
+    <desc lang="it">Conosciamo i volti, ascoltiamo le storie e studiamo le dinamiche che caratterizzano la stagione NBA, tra notizie e analisi.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212082500 +0000" stop="20261212102500 +0000" channel="SkySportUno.custom">
+    <title lang="it">Virtus Bologna - Maccabi Tel Aviv</title>
+    <desc lang="it">La Virtus gioca la sua prima partita nella nuova Arena. Per l'occasione arriva un ospite eccellente, il Maccabi forte dei suoi sei titoli di Coppa dei Campioni. Telecronaca: De Rosa-Meneghin.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212102500 +0000" stop="20261212105500 +0000" channel="SkySportUno.custom">
+    <title lang="it">Ep.6</title>
+    <desc lang="it">... Ep.6 11/12/2026 Europa &amp; Conference League Remix. - Europa &amp; Conference League Remix.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212105500 +0000" stop="20261212112500 +0000" channel="SkySportUno.custom">
+    <title lang="it">Ep.6</title>
+    <desc lang="it">Le immagini più spettacolari e le interviste a caldo dopo la 6a giornata del torneo.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212112500 +0000" stop="20261212115500 +0000" channel="SkySportUno.custom">
+    <title lang="it">L'intervista - Federica Brignone Raccontare Un'impresa</title>
+    <desc lang="it">Federica Brignone Raccontare Un'impresa.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212115500 +0000" stop="20261212140000 +0000" channel="SkySportUno.custom">
+    <title lang="it">Hertha BSC vs. SV Darmstadt 98</title>
+    <desc lang="it">Biancoblù primi ancora imbattuti con 12 vittorie e 2 pari. Darmstadt reduce dall’1-0 all’Eintracht B. Un solo successo (2016) in 10 sfide a Berlino, 6 ko e 3 pari. TC: Elia Faggion.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212140000 +0000" stop="20261212143000 +0000" channel="SkySportUno.custom">
+    <title lang="it">L'intervista - Federica Brignone Raccontare Un'impresa</title>
+    <desc lang="it">Federica Brignone Raccontare Un'impresa.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212143000 +0000" stop="20261212144000 +0000" channel="SkySportUno.custom">
+    <title lang="it">Stefania Constantini</title>
+    <desc lang="it">Back In The Game.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212144000 +0000" stop="20261212145500 +0000" channel="SkySportUno.custom">
+    <title lang="it">Programmazione non disponibile</title>
+    <desc lang="it">Programmazione non disponibile.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212145500 +0000" stop="20261212170500 +0000" channel="SkySportUno.custom">
+    <title lang="it">Liverpool - Leeds United</title>
+    <desc lang="it">Reds terzi a quota 25 dopo il ko con il Chelsea. Leeds quinto a quota 23 dopo il 2-1 all’Ipswich. Un solo successo nelle ultime 8 a Liverpool, 5 ko e 2 pari. TC: Massimo Marianella.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212170500 +0000" stop="20261212172000 +0000" channel="SkySportUno.custom">
+    <title lang="it">Stefania Constantini</title>
+    <desc lang="it">Back In The Game.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212172000 +0000" stop="20261212172500 +0000" channel="SkySportUno.custom">
+    <title lang="it">Programmazione non disponibile</title>
+    <desc lang="it">Programmazione non disponibile.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212172500 +0000" stop="20261212192000 +0000" channel="SkySportUno.custom">
+    <title lang="it">Manchester City - Chelsea</title>
+    <desc lang="it">Il Manchester City prova a mettere pressione all'Arsenal ospitando il Chelsea di Xabi Alonso, reduce dalla bella vittoria sul Liverpool. Telecronaca di Federico Zancan.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212192000 +0000" stop="20261212194000 +0000" channel="SkySportUno.custom">
+    <title lang="it">Programmazione non disponibile</title>
+    <desc lang="it">Programmazione non disponibile.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212194000 +0000" stop="20261212214500 +0000" channel="SkySportUno.custom">
+    <title lang="it">Como - Bologna</title>
+    <desc lang="it">Lariani ancora quinti dopo il ko di Monza (2-0). Il Bologna viene dall’1-0 alla Roma, la 5a vittoria in 7 giornate. Non ha mai vinto a Como, 8 ko e 4 pari. TC: Massara-Montolivo.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212214500 +0000" stop="20261212221500 +0000" channel="SkySportUno.custom">
+    <title lang="it">L'intervista - Federica Brignone Raccontare Un'impresa</title>
+    <desc lang="it">Federica Brignone Raccontare Un'impresa.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212221500 +0000" stop="20261212224500 +0000" channel="SkySportUno.custom">
+    <title lang="it">Ep.6</title>
+    <desc lang="it">Le immagini più spettacolari e le interviste a caldo dopo la 6a giornata del torneo.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212224500 +0000" stop="20261213003500 +0000" channel="SkySportUno.custom">
+    <title lang="it">Manchester City - Chelsea</title>
+    <desc lang="it">Il Manchester City prova a mettere pressione all'Arsenal ospitando il Chelsea di Xabi Alonso, reduce dalla bella vittoria sul Liverpool. Telecronaca di Federico Zancan.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213003500 +0000" stop="20261213010000 +0000" channel="SkySportUno.custom">
+    <title lang="it">L'intervista - Federica Brignone Raccontare Un'impresa</title>
+    <desc lang="it">Federica Brignone Raccontare Un'impresa.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213010000 +0000" stop="20261213013000 +0000" channel="SkySportUno.custom">
+    <title lang="it">Ep.8</title>
+    <desc lang="it">Conosciamo i volti, ascoltiamo le storie e studiamo le dinamiche che caratterizzano la stagione NBA, tra notizie e analisi.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213013000 +0000" stop="20261213042500 +0000" channel="SkySportUno.custom">
+    <title lang="it">Miami Heat - New York Knicks</title>
+    <desc lang="it">Dal Kaseya Center a Miami, Florida, Stati Uniti.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213042500 +0000" stop="20261213050000 +0000" channel="SkySportUno.custom">
+    <title lang="it">Ep.8</title>
+    <desc lang="it">I momenti più spettacolari della pallacanestro a stelle e strisce, con le giocate dei campioni.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213050000 +0000" stop="20261213064500 +0000" channel="SkySportUno.custom">
+    <title lang="it">Liverpool - Leeds United</title>
+    <desc lang="it">Reds terzi a quota 25 dopo il ko con il Chelsea. Leeds quinto a quota 23 dopo il 2-1 all’Ipswich. Un solo successo nelle ultime 8 a Liverpool, 5 ko e 2 pari. TC: Massimo Marianella.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213064500 +0000" stop="20261213083500 +0000" channel="SkySportUno.custom">
+    <title lang="it">Como - Bologna</title>
+    <desc lang="it">Lariani ancora quinti dopo il ko di Monza (2-0). Il Bologna viene dall’1-0 alla Roma, la 5a vittoria in 7 giornate. Non ha mai vinto a Como, 8 ko e 4 pari. TC: Massara-Montolivo.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213083500 +0000" stop="20261213085500 +0000" channel="SkySportUno.custom">
+    <title lang="it">Stefania Constantini</title>
+    <desc lang="it">Back In The Game.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213085500 +0000" stop="20261213092500 +0000" channel="SkySportUno.custom">
+    <title lang="it">Ep.6</title>
+    <desc lang="it">... Ep.6 11/12/2026 Europa &amp; Conference League Remix. - Europa &amp; Conference League Remix.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213092500 +0000" stop="20261213095500 +0000" channel="SkySportUno.custom">
+    <title lang="it">Ep.6</title>
+    <desc lang="it">Le immagini più spettacolari e le interviste a caldo dopo la 6a giornata del torneo.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213095500 +0000" stop="20261213102500 +0000" channel="SkySportUno.custom">
+    <title lang="it">Ep.8</title>
+    <desc lang="it">Conosciamo i volti, ascoltiamo le storie e studiamo le dinamiche che caratterizzano la stagione NBA, tra notizie e analisi.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213102500 +0000" stop="20261213105000 +0000" channel="SkySportUno.custom">
+    <title lang="it">L'intervista - Federica Brignone Raccontare Un'impresa</title>
+    <desc lang="it">Federica Brignone Raccontare Un'impresa.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213105000 +0000" stop="20261213130000 +0000" channel="SkySportUno.custom">
+    <title lang="it">Olimpia Milano - Reggio Emilia</title>
+    <desc lang="it">Forte della quinta vittoria consecutiva in Eurolega, l'Olimpia si rituffa in Campionato per sfidare la squadra emiliana nella rivincita dei quarti playoff della scorsa stagione. TC: Fumagalli-Macchi.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213130000 +0000" stop="20261213133000 +0000" channel="SkySportUno.custom">
+    <title lang="it">L'intervista - Federica Brignone Raccontare Un'impresa</title>
+    <desc lang="it">Federica Brignone Raccontare Un'impresa.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213133000 +0000" stop="20261213134000 +0000" channel="SkySportUno.custom">
+    <title lang="it">Stefania Constantini</title>
+    <desc lang="it">Back In The Game.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213134000 +0000" stop="20261213135500 +0000" channel="SkySportUno.custom">
+    <title lang="it">Programmazione non disponibile</title>
+    <desc lang="it">Programmazione non disponibile.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213135500 +0000" stop="20261213160000 +0000" channel="SkySportUno.custom">
+    <title lang="it">Arsenal - Bournemouth</title>
+    <desc lang="it">Gunners sempre in vetta ma con 4 pari di fila. Il Bournemouth viene dal pari con il Brighton e il ko con l’Hull City. Ha vinto le ultime 2 sfide a Londra. TC: Massimo Marianella.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213160000 +0000" stop="20261213161500 +0000" channel="SkySportUno.custom">
+    <title lang="it">Stefania Constantini</title>
+    <desc lang="it">Back In The Game.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213161500 +0000" stop="20261213162000 +0000" channel="SkySportUno.custom">
+    <title lang="it">Programmazione non disponibile</title>
+    <desc lang="it">Programmazione non disponibile.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213162000 +0000" stop="20261213182500 +0000" channel="SkySportUno.custom">
+    <title lang="it">Bari - Monopoli</title>
+    <desc lang="it">Tutte le partite del campionato di Serie C italiano.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213182500 +0000" stop="20261213184000 +0000" channel="SkySportUno.custom">
+    <title lang="it">Stefania Constantini</title>
+    <desc lang="it">Back In The Game.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213184000 +0000" stop="20261213185500 +0000" channel="SkySportUno.custom">
+    <title lang="it">Programmazione non disponibile</title>
+    <desc lang="it">Programmazione non disponibile.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213185500 +0000" stop="20261213210000 +0000" channel="SkySportUno.custom">
+    <title lang="it">Crystal Palace - Manchester United</title>
+    <desc lang="it">Dal Selhurst Park di Londra, Inghilterra.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213210000 +0000" stop="20261213211500 +0000" channel="SkySportUno.custom">
+    <title lang="it">Stefania Constantini</title>
+    <desc lang="it">Back In The Game.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213211500 +0000" stop="20261213213000 +0000" channel="SkySportUno.custom">
+    <title lang="it">Ep.4</title>
+    <desc lang="it">Grissinbon Extra Time.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213213000 +0000" stop="20261213220500 +0000" channel="SkySportUno.custom">
+    <title lang="it">Ep.8</title>
+    <desc lang="it">Conosciamo i volti, ascoltiamo le storie e studiamo le dinamiche che caratterizzano la stagione NBA, tra notizie e analisi.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213220500 +0000" stop="20261214000000 +0000" channel="SkySportUno.custom">
+    <title lang="it">Miami Heat - New York Knicks</title>
+    <desc lang="it">Dal Kaseya Center a Miami, Florida, Stati Uniti.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214000000 +0000" stop="20261214003000 +0000" channel="SkySportUno.custom">
+    <title lang="it">Ep.8</title>
+    <desc lang="it">Conosciamo i volti, ascoltiamo le storie e studiamo le dinamiche che caratterizzano la stagione NBA, tra notizie e analisi.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214003000 +0000" stop="20261214023000 +0000" channel="SkySportUno.custom">
+    <title lang="it">Olimpia Milano - Reggio Emilia</title>
+    <desc lang="it">Forte della quinta vittoria consecutiva in Eurolega, l'Olimpia si rituffa in Campionato per sfidare la squadra emiliana nella rivincita dei quarti playoff della scorsa stagione. TC: Fumagalli-Macchi.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214023000 +0000" stop="20261214030500 +0000" channel="SkySportUno.custom">
+    <title lang="it">Ep.8</title>
+    <desc lang="it">Conosciamo i volti, ascoltiamo le storie e studiamo le dinamiche che caratterizzano la stagione NBA, tra notizie e analisi.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214030500 +0000" stop="20261214050000 +0000" channel="SkySportUno.custom">
+    <title lang="it">Parma - Fiorentina</title>
+    <desc lang="it">Dallo Stadio Tardini di Parma, Italia.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214050000 +0000" stop="20261214070000 +0000" channel="SkySportUno.custom">
+    <title lang="it">Como - Bologna</title>
+    <desc lang="it">Lariani ancora quinti dopo il ko di Monza (2-0). Il Bologna viene dall’1-0 alla Roma, la 5a vittoria in 7 giornate. Non ha mai vinto a Como, 8 ko e 4 pari. TC: Massara-Montolivo.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214070000 +0000" stop="20261214090000 +0000" channel="SkySportUno.custom">
+    <title lang="it">Olimpia Milano - Reggio Emilia</title>
+    <desc lang="it">Forte della quinta vittoria consecutiva in Eurolega, l'Olimpia si rituffa in Campionato per sfidare la squadra emiliana nella rivincita dei quarti playoff della scorsa stagione. TC: Fumagalli-Macchi.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214090000 +0000" stop="20261214093000 +0000" channel="SkySportUno.custom">
+    <title lang="it">Ep.8</title>
+    <desc lang="it">Conosciamo i volti, ascoltiamo le storie e studiamo le dinamiche che caratterizzano la stagione NBA, tra notizie e analisi.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214093000 +0000" stop="20261214095500 +0000" channel="SkySportUno.custom">
+    <title lang="it">L'intervista - Federica Brignone Raccontare Un'impresa</title>
+    <desc lang="it">Federica Brignone Raccontare Un'impresa.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214095500 +0000" stop="20261214102500 +0000" channel="SkySportUno.custom">
+    <title lang="it">Fabregas - Il Como Da Champions</title>
+    <desc lang="it">Festival Dello Sport.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214102500 +0000" stop="20261214123000 +0000" channel="SkySportUno.custom">
+    <title lang="it">Parma - Fiorentina</title>
+    <desc lang="it">Dallo Stadio Tardini di Parma, Italia.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214123000 +0000" stop="20261214132500 +0000" channel="SkySportUno.custom">
+    <title lang="it">Ep.17</title>
+    <desc lang="it">La trasmissione dedicata ai gol della Serie A, con la "Gol Collection" e gli "SkyLights" delle partite giocate. Inoltre, interviste e collegamenti con gli inviati.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214132500 +0000" stop="20261214153000 +0000" channel="SkySportUno.custom">
+    <title lang="it">Olimpia Milano - Reggio Emilia</title>
+    <desc lang="it">Forte della quinta vittoria consecutiva in Eurolega, l'Olimpia si rituffa in Campionato per sfidare la squadra emiliana nella rivincita dei quarti playoff della scorsa stagione. TC: Fumagalli-Macchi.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214153000 +0000" stop="20261214160000 +0000" channel="SkySportUno.custom">
+    <title lang="it">Fabregas - Il Como Da Champions</title>
+    <desc lang="it">Festival Dello Sport.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214160000 +0000" stop="20261214175000 +0000" channel="SkySportUno.custom">
+    <title lang="it">Como - Bologna</title>
+    <desc lang="it">Lariani ancora quinti dopo il ko di Monza (2-0). Il Bologna viene dall’1-0 alla Roma, la 5a vittoria in 7 giornate. Non ha mai vinto a Como, 8 ko e 4 pari. TC: Massara-Montolivo.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214175000 +0000" stop="20261214182000 +0000" channel="SkySportUno.custom">
+    <title lang="it">Fabregas - Il Como Da Champions</title>
+    <desc lang="it">Festival Dello Sport.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214182000 +0000" stop="20261214185000 +0000" channel="SkySportUno.custom">
+    <title lang="it">L'intervista - Federica Brignone Raccontare Un'impresa</title>
+    <desc lang="it">Federica Brignone Raccontare Un'impresa.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214185000 +0000" stop="20261214192000 +0000" channel="SkySportUno.custom">
+    <title lang="it">Ep.8</title>
+    <desc lang="it">Conosciamo i volti, ascoltiamo le storie e studiamo le dinamiche che caratterizzano la stagione NBA, tra notizie e analisi.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214192000 +0000" stop="20261214194000 +0000" channel="SkySportUno.custom">
+    <title lang="it">Zaynab Dosso</title>
+    <desc lang="it">Back In The Game.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214194000 +0000" stop="20261214214500 +0000" channel="SkySportUno.custom">
+    <title lang="it">Juventus - Monza</title>
+    <desc lang="it">Bianconeri reduci dal 4-0 all’Udinese. Il Monza viene dal 2-0 al Como. Un solo successo in 5 sfide a Torino (sponda Juventus), 3 sconfitte e un pareggio. TC: Compagnoni-Marchegiani.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214214500 +0000" stop="20261214220500 +0000" channel="SkySportUno.custom">
+    <title lang="it">Zaynab Dosso</title>
+    <desc lang="it">Back In The Game.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214220500 +0000" stop="20261214223500 +0000" channel="SkySportUno.custom">
+    <title lang="it">Fabregas - Il Como Da Champions</title>
+    <desc lang="it">Festival Dello Sport.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214223500 +0000" stop="20261214230000 +0000" channel="SkySportUno.custom">
+    <title lang="it">Ep.15</title>
+    <desc lang="it">Approfondimento sportivo calcistico dedicato alla UEFA Champions League.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214230000 +0000" stop="20261214233000 +0000" channel="SkySportUno.custom">
+    <title lang="it">L'intervista - Federica Brignone Raccontare Un'impresa</title>
+    <desc lang="it">Federica Brignone Raccontare Un'impresa.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214233000 +0000" stop="20261215000000 +0000" channel="SkySportUno.custom">
+    <title lang="it">Ep.8</title>
+    <desc lang="it">Conosciamo i volti, ascoltiamo le storie e studiamo le dinamiche che caratterizzano la stagione NBA, tra notizie e analisi.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215000000 +0000" stop="20261215025000 +0000" channel="SkySportUno.custom">
+    <title lang="it">Orlando Magic - Philadelphia 76ers</title>
+    <desc lang="it">Dal Kia Center di Orlando, Stati Uniti.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215025000 +0000" stop="20261215050000 +0000" channel="SkySportUno.custom">
+    <title lang="it">Zverev - Alcaraz Singolare: Finale</title>
+    <desc lang="it">ZVEREV (Ger)-ALCARAZ (Spa) - Il n.1 del mondo Alexander Zverev affronta in finale la testa di serie n.2 Carlos Alcaraz. Tc: Boschetto-Bertolucci.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215050000 +0000" stop="20261215070000 +0000" channel="SkySportUno.custom">
+    <title lang="it">Olimpia Milano - Reggio Emilia</title>
+    <desc lang="it">Forte della quinta vittoria consecutiva in Eurolega, l'Olimpia si rituffa in Campionato per sfidare la squadra emiliana nella rivincita dei quarti playoff della scorsa stagione. TC: Fumagalli-Macchi.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215070000 +0000" stop="20261215073000 +0000" channel="SkySportUno.custom">
+    <title lang="it">L'intervista - Federica Brignone Raccontare Un'impresa</title>
+    <desc lang="it">Federica Brignone Raccontare Un'impresa.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215073000 +0000" stop="20261215093000 +0000" channel="SkySportUno.custom">
+    <title lang="it">Hull City - Tottenham</title>
+    <desc lang="it">Tigers a quota 21 dopo il 2-0 al Bournemouth. Spurs con 20 punti dopo l’1-1 con l’Arsenal. Imbattuti nelle ultime 5 sfide a Hull, 4 vittorie e un pareggio. TC: Massimo Marianella.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215093000 +0000" stop="20261215094500 +0000" channel="SkySportUno.custom">
+    <title lang="it">Zaynab Dosso</title>
+    <desc lang="it">Back In The Game.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215094500 +0000" stop="20261215114500 +0000" channel="SkySportUno.custom">
+    <title lang="it">Juventus - Monza</title>
+    <desc lang="it">Bianconeri reduci dal 4-0 all’Udinese. Il Monza viene dal 2-0 al Como. Un solo successo in 5 sfide a Torino (sponda Juventus), 3 sconfitte e un pareggio. TC: Compagnoni-Marchegiani.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215114500 +0000" stop="20261215121500 +0000" channel="SkySportUno.custom">
+    <title lang="it">Ep.15</title>
+    <desc lang="it">Approfondimento sportivo calcistico dedicato alla UEFA Champions League.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215121500 +0000" stop="20261215124500 +0000" channel="SkySportUno.custom">
+    <title lang="it">Fabregas - Il Como Da Champions</title>
+    <desc lang="it">Festival Dello Sport.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215124500 +0000" stop="20261215130000 +0000" channel="SkySportUno.custom">
+    <title lang="it">Zaynab Dosso</title>
+    <desc lang="it">Back In The Game.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215130000 +0000" stop="20261215150000 +0000" channel="SkySportUno.custom">
+    <title lang="it">Orlando Magic - Philadelphia 76ers</title>
+    <desc lang="it">Dal Kia Center di Orlando, Stati Uniti.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215150000 +0000" stop="20261215151500 +0000" channel="SkySportUno.custom">
+    <title lang="it">Zaynab Dosso</title>
+    <desc lang="it">Back In The Game.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215151500 +0000" stop="20261215170000 +0000" channel="SkySportUno.custom">
+    <title lang="it">Juventus - Monza</title>
+    <desc lang="it">Bianconeri reduci dal 4-0 all’Udinese. Il Monza viene dal 2-0 al Como. Un solo successo in 5 sfide a Torino (sponda Juventus), 3 sconfitte e un pareggio. TC: Compagnoni-Marchegiani.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215170000 +0000" stop="20261215190000 +0000" channel="SkySportUno.custom">
+    <title lang="it">BC Balkan Botevgrad - Roma Basketball</title>
+    <desc lang="it">La squadra di coach Magro si gioca le ultime possibilità di playoff volando in Bulgaria a casa dell'ultima in classifica nel gruppo D. Telecronaca di Sandro Pugliese.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215190000 +0000" stop="20261215191500 +0000" channel="SkySportUno.custom">
+    <title lang="it">Zaynab Dosso</title>
+    <desc lang="it">Back In The Game.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215191500 +0000" stop="20261215193000 +0000" channel="SkySportUno.custom">
+    <title lang="it">Prepartita</title>
+    <desc lang="it">... Prepartita 15/12/2026 Studi Basket Eurolega. - Studi Basket Eurolega.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215193000 +0000" stop="20261215213000 +0000" channel="SkySportUno.custom">
+    <title lang="it">Virtus Bologna - Asvel</title>
+    <desc lang="it">Dal PalaDozza di Bologna, Italia.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215213000 +0000" stop="20261215214500 +0000" channel="SkySportUno.custom">
+    <title lang="it">Zaynab Dosso</title>
+    <desc lang="it">Back In The Game.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215214500 +0000" stop="20261215220000 +0000" channel="SkySportUno.custom">
+    <title lang="it">Ep.4</title>
+    <desc lang="it">Grissinbon Extra Time.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215220000 +0000" stop="20261215230000 +0000" channel="SkySportUno.custom">
+    <title lang="it">Ep.17</title>
+    <desc lang="it">La trasmissione dedicata ai gol della Serie A, con la "Gol Collection" e gli "SkyLights" delle partite giocate. Inoltre, interviste e collegamenti con gli inviati.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215230000 +0000" stop="20261215233000 +0000" channel="SkySportUno.custom">
+    <title lang="it">Fabregas - Il Como Da Champions</title>
+    <desc lang="it">Festival Dello Sport.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215233000 +0000" stop="20261216000000 +0000" channel="SkySportUno.custom">
+    <title lang="it">Ep.15</title>
+    <desc lang="it">Approfondimento sportivo calcistico dedicato alla UEFA Champions League.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261216000000 +0000" stop="20261216003000 +0000" channel="SkySportUno.custom">
+    <title lang="it">L'intervista - Federica Brignone Raccontare Un'impresa</title>
+    <desc lang="it">Federica Brignone Raccontare Un'impresa.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261216003000 +0000" stop="20261216010000 +0000" channel="SkySportUno.custom">
+    <title lang="it">Ep.8</title>
+    <desc lang="it">Conosciamo i volti, ascoltiamo le storie e studiamo le dinamiche che caratterizzano la stagione NBA, tra notizie e analisi.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261216010000 +0000" stop="20261216040000 +0000" channel="SkySportUno.custom">
+    <title lang="it">Cleveland Cavaliers - San Antonio Spurs</title>
+    <desc lang="it">Dalla Rocket Arena di Cleveland, Stati Uniti.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212060000 +0000" stop="20261212080000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Milan - Sunderland</title>
+    <desc lang="it">Nessun precedente. Il Milan sale a quota 6 dopo il 4-2 all’Olympiacos. Sunderland a quota 8, ma con 2 pareggi nelle ultime 3 giornate. TC: Compagnoni-Montolivo.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212080000 +0000" stop="20261212085500 +0000" channel="SkySportMax.custom">
+    <title lang="it">Ep.12</title>
+    <desc lang="it">Introduciamo i temi tattici di Borussia Mönchengladbach-Eintracht in programma sabato alle 18.30 con Jan Henkel e i suoi ospiti, entrambi allenatori: André Schubert e Peter Stöger.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212085500 +0000" stop="20261212092500 +0000" channel="SkySportMax.custom">
+    <title lang="it">Ep.6</title>
+    <desc lang="it">Avventure, sfide, storie, imprese e tante curiosità dal mondo degli sport all'aperto: dopo 15 anni alla ricerca del limite, Icarus si spinge oltre per trasformarsi in Icarus Ultra.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212092500 +0000" stop="20261212094000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Stefania Constantini</title>
+    <desc lang="it">Back In The Game.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212094000 +0000" stop="20261212095500 +0000" channel="SkySportMax.custom">
+    <title lang="it">Ep.4</title>
+    <desc lang="it">Grissinbon Extra Time.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212095500 +0000" stop="20261212102500 +0000" channel="SkySportMax.custom">
+    <title lang="it">Federica Brignone: Raccontare un'impresa</title>
+    <desc lang="it">Dalla seconda Coppa del Mondo generale al grave infortunio, fino alla rinascita: Federica Brignone ha conquistato due ori olimpici a Milano Cortina 2026, oltre ogni aspettativa.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212102500 +0000" stop="20261212105500 +0000" channel="SkySportMax.custom">
+    <title lang="it">Fabregas - Il Como Da Champions</title>
+    <desc lang="it">Festival Dello Sport.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212105500 +0000" stop="20261212125500 +0000" channel="SkySportMax.custom">
+    <title lang="it">Arsenal - Real Madrid</title>
+    <desc lang="it">Entrambe ancora imbattute. Gunners a quota 11. Real Madrid a punteggio pieno con 15 punti. Non ha mai vinto nei 4 precedenti, 3 sconfitte e un pareggio. TC: Marianella-Marchegiani.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212125500 +0000" stop="20261212140000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Abu Dhabi</title>
+    <desc lang="it">Sintesi e highlights della più spettacolare competizione velica internazionale dedicata ai catamarani foiling F50.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212140000 +0000" stop="20261212142500 +0000" channel="SkySportMax.custom">
+    <title lang="it">Ep.16</title>
+    <desc lang="it">I protagonisti, le sfide e gli eventi nazionali e internazionali in collegamento con i circoli di tutta Italia. Gli eventi del padel dilettantistico e le analisi dei materiali tecnici all'avanguardia.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212142500 +0000" stop="20261212145500 +0000" channel="SkySportMax.custom">
+    <title lang="it">Ep.6</title>
+    <desc lang="it">Avventure, sfide, storie, imprese e tante curiosità dal mondo degli sport all'aperto: dopo 15 anni alla ricerca del limite, Icarus si spinge oltre per trasformarsi in Icarus Ultra.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212145500 +0000" stop="20261212170500 +0000" channel="SkySportMax.custom">
+    <title lang="it">Ipswich Town - Newcastle</title>
+    <desc lang="it">Entrambe reduci da un ko rispettivamente contro Leeds e Sunderland. Ipswich quartultimo. Il Newcastle ha vinto 4 delle ultime 6 sfide a Ipswich, 2 sconfitte. TC: Nicolò Ramella.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212170500 +0000" stop="20261212173000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Fabregas - Il Como Da Champions</title>
+    <desc lang="it">Festival Dello Sport.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212173000 +0000" stop="20261212180000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Ep.6</title>
+    <desc lang="it">... Ep.6 11/12/2026 Europa &amp; Conference League Remix. - Europa &amp; Conference League Remix.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212180000 +0000" stop="20261212183000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Ep.7</title>
+    <desc lang="it">La serie che racconta la stagione della SailGP, la competizione internazionale dedicata ai catamarani F50. Preparazione, allenamenti e gare di un campionato spettacolare.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212183000 +0000" stop="20261212185500 +0000" channel="SkySportMax.custom">
+    <title lang="it">Ep.8</title>
+    <desc lang="it">Conosciamo i volti, ascoltiamo le storie e studiamo le dinamiche che caratterizzano la stagione NBA, tra notizie e analisi.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212185500 +0000" stop="20261212191500 +0000" channel="SkySportMax.custom">
+    <title lang="it">Blupadel</title>
+    <desc lang="it">Lo sport è rimasto sempre uguale, ma al contempo è cambiato molto: si è trasformato ed evoluto. I protagonisti del passato, affiancati da atleti di oggi e da giovani emergenti, spiegano come siano cambiate tecniche, materiali, attrezzature e regole.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212191500 +0000" stop="20261212194500 +0000" channel="SkySportMax.custom">
+    <title lang="it">Ep.40</title>
+    <desc lang="it">Regate, grandi eventi, saloni nautici e tutto il nuovo che arriva dal mondo della cantieristica, a vela e a motore. In ogni occasione, un personaggio del mondo della nautica si racconta al pubblico.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212194500 +0000" stop="20261212204500 +0000" channel="SkySportMax.custom">
+    <title lang="it">Cremonini</title>
+    <desc lang="it">Cesare Cremonini si racconta a Buffa Talks. Il football, Bologna, gli stadi, la disciplina e il bisogno di tornare amateur: il filo di una storia tra sport e musica.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212204500 +0000" stop="20261212214000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Abu Dhabi</title>
+    <desc lang="it">Sintesi e highlights della più spettacolare competizione velica internazionale dedicata ai catamarani foiling F50.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212214000 +0000" stop="20261212233000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Como - Bologna</title>
+    <desc lang="it">Lariani ancora quinti dopo il ko di Monza (2-0). Il Bologna viene dall’1-0 alla Roma, la 5a vittoria in 7 giornate. Non ha mai vinto a Como, 8 ko e 4 pari. TC: Massara-Montolivo.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212233000 +0000" stop="20261212235500 +0000" channel="SkySportMax.custom">
+    <title lang="it">Ep.16</title>
+    <desc lang="it">I protagonisti, le sfide e gli eventi nazionali e internazionali in collegamento con i circoli di tutta Italia. Gli eventi del padel dilettantistico e le analisi dei materiali tecnici all'avanguardia.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212235500 +0000" stop="20261213010000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Aces: I numeri 1 del tennis</title>
+    <sub-title lang="it">Senza Rivali</sub-title>
+    <desc lang="it">Solo 29 giocatori hanno raggiunto il numero uno del ranking ATP: da Ilie Nastase a Jannik Sinner, le generazioni che hanno fatto la storia del tennis, tra rivalità e sacrifici.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213010000 +0000" stop="20261213025000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Napoli - Club Bruges</title>
+    <desc lang="it">Azzurri al 28esimo posto con 4 punti dopo il 2-2 con il City. Brugge 13esimo a quota 9 dopo la sconfitta contro il Liverpool. Ha sempre perso nei 2 precedenti. TC: Ciarravano-Gobbi.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213025000 +0000" stop="20261213042000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Italia: Gara 2</title>
+    <desc lang="it">Dal Circuito di Cremona, in Lombardia, Italia.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213042000 +0000" stop="20261213050000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Estoril: Gara 2</title>
+    <desc lang="it">Decimo Round della stagione 2026. Dal circuito di Estoril, la Race 2 della World Superbike. Telecronaca Vercellesi - Temporali\n.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213050000 +0000" stop="20261213053500 +0000" channel="SkySportMax.custom">
+    <title lang="it">Il Toro Di Mondonico</title>
+    <desc lang="it">Calcio.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213053500 +0000" stop="20261213072000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Borussia M. - Eintracht Francoforte</title>
+    <desc lang="it">Bianconeri ultimi con appena 5 punti. Eintracht imbattuto da 5 turni, 3 vittorie e 2 pari. Non ha mai perso nelle ultime 5 a M’gladbach, 3 vittorie e 2 pari. TC: Federico Casotti.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213072000 +0000" stop="20261213073500 +0000" channel="SkySportMax.custom">
+    <title lang="it">Quartu Sant'elena</title>
+    <desc lang="it">Lo sport è rimasto sempre uguale, ma al contempo è cambiato molto: si è trasformato ed evoluto. I protagonisti del passato, affiancati da atleti di oggi e da giovani emergenti, spiegano come siano cambiate tecniche, materiali, attrezzature e regole.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213073500 +0000" stop="20261213092500 +0000" channel="SkySportMax.custom">
+    <title lang="it">Riga Fc - Atalanta</title>
+    <desc lang="it">Nessun precedente. Riga con 3 punti e ancora senza vittorie. Atalanta a quota 7 dopo il 3-2 ai bosniaci del Borac Banja Luka. TC: Botti-Orsi.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213092500 +0000" stop="20261213095500 +0000" channel="SkySportMax.custom">
+    <title lang="it">Ep.16</title>
+    <desc lang="it">I protagonisti, le sfide e gli eventi nazionali e internazionali in collegamento con i circoli di tutta Italia. Gli eventi del padel dilettantistico e le analisi dei materiali tecnici all'avanguardia.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213095500 +0000" stop="20261213101000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Ep.31</title>
+    <desc lang="it">Servizi informativi dedicati ai più piccoli sportivi italiani e alle realtà giovanili legate al calcio, tra trofei, incontri, e storie.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213101000 +0000" stop="20261213115500 +0000" channel="SkySportMax.custom">
+    <title lang="it">Liverpool - Leeds United</title>
+    <desc lang="it">Reds terzi a quota 25 dopo il ko con il Chelsea. Leeds quinto a quota 23 dopo il 2-1 all’Ipswich. Un solo successo nelle ultime 8 a Liverpool, 5 ko e 2 pari. TC: Massimo Marianella.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213115500 +0000" stop="20261213135500 +0000" channel="SkySportMax.custom">
+    <title lang="it">Crystal Palace - Manchester City</title>
+    <desc lang="it">Entrambe reduci da un ko rispettivamente contro London Lionesses e Tottenham. Eagles terzultime, City a quota 25 e ha sempre vinto nei 2 precedenti del 2024-2025. TC: Gaia Brunelli.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213135500 +0000" stop="20261213155000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Sunderland - Nottingham Forest</title>
+    <desc lang="it">Biancorossi terzultimi dopo l’1-0 al Newcastle. Nottingham con 5 punti in 3 giornate. Due vittorie a testa negli ultimi 4 precedenti a Sunderland. TC: Matteo Marceddu.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213155000 +0000" stop="20261213160500 +0000" channel="SkySportMax.custom">
+    <title lang="it">Quartu Sant'elena</title>
+    <desc lang="it">Lo sport è rimasto sempre uguale, ma al contempo è cambiato molto: si è trasformato ed evoluto. I protagonisti del passato, affiancati da atleti di oggi e da giovani emergenti, spiegano come siano cambiate tecniche, materiali, attrezzature e regole.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213160500 +0000" stop="20261213162500 +0000" channel="SkySportMax.custom">
+    <title lang="it">Ep.4</title>
+    <desc lang="it">Grissinbon Extra Time.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213162500 +0000" stop="20261213182500 +0000" channel="SkySportMax.custom">
+    <title lang="it">Coventry City - Aston Villa</title>
+    <desc lang="it">Sky Blues reduci dal ko con lo United (3-1). Villans imbattuti da 10 turni, 4 vittorie e 6 pareggi. Un solo ko nelle ultime 9 a Coventry, 7 vittorie e un pari. TC: Federico Zanon.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213182500 +0000" stop="20261213185500 +0000" channel="SkySportMax.custom">
+    <title lang="it">Fabregas - Il Como Da Champions</title>
+    <desc lang="it">Festival Dello Sport.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213185500 +0000" stop="20261213192500 +0000" channel="SkySportMax.custom">
+    <title lang="it">Ep.16</title>
+    <desc lang="it">I protagonisti, le sfide e gli eventi nazionali e internazionali in collegamento con i circoli di tutta Italia. Gli eventi del padel dilettantistico e le analisi dei materiali tecnici all'avanguardia.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213192500 +0000" stop="20261213201000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Master</title>
+    <desc lang="it">Ripercorriamo l'evoluzione storica e il fascino delle ATP Finals, commentando le finali più iconiche e le rivalità che hanno segnato l'albo d'oro del torneo. Panatta e Bertolucci condividono retroscena vissuti nel circuito degli anni '70.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213201000 +0000" stop="20261213203000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Stefania Constantini</title>
+    <desc lang="it">Back In The Game.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213203000 +0000" stop="20261213204500 +0000" channel="SkySportMax.custom">
+    <title lang="it">Quartu Sant'elena</title>
+    <desc lang="it">Lo sport è rimasto sempre uguale, ma al contempo è cambiato molto: si è trasformato ed evoluto. I protagonisti del passato, affiancati da atleti di oggi e da giovani emergenti, spiegano come siano cambiate tecniche, materiali, attrezzature e regole.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213204500 +0000" stop="20261213214000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Abu Dhabi</title>
+    <desc lang="it">Sintesi e highlights della più spettacolare competizione velica internazionale dedicata ai catamarani foiling F50.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213214000 +0000" stop="20261213232500 +0000" channel="SkySportMax.custom">
+    <title lang="it">Parma - Fiorentina</title>
+    <desc lang="it">Dallo Stadio Tardini di Parma, Italia.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213232500 +0000" stop="20261213234000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Ep.4</title>
+    <desc lang="it">Grissinbon Extra Time.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213234000 +0000" stop="20261214000000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Quartu Sant'elena</title>
+    <desc lang="it">Lo sport è rimasto sempre uguale, ma al contempo è cambiato molto: si è trasformato ed evoluto. I protagonisti del passato, affiancati da atleti di oggi e da giovani emergenti, spiegano come siano cambiate tecniche, materiali, attrezzature e regole.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214000000 +0000" stop="20261214010500 +0000" channel="SkySportMax.custom">
+    <title lang="it">Aces: I numeri 1 del tennis</title>
+    <sub-title lang="it">La Generazione D'oro</sub-title>
+    <desc lang="it">Solo 29 giocatori hanno raggiunto il numero uno del ranking ATP: da Ilie Nastase a Jannik Sinner, le generazioni che hanno fatto la storia del tennis, tra rivalità e sacrifici.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214010500 +0000" stop="20261214030000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Milan - Sunderland</title>
+    <desc lang="it">Nessun precedente. Il Milan sale a quota 6 dopo il 4-2 all’Olympiacos. Sunderland a quota 8, ma con 2 pareggi nelle ultime 3 giornate. TC: Compagnoni-Montolivo.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214030000 +0000" stop="20261214040000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Infinitamente Sinner: Ancora Wimbledon</title>
+    <desc lang="it">A un anno dal primo trionfo, Jannik Sinner è ancora re di Wimbledon: il racconto della nuova impresa londinese, tra backstage, studi e immagini esclusive.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214040000 +0000" stop="20261214050000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Cremonini</title>
+    <desc lang="it">Cesare Cremonini si racconta a Buffa Talks. Il football, Bologna, gli stadi, la disciplina e il bisogno di tornare amateur: il filo di una storia tra sport e musica.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214050000 +0000" stop="20261214062500 +0000" channel="SkySportMax.custom">
+    <title lang="it">Galà del Motomondiale</title>
+    <desc lang="it">Il galà del Motomondiale è l'atto conclusivo della stagione, serata durante la quale vengono premiati i vincitori di Moto3, Moto2 e MotoGP.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214062500 +0000" stop="20261214083000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Italia - Fiji</title>
+    <desc lang="it">Nel rematch di Londra Fiji e Italia lottano per evitare l'ultimo posto nel Nations Championship 2026. Gli azzurri vogliono tornare al successo dopo 7 ko di fila. Telecronaca Pierantozzi/Fusetti.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214083000 +0000" stop="20261214101500 +0000" channel="SkySportMax.custom">
+    <title lang="it">Como - Bologna</title>
+    <desc lang="it">Lariani ancora quinti dopo il ko di Monza (2-0). Il Bologna viene dall’1-0 alla Roma, la 5a vittoria in 7 giornate. Non ha mai vinto a Como, 8 ko e 4 pari. TC: Massara-Montolivo.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214101500 +0000" stop="20261214104500 +0000" channel="SkySportMax.custom">
+    <title lang="it">Fabregas - Il Como Da Champions</title>
+    <desc lang="it">Festival Dello Sport.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214104500 +0000" stop="20261214110000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Ep.31</title>
+    <desc lang="it">Servizi informativi dedicati ai più piccoli sportivi italiani e alle realtà giovanili legate al calcio, tra trofei, incontri, e storie.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214110000 +0000" stop="20261214130000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Italia - Fiji</title>
+    <desc lang="it">Nel rematch di Londra Fiji e Italia lottano per evitare l'ultimo posto nel Nations Championship 2026. Gli azzurri vogliono tornare al successo dopo 7 ko di fila. Telecronaca Pierantozzi/Fusetti.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214130000 +0000" stop="20261214133000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Ep.1</title>
+    <desc lang="it">Xcat.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214133000 +0000" stop="20261214152000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Olimpia Milano - Reggio Emilia</title>
+    <desc lang="it">Forte della quinta vittoria consecutiva in Eurolega, l'Olimpia si rituffa in Campionato per sfidare la squadra emiliana nella rivincita dei quarti playoff della scorsa stagione. TC: Fumagalli-Macchi.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214152000 +0000" stop="20261214171000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Parma - Fiorentina</title>
+    <desc lang="it">Dallo Stadio Tardini di Parma, Italia.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214171000 +0000" stop="20261214192000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Francia - Sudafrica</title>
+    <desc lang="it">Nations Championship 2026, il titolo si assegna a Twickenham (Londra).Il Sudafrica n1 del mondo arriva da due ko di fila, uno contro la Francia, che ritrova in finale. Telecronaca Pierantozzi/De Rossi.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214192000 +0000" stop="20261214193500 +0000" channel="SkySportMax.custom">
+    <title lang="it">Ep.8</title>
+    <desc lang="it">Uno sguardo sul mondo della Motonautica per svelare ciò che si cela dietro ogni scia, dalle imbarcazioni più veloci alle moto d'acqua. Un'opportunità unica di conoscere da vicino i veri protagonisti: i piloti, con le loro storie e la loro passione.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214193500 +0000" stop="20261214214000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Latina - Livorno</title>
+    <desc lang="it">Dallo Stadio Domenico Francioni di Latina, Italia.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214214000 +0000" stop="20261214234000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Virtus Bologna - Udine</title>
+    <desc lang="it">Due giorni dopo la prima contro il Maccabi, la Virtus riapre la sua nuova Arena anche per il Campionato. A Bologna arriva Udine reduce dal bel successo nel derby contro Trieste. TC: De Rosa-Meneghin.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214234000 +0000" stop="20261215001000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Ep.7</title>
+    <desc lang="it">Avventure, sfide, storie, imprese e tante curiosità dal mondo degli sport all'aperto: dopo 15 anni alla ricerca del limite, Icarus si spinge oltre per trasformarsi in Icarus Ultra.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215001000 +0000" stop="20261215011000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Cremonini</title>
+    <desc lang="it">Cesare Cremonini si racconta a Buffa Talks. Il football, Bologna, gli stadi, la disciplina e il bisogno di tornare amateur: il filo di una storia tra sport e musica.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215011000 +0000" stop="20261215030500 +0000" channel="SkySportMax.custom">
+    <title lang="it">Parma - Fiorentina</title>
+    <desc lang="it">Dallo Stadio Tardini di Parma, Italia.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215030500 +0000" stop="20261215040000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Abu Dhabi</title>
+    <desc lang="it">Sintesi e highlights della più spettacolare competizione velica internazionale dedicata ai catamarani foiling F50.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215040000 +0000" stop="20261215050000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Buffa&amp;Tortu Ricordano Livio Berruti</title>
+    <desc lang="it">Federico Buffa e Filippo Tortu ricordano l’indimenticabile Livio Berruti in un racconto che parte da una curva più famosa dell’atletica italiana: quella dei 200 metri di Roma 1960.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215050000 +0000" stop="20261215060000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Season Review 2026</title>
+    <desc lang="it">Segui le gare del World Rally Championship.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215060000 +0000" stop="20261215080000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Irlanda - Australia</title>
+    <desc lang="it">Rugby Nations Championship 2026, tutte le finali a Twickenham (Londra). Nella sfida tra le terze dei due gironi l'Irlanda imbattuta a novembre affronta l'Australia. Telecronaca Malpezzi/Frati.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215080000 +0000" stop="20261215083000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Ep.40</title>
+    <desc lang="it">Regate, grandi eventi, saloni nautici e tutto il nuovo che arriva dal mondo della cantieristica, a vela e a motore. In ogni occasione, un personaggio del mondo della nautica si racconta al pubblico.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215083000 +0000" stop="20261215101500 +0000" channel="SkySportMax.custom">
+    <title lang="it">Juventus - Monza</title>
+    <desc lang="it">Bianconeri reduci dal 4-0 all’Udinese. Il Monza viene dal 2-0 al Como. Un solo successo in 5 sfide a Torino (sponda Juventus), 3 sconfitte e un pareggio. TC: Compagnoni-Marchegiani.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215101500 +0000" stop="20261215103000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Ep.31</title>
+    <desc lang="it">Servizi informativi dedicati ai più piccoli sportivi italiani e alle realtà giovanili legate al calcio, tra trofei, incontri, e storie.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215103000 +0000" stop="20261215110000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Ep.40</title>
+    <desc lang="it">Regate, grandi eventi, saloni nautici e tutto il nuovo che arriva dal mondo della cantieristica, a vela e a motore. In ogni occasione, un personaggio del mondo della nautica si racconta al pubblico.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215110000 +0000" stop="20261215133000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Conegliano - Novara</title>
+    <desc lang="it">La nuova stagione di Champions si apre con subito il derby europeo tra Conegliano e Novara. Tc Locatelli-Sangiuliano.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215133000 +0000" stop="20261215140000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Ep.7</title>
+    <desc lang="it">Avventure, sfide, storie, imprese e tante curiosità dal mondo degli sport all'aperto: dopo 15 anni alla ricerca del limite, Icarus si spinge oltre per trasformarsi in Icarus Ultra.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215140000 +0000" stop="20261215143000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Fabregas - Il Como Da Champions</title>
+    <desc lang="it">Festival Dello Sport.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215143000 +0000" stop="20261215153000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Ep.7</title>
+    <desc lang="it">Notizie, interviste e analisi delle squadre di Europa League e Conference League.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215153000 +0000" stop="20261215173000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Hull City - Tottenham</title>
+    <desc lang="it">Tigers a quota 21 dopo il 2-0 al Bournemouth. Spurs con 20 punti dopo l’1-1 con l’Arsenal. Imbattuti nelle ultime 5 sfide a Hull, 4 vittorie e un pareggio. TC: Massimo Marianella.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215173000 +0000" stop="20261215180000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Como - Bologna</title>
+    <desc lang="it">Lariani ancora quinti dopo il ko di Monza (2-0). Il Bologna viene dall’1-0 alla Roma, la 5a vittoria in 7 giornate. Non ha mai vinto a Como, 8 ko e 4 pari. TC: Massara-Montolivo.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215180000 +0000" stop="20261215183000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Ep.1</title>
+    <desc lang="it">Xcat.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215183000 +0000" stop="20261215184500 +0000" channel="SkySportMax.custom">
+    <title lang="it">Quartu Sant'elena</title>
+    <desc lang="it">Lo sport è rimasto sempre uguale, ma al contempo è cambiato molto: si è trasformato ed evoluto. I protagonisti del passato, affiancati da atleti di oggi e da giovani emergenti, spiegano come siano cambiate tecniche, materiali, attrezzature e regole.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215184500 +0000" stop="20261215191500 +0000" channel="SkySportMax.custom">
+    <title lang="it">Ep.7</title>
+    <desc lang="it">Avventure, sfide, storie, imprese e tante curiosità dal mondo degli sport all'aperto: dopo 15 anni alla ricerca del limite, Icarus si spinge oltre per trasformarsi in Icarus Ultra.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215191500 +0000" stop="20261215211500 +0000" channel="SkySportMax.custom">
+    <title lang="it">Fenerbahce - Hapoel Tel Aviv</title>
+    <desc lang="it">I turchi, ancora senza Nicolò Melli, ospitano l'ambiziosa squadra israeliana finora deludente nella sua Eurolega ma reduce dalla netta vittoria sui francesi dell'Asvel. Telecronaca di Giovanni Poggi.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215211500 +0000" stop="20261215213000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Zaynab Dosso</title>
+    <desc lang="it">Back In The Game.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215213000 +0000" stop="20261215233000 +0000" channel="SkySportMax.custom">
+    <title lang="it">BC Balkan Botevgrad - Roma Basketball</title>
+    <desc lang="it">La squadra di coach Magro si gioca le ultime possibilità di playoff volando in Bulgaria a casa dell'ultima in classifica nel gruppo D. Telecronaca di Sandro Pugliese.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215233000 +0000" stop="20261216000000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Ep.1</title>
+    <desc lang="it">Xcat.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261216000000 +0000" stop="20261216010000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Season Review 2026</title>
+    <desc lang="it">Segui le gare del World Rally Championship.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261216010000 +0000" stop="20261216030000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Como - Bologna</title>
+    <desc lang="it">Lariani ancora quinti dopo il ko di Monza (2-0). Il Bologna viene dall’1-0 alla Roma, la 5a vittoria in 7 giornate. Non ha mai vinto a Como, 8 ko e 4 pari. TC: Massara-Montolivo.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261216030000 +0000" stop="20261216033000 +0000" channel="SkySportMax.custom">
+    <title lang="it">Ep.7</title>
+    <desc lang="it">Avventure, sfide, storie, imprese e tante curiosità dal mondo degli sport all'aperto: dopo 15 anni alla ricerca del limite, Icarus si spinge oltre per trasformarsi in Icarus Ultra.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212050000 +0000" stop="20261212074500 +0000" channel="SkySportArena.custom">
+    <title lang="it">Maratona Valencia</title>
+    <desc lang="it">Maratona Valencia.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212074500 +0000" stop="20261212084000 +0000" channel="SkySportArena.custom">
+    <title lang="it">Hl Sail Gp 2025/2026 Dubai 27/11/2026</title>
+    <desc lang="it">Sintesi e highlights della più spettacolare competizione velica internazionale dedicata ai catamarani foiling F50.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212084000 +0000" stop="20261212091000 +0000" channel="SkySportArena.custom">
+    <title lang="it">L'intervista - Federica Brignone Raccontare Un'impresa</title>
+    <desc lang="it">Federica Brignone Raccontare Un'impresa.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212091000 +0000" stop="20261212092500 +0000" channel="SkySportArena.custom">
+    <title lang="it">Ep.8</title>
+    <desc lang="it">Uno sguardo sul mondo della Motonautica per svelare ciò che si cela dietro ogni scia, dalle imbarcazioni più veloci alle moto d'acqua. Un'opportunità unica di conoscere da vicino i veri protagonisti: i piloti, con le loro storie e la loro passione.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212092500 +0000" stop="20261212095000 +0000" channel="SkySportArena.custom">
+    <title lang="it">Ep.1</title>
+    <desc lang="it">Xcat.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212095000 +0000" stop="20261212100500 +0000" channel="SkySportArena.custom">
+    <title lang="it">Stefania Constantini</title>
+    <desc lang="it">Back In The Game.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212100500 +0000" stop="20261212104000 +0000" channel="SkySportArena.custom">
+    <title lang="it">Ep.40</title>
+    <desc lang="it">Regate, grandi eventi, saloni nautici e tutto il nuovo che arriva dal mondo della cantieristica, a vela e a motore. In ogni occasione, un personaggio del mondo della nautica si racconta al pubblico.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212104000 +0000" stop="20261212110000 +0000" channel="SkySportArena.custom">
+    <title lang="it">Quartu Sant'elena</title>
+    <desc lang="it">Lo sport è rimasto sempre uguale, ma al contempo è cambiato molto: si è trasformato ed evoluto. I protagonisti del passato, affiancati da atleti di oggi e da giovani emergenti, spiegano come siano cambiate tecniche, materiali, attrezzature e regole.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212110000 +0000" stop="20261212111500 +0000" channel="SkySportArena.custom">
+    <title lang="it">Ep.4</title>
+    <desc lang="it">Grissinbon Extra Time.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212111500 +0000" stop="20261212135500 +0000" channel="SkySportArena.custom">
+    <title lang="it">Civitanova - Trentino</title>
+    <desc lang="it">Parte la Champions maschile, nella Pool D subito il derby tra Civitanova e Trento. Tc Locatelli-Zorzi.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212135500 +0000" stop="20261212142500 +0000" channel="SkySportArena.custom">
+    <title lang="it">Il Toro Di Mondonico</title>
+    <desc lang="it">Calcio.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212142500 +0000" stop="20261212163000 +0000" channel="SkySportArena.custom">
+    <title lang="it">Borussia Dortmund - FC Augsburg</title>
+    <desc lang="it">Dal Signal Iduna Park di Dortmund, Germania.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212163000 +0000" stop="20261212165500 +0000" channel="SkySportArena.custom">
+    <title lang="it">Stefania Constantini</title>
+    <desc lang="it">Back In The Game.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212165500 +0000" stop="20261212172500 +0000" channel="SkySportArena.custom">
+    <title lang="it">Ep.6</title>
+    <desc lang="it">... Ep.6 11/12/2026 Europa &amp; Conference League Remix. - Europa &amp; Conference League Remix.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212172500 +0000" stop="20261212192500 +0000" channel="SkySportArena.custom">
+    <title lang="it">Borussia M. - Eintracht Francoforte</title>
+    <desc lang="it">Bianconeri ultimi con appena 5 punti. Eintracht imbattuto da 5 turni, 3 vittorie e 2 pari. Non ha mai perso nelle ultime 5 a M’gladbach, 3 vittorie e 2 pari. TC: Federico Casotti.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212192500 +0000" stop="20261212194500 +0000" channel="SkySportArena.custom">
+    <title lang="it">Ep.4</title>
+    <desc lang="it">Grissinbon Extra Time.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212194500 +0000" stop="20261212201500 +0000" channel="SkySportArena.custom">
+    <title lang="it">Ep.40</title>
+    <desc lang="it">Regate, grandi eventi, saloni nautici e tutto il nuovo che arriva dal mondo della cantieristica, a vela e a motore. In ogni occasione, un personaggio del mondo della nautica si racconta al pubblico.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212201500 +0000" stop="20261212220500 +0000" channel="SkySportArena.custom">
+    <title lang="it">Manchester City - Chelsea</title>
+    <desc lang="it">Il Manchester City prova a mettere pressione all'Arsenal ospitando il Chelsea di Xabi Alonso, reduce dalla bella vittoria sul Liverpool. Telecronaca di Federico Zancan.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212220500 +0000" stop="20261212222000 +0000" channel="SkySportArena.custom">
+    <title lang="it">Ep.8</title>
+    <desc lang="it">Uno sguardo sul mondo della Motonautica per svelare ciò che si cela dietro ogni scia, dalle imbarcazioni più veloci alle moto d'acqua. Un'opportunità unica di conoscere da vicino i veri protagonisti: i piloti, con le loro storie e la loro passione.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212222000 +0000" stop="20261212224000 +0000" channel="SkySportArena.custom">
+    <title lang="it">Stefania Constantini</title>
+    <desc lang="it">Back In The Game.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212224000 +0000" stop="20261213012000 +0000" channel="SkySportArena.custom">
+    <title lang="it">Civitanova - Trentino</title>
+    <desc lang="it">Parte la Champions maschile, nella Pool D subito il derby tra Civitanova e Trento. Tc Locatelli-Zorzi.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213012000 +0000" stop="20261213030500 +0000" channel="SkySportArena.custom">
+    <title lang="it">Inghilterra - Nuova Zelanda</title>
+    <desc lang="it">6a giornata del torneo che unisce i test match di luglio e novembre. A Twickenham di fronte 2 squadre in lotta per il primo posto nei 2 emisferi. Telecronaca Malpezzi-Frati.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213030500 +0000" stop="20261213050000 +0000" channel="SkySportArena.custom">
+    <title lang="it">Virtus Bologna - Maccabi Tel Aviv</title>
+    <desc lang="it">La Virtus gioca la sua prima partita nella nuova Arena. Per l'occasione arriva un ospite eccellente, il Maccabi forte dei suoi sei titoli di Coppa dei Campioni. Telecronaca: De Rosa-Meneghin.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213050000 +0000" stop="20261213065500 +0000" channel="SkySportArena.custom">
+    <title lang="it">Glasgow Warriors - Benetton Rugby</title>
+    <desc lang="it">Dal Scotstoun Stadium di Glasgow, Regno Unito.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213065500 +0000" stop="20261213072000 +0000" channel="SkySportArena.custom">
+    <title lang="it">Ep.1</title>
+    <desc lang="it">Xcat.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213072000 +0000" stop="20261213081500 +0000" channel="SkySportArena.custom">
+    <title lang="it">Abu Dhabi</title>
+    <desc lang="it">Sintesi e highlights della più spettacolare competizione velica internazionale dedicata ai catamarani foiling F50.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213081500 +0000" stop="20261213084500 +0000" channel="SkySportArena.custom">
+    <title lang="it">Ep.7</title>
+    <desc lang="it">La serie che racconta la stagione della SailGP, la competizione internazionale dedicata ai catamarani F50. Preparazione, allenamenti e gare di un campionato spettacolare.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213084500 +0000" stop="20261213104500 +0000" channel="SkySportArena.custom">
+    <title lang="it">Olimpia Milano - Bayern Monaco</title>
+    <desc lang="it">Le migliori squadre d'Europa si affrontano nell'Eurolega.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213104500 +0000" stop="20261213110000 +0000" channel="SkySportArena.custom">
+    <title lang="it">Stefania Constantini</title>
+    <desc lang="it">Back In The Game.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213110000 +0000" stop="20261213112000 +0000" channel="SkySportArena.custom">
+    <title lang="it">Ep.4</title>
+    <desc lang="it">Grissinbon Extra Time.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213112000 +0000" stop="20261213132500 +0000" channel="SkySportArena.custom">
+    <title lang="it">Carpi - Trento</title>
+    <desc lang="it">Tutte le partite del campionato di Serie C italiano.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213132500 +0000" stop="20261213135500 +0000" channel="SkySportArena.custom">
+    <title lang="it">Ep.6</title>
+    <desc lang="it">... Ep.6 11/12/2026 Europa &amp; Conference League Remix. - Europa &amp; Conference League Remix.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213135500 +0000" stop="20261213155000 +0000" channel="SkySportArena.custom">
+    <title lang="it">Brighton - Everton</title>
+    <desc lang="it">Dall'American Express Community Stadium di Brighton, Inghilterra.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213155000 +0000" stop="20261213161000 +0000" channel="SkySportArena.custom">
+    <title lang="it">Ep.4</title>
+    <desc lang="it">Grissinbon Extra Time.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213161000 +0000" stop="20261213162500 +0000" channel="SkySportArena.custom">
+    <title lang="it">Ep.31</title>
+    <desc lang="it">Servizi informativi dedicati ai più piccoli sportivi italiani e alle realtà giovanili legate al calcio, tra trofei, incontri, e storie.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213162500 +0000" stop="20261213182500 +0000" channel="SkySportArena.custom">
+    <title lang="it">TSG 1899 Hoffenheim - FC Bayern Monaco</title>
+    <desc lang="it">Dalla SNP Arena di Sinsheim, Germania.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213182500 +0000" stop="20261213203000 +0000" channel="SkySportArena.custom">
+    <title lang="it">Werder Brema - Bayer Leverkusen</title>
+    <desc lang="it">Biancoverdi con un solo punto nelle ultime 2 giornate. -6 dal Bayer reduce da 4 vittorie consecutive e imbattuto nelle ultime 8 sfide a Brema, 4 vittorie e 4 pari. TC: Manuel Favia.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213203000 +0000" stop="20261213204500 +0000" channel="SkySportArena.custom">
+    <title lang="it">Stefania Constantini</title>
+    <desc lang="it">Back In The Game.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213204500 +0000" stop="20261213210500 +0000" channel="SkySportArena.custom">
+    <title lang="it">Ep.1</title>
+    <desc lang="it">Xcat.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213210500 +0000" stop="20261213212500 +0000" channel="SkySportArena.custom">
+    <title lang="it">Ep.4</title>
+    <desc lang="it">Grissinbon Extra Time.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213212500 +0000" stop="20261213231000 +0000" channel="SkySportArena.custom">
+    <title lang="it">Arsenal - Bournemouth</title>
+    <desc lang="it">Gunners sempre in vetta ma con 4 pari di fila. Il Bournemouth viene dal pari con il Brighton e il ko con l’Hull City. Ha vinto le ultime 2 sfide a Londra. TC: Massimo Marianella.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213231000 +0000" stop="20261213232500 +0000" channel="SkySportArena.custom">
+    <title lang="it">Ep.8</title>
+    <desc lang="it">Uno sguardo sul mondo della Motonautica per svelare ciò che si cela dietro ogni scia, dalle imbarcazioni più veloci alle moto d'acqua. Un'opportunità unica di conoscere da vicino i veri protagonisti: i piloti, con le loro storie e la loro passione.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213232500 +0000" stop="20261213235500 +0000" channel="SkySportArena.custom">
+    <title lang="it">Dan Peterson</title>
+    <desc lang="it">Sport, passione e corretta nutrizione: diamo voce ai campioni del basket di ieri e di oggi.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213235500 +0000" stop="20261214010500 +0000" channel="SkySportArena.custom">
+    <title lang="it">Cremonini</title>
+    <desc lang="it">Cesare Cremonini si racconta a Buffa Talks. Il football, Bologna, gli stadi, la disciplina e il bisogno di tornare amateur: il filo di una storia tra sport e musica.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214010500 +0000" stop="20261214030500 +0000" channel="SkySportArena.custom">
+    <title lang="it">Italia - Fiji</title>
+    <desc lang="it">Nel rematch di Londra Fiji e Italia lottano per evitare l'ultimo posto nel Nations Championship 2026. Gli azzurri vogliono tornare al successo dopo 7 ko di fila. Telecronaca Pierantozzi/Fusetti.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214030500 +0000" stop="20261214050000 +0000" channel="SkySportArena.custom">
+    <title lang="it">Olimpia Milano - Reggio Emilia</title>
+    <desc lang="it">Forte della quinta vittoria consecutiva in Eurolega, l'Olimpia si rituffa in Campionato per sfidare la squadra emiliana nella rivincita dei quarti playoff della scorsa stagione. TC: Fumagalli-Macchi.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214050000 +0000" stop="20261214052500 +0000" channel="SkySportArena.custom">
+    <title lang="it">Dan Peterson</title>
+    <desc lang="it">Sport, passione e corretta nutrizione: diamo voce ai campioni del basket di ieri e di oggi.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214052500 +0000" stop="20261214062000 +0000" channel="SkySportArena.custom">
+    <title lang="it">Uefa Nations League Magazine 2026/2027 Review Ep.3 30/11/2026</title>
+    <desc lang="it">UEFA Nations League Magazine.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214062000 +0000" stop="20261214064500 +0000" channel="SkySportArena.custom">
+    <title lang="it">Ep.16</title>
+    <desc lang="it">I protagonisti, le sfide e gli eventi nazionali e internazionali in collegamento con i circoli di tutta Italia. Gli eventi del padel dilettantistico e le analisi dei materiali tecnici all'avanguardia.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214064500 +0000" stop="20261214074000 +0000" channel="SkySportArena.custom">
+    <title lang="it">Messina 1a Parte</title>
+    <desc lang="it">Dal silenzio alla scelta: Ettore Messina torna a parlare dopo le sue dimissioni. Tra vittorie e piazze che dividono, autoesigenza, pressioni e responsabilità di un allenatore.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214074000 +0000" stop="20261214083500 +0000" channel="SkySportArena.custom">
+    <title lang="it">Messina 2a Parte</title>
+    <desc lang="it">Ettore Messina si racconta in una lunga intervista. Tra i temi: gli anni in NBA, i Lakers e San Antonio Spurs con Popovich, gli incontri con Kobe e Ginóbili e un'apertura sul suo prossimo futuro.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214083500 +0000" stop="20261214103000 +0000" channel="SkySportArena.custom">
+    <title lang="it">Inghilterra - All Blacks</title>
+    <desc lang="it">Nations Championship 2026, la finale terzo posto si gioca tra Inghilterra e Nuova Zelanda. Rematch della peggior sconfitta della storia All Blacks contro gli inglesi. Telecronaca Pierantozzi/De Rossi.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214103000 +0000" stop="20261214123000 +0000" channel="SkySportArena.custom">
+    <title lang="it">Abu Dhabi Day 2</title>
+    <desc lang="it">Le gare del SailGP.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214123000 +0000" stop="20261214150500 +0000" channel="SkySportArena.custom">
+    <title lang="it">Civitanova - Trentino</title>
+    <desc lang="it">Parte la Champions maschile, nella Pool D subito il derby tra Civitanova e Trento. Tc Locatelli-Zorzi.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214150500 +0000" stop="20261214153000 +0000" channel="SkySportArena.custom">
+    <title lang="it">Ep.1</title>
+    <desc lang="it">Xcat.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214153000 +0000" stop="20261214163000 +0000" channel="SkySportArena.custom">
+    <title lang="it">Cremonini</title>
+    <desc lang="it">Cesare Cremonini si racconta a Buffa Talks. Il football, Bologna, gli stadi, la disciplina e il bisogno di tornare amateur: il filo di una storia tra sport e musica.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214163000 +0000" stop="20261214164500 +0000" channel="SkySportArena.custom">
+    <title lang="it">Ep.8</title>
+    <desc lang="it">Uno sguardo sul mondo della Motonautica per svelare ciò che si cela dietro ogni scia, dalle imbarcazioni più veloci alle moto d'acqua. Un'opportunità unica di conoscere da vicino i veri protagonisti: i piloti, con le loro storie e la loro passione.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214164500 +0000" stop="20261214170500 +0000" channel="SkySportArena.custom">
+    <title lang="it">Quartu Sant'elena</title>
+    <desc lang="it">Lo sport è rimasto sempre uguale, ma al contempo è cambiato molto: si è trasformato ed evoluto. I protagonisti del passato, affiancati da atleti di oggi e da giovani emergenti, spiegano come siano cambiate tecniche, materiali, attrezzature e regole.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214170500 +0000" stop="20261214173500 +0000" channel="SkySportArena.custom">
+    <title lang="it">Rugby Hl Show Nations Championship 2026 Ep.4 30/11/2026</title>
+    <desc lang="it">Le migliori azioni e i momenti salienti del Nations Championship, il nuovissimo torneo di rugby.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214173500 +0000" stop="20261214180000 +0000" channel="SkySportArena.custom">
+    <title lang="it">Ep.7</title>
+    <desc lang="it">Avventure, sfide, storie, imprese e tante curiosità dal mondo degli sport all'aperto: dopo 15 anni alla ricerca del limite, Icarus si spinge oltre per trasformarsi in Icarus Ultra.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214180000 +0000" stop="20261214185500 +0000" channel="SkySportArena.custom">
+    <title lang="it">Hl Sail Gp 2025/2026 Dubai 27/11/2026</title>
+    <desc lang="it">Sintesi e highlights della più spettacolare competizione velica internazionale dedicata ai catamarani foiling F50.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214185500 +0000" stop="20261214192500 +0000" channel="SkySportArena.custom">
+    <title lang="it">Ep.15</title>
+    <desc lang="it">Approfondimento sportivo calcistico dedicato alla UEFA Champions League.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214192500 +0000" stop="20261214195500 +0000" channel="SkySportArena.custom">
+    <title lang="it">Fabregas - Il Como Da Champions</title>
+    <desc lang="it">Festival Dello Sport.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214195500 +0000" stop="20261214215500 +0000" channel="SkySportArena.custom">
+    <title lang="it">Hull City - Tottenham</title>
+    <desc lang="it">Tigers a quota 21 dopo il 2-0 al Bournemouth. Spurs con 20 punti dopo l’1-1 con l’Arsenal. Imbattuti nelle ultime 5 sfide a Hull, 4 vittorie e un pareggio. TC: Massimo Marianella.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214215500 +0000" stop="20261214222500 +0000" channel="SkySportArena.custom">
+    <title lang="it">Hl Maratona Reggio Emilia 2026...</title>
+    <desc lang="it">- ... 14/12/2026. - Hl Maratona Reggio Emilia 2026...</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214222500 +0000" stop="20261214224500 +0000" channel="SkySportArena.custom">
+    <title lang="it">Zaynab Dosso</title>
+    <desc lang="it">Back In The Game.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261214224500 +0000" stop="20261215003000 +0000" channel="SkySportArena.custom">
+    <title lang="it">Juventus - Monza</title>
+    <desc lang="it">Bianconeri reduci dal 4-0 all’Udinese. Il Monza viene dal 2-0 al Como. Un solo successo in 5 sfide a Torino (sponda Juventus), 3 sconfitte e un pareggio. TC: Compagnoni-Marchegiani.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215003000 +0000" stop="20261215004500 +0000" channel="SkySportArena.custom">
+    <title lang="it">Ep.31</title>
+    <desc lang="it">Servizi informativi dedicati ai più piccoli sportivi italiani e alle realtà giovanili legate al calcio, tra trofei, incontri, e storie.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215004500 +0000" stop="20261215010000 +0000" channel="SkySportArena.custom">
+    <title lang="it">Quartu Sant'elena</title>
+    <desc lang="it">Lo sport è rimasto sempre uguale, ma al contempo è cambiato molto: si è trasformato ed evoluto. I protagonisti del passato, affiancati da atleti di oggi e da giovani emergenti, spiegano come siano cambiate tecniche, materiali, attrezzature e regole.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215010000 +0000" stop="20261215030500 +0000" channel="SkySportArena.custom">
+    <title lang="it">Zebre - Munster</title>
+    <desc lang="it">Dallo Stadio Sergio Lanfranchi di Parma, Italia.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215030500 +0000" stop="20261215050000 +0000" channel="SkySportArena.custom">
+    <title lang="it">Virtus Bologna - Udine</title>
+    <desc lang="it">Due giorni dopo la prima contro il Maccabi, la Virtus riapre la sua nuova Arena anche per il Campionato. A Bologna arriva Udine reduce dal bel successo nel derby contro Trieste. TC: De Rosa-Meneghin.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215050000 +0000" stop="20261215053000 +0000" channel="SkySportArena.custom">
+    <title lang="it">Ep.7</title>
+    <desc lang="it">Avventure, sfide, storie, imprese e tante curiosità dal mondo degli sport all'aperto: dopo 15 anni alla ricerca del limite, Icarus si spinge oltre per trasformarsi in Icarus Ultra.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215053000 +0000" stop="20261215063000 +0000" channel="SkySportArena.custom">
+    <title lang="it">Hl Sail Gp 2025/2026 Dubai 27/11/2026</title>
+    <desc lang="it">Sintesi e highlights della più spettacolare competizione velica internazionale dedicata ai catamarani foiling F50.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215063000 +0000" stop="20261215070000 +0000" channel="SkySportArena.custom">
+    <title lang="it">L'intervista - Federica Brignone Raccontare Un'impresa</title>
+    <desc lang="it">Federica Brignone Raccontare Un'impresa.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215070000 +0000" stop="20261215090000 +0000" channel="SkySportArena.custom">
+    <title lang="it">Virtus Bologna - Udine</title>
+    <desc lang="it">Due giorni dopo la prima contro il Maccabi, la Virtus riapre la sua nuova Arena anche per il Campionato. A Bologna arriva Udine reduce dal bel successo nel derby contro Trieste. TC: De Rosa-Meneghin.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215090000 +0000" stop="20261215110000 +0000" channel="SkySportArena.custom">
+    <title lang="it">Italia - Fiji</title>
+    <desc lang="it">Nel rematch di Londra Fiji e Italia lottano per evitare l'ultimo posto nel Nations Championship 2026. Gli azzurri vogliono tornare al successo dopo 7 ko di fila. Telecronaca Pierantozzi/Fusetti.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215110000 +0000" stop="20261215130000 +0000" channel="SkySportArena.custom">
+    <title lang="it">Hangzhou 1a Parte</title>
+    <desc lang="it">Segui gli avvincenti incontri di Karate.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215130000 +0000" stop="20261215150000 +0000" channel="SkySportArena.custom">
+    <title lang="it">Francia - Sudafrica</title>
+    <desc lang="it">Nations Championship 2026, il titolo si assegna a Twickenham (Londra).Il Sudafrica n1 del mondo arriva da due ko di fila, uno contro la Francia, che ritrova in finale. Telecronaca Pierantozzi/De Rossi.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215150000 +0000" stop="20261215170000 +0000" channel="SkySportArena.custom">
+    <title lang="it">Olimpia Milano - Reggio Emilia</title>
+    <desc lang="it">Forte della quinta vittoria consecutiva in Eurolega, l'Olimpia si rituffa in Campionato per sfidare la squadra emiliana nella rivincita dei quarti playoff della scorsa stagione. TC: Fumagalli-Macchi.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215170000 +0000" stop="20261215171500 +0000" channel="SkySportArena.custom">
+    <title lang="it">Zaynab Dosso</title>
+    <desc lang="it">Back In The Game.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215171500 +0000" stop="20261215173000 +0000" channel="SkySportArena.custom">
+    <title lang="it">Ep.8</title>
+    <desc lang="it">Uno sguardo sul mondo della Motonautica per svelare ciò che si cela dietro ogni scia, dalle imbarcazioni più veloci alle moto d'acqua. Un'opportunità unica di conoscere da vicino i veri protagonisti: i piloti, con le loro storie e la loro passione.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215173000 +0000" stop="20261215180000 +0000" channel="SkySportArena.custom">
+    <title lang="it">Hl Maratona Reggio Emilia 2026...</title>
+    <desc lang="it">- ... 14/12/2026. - Hl Maratona Reggio Emilia 2026...</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215180000 +0000" stop="20261215190000 +0000" channel="SkySportArena.custom">
+    <title lang="it">Cremonini</title>
+    <desc lang="it">Cesare Cremonini si racconta a Buffa Talks. Il football, Bologna, gli stadi, la disciplina e il bisogno di tornare amateur: il filo di una storia tra sport e musica.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215190000 +0000" stop="20261215210000 +0000" channel="SkySportArena.custom">
+    <title lang="it">Napoli Basketball - WKS Slask Wroclaw</title>
+    <desc lang="it">I ragazzi di Repesa ospitano la squadra polacca ultima in classifica per consolidare il primato nel gruppo C. All'andata Napoli vinse a Wroclaw 86-82. Telecronaca di Calogero Destro.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215210000 +0000" stop="20261215211500 +0000" channel="SkySportArena.custom">
+    <title lang="it">Ep.17</title>
+    <desc lang="it">Il programma di approfondimento sulla pallacanestro statunitense dei professionisti, con video esclusivi, interviste e ospiti in studio.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215211500 +0000" stop="20261215213000 +0000" channel="SkySportArena.custom">
+    <title lang="it">Ep.4</title>
+    <desc lang="it">Grissinbon Extra Time.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215213000 +0000" stop="20261215223000 +0000" channel="SkySportArena.custom">
+    <title lang="it">Ep.7</title>
+    <desc lang="it">Notizie, interviste e analisi delle squadre di Europa League e Conference League.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215223000 +0000" stop="20261215230000 +0000" channel="SkySportArena.custom">
+    <title lang="it">Ep.6</title>
+    <desc lang="it">Le immagini più spettacolari e le interviste a caldo dopo la 6a giornata del torneo.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215230000 +0000" stop="20261215233000 +0000" channel="SkySportArena.custom">
+    <title lang="it">Como - Bologna</title>
+    <desc lang="it">Lariani ancora quinti dopo il ko di Monza (2-0). Il Bologna viene dall’1-0 alla Roma, la 5a vittoria in 7 giornate. Non ha mai vinto a Como, 8 ko e 4 pari. TC: Massara-Montolivo.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261215233000 +0000" stop="20261216003000 +0000" channel="SkySportArena.custom">
+    <title lang="it">Abu Dhabi</title>
+    <desc lang="it">Sintesi e highlights della più spettacolare competizione velica internazionale dedicata ai catamarani foiling F50.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261216003000 +0000" stop="20261216010000 +0000" channel="SkySportArena.custom">
+    <title lang="it">Hl Maratona Reggio Emilia 2026...</title>
+    <desc lang="it">- ... 14/12/2026. - Hl Maratona Reggio Emilia 2026...</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261216010000 +0000" stop="20261216030000 +0000" channel="SkySportArena.custom">
+    <title lang="it">Glasgow Warriors - Benetton Rugby</title>
+    <desc lang="it">Dal Scotstoun Stadium di Glasgow, Regno Unito.</desc>
+    <category lang="en">Sports</category>
   </programme>
   <programme start="20261212230029 +0000" stop="20261213005700 +0000" channel="MovieItaly.custom">
     <title lang="it">The Island of the Fishmen</title>

@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-13T16:29:03+00:00",
- "channels": 78,
- "programmes": 5920,
- "bytes": 2475843,
- "body_sha256": "aee2541d01352e30b3f02cca3d1ae25883ad5cf043fa6eed8f6efc6f4850504c",
+ "built_utc": "2026-12-13T18:16:44+00:00",
+ "channels": 81,
+ "programmes": 6199,
+ "bytes": 2575830,
+ "body_sha256": "7d4b7688c9c089074f770ba1d87e03cfc6dfef2d50e16d81402fc45e4cff403a",
  "unknown_teams": [],
  "missing_known_teams": [],
  "teams_with_no_upcoming": [],
@@ -51,7 +51,7 @@
    "name": "Fiorentina",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 24
+   "upcoming_in_season": 23
   },
   {
    "espn_id": "4057",
@@ -141,7 +141,7 @@
    "name": "Parma",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 24
+   "upcoming_in_season": 23
   },
   {
    "espn_id": "104",
@@ -372,7 +372,7 @@
  "included": {
   "file": "bein.xml",
   "from_this_run": true,
-  "channels": 38,
-  "programmes": 3873
+  "channels": 41,
+  "programmes": 4152
  }
 }
