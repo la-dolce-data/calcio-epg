@@ -135,7 +135,13 @@ COPIES = [
        "Movie", "it"),
       # Sky Cinema Collection added Dec 12, 2026: same problem (afternoon and overnight holes in the premium listing).
       ("Sky.Cinema.Collection.it", "SkyCinemaCollection.custom",
-       ["Sky Cinema Collection (Italy)", "IT| SKY CINEMA COLLECTION HD"], "Movie", "it")]),
+       ["Sky Cinema Collection (Italy)", "IT| SKY CINEMA COLLECTION HD"], "Movie", "it"),
+      # Sky Sport Uno, Max and Arena added Dec 13, 2026: the premium listing for these three stops in the
+      # afternoon US Central (no listings for the rest of the day); this source runs about 3 days ahead, gap-free.
+      ("Sky.Sport.Uno.it", "SkySportUno.custom", ["Sky Sport Uno (Italy)", "IT: SKY SPORT UNO FHD"], "Sports", "it"),
+      ("Sky.Sport.Max.it", "SkySportMax.custom", ["Sky Sport Max (Italy)", "IT: SKY SPORT MAX FHD"], "Sports", "it"),
+      ("Sky.Sport.Arena.it", "SkySportArena.custom", ["Sky Sport Arena (Italy)", "IT: SKY SPORT ARENA FHD"], "Sports",
+       "it")]),
 ]
 
 # Channels built from more than one public guide, in order of trust. The first source that lists a time wins; a
