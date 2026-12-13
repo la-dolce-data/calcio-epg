@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-13T18:16:44+00:00",
+ "built_utc": "2026-12-13T19:41:22+00:00",
  "channels": 81,
  "programmes": 6199,
- "bytes": 2575830,
- "body_sha256": "7d4b7688c9c089074f770ba1d87e03cfc6dfef2d50e16d81402fc45e4cff403a",
+ "bytes": 2578192,
+ "body_sha256": "70e3afdd9a9942728236739e7b6f58b74294ab219b2787ae4130e5cd09710648",
  "unknown_teams": [],
  "missing_known_teams": [],
  "teams_with_no_upcoming": [],
@@ -240,7 +240,7 @@
    "name": "Catanzaro",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 22
+   "upcoming_in_season": 21
   },
   {
    "espn_id": "3337",
@@ -303,7 +303,7 @@
    "name": "Modena",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 22
+   "upcoming_in_season": 21
   },
   {
    "espn_id": "3952",
