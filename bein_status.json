@@ -1,10 +1,10 @@
 {
- "built_utc": "2026-12-14T11:23:36+00:00",
+ "built_utc": "2026-12-14T18:08:31+00:00",
  "channels": 45,
- "programmes": 4272,
- "bytes": 1734787,
- "body_sha256": "ddfad8a655f5b3f2ec46908435b6a6ad01a9768804753510387567029542f555",
- "espn_games": 712,
+ "programmes": 4289,
+ "bytes": 1741469,
+ "body_sha256": "27f2c18fcc0d37faceabbf484d8f7d87efc573a00259e2ec55eca4a1a7620317",
+ "espn_games": 716,
  "live_games_titled": 26,
  "divider_channel": "Divider.custom",
  "filler_channels": [
@@ -23,7 +23,8 @@
   "today_from_schedule": true
  },
  "web_channels": {
-  "La7Cinema.custom": 46
+  "La7Cinema.custom": 46,
+  "La7Cinema.custom (with backup)": 63
  },
  "copied_channels": {
   "Nove.custom": 92,
@@ -44,7 +45,7 @@
   "MovieItaly.custom": {
    "programmes": 48,
    "hole_blocks": 1,
-   "hours_ahead": 85.5,
+   "hours_ahead": 78.8,
    "from_each_source": [
     47,
     10

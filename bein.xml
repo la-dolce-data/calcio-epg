@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="bein-epg" source-info-name="xmltvfr.fr (beIN SPORTS France, Ligue 1+), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove, Rai Premium, Rai Storia, Rai 2, Rai 5, Rai Movie, Sky TG24, Class CNBC), Plex via epgshare01 and i.mjh.nz (Movieitaly Channel), Salem News Channel program guide, Schwab Network schedule" date="20261214112336 +0000">
+<tv generator-info-name="bein-epg" source-info-name="xmltvfr.fr (beIN SPORTS France, Ligue 1+), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove, Rai Premium, Rai Storia, Rai 2, Rai 5, Rai Movie, Sky TG24, Class CNBC), Plex via epgshare01 and i.mjh.nz (Movieitaly Channel), Salem News Channel program guide, Schwab Network schedule" date="20261214180831 +0000">
   <channel id="beIN_SPORTS_1_FR.custom">
     <display-name lang="en">beIN SPORTS 1 (France)</display-name>
   </channel>
@@ -21093,6 +21093,93 @@
   </programme>
   <programme start="20261215024500 +0000" stop="20261215034500 +0000" channel="La7Cinema.custom">
     <title lang="it">Point Break</title>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261215034500 +0000" stop="20261215042000 +0000" channel="La7Cinema.custom">
+    <title lang="it">Uozzap Cinema - Stag. 19 Ep. 13</title>
+    <desc lang="it">'La TV in chat' che seleziona i momenti piu' divertenti e ironici dei personaggi piu' amati della televisione.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261215042000 +0000" stop="20261215050000 +0000" channel="La7Cinema.custom">
+    <title lang="it">Documentario</title>
+    <desc lang="it">Fascia dedicata al documentario.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261215050000 +0000" stop="20261215050500 +0000" channel="La7Cinema.custom">
+    <title lang="it">Tg La7</title>
+    <desc lang="it">Le notizie d'attualita' e i fatti di cronaca, di politica, di economia e societa', selezionati dalla redazione di La7.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261215050500 +0000" stop="20261215065000 +0000" channel="La7Cinema.custom">
+    <title lang="it">Josephine, ange gardien</title>
+    <sub-title lang="it">Una grande passione</sub-title>
+    <desc lang="it">A Parigi, Josephine deve aiutare una madre, ex ballerina, a riconciliarsi con la ribelle figlia adolescente prima che sia troppo tardi.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261215065000 +0000" stop="20261215083500 +0000" channel="La7Cinema.custom">
+    <title lang="it">Josephine, ange gardien</title>
+    <sub-title lang="it">Fino in fondo</sub-title>
+    <desc lang="it">Josephine Delamarre e' un angelo protettore inviato dal Cielo sulla Terra per aiutare le persone, grazie ad abilita' psicologiche e persuasive, a risolvere i loro problemi.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261215083500 +0000" stop="20261215110500 +0000" channel="La7Cinema.custom">
+    <title lang="it">Chiamami col tuo nome</title>
+    <desc lang="it">Delicata pellicola di Luca Guadagnino premiata con l’Oscar 2018 per la sceneggiatura. Estate 1983: il diciassettenne Elio conosce lo studente americano Oliver e ne rimane attratto.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261215110500 +0000" stop="20261215130000 +0000" channel="La7Cinema.custom">
+    <title lang="it">L'amore in gioco</title>
+    <desc lang="it">Drew Barrymore e Jimmy Fallon nel romantico remake americano di "Febbre a 90". Una manager si innamora di un professore appassionato di baseball e tifosissimo dei Boston Red Sox.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261215130000 +0000" stop="20261215151500 +0000" channel="La7Cinema.custom">
+    <title lang="it">Fiori d'acciaio</title>
+    <desc lang="it">Golden Globe a Julia Roberts per uno splendido dramma tutto al femminile con Sally Field e Shirley MacLaine. In una cittadina della Louisiana, un salone di bellezza fa da sfondo alle vite di sei donne i cui destini si intrecciano fra gioie e amarezze, soddisfazioni e delusioni.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261215151500 +0000" stop="20261215162000 +0000" channel="La7Cinema.custom">
+    <title lang="it">Scoprendo Forrester</title>
+    <desc lang="it">Dal regista di "Will Hunting", un'imperdibile storia di formazione con Sean Connery. Uno studente irrompe nella vita di un burbero romanziere per imparare i segreti della scrittura.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261215162000 +0000" stop="20261215162500 +0000" channel="La7Cinema.custom">
+    <title lang="it">Tg La7</title>
+    <desc lang="it">Le notizie d'attualita' e i fatti di cronaca, di politica, di economia e societa', selezionati dalla redazione di La7.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261215162500 +0000" stop="20261215175500 +0000" channel="La7Cinema.custom">
+    <title lang="it">Scoprendo Forrester</title>
+    <desc lang="it">Dal regista di "Will Hunting", un'imperdibile storia di formazione con Sean Connery. Uno studente irrompe nella vita di un burbero romanziere per imparare i segreti della scrittura.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261215175500 +0000" stop="20261215201500 +0000" channel="La7Cinema.custom">
+    <title lang="it">Le regole della casa del sidro</title>
+    <desc lang="it">2 Oscar per un raffinato dramma con Tobey Maguire, Charlize Theron e Michael Caine. Maine, anni '40: un ragazzo cresciuto in un orfanotrofio si innamora di una donna sposata.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261215201500 +0000" stop="20261215221500 +0000" channel="La7Cinema.custom">
+    <title lang="it">Innocenti bugie</title>
+    <desc lang="it">Intrighi internazionali e pericolose avventure per Tom Cruise e Cameron Diaz in una action-comedy in giro per il mondo. Un'annoiata casalinga subisce il fascino di un agente segreto misterioso e romantico che la trascina in una missione da cui dipende il destino dell’umanità.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261215221500 +0000" stop="20261216004500 +0000" channel="La7Cinema.custom">
+    <title lang="it">In Her Shoes - Se fossi lei</title>
+    <desc lang="it">Commedia con Cameron Diaz, Toni Collette e Shirley MacLaine. Due sorelle, accomunate dal numero di scarpe ma dal carattere opposto, litigano furiosamente. La nonna provera' a riunirle.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261216004500 +0000" stop="20261216024500 +0000" channel="La7Cinema.custom">
+    <title lang="it">Lunchbox</title>
+    <desc lang="it">Per un errore, il pranzo di Ila non viene recapitato come di consueto al marito ma ad un altro uomo, con il quale inizia una corrispondenza.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261216024500 +0000" stop="20261216044500 +0000" channel="La7Cinema.custom">
+    <title lang="it">Point Break (2015)</title>
+    <desc lang="it">Edgar Ramirez nel remake dell'omonimo cult del 1991. Per fare luce su una serie di crimini, un giovane agente dell'FBI deve infiltrarsi in una banda dedita agli sport estremi.</desc>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261216044500 +0000" stop="20261216050000 +0000" channel="La7Cinema.custom">
+    <title lang="it">Documentario</title>
+    <desc lang="it">Fascia dedicata al documentario.</desc>
     <category lang="en">Movie</category>
   </programme>
   <programme start="20261216050000 +0000" stop="20261216050500 +0000" channel="La7Cinema.custom">
