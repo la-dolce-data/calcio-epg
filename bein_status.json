@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-14T01:42:33+00:00",
- "channels": 45,
- "programmes": 4313,
- "bytes": 1777453,
- "body_sha256": "ac3a17b246426317734e4a37bdc082879a30f7ffd48b1a7c4a694b38916e8ad6",
+ "built_utc": "2026-12-14T02:22:03+00:00",
+ "channels": 49,
+ "programmes": 4349,
+ "bytes": 1787818,
+ "body_sha256": "524a7bfad8361254523bf60062e92d60673b5d6f319faefecf351dbb08f663e9",
  "espn_games": 748,
  "live_games_titled": 37,
  "divider_channel": "Divider.custom",
@@ -12,7 +12,11 @@
   "DAZNDirettaGolSerieA.custom",
   "DAZNDirettaGolSerieB.custom",
   "DAZNDirettaGolEuropaLeague.custom",
-  "VetrinaDAZN.custom"
+  "VetrinaDAZN.custom",
+  "AllDay_JackieChan.custom",
+  "AllDay_Sherlock2010.custom",
+  "AllDay_ChristmasVacation.custom",
+  "AllDay_Elf.custom"
  ],
  "weekly_channels": [
   "AlexJonesNetwork.custom",
@@ -44,7 +48,7 @@
   "MovieItaly.custom": {
    "programmes": 47,
    "hole_blocks": 2,
-   "hours_ahead": 70.7,
+   "hours_ahead": 70.1,
    "from_each_source": [
     46,
     10
