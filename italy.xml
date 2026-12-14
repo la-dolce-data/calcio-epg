@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261214085814 +0000">
+<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261214112324 +0000">
   <channel id="Calcio_Atalanta.custom">
     <display-name lang="it">IT| DAZN : SERIE A 8 Atalanta</display-name>
     <display-name lang="en">Atalanta (Serie A)</display-name>
@@ -31554,7 +31554,55 @@
     <title lang="it">Point Break</title>
     <category lang="en">Movie</category>
   </programme>
-  <programme start="20261215034500 +0000" stop="20261215054500 +0000" channel="La7Cinema.custom">
+  <programme start="20261216050000 +0000" stop="20261216050500 +0000" channel="La7Cinema.custom">
+    <title lang="it">Meteo - Oroscopo</title>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261216050500 +0000" stop="20261216051000 +0000" channel="La7Cinema.custom">
+    <title lang="it">Tg La7</title>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261216051000 +0000" stop="20261216084000 +0000" channel="La7Cinema.custom">
+    <title lang="it">Joséphine, Ange Gardien</title>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261216084000 +0000" stop="20261216105500 +0000" channel="La7Cinema.custom">
+    <title lang="it">Il Favoloso Mondo Di Amelie</title>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261216105500 +0000" stop="20261216130500 +0000" channel="La7Cinema.custom">
+    <title lang="it">C'est La Vie - Prendila Come Viene</title>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261216130500 +0000" stop="20261216152000 +0000" channel="La7Cinema.custom">
+    <title lang="it">L'avventura Del Poseidon</title>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261216152000 +0000" stop="20261216171500 +0000" channel="La7Cinema.custom">
+    <title lang="it">Amore E Inganni</title>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261216171500 +0000" stop="20261216201500 +0000" channel="La7Cinema.custom">
+    <title lang="it">C'era Una Volta... A Hollywood</title>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261216201500 +0000" stop="20261216220000 +0000" channel="La7Cinema.custom">
+    <title lang="it">Babbo Bastardo</title>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261216220000 +0000" stop="20261217003500 +0000" channel="La7Cinema.custom">
+    <title lang="it">Hook - Capitan Uncino</title>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261217003500 +0000" stop="20261217025500 +0000" channel="La7Cinema.custom">
+    <title lang="it">Dracula Di Bram Stoker</title>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261217025500 +0000" stop="20261217041500 +0000" channel="La7Cinema.custom">
+    <title lang="it">The Hollywood Collection</title>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20261217041500 +0000" stop="20261217061500 +0000" channel="La7Cinema.custom">
     <title lang="it">Uozzap Cinema</title>
     <category lang="en">Movie</category>
   </programme>
