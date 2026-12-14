@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-14T18:08:31+00:00",
- "channels": 45,
- "programmes": 4289,
- "bytes": 1741469,
- "body_sha256": "27f2c18fcc0d37faceabbf484d8f7d87efc573a00259e2ec55eca4a1a7620317",
+ "built_utc": "2026-12-14T18:10:36+00:00",
+ "channels": 47,
+ "programmes": 4561,
+ "bytes": 1835347,
+ "body_sha256": "47e96704b12b3c708f358290018e9e45146425b68612ffe777ab76843a86ef45",
  "espn_games": 716,
  "live_games_titled": 26,
  "divider_channel": "Divider.custom",
@@ -39,7 +39,8 @@
   "SkyCinemaCollection.custom": 63,
   "SkySportUno.custom": 92,
   "SkySportMax.custom": 87,
-  "SkySportArena.custom": 90
+  "SkySportArena.custom": 90,
+  "Mediaset20.custom": 101
  },
  "merged_channels": {
   "MovieItaly.custom": {
@@ -199,6 +200,13 @@
    "programmes": 459,
    "live_games": 0,
    "last_stop": "20261222060000 +0000"
+  },
+  {
+   "guide_id": "FranceInfo.custom",
+   "feed": "France",
+   "programmes": 171,
+   "live_games": 0,
+   "last_stop": "20261222064000 +0000"
   }
  ]
 }
