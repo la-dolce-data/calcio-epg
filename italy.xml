@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261214180822 +0000">
+<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261214181030 +0000">
   <channel id="Calcio_Atalanta.custom">
     <display-name lang="it">IT| DAZN : SERIE A 8 Atalanta</display-name>
     <display-name lang="en">Atalanta (Serie A)</display-name>
@@ -264,6 +264,10 @@
     <display-name lang="en">B Smart (France)</display-name>
     <display-name lang="en">B SMART</display-name>
   </channel>
+  <channel id="FranceInfo.custom">
+    <display-name lang="en">franceinfo (France)</display-name>
+    <display-name lang="en">FR: France Info FHD</display-name>
+  </channel>
   <channel id="Divider.custom">
     <display-name lang="en">Category divider (not a channel)</display-name>
   </channel>
@@ -346,6 +350,10 @@
   <channel id="SkySportArena.custom">
     <display-name lang="en">Sky Sport Arena (Italy)</display-name>
     <display-name lang="en">IT: SKY SPORT ARENA FHD</display-name>
+  </channel>
+  <channel id="Mediaset20.custom">
+    <display-name lang="en">20 Mediaset (Italy)</display-name>
+    <display-name lang="en">IT| 20 MEDIASET HD</display-name>
   </channel>
   <channel id="MovieItaly.custom">
     <display-name lang="en">Movieitaly Channel</display-name>
@@ -21761,6 +21769,724 @@
     <desc lang="fr">L'émission des décideurs de l'immobilier Chaque week-end, Fabrice Cousté les interroge sur les évolutions et les innovations en matière d'immobilier.</desc>
     <category lang="en">News</category>
   </programme>
+  <programme start="20261213052700 +0000" stop="20261213064000 +0000" channel="FranceInfo.custom">
+    <title lang="fr">La matinale info week-end</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261213064000 +0000" stop="20261213064900 +0000" channel="FranceInfo.custom">
+    <title lang="fr">L'invité politique</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261213064900 +0000" stop="20261213073300 +0000" channel="FranceInfo.custom">
+    <title lang="fr">La matinale info week-end</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261213073300 +0000" stop="20261213075800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">8h30 franceinfo</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261213075800 +0000" stop="20261213095800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">L'info s'éclaire</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261213095800 +0000" stop="20261213115800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Le fil info matin</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261213115800 +0000" stop="20261213125800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">L'heure des Outre-mer</title>
+    <sub-title lang="fr">Mayotte, deux ans après Chido</sub-title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261213125800 +0000" stop="20261213153900 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Le fil info après-midi</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261213153900 +0000" stop="20261213165800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Le Scan info</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261213165800 +0000" stop="20261213175800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Le grand enjeu</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261213175800 +0000" stop="20261213185800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Avant le 20h</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261213185800 +0000" stop="20261213195800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Vrai ou faux, l'émission</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261213195800 +0000" stop="20261213203000 +0000" channel="FranceInfo.custom">
+    <title lang="fr">A Suivre avec Claire-Elisabeth Beaufort</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261213203000 +0000" stop="20261213205800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">INA, le doc</title>
+    <sub-title lang="fr">Sondages : élections sous influence ?</sub-title>
+    <desc lang="fr">Sondages : élections sous influence ?</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261213205800 +0000" stop="20261213215900 +0000" channel="FranceInfo.custom">
+    <title lang="fr">A Suivre avec Claire-Elisabeth Beaufort</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261213215900 +0000" stop="20261213230100 +0000" channel="FranceInfo.custom">
+    <title lang="fr">23h info</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261213230100 +0000" stop="20261214005900 +0000" channel="FranceInfo.custom">
+    <title lang="fr">franceinfo</title>
+    <desc lang="fr">Rolling news from franceinfo.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261214005900 +0000" stop="20261214035900 +0000" channel="FranceInfo.custom">
+    <title lang="fr">France 24</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261214035900 +0000" stop="20261214052700 +0000" channel="FranceInfo.custom">
+    <title lang="fr">La matinale info semaine</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261214052700 +0000" stop="20261214064000 +0000" channel="FranceInfo.custom">
+    <title lang="fr">La matinale info semaine</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261214064000 +0000" stop="20261214064900 +0000" channel="FranceInfo.custom">
+    <title lang="fr">L'invité politique</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261214064900 +0000" stop="20261214073300 +0000" channel="FranceInfo.custom">
+    <title lang="fr">La matinale info semaine</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261214073300 +0000" stop="20261214075800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">8h30 franceinfo</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261214075800 +0000" stop="20261214095800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">L'info s'éclaire</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261214095800 +0000" stop="20261214120500 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Le fil info matin</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261214120500 +0000" stop="20261214121400 +0000" channel="FranceInfo.custom">
+    <title lang="fr">L'info outre-mer</title>
+    <sub-title lang="fr">mer</sub-title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261214121400 +0000" stop="20261214125800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Le fil info matin</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261214125800 +0000" stop="20261214153900 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Le fil info après-midi</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261214153900 +0000" stop="20261214165800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Le Scan info</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261214165800 +0000" stop="20261214190200 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Avant le 20h</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261214190200 +0000" stop="20261214192800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Les informés du soir</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261214192800 +0000" stop="20261214194600 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Grand format</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261214194600 +0000" stop="20261214215900 +0000" channel="FranceInfo.custom">
+    <title lang="fr">A Suivre avec Loïc de La Mornais</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261214215900 +0000" stop="20261214230100 +0000" channel="FranceInfo.custom">
+    <title lang="fr">23h info</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261214230100 +0000" stop="20261215005900 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Le 23h info</title>
+    <desc lang="fr">Journal télévisé qui décrypte l'actualité. Retrouvez les dernières infos du week-end, les grands reportages, l'Eurozapping, les interviews et les explications de la rédaction sur toute l'actualité nationale et internationale.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261215005900 +0000" stop="20261215035900 +0000" channel="FranceInfo.custom">
+    <title lang="fr">France 24</title>
+    <desc lang="fr">France 24 traite de toutes les actualités, en temps réel, en images et en vidéos, avec les analyses et les dernières informations des journalistes de la rédaction.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261215035900 +0000" stop="20261215052700 +0000" channel="FranceInfo.custom">
+    <title lang="fr">La matinale info semaine</title>
+    <desc lang="fr">Toute l'équipe de la matinale info semaine accompagne les téléspectateurs dès l'aube, du lundi au jeudi. De l'information en temps réel, des analyses pointues, des reportages de terrain et des invités qui font l'actualité, le tout dans une ambiance conviviale et dynamique.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261215052700 +0000" stop="20261215064000 +0000" channel="FranceInfo.custom">
+    <title lang="fr">La matinale info semaine</title>
+    <desc lang="fr">Toute l'équipe de la matinale info semaine accompagne les téléspectateurs dès l'aube, du lundi au jeudi. De l'information en temps réel, des analyses pointues, des reportages de terrain et des invités qui font l'actualité, le tout dans une ambiance conviviale et dynamique.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261215064000 +0000" stop="20261215064900 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Le 7.40 franceinfo</title>
+    <desc lang="fr">Un face-à-face avec celles et ceux qui sont au coeur de l'actualité. Soit dix minutes pour rebondir sur les faits mais aussi pour aller plus loin.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261215064900 +0000" stop="20261215073300 +0000" channel="FranceInfo.custom">
+    <title lang="fr">La matinale info semaine</title>
+    <desc lang="fr">Toute l'équipe de la matinale info semaine accompagne les téléspectateurs dès l'aube, du lundi au jeudi. De l'information en temps réel, des analyses pointues, des reportages de terrain et des invités qui font l'actualité, le tout dans une ambiance conviviale et dynamique.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261215073300 +0000" stop="20261215075800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">8h30 franceinfo</title>
+    <desc lang="fr">Le 8h30 franceinfo est le rendez-vous quotidien d'actualité politique, diffusé sur la chaîne franceinfo en simultané radio/télévision.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261215075800 +0000" stop="20261215095800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">L'info s'éclaire</title>
+    <desc lang="fr">Du lundi au vendredi, invités et experts décryptent l'actualité du jour dans l'émission ": l'info s'éclaire", présentée par Axel de Tarlé et Audrey Goutard.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261215095800 +0000" stop="20261215120500 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Le fil info matin</title>
+    <desc lang="fr">Un suivi en temps réel des événements marquants du jour avec des rappels réguliers des titres.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261215120500 +0000" stop="20261215121400 +0000" channel="FranceInfo.custom">
+    <title lang="fr">L'info outre-mer</title>
+    <desc lang="fr">Reportages, décryptages express, focus : le tour de l'actualité des Outre-mer.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261215121400 +0000" stop="20261215125800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Le fil info matin</title>
+    <desc lang="fr">Un suivi en temps réel des événements marquants du jour avec des rappels réguliers des titres.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261215125800 +0000" stop="20261215153900 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Le fil info après-midi</title>
+    <desc lang="fr">Un suivi en temps réel des événements marquants du jour avec des rappels réguliers des titres.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261215153900 +0000" stop="20261215165800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Le Scan info</title>
+    <desc lang="fr">Un rendez-vous en prise avec l'actualité, qui permet de vivre l'info en live, en images et en vidéos.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261215165800 +0000" stop="20261215190200 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Avant le 20h</title>
+    <desc lang="fr">Un rendez-vous de fin d'après-midi pour faire le point sur l'actualité avant la grande revue du 20h.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261215190200 +0000" stop="20261215192800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Les informés du soir</title>
+    <desc lang="fr">"Les informés" est une émission d'information et de débat durant laquelle 4 invité(e)s commentent l'actualité et développent leurs points de vue.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261215192800 +0000" stop="20261215194600 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Grand format</title>
+    <desc lang="fr">Une émission de reportages et d'actualité qui propose des plongées en immersion et des analyses approfondies sur divers sujets de société, internationaux ou culturels.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261215194600 +0000" stop="20261215215900 +0000" channel="FranceInfo.custom">
+    <title lang="fr">A Suivre avec Loïc de La Mornais</title>
+    <desc lang="fr">Une mise en avant le terrain, le reportage et le décryptage de l'actualité.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261215215900 +0000" stop="20261215230100 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Le 23h info</title>
+    <desc lang="fr">Journal télévisé qui décrypte l'actualité. Retrouvez les dernières infos du week-end, les grands reportages, l'Eurozapping, les interviews et les explications de la rédaction sur toute l'actualité nationale et internationale.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261215230100 +0000" stop="20261216005900 +0000" channel="FranceInfo.custom">
+    <title lang="fr">franceinfo</title>
+    <desc lang="fr">Rolling news from franceinfo.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261216005900 +0000" stop="20261216035900 +0000" channel="FranceInfo.custom">
+    <title lang="fr">France 24</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261216035900 +0000" stop="20261216052700 +0000" channel="FranceInfo.custom">
+    <title lang="fr">La matinale info semaine</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261216052700 +0000" stop="20261216064000 +0000" channel="FranceInfo.custom">
+    <title lang="fr">La matinale info semaine</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261216064000 +0000" stop="20261216064900 +0000" channel="FranceInfo.custom">
+    <title lang="fr">L'invité politique</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261216064900 +0000" stop="20261216073300 +0000" channel="FranceInfo.custom">
+    <title lang="fr">La matinale info semaine</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261216073300 +0000" stop="20261216075800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">8h30 franceinfo</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261216075800 +0000" stop="20261216095800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">L'info s'éclaire</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261216095800 +0000" stop="20261216120500 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Le fil info matin</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261216120500 +0000" stop="20261216121400 +0000" channel="FranceInfo.custom">
+    <title lang="fr">L'info outre-mer</title>
+    <sub-title lang="fr">mer</sub-title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261216121400 +0000" stop="20261216125800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Le fil info matin</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261216125800 +0000" stop="20261216153900 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Le fil info après-midi</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261216153900 +0000" stop="20261216165800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Le Scan info</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261216165800 +0000" stop="20261216190200 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Avant le 20h</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261216190200 +0000" stop="20261216192800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Les informés du soir</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261216192800 +0000" stop="20261216194600 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Grand format</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261216194600 +0000" stop="20261216215900 +0000" channel="FranceInfo.custom">
+    <title lang="fr">A Suivre avec Loïc de La Mornais</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261216215900 +0000" stop="20261216230100 +0000" channel="FranceInfo.custom">
+    <title lang="fr">23h info</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261216230100 +0000" stop="20261217005900 +0000" channel="FranceInfo.custom">
+    <title lang="fr">23h info</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261217005900 +0000" stop="20261217035900 +0000" channel="FranceInfo.custom">
+    <title lang="fr">France 24</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261217035900 +0000" stop="20261217052700 +0000" channel="FranceInfo.custom">
+    <title lang="fr">La matinale info semaine</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261217052700 +0000" stop="20261217064000 +0000" channel="FranceInfo.custom">
+    <title lang="fr">La matinale info semaine</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261217064000 +0000" stop="20261217064900 +0000" channel="FranceInfo.custom">
+    <title lang="fr">L'invité politique</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261217064900 +0000" stop="20261217073300 +0000" channel="FranceInfo.custom">
+    <title lang="fr">La matinale info semaine</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261217073300 +0000" stop="20261217075800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">8h30 franceinfo</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261217075800 +0000" stop="20261217095800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">L'info s'éclaire</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261217095800 +0000" stop="20261217120500 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Le fil info matin</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261217120500 +0000" stop="20261217121400 +0000" channel="FranceInfo.custom">
+    <title lang="fr">L'info outre-mer</title>
+    <sub-title lang="fr">mer</sub-title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261217121400 +0000" stop="20261217125800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Le fil info matin</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261217125800 +0000" stop="20261217153900 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Le fil info après-midi</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261217153900 +0000" stop="20261217165800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Le Scan info</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261217165800 +0000" stop="20261217190200 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Avant le 20h</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261217190200 +0000" stop="20261217192800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Les informés du soir</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261217192800 +0000" stop="20261217194600 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Grand format</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261217194600 +0000" stop="20261217215900 +0000" channel="FranceInfo.custom">
+    <title lang="fr">A Suivre avec Loïc de La Mornais</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261217215900 +0000" stop="20261217230100 +0000" channel="FranceInfo.custom">
+    <title lang="fr">23h info</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261217230100 +0000" stop="20261218005900 +0000" channel="FranceInfo.custom">
+    <title lang="fr">23h info</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261218005900 +0000" stop="20261218035900 +0000" channel="FranceInfo.custom">
+    <title lang="fr">France 24</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261218035900 +0000" stop="20261218052700 +0000" channel="FranceInfo.custom">
+    <title lang="fr">La matinale info semaine</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261218052700 +0000" stop="20261218064000 +0000" channel="FranceInfo.custom">
+    <title lang="fr">La matinale info week-end</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261218064000 +0000" stop="20261218064900 +0000" channel="FranceInfo.custom">
+    <title lang="fr">L'invité politique</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261218064900 +0000" stop="20261218073300 +0000" channel="FranceInfo.custom">
+    <title lang="fr">La matinale info week-end</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261218073300 +0000" stop="20261218075800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">8h30 franceinfo</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261218075800 +0000" stop="20261218095800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">L'info s'éclaire</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261218095800 +0000" stop="20261218115800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Le fil info matin</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261218115800 +0000" stop="20261218125800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">L'info s'éclaire</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261218125800 +0000" stop="20261218141000 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Le fil info après-midi</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261218141000 +0000" stop="20261218142000 +0000" channel="FranceInfo.custom">
+    <title lang="fr">L'info outre-mer</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261218142000 +0000" stop="20261218153900 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Le fil info après-midi</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261218153900 +0000" stop="20261218165800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Le Scan info</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261218165800 +0000" stop="20261218190200 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Avant le 20h</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261218190200 +0000" stop="20261218192800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Rendez-vous avec les Français</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261218192800 +0000" stop="20261218194600 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Grand format</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261218194600 +0000" stop="20261218200500 +0000" channel="FranceInfo.custom">
+    <title lang="fr">A Suivre avec Claire-Elisabeth Beaufort</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261218200500 +0000" stop="20261218203000 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Grand format</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261218203000 +0000" stop="20261218215900 +0000" channel="FranceInfo.custom">
+    <title lang="fr">A Suivre avec Claire-Elisabeth Beaufort</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261218215900 +0000" stop="20261218230100 +0000" channel="FranceInfo.custom">
+    <title lang="fr">23h info</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261218230100 +0000" stop="20261219005900 +0000" channel="FranceInfo.custom">
+    <title lang="fr">23h info</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219005900 +0000" stop="20261219035900 +0000" channel="FranceInfo.custom">
+    <title lang="fr">France 24</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219035900 +0000" stop="20261219052700 +0000" channel="FranceInfo.custom">
+    <title lang="fr">La matinale info week-end</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219052700 +0000" stop="20261219064000 +0000" channel="FranceInfo.custom">
+    <title lang="fr">La matinale info week-end</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219064000 +0000" stop="20261219064900 +0000" channel="FranceInfo.custom">
+    <title lang="fr">L'invité politique</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219064900 +0000" stop="20261219073400 +0000" channel="FranceInfo.custom">
+    <title lang="fr">La matinale info week-end</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219073400 +0000" stop="20261219075900 +0000" channel="FranceInfo.custom">
+    <title lang="fr">8h30 franceinfo</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219075900 +0000" stop="20261219095800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">L'info s'éclaire</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219095800 +0000" stop="20261219115800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Le fil info matin</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219115800 +0000" stop="20261219125800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Vrai ou faux, l'émission</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219125800 +0000" stop="20261219141000 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Le fil info après-midi</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219141000 +0000" stop="20261219142000 +0000" channel="FranceInfo.custom">
+    <title lang="fr">L'info outre-mer</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219142000 +0000" stop="20261219153900 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Le fil info après-midi</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219153900 +0000" stop="20261219165800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Le Scan info</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219165800 +0000" stop="20261219190400 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Avant le 20h</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219190400 +0000" stop="20261219193300 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Grand format</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219193300 +0000" stop="20261219195900 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Nous, les Européens</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219195900 +0000" stop="20261219213500 +0000" channel="FranceInfo.custom">
+    <title lang="fr">A Suivre avec Claire-Elisabeth Beaufort</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219213500 +0000" stop="20261219215900 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Grand format</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219215900 +0000" stop="20261219230100 +0000" channel="FranceInfo.custom">
+    <title lang="fr">23h info</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219230100 +0000" stop="20261220005900 +0000" channel="FranceInfo.custom">
+    <title lang="fr">23h info</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261220005900 +0000" stop="20261220035900 +0000" channel="FranceInfo.custom">
+    <title lang="fr">France 24</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261220035900 +0000" stop="20261220052700 +0000" channel="FranceInfo.custom">
+    <title lang="fr">La matinale info week-end</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261220052700 +0000" stop="20261220064000 +0000" channel="FranceInfo.custom">
+    <title lang="fr">La matinale info week-end</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261220064000 +0000" stop="20261220064900 +0000" channel="FranceInfo.custom">
+    <title lang="fr">L'invité politique</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261220064900 +0000" stop="20261220073300 +0000" channel="FranceInfo.custom">
+    <title lang="fr">La matinale info week-end</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261220073300 +0000" stop="20261220075800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">8h30 franceinfo</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261220075800 +0000" stop="20261220095800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">L'info s'éclaire</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261220095800 +0000" stop="20261220115800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Le fil info matin</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261220115800 +0000" stop="20261220125800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">L'heure des Outre-mer</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261220125800 +0000" stop="20261220141000 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Le fil info après-midi</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261220141000 +0000" stop="20261220142000 +0000" channel="FranceInfo.custom">
+    <title lang="fr">L'info outre-mer</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261220142000 +0000" stop="20261220153900 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Le fil info après-midi</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261220153900 +0000" stop="20261220165800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Le Scan info</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261220165800 +0000" stop="20261220175800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Le grand enjeu</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261220175800 +0000" stop="20261220185800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Avant le 20h</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261220185800 +0000" stop="20261220195800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Vrai ou faux, l'émission</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261220195800 +0000" stop="20261220203000 +0000" channel="FranceInfo.custom">
+    <title lang="fr">A Suivre avec Claire-Elisabeth Beaufort</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261220203000 +0000" stop="20261220215900 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Grand format</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261220215900 +0000" stop="20261220230100 +0000" channel="FranceInfo.custom">
+    <title lang="fr">23h info</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261220230100 +0000" stop="20261221005900 +0000" channel="FranceInfo.custom">
+    <title lang="fr">23h info</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261221005900 +0000" stop="20261221035900 +0000" channel="FranceInfo.custom">
+    <title lang="fr">France 24</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261221035900 +0000" stop="20261221052700 +0000" channel="FranceInfo.custom">
+    <title lang="fr">La matinale info semaine</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261221052700 +0000" stop="20261221064000 +0000" channel="FranceInfo.custom">
+    <title lang="fr">La matinale info semaine</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261221064000 +0000" stop="20261221064900 +0000" channel="FranceInfo.custom">
+    <title lang="fr">L'invité politique</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261221064900 +0000" stop="20261221073300 +0000" channel="FranceInfo.custom">
+    <title lang="fr">La matinale info semaine</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261221073300 +0000" stop="20261221075800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">8h30 franceinfo</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261221075800 +0000" stop="20261221095800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">L'info s'éclaire</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261221095800 +0000" stop="20261221120500 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Le fil info matin</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261221120500 +0000" stop="20261221121400 +0000" channel="FranceInfo.custom">
+    <title lang="fr">L'info outre-mer</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261221121400 +0000" stop="20261221125800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Le fil info matin</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261221125800 +0000" stop="20261221153900 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Le fil info après-midi</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261221153900 +0000" stop="20261221165800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Le Scan info</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261221165800 +0000" stop="20261221190200 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Avant le 20h</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261221190200 +0000" stop="20261221192800 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Les informés du soir</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261221192800 +0000" stop="20261221194600 +0000" channel="FranceInfo.custom">
+    <title lang="fr">Grand format</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261221194600 +0000" stop="20261221215900 +0000" channel="FranceInfo.custom">
+    <title lang="fr">A Suivre avec Loïc de La Mornais</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261221215900 +0000" stop="20261221230100 +0000" channel="FranceInfo.custom">
+    <title lang="fr">23h info</title>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261221230100 +0000" stop="20261222005900 +0000" channel="FranceInfo.custom">
+    <title lang="fr">23h info</title>
+    <desc lang="fr">Journal télévisé qui décrypte l'actualité. Retrouvez les dernières infos du week-end, les grands reportages, l'Eurozapping, les interviews et les explications de la rédaction sur toute l'actualité nationale et internationale.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261222005900 +0000" stop="20261222035900 +0000" channel="FranceInfo.custom">
+    <title lang="fr">France 24</title>
+    <desc lang="fr">France 24 traite de toutes les actualités, en temps réel, en images et en vidéos, avec les analyses et les dernières informations des journalistes de la rédaction.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261222035900 +0000" stop="20261222052700 +0000" channel="FranceInfo.custom">
+    <title lang="fr">La matinale info semaine</title>
+    <desc lang="fr">Toute l'équipe de la matinale info semaine accompagne les téléspectateurs dès l'aube, du lundi au jeudi. De l'information en temps réel, des analyses pointues, des reportages de terrain et des invités qui font l'actualité, le tout dans une ambiance conviviale et dynamique.
+
+Présentateur(s) : Louise Bernard</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261222052700 +0000" stop="20261222064000 +0000" channel="FranceInfo.custom">
+    <title lang="fr">La matinale info semaine</title>
+    <desc lang="fr">Toute l'équipe de la matinale info semaine accompagne les téléspectateurs dès l'aube, du lundi au jeudi. De l'information en temps réel, des analyses pointues, des reportages de terrain et des invités qui font l'actualité, le tout dans une ambiance conviviale et dynamique.
+
+Présentateur(s) : Louise Bernard</desc>
+    <category lang="en">News</category>
+  </programme>
   <programme start="20261213060000 +0000" stop="20261214060000 +0000" channel="Divider.custom">
     <title lang="en">Category divider</title>
     <desc lang="en">This row only separates channel groups in the list. It is not a channel and has no programmes.</desc>
@@ -31176,6 +31902,596 @@
     <title lang="it">Galles - Nuova Zelanda</title>
     <desc lang="it">5a giornata del torneo che unisce i test di luglio e novembre. A Cardiff Galles, 10 p.ti nell'emisfero nord, e All blacks a punteggio pieno nel sud. Telecronaca Malpezzi-Frati.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213053100 +0000" stop="20261213061400 +0000" channel="Mediaset20.custom">
+    <title lang="it">Distretto Di Polizia</title>
+    <sub-title lang="it">Cattivi Maestri</sub-title>
+    <desc lang="it">Roberto (Giorgio Tirabassi) e Mauro (Ricky Memphis) sono alle prese con un ladro chiamato Fantomas per i suoi straordinari travestimenti.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261213061400 +0000" stop="20261213065700 +0000" channel="Mediaset20.custom">
+    <title lang="it">Distretto Di Polizia</title>
+    <sub-title lang="it">Turno Di Notte</sub-title>
+    <desc lang="it">Grazie all'indagine congiunta di Polizia e Carabinieri, Giulia e Davide hanno scoperto dodici tonnellate di fusti contenenti rifiuti tossici.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261213065700 +0000" stop="20261213075300 +0000" channel="Mediaset20.custom">
+    <title lang="it">Distretto Di Polizia</title>
+    <sub-title lang="it">Baby Gang</sub-title>
+    <desc lang="it">Mauro (Ricky Memphis) e Roberto (Giorgio Tirabassi) indagano sul pestaggio del sedicenne Bruno Cordari, avvenuto di fronte al suo liceo.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261213075300 +0000" stop="20261213083800 +0000" channel="Mediaset20.custom">
+    <title lang="it">Forever</title>
+    <sub-title lang="it">I Morti Raccontano</sub-title>
+    <desc lang="it">Il dottor Harry Morgan indaga sull'omicidio di un cacciatore di tesori. Jo si lascia corteggiare dall'uomo d'affari ritenuto il responsabile principale dell'omicidio.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261213083800 +0000" stop="20261213093100 +0000" channel="Mediaset20.custom">
+    <title lang="it">Forever</title>
+    <sub-title lang="it">Il Punk E' Morto</sub-title>
+    <desc lang="it">Il caso di un delitto degli anni '80 si riapre con il ritrovamento del cadavere. Henry scopre che l'arma del delitto, non e' quella che si riteneva fosse all'epoca dei fatti.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261213093100 +0000" stop="20261213101800 +0000" channel="Mediaset20.custom">
+    <title lang="it">Superman &amp; Lois</title>
+    <sub-title lang="it">La Fine E L'inizio</sub-title>
+    <desc lang="it">Lex Luthor compra un hotel a Smallville per farne la sua base e continua a perseguitare i Kent. Jordan salva Sam da Luthor e dai suoi uomini, Otis e Gretchen. Lo scontro tra Superman e Doomsday culmina quando il mostro uccide Superman: sarà davvero così.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261213101800 +0000" stop="20261213111000 +0000" channel="Mediaset20.custom">
+    <title lang="it">Superman &amp; Lois</title>
+    <sub-title lang="it">La Scelta Di Lois</sub-title>
+    <desc lang="it">Smallville piange la morte di Superman. E mentre Lana impedisce alla folla di avvicinarsi al corpo di Superman, Jordan porta il corpo alla Fortezza dove Lara lo mette nella stessa stasi usata originariamente per i suoi criminali.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261213111000 +0000" stop="20261213115700 +0000" channel="Mediaset20.custom">
+    <title lang="it">Superman &amp; Lois</title>
+    <sub-title lang="it">Sempre Il Mio Eroe</sub-title>
+    <desc lang="it">Sam arruola John Henry e Natalie nella Squadra K del DOD e chiede al generale Hardcastle il siero usato da Bruno Mannheim per resuscitare Bizarro. L'articolo di Lois sulla morte di Superman accende una discussione tra i gemelli, durante la quale emergono i poteri di Jonathan.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261213115700 +0000" stop="20261213124900 +0000" channel="Mediaset20.custom">
+    <title lang="it">Superman &amp; Lois</title>
+    <sub-title lang="it">Un Matrimonio Perfetto</sub-title>
+    <desc lang="it">Clark torna a casa, ma durante l'addestramento in volo, con Jonathan, precipita: forza e resistenza sono diminuite. Jordan intercetta "Gretchen" mentre lascia messaggi a Otis; Lois la identifica come Cheryl Kimble e, portata in volo da Jonathan, la implora di tradire Luthor.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261213124900 +0000" stop="20261213133600 +0000" channel="Mediaset20.custom">
+    <title lang="it">Superman &amp; Lois</title>
+    <sub-title lang="it">Toccare Il Cuore</sub-title>
+    <desc lang="it">Di ritorno a Smallville, Luthor viene fermato da Superman, che lo invita a mettere da parte la rabbia. Incapace di battere Doomsday, Lois rintraccia Elizabeth in Francia per dissuadere Luthor; Jonathan la porta lì, mentre Jordan resta con Candice in visita.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261213133600 +0000" stop="20261213142400 +0000" channel="Mediaset20.custom">
+    <title lang="it">Superman &amp; Lois</title>
+    <sub-title lang="it">Quando Si Accendono Le Luci</sub-title>
+    <desc lang="it">Luthor vuole comprare un terreno da Aidy Manning e minaccia Lana per costruire una nuova sede a Smallville, confondendo McCoy e la LuthorCorp. Lana e Clark convincono Aidy a bloccare la vendita, temendo che accetti solo perché conosce l'identità di Clark.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261213142400 +0000" stop="20261213151500 +0000" channel="Mediaset20.custom">
+    <title lang="it">Superman &amp; Lois</title>
+    <sub-title lang="it">Un Tipo Normale</sub-title>
+    <desc lang="it">Clark nega di essere Superman mentre Smallville dubita; intanto Timmy Ryan sfida i gemelli, furioso per il loro vantaggio in squadra; nonostante le insistenze, Clark e i ragazzi negano i poteri alla madre di Timmy. Chrissy valuta di vendere la sua quota del Gazette per una casa.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261213151500 +0000" stop="20261213160200 +0000" channel="Mediaset20.custom">
+    <title lang="it">Superman &amp; Lois</title>
+    <sub-title lang="it">Un Signore Ben Vestito</sub-title>
+    <desc lang="it">Lois scopre di essere guarita dal cancro, mentre John e Natalie, inconsapevoli, salvano Milton da un finto incidente stradale. La LuthorCorp organizza un'intervista tra Gordon Godfrey e Luthor, che sfida Lois a un dibattito. John apprende che Otis è stato trovato morto in cella prima di testimoniare contro Luthor.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261213160200 +0000" stop="20261213165100 +0000" channel="Mediaset20.custom">
+    <title lang="it">Superman &amp; Lois</title>
+    <sub-title lang="it">Vivere E Morire Di Nuovo</sub-title>
+    <desc lang="it">Luthor divulga online le condizioni di Clark sul sito web GODFREY! McCoy cita Lois per diffamazione e allude alla morte di Cheryl. Lois visita Mannheim in carcere: lui è sorpreso, ricordando l'amore tra Cheryl e Luthor.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261213165100 +0000" stop="20261213173800 +0000" channel="Mediaset20.custom">
+    <title lang="it">Superman &amp; Lois</title>
+    <sub-title lang="it">E' Passato Cosi' In Fretta</sub-title>
+    <desc lang="it">Nonostante Superman voglia affrontare Doomsday da solo, Lois spinge i gemelli ad aiutarlo. Irons colpisce il mostro alla testa; Superman lo trascina nello spazio e, recuperata la memoria di Bizarro, Doomsday si lascia spingere nel Sole.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261213173800 +0000" stop="20261213201100 +0000" channel="Mediaset20.custom">
+    <title lang="it">The Rock</title>
+    <desc lang="it">Stanco di chiedere da anni che lo Stato onori i caduti in azione militari segrete e riconosca alle famiglie benefici riservati ad altre vittime, il generalen Francis Xavier Hummel, un eroe militare pluridecorato, da' sfogo alla sua violenta rabbia. Con un manipolo di uomini disposti a tutto acquisisce il controllo dell'isola di Alcatraz, prende in ostaggio un gruppo di turisti e chiede il pagamento immediato di una somma congrua che gli consenta di dare i tanto attesi risarcimenti. In caso di rifiuto lancera' sulla popolazione di San Francisco alcuni missili contenenti un letale gas nervino. Regia di M. Bay, con S. Connery, N. Cage; USA 1996.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261213201100 +0000" stop="20261213220800 +0000" channel="Mediaset20.custom">
+    <title lang="it">Non Stop</title>
+    <desc lang="it">L'agente Bill Marks lavora per garantire la sicurezza nei voli nazionali e internazionali. Durante un viaggio da New York a Londra, riceve alcuni messaggi misteriosi in cui gli viene ordinato di far trasferire dal governo 150 milioni di dollari in un conto segreto, altrimenti ogni 20 minuti un passeggero morirà. Sono presenti 150 persone, tutti potenziali vittime e potenziali assassini.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261213220800 +0000" stop="20261213235000 +0000" channel="Mediaset20.custom">
+    <title lang="it">Delitti Inquietanti</title>
+    <desc lang="it">Un ex agente governativo e' richiamato per indagare su una serie di omicidi attribuiti ad un serial killer, ma la verita' si rivela piu' complessa. Regia di J. Gray; USA 1996.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261213235000 +0000" stop="20261214015500 +0000" channel="Mediaset20.custom">
+    <title lang="it">The Rock</title>
+    <desc lang="it">Stanco di chiedere da anni che lo Stato onori i caduti in azione militari segrete e riconosca alle famiglie benefici riservati ad altre vittime, il generalen Francis Xavier Hummel, un eroe militare pluridecorato, da' sfogo alla sua violenta rabbia. Con un manipolo di uomini disposti a tutto acquisisce il controllo dell'isola di Alcatraz, prende in ostaggio un gruppo di turisti e chiede il pagamento immediato di una somma congrua che gli consenta di dare i tanto attesi risarcimenti. In caso di rifiuto lancera' sulla popolazione di San Francisco alcuni missili contenenti un letale gas nervino. Regia di M. Bay, con S. Connery, N. Cage; USA 1996.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261214015500 +0000" stop="20261214023500 +0000" channel="Mediaset20.custom">
+    <title lang="it">Forever</title>
+    <sub-title lang="it">Il Punk E' Morto</sub-title>
+    <desc lang="it">Il caso di un delitto degli anni '80 si riapre con il ritrovamento del cadavere. Henry scopre che l'arma del delitto, non e' quella che si riteneva fosse all'epoca dei fatti.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261214023500 +0000" stop="20261214025000 +0000" channel="Mediaset20.custom">
+    <title lang="it">Show Reel</title>
+    <desc lang="it">Show reel '26.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261214025000 +0000" stop="20261214033400 +0000" channel="Mediaset20.custom">
+    <title lang="it">Distretto Di Polizia</title>
+    <sub-title lang="it">Cattivi Maestri</sub-title>
+    <desc lang="it">Roberto (Giorgio Tirabassi) e Mauro (Ricky Memphis) sono alle prese con un ladro chiamato Fantomas per i suoi straordinari travestimenti.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261214033400 +0000" stop="20261214041600 +0000" channel="Mediaset20.custom">
+    <title lang="it">Distretto Di Polizia</title>
+    <sub-title lang="it">Turno Di Notte</sub-title>
+    <desc lang="it">Grazie all'indagine congiunta di Polizia e Carabinieri, Giulia e Davide hanno scoperto dodici tonnellate di fusti contenenti rifiuti tossici.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261214041600 +0000" stop="20261214050000 +0000" channel="Mediaset20.custom">
+    <title lang="it">Distretto Di Polizia</title>
+    <sub-title lang="it">Baby Gang</sub-title>
+    <desc lang="it">Mauro (Ricky Memphis) e Roberto (Giorgio Tirabassi) indagano sul pestaggio del sedicenne Bruno Cordari, avvenuto di fronte al suo liceo.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261214050000 +0000" stop="20261214053700 +0000" channel="Mediaset20.custom">
+    <title lang="it">Show Reel</title>
+    <desc lang="it">Show reel '26.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261214053700 +0000" stop="20261214062000 +0000" channel="Mediaset20.custom">
+    <title lang="it">Distretto Di Polizia</title>
+    <sub-title lang="it">Ritorno A Casa</sub-title>
+    <desc lang="it">Mauro comunica a Giulia il sospetto che ci sia una talpa fra i Carabinieri, ma il commissario lo ritiene troppo coinvolto e passa l'indagine a Luca e Anna.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261214062000 +0000" stop="20261214070300 +0000" channel="Mediaset20.custom">
+    <title lang="it">Distretto Di Polizia</title>
+    <sub-title lang="it">Doppia Verita'</sub-title>
+    <desc lang="it">Daniele (Michele Riondino), il geniale informatico compagno di Sabina (Giulia Nichelini), e' coinvolto da Mauro (Ricky Memphis) nell'indagine sull'ecomafia.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261214070300 +0000" stop="20261214075700 +0000" channel="Mediaset20.custom">
+    <title lang="it">The Cleaning Lady</title>
+    <sub-title lang="it">Il Cammino Del Diavolo</sub-title>
+    <desc lang="it">Quando Thony viene incaricato di pulire le auto per Ramona, si imbatte in una donna in difficoltà che ha bisogno di cure mediche. Fiona tenta di tornare negli Stati Uniti e Nadia si confronta con l'agente Russo per ottenere informazioni sulla scomparsa di Arman.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261214075700 +0000" stop="20261214084700 +0000" channel="Mediaset20.custom">
+    <title lang="it">The Cleaning Lady</title>
+    <sub-title lang="it">Acqua, Fuoco, Terra, Vento</sub-title>
+    <desc lang="it">Mentre si avvicina il colloquio con il CPS di Luca, Thony si concentra sul ritorno a casa di Fiona con l'aiuto di Jorge. Nel frattempo, Nadia continua a indagare sulla scomparsa di Arman e si trova faccia a faccia con Ramona.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261214084700 +0000" stop="20261214093500 +0000" channel="Mediaset20.custom">
+    <title lang="it">Dr. House Medical Division</title>
+    <sub-title lang="it">Mezzo Genio</sub-title>
+    <desc lang="it">Patrick, un giovane che soffre della Sindrome di Savant, ha un problema di distonia alla mano sinistra durante un concerto. House e' subito affascinato dal caso, anche per via della comune passione per la musica. Il suo staff pero' non condivide tale entusiasmo, ritenendolo banale..</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261214093500 +0000" stop="20261214102700 +0000" channel="Mediaset20.custom">
+    <title lang="it">Dr. House Medical Division</title>
+    <sub-title lang="it">Top Secret</sub-title>
+    <desc lang="it">Cuddy fa ricoverare Kelley, un ex marine reduce dell' Iraq convinto di essere affetto dalla Sindrome della guerra del Golfo. I sintomi sono comuni e House e' propenso a sottovalutare la gravita' delle condizioni del paziente, finche' altri nuovi strani sintomi fanno la loro comparsa..</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261214102700 +0000" stop="20261214105100 +0000" channel="Mediaset20.custom">
+    <title lang="it">The Big Bang Theory</title>
+    <sub-title lang="it">La Normalizzazione Di Las Vegas</sub-title>
+    <desc lang="it">Leonard e Raj trascinano Wolowitz a Las Vegas per aiutarlo a superare la rottura con Leslie. Sheldon a casa da solo e felice di esserlo, resta chiuso fuori dalla porta e ha una sola persona alla quale chiedere ospitalita'... Penny..</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261214105100 +0000" stop="20261214111300 +0000" channel="Mediaset20.custom">
+    <title lang="it">The Big Bang Theory</title>
+    <sub-title lang="it">La Turbolenza Del Polpettone</sub-title>
+    <desc lang="it">Stuart chiede consiglio a Leonard su come far colpo su Penny. Leonard che solitamente si comporta in modo corretto e' tentato di raccontargli qualche bugia per fargli fare una figuraccia.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261214111300 +0000" stop="20261214120100 +0000" channel="Mediaset20.custom">
+    <title lang="it">The Flash</title>
+    <sub-title lang="it">Armageddon</sub-title>
+    <desc lang="it">Thawne rischia di scomparire in seguito al reset della linea temporale e cosi' chiede aiuto a Flash. Barry dovra' decidere se fare la cosa giusta e tentare di salvarlo.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261214120100 +0000" stop="20261214125000 +0000" channel="Mediaset20.custom">
+    <title lang="it">The Flash</title>
+    <sub-title lang="it">Disturbo Impulsivo Eccessivo</sub-title>
+    <desc lang="it">Dopo la cerimonia di rinnovo delle promesse di matrimonio dei propri genitori, Bart e Nora scoprono che qualcosa e' cambiato nella loro linea temporale.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261214125000 +0000" stop="20261214133800 +0000" channel="Mediaset20.custom">
+    <title lang="it">Chicago Fire</title>
+    <sub-title lang="it">Bandierina Rossa</sub-title>
+    <desc lang="it">Durante un incendio in un edificio, gli uomini della Cinquantuno trovano dei sacchi di banconote che erano stati nascosti da una ragazzina per conto di una gang di narcotrafficanti. La situazione creerà uno stato di tensione fra vigili del fuoco e polizia.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261214133800 +0000" stop="20261214142100 +0000" channel="Mediaset20.custom">
+    <title lang="it">Chicago Med</title>
+    <sub-title lang="it">Scheletri Nell'armadio</sub-title>
+    <desc lang="it">Le infermiere evitano di curare Paul Kaminski, un paziente del dottor Choi perche' Kaminsky e' un pedofilo che aveva molestato Hank quando era bambino. Kaminsky muore e Ethan sospetta che sia stato ucciso da April che gli avrebbe iniettato una dose eccessiva di epinefrina. Nel frattempo l'auto di Will viene forzata e i ladri rubano la pistola che era custodita all'interno. Will lo tiene nascosto a Natalie. Connor e Ava operano un paziente sieropositivo ma Ava si taglia con il bisturi sporco di sangue. Natalie sospetta che un paziente finga di essere malato di cancro.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261214142100 +0000" stop="20261214151100 +0000" channel="Mediaset20.custom">
+    <title lang="it">Chicago Med</title>
+    <sub-title lang="it">Confessioni Inaspettate</sub-title>
+    <desc lang="it">Connor e Ava devono rispondere al Comitato di Supervisione dell'ospedale di un intervento effettuato due mesi prima. Connor si trova alle prese con un giovane paziente, vittima di un colpo di arma da fuoco che ha un nesso inaspettato con Will; Maggie si sente in colpa per un'ex paziente, sua amica fin dall'infanzia, che viene di nuovo ricoverata; Il Dottor Charles ha un primo appuntamento che si rivela imbarazzante quando la figlia della donna viene ricoverata per una crisi di astinenza.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261214151100 +0000" stop="20261214155900 +0000" channel="Mediaset20.custom">
+    <title lang="it">The Cleaning Lady</title>
+    <sub-title lang="it">Il Cammino Del Diavolo</sub-title>
+    <desc lang="it">Quando Thony viene incaricato di pulire le auto per Ramona, si imbatte in una donna in difficoltà che ha bisogno di cure mediche. Fiona tenta di tornare negli Stati Uniti e Nadia si confronta con l'agente Russo per ottenere informazioni sulla scomparsa di Arman.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261214155900 +0000" stop="20261214165300 +0000" channel="Mediaset20.custom">
+    <title lang="it">The Cleaning Lady</title>
+    <sub-title lang="it">Acqua, Fuoco, Terra, Vento</sub-title>
+    <desc lang="it">Mentre si avvicina il colloquio con il CPS di Luca, Thony si concentra sul ritorno a casa di Fiona con l'aiuto di Jorge. Nel frattempo, Nadia continua a indagare sulla scomparsa di Arman e si trova faccia a faccia con Ramona.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261214165300 +0000" stop="20261214174000 +0000" channel="Mediaset20.custom">
+    <title lang="it">Dr. House Medical Division</title>
+    <sub-title lang="it">Mezzo Genio</sub-title>
+    <desc lang="it">Patrick, un giovane che soffre della Sindrome di Savant, ha un problema di distonia alla mano sinistra durante un concerto. House e' subito affascinato dal caso, anche per via della comune passione per la musica. Il suo staff pero' non condivide tale entusiasmo, ritenendolo banale..</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261214174000 +0000" stop="20261214183100 +0000" channel="Mediaset20.custom">
+    <title lang="it">Dr. House Medical Division</title>
+    <sub-title lang="it">Top Secret</sub-title>
+    <desc lang="it">Cuddy fa ricoverare Kelley, un ex marine reduce dell' Iraq convinto di essere affetto dalla Sindrome della guerra del Golfo. I sintomi sono comuni e House e' propenso a sottovalutare la gravita' delle condizioni del paziente, finche' altri nuovi strani sintomi fanno la loro comparsa..</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261214183100 +0000" stop="20261214191600 +0000" channel="Mediaset20.custom">
+    <title lang="it">Chicago Fire</title>
+    <sub-title lang="it">Bandierina Rossa</sub-title>
+    <desc lang="it">Durante un incendio in un edificio, gli uomini della Cinquantuno trovano dei sacchi di banconote che erano stati nascosti da una ragazzina per conto di una gang di narcotrafficanti. La situazione creerà uno stato di tensione fra vigili del fuoco e polizia.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261214191600 +0000" stop="20261214193900 +0000" channel="Mediaset20.custom">
+    <title lang="it">The Big Bang Theory</title>
+    <sub-title lang="it">La Normalizzazione Di Las Vegas</sub-title>
+    <desc lang="it">Leonard e Raj trascinano Wolowitz a Las Vegas per aiutarlo a superare la rottura con Leslie. Sheldon a casa da solo e felice di esserlo, resta chiuso fuori dalla porta e ha una sola persona alla quale chiedere ospitalita'... Penny..</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261214193900 +0000" stop="20261214200800 +0000" channel="Mediaset20.custom">
+    <title lang="it">The Big Bang Theory</title>
+    <sub-title lang="it">La Turbolenza Del Polpettone</sub-title>
+    <desc lang="it">Stuart chiede consiglio a Leonard su come far colpo su Penny. Leonard che solitamente si comporta in modo corretto e' tentato di raccontargli qualche bugia per fargli fare una figuraccia.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261214200800 +0000" stop="20261214222500 +0000" channel="Mediaset20.custom">
+    <title lang="it">Baywatch</title>
+    <desc lang="it">Droga, omicidio, un cadavere sulla spiaggia. Mitch e la sua squadra avranno molto lavoro da fare sulle splendide spiagge di Emerald Bay, in Florida. PUÒ NUOCERE AI MINORI.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261214222500 +0000" stop="20261215001600 +0000" channel="Mediaset20.custom">
+    <title lang="it">Non Stop</title>
+    <desc lang="it">L'agente Bill Marks lavora per garantire la sicurezza nei voli nazionali e internazionali. Durante un viaggio da New York a Londra, riceve alcuni messaggi misteriosi in cui gli viene ordinato di far trasferire dal governo 150 milioni di dollari in un conto segreto, altrimenti ogni 20 minuti un passeggero morirà. Sono presenti 150 persone, tutti potenziali vittime e potenziali assassini.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261215001600 +0000" stop="20261215005500 +0000" channel="Mediaset20.custom">
+    <title lang="it">Chicago Med</title>
+    <sub-title lang="it">Scheletri Nell'armadio</sub-title>
+    <desc lang="it">Le infermiere evitano di curare Paul Kaminski, un paziente del dottor Choi perche' Kaminsky e' un pedofilo che aveva molestato Hank quando era bambino. Kaminsky muore e Ethan sospetta che sia stato ucciso da April che gli avrebbe iniettato una dose eccessiva di epinefrina. Nel frattempo l'auto di Will viene forzata e i ladri rubano la pistola che era custodita all'interno. Will lo tiene nascosto a Natalie. Connor e Ava operano un paziente sieropositivo ma Ava si taglia con il bisturi sporco di sangue. Natalie sospetta che un paziente finga di essere malato di cancro.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261215005500 +0000" stop="20261215013500 +0000" channel="Mediaset20.custom">
+    <title lang="it">Chicago Med</title>
+    <sub-title lang="it">Confessioni Inaspettate</sub-title>
+    <desc lang="it">Connor e Ava devono rispondere al Comitato di Supervisione dell'ospedale di un intervento effettuato due mesi prima. Connor si trova alle prese con un giovane paziente, vittima di un colpo di arma da fuoco che ha un nesso inaspettato con Will; Maggie si sente in colpa per un'ex paziente, sua amica fin dall'infanzia, che viene di nuovo ricoverata; Il Dottor Charles ha un primo appuntamento che si rivela imbarazzante quando la figlia della donna viene ricoverata per una crisi di astinenza.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261215013500 +0000" stop="20261215021500 +0000" channel="Mediaset20.custom">
+    <title lang="it">The Flash</title>
+    <sub-title lang="it">Armageddon</sub-title>
+    <desc lang="it">Thawne rischia di scomparire in seguito al reset della linea temporale e cosi' chiede aiuto a Flash. Barry dovra' decidere se fare la cosa giusta e tentare di salvarlo.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261215021500 +0000" stop="20261215025500 +0000" channel="Mediaset20.custom">
+    <title lang="it">The Flash</title>
+    <sub-title lang="it">Disturbo Impulsivo Eccessivo</sub-title>
+    <desc lang="it">Dopo la cerimonia di rinnovo delle promesse di matrimonio dei propri genitori, Bart e Nora scoprono che qualcosa e' cambiato nella loro linea temporale.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261215025500 +0000" stop="20261215033900 +0000" channel="Mediaset20.custom">
+    <title lang="it">Show Reel</title>
+    <desc lang="it">Show reel '26.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261215033900 +0000" stop="20261215041900 +0000" channel="Mediaset20.custom">
+    <title lang="it">Distretto Di Polizia</title>
+    <sub-title lang="it">Scomparso</sub-title>
+    <desc lang="it">Al X Tuscolano si festeggia l'arrivo di un nuovo agente, Corrado (Francesco Vitello), presunto figlio di Ingargiola.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261215041900 +0000" stop="20261215050300 +0000" channel="Mediaset20.custom">
+    <title lang="it">Distretto Di Polizia</title>
+    <sub-title lang="it">Addio Al Celibato</sub-title>
+    <desc lang="it">Un nuovo caso coinvolge Luca e Corrado: il ritrovamento di un cadavere di una giovane albanese.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261215050300 +0000" stop="20261215052300 +0000" channel="Mediaset20.custom">
+    <title lang="it">Show Reel</title>
+    <desc lang="it">Show reel '26.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261215052300 +0000" stop="20261215060500 +0000" channel="Mediaset20.custom">
+    <title lang="it">The Cleaning Lady</title>
+    <sub-title lang="it">Tutta Me Stessa</sub-title>
+    <desc lang="it">Quando Thony e Fiona si trovano di fronte a una situazione terrificante, cercano di risolverla prima che sia troppo tardi. Nel frattempo, Jorge mette in crisi il piano di Ramona per trovare Arman e Ramona inizia a mettere in dubbio la sua lealtà.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261215060500 +0000" stop="20261215064700 +0000" channel="Mediaset20.custom">
+    <title lang="it">The Cleaning Lady</title>
+    <sub-title lang="it">L'orologio</sub-title>
+    <desc lang="it">Thony ottiene una nuova pista sulla posizione di Arman. Nel frattempo, Ramona cerca di trovare un accordo con Nadia e Luca frequenta il suo primo giorno di scuola.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261215064700 +0000" stop="20261215074600 +0000" channel="Mediaset20.custom">
+    <title lang="it">Dr. House Medical Division</title>
+    <sub-title lang="it">Posizione Fetale</sub-title>
+    <desc lang="it">Una nota fotografa quarantaduenne incinta, Emma Sloan, viene ricoverata d'urgenza in seguito a un malore che l'ha colta nel mezzo di un importante servizio fotografico. Poco dopo le sue condizioni migliorano, ma senza un motivo i reni si bloccano.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261215074600 +0000" stop="20261215084500 +0000" channel="Mediaset20.custom">
+    <title lang="it">Dr. House Medical Division</title>
+    <sub-title lang="it">In Volo</sub-title>
+    <desc lang="it">Fran, donna distinta di mezza eta' in vena di nuove esperienze, si sente male a casa sua mentre e' in compagnia di una squillo d'alto bordo. Wilson, che sostituisce House, la dimette diagnosticandole una semplice reazione ad un farmaco contro il mal d'aria, ma prima ancora di lasciare l'ospedale la donna ha una crisi epilettica e viene ricoverata..</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261215084500 +0000" stop="20261215091100 +0000" channel="Mediaset20.custom">
+    <title lang="it">The Big Bang Theory</title>
+    <sub-title lang="it">La Spedizione Monopolare</sub-title>
+    <desc lang="it">Il programma dei ragazzi di trascorrere l'estate al Polo Nord per lavoro fa rivalutare a Penny i suoi sentimenti nei confronti di Leonard.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261215091100 +0000" stop="20261215094300 +0000" channel="Mediaset20.custom">
+    <title lang="it">The Big Bang Theory</title>
+    <sub-title lang="it">La Fluttuazione Dell'apriscatole Elettrico</sub-title>
+    <desc lang="it">Nel primo episodio della terza stagione Sheldon va in Texas perche' profondamente amareggiato dal comportamento dei suoi amici che hanno modificato i risultati dell'esperimento condotto durante la loro spedizione nell'artico.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261215094300 +0000" stop="20261215104000 +0000" channel="Mediaset20.custom">
+    <title lang="it">The Flash</title>
+    <sub-title lang="it">Lockdown</sub-title>
+    <desc lang="it">Goldface irrompe nella centrale di polizia di Central City prendendo tutti gli agenti in ostaggio.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261215104000 +0000" stop="20261215113200 +0000" channel="Mediaset20.custom">
+    <title lang="it">The Flash</title>
+    <sub-title lang="it">La Prossima Volta Il Fuoco</sub-title>
+    <desc lang="it">Il corpo carbonizzato di un barista porta la polizia sulle tracce di un metaumano che e' in grado di controllare il fuoco.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261215113200 +0000" stop="20261215122900 +0000" channel="Mediaset20.custom">
+    <title lang="it">Chicago Fire</title>
+    <sub-title lang="it">Oscurita'</sub-title>
+    <desc lang="it">Boden scopre che la Robinson sta boicottando lui e la caserma Cinquantuno per riuscire a ottenere la carica di Vice Commissario ad interim. L'affronta, ma la donna nega. Boden si rivolge allora alla Vice Commissario in carica Hill, saltando la catena di comando e rischiando in prima persona.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261215122900 +0000" stop="20261215133200 +0000" channel="Mediaset20.custom">
+    <title lang="it">Chicago Med</title>
+    <sub-title lang="it">Un'orribile Verita'</sub-title>
+    <desc lang="it">Un fuoristrada si abbatte su un mercatino e travolge la folla. tra i passanti ci sono anche maggie e natalie, che si rendono conto immediatamente della gravita' della situazione e iniziano con fatica a soccorrere i feriti e a constatare i decessi. il conducente del veicolo viene trasportato in ospedale in stato di incoscienza, ma al suo risveglio emerge un'orribile verita': l'uomo ha compiuto quel gesto estremo di proposito, per uccidere delle persone di colore. tra le vittime c'e' una ragazza idonea alla donazione degli organi, ma inizialmente sua madre si rifiuta di dare il consenso all'espianto perche' vuole essere certa che il cuore della giovane non venga donato proprio a un razzista.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261215133200 +0000" stop="20261215142900 +0000" channel="Mediaset20.custom">
+    <title lang="it">Chicago Med</title>
+    <sub-title lang="it">Vecchie E Nuove Fiamme</sub-title>
+    <desc lang="it">Will scopre una donna congelata nella neve. Ben presto si rende conto che la suo paziente ha un problema con l'alcol. Nel frattempo, Natalie fa una telefonata a casa di Phillip Davis, la cui moglie e' morta dando alla luce la loro bambina. Connor rifiuta di eseguire un intervento chirurgico alla madre di Robin per i gravi rischi che la paziente, ex moglie del dottor Charles, correrebbe. Ava si offre di sostituirlo. Ethan e April si occupano di un giovanissimo paziente con un cancro aggressivo, i cui genitori convincono il fratello minore a donare i suoi organi.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261215142900 +0000" stop="20261215152900 +0000" channel="Mediaset20.custom">
+    <title lang="it">The Cleaning Lady</title>
+    <sub-title lang="it">Tutta Me Stessa</sub-title>
+    <desc lang="it">Quando Thony e Fiona si trovano di fronte a una situazione terrificante, cercano di risolverla prima che sia troppo tardi. Nel frattempo, Jorge mette in crisi il piano di Ramona per trovare Arman e Ramona inizia a mettere in dubbio la sua lealtà.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261215152900 +0000" stop="20261215162800 +0000" channel="Mediaset20.custom">
+    <title lang="it">The Cleaning Lady</title>
+    <sub-title lang="it">L'orologio</sub-title>
+    <desc lang="it">Thony ottiene una nuova pista sulla posizione di Arman. Nel frattempo, Ramona cerca di trovare un accordo con Nadia e Luca frequenta il suo primo giorno di scuola.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261215162800 +0000" stop="20261215172700 +0000" channel="Mediaset20.custom">
+    <title lang="it">Dr. House Medical Division</title>
+    <sub-title lang="it">Posizione Fetale</sub-title>
+    <desc lang="it">Una nota fotografa quarantaduenne incinta, Emma Sloan, viene ricoverata d'urgenza in seguito a un malore che l'ha colta nel mezzo di un importante servizio fotografico. Poco dopo le sue condizioni migliorano, ma senza un motivo i reni si bloccano.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261215172700 +0000" stop="20261215182000 +0000" channel="Mediaset20.custom">
+    <title lang="it">Dr. House Medical Division</title>
+    <sub-title lang="it">In Volo</sub-title>
+    <desc lang="it">Fran, donna distinta di mezza eta' in vena di nuove esperienze, si sente male a casa sua mentre e' in compagnia di una squillo d'alto bordo. Wilson, che sostituisce House, la dimette diagnosticandole una semplice reazione ad un farmaco contro il mal d'aria, ma prima ancora di lasciare l'ospedale la donna ha una crisi epilettica e viene ricoverata..</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261215182000 +0000" stop="20261215191200 +0000" channel="Mediaset20.custom">
+    <title lang="it">Chicago Fire</title>
+    <sub-title lang="it">Oscurita'</sub-title>
+    <desc lang="it">Boden scopre che la Robinson sta boicottando lui e la caserma Cinquantuno per riuscire a ottenere la carica di Vice Commissario ad interim. L'affronta, ma la donna nega. Boden si rivolge allora alla Vice Commissario in carica Hill, saltando la catena di comando e rischiando in prima persona.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261215191200 +0000" stop="20261215193700 +0000" channel="Mediaset20.custom">
+    <title lang="it">The Big Bang Theory</title>
+    <sub-title lang="it">La Spedizione Monopolare</sub-title>
+    <desc lang="it">Il programma dei ragazzi di trascorrere l'estate al Polo Nord per lavoro fa rivalutare a Penny i suoi sentimenti nei confronti di Leonard.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261215193700 +0000" stop="20261215201000 +0000" channel="Mediaset20.custom">
+    <title lang="it">The Big Bang Theory</title>
+    <sub-title lang="it">La Fluttuazione Dell'apriscatole Elettrico</sub-title>
+    <desc lang="it">Nel primo episodio della terza stagione Sheldon va in Texas perche' profondamente amareggiato dal comportamento dei suoi amici che hanno modificato i risultati dell'esperimento condotto durante la loro spedizione nell'artico.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261215201000 +0000" stop="20261215225900 +0000" channel="Mediaset20.custom">
+    <title lang="it">La Guerra Di Domani</title>
+    <desc lang="it">"La specie umana sparirà dalla faccia della Terra". Dall'anno 2051 un gruppo di viaggiatori porta un terrificante messaggio: l'umanità sta perdendo una guerra contro una specie aliena mortale e in poco tempo sarà annientata. Solo Dan e altre reclute provenienti dal passato possono dare una speranza al mondo.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261215225900 +0000" stop="20261216013300 +0000" channel="Mediaset20.custom">
+    <title lang="it">Baywatch</title>
+    <desc lang="it">Droga, omicidio, un cadavere sulla spiaggia. Mitch e la sua squadra avranno molto lavoro da fare sulle splendide spiagge di Emerald Bay, in Florida. PUÒ NUOCERE AI MINORI.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261216013300 +0000" stop="20261216021300 +0000" channel="Mediaset20.custom">
+    <title lang="it">Chicago Med</title>
+    <sub-title lang="it">Un'orribile Verita'</sub-title>
+    <desc lang="it">Un fuoristrada si abbatte su un mercatino e travolge la folla. tra i passanti ci sono anche maggie e natalie, che si rendono conto immediatamente della gravita' della situazione e iniziano con fatica a soccorrere i feriti e a constatare i decessi. il conducente del veicolo viene trasportato in ospedale in stato di incoscienza, ma al suo risveglio emerge un'orribile verita': l'uomo ha compiuto quel gesto estremo di proposito, per uccidere delle persone di colore. tra le vittime c'e' una ragazza idonea alla donazione degli organi, ma inizialmente sua madre si rifiuta di dare il consenso all'espianto perche' vuole essere certa che il cuore della giovane non venga donato proprio a un razzista.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261216021300 +0000" stop="20261216025300 +0000" channel="Mediaset20.custom">
+    <title lang="it">Chicago Med</title>
+    <sub-title lang="it">Vecchie E Nuove Fiamme</sub-title>
+    <desc lang="it">Will scopre una donna congelata nella neve. Ben presto si rende conto che la suo paziente ha un problema con l'alcol. Nel frattempo, Natalie fa una telefonata a casa di Phillip Davis, la cui moglie e' morta dando alla luce la loro bambina. Connor rifiuta di eseguire un intervento chirurgico alla madre di Robin per i gravi rischi che la paziente, ex moglie del dottor Charles, correrebbe. Ava si offre di sostituirlo. Ethan e April si occupano di un giovanissimo paziente con un cancro aggressivo, i cui genitori convincono il fratello minore a donare i suoi organi.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261216025300 +0000" stop="20261216031700 +0000" channel="Mediaset20.custom">
+    <title lang="it">Show Reel</title>
+    <desc lang="it">Show reel '26.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261216031700 +0000" stop="20261216041400 +0000" channel="Mediaset20.custom">
+    <title lang="it">The Flash</title>
+    <sub-title lang="it">Lockdown</sub-title>
+    <desc lang="it">Goldface irrompe nella centrale di polizia di Central City prendendo tutti gli agenti in ostaggio.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261216041400 +0000" stop="20261216050100 +0000" channel="Mediaset20.custom">
+    <title lang="it">The Flash</title>
+    <sub-title lang="it">La Prossima Volta Il Fuoco</sub-title>
+    <desc lang="it">Il corpo carbonizzato di un barista porta la polizia sulle tracce di un metaumano che e' in grado di controllare il fuoco.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261216050100 +0000" stop="20261216052700 +0000" channel="Mediaset20.custom">
+    <title lang="it">Show Reel</title>
+    <desc lang="it">Show reel '26.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261216052700 +0000" stop="20261216060900 +0000" channel="Mediaset20.custom">
+    <title lang="it">The Cleaning Lady</title>
+    <sub-title lang="it">La Veglia</sub-title>
+    <desc lang="it">Ramona è sempre più preoccupata per il coinvolgimento di Thony nella vita di Arman e sospetta che Thony e Nadia mettano in pericolo i suoi piani e quelli di Jorge. Nel frattempo, Jeremy si offre volontario per installare le apparecchiature di sicurezza a casa di Fiona.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261216060900 +0000" stop="20261216065000 +0000" channel="Mediaset20.custom">
+    <title lang="it">The Cleaning Lady</title>
+    <sub-title lang="it">Conosci Il Tuo Nemico</sub-title>
+    <desc lang="it">Mentre Thony inizia a perdere colpi, Fiona si stanca delle sue buffonate e chiede aiuto a Russo. Nel frattempo, Ramona e Jorge si concentrano sulla pulizia di Arman, assicurandosi che nulla possa essere ricondotto a loro.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261216065000 +0000" stop="20261216074900 +0000" channel="Mediaset20.custom">
+    <title lang="it">Dr. House Medical Division</title>
+    <sub-title lang="it">Bambini Precoci</sub-title>
+    <desc lang="it">House si trova alle prese con una diagnosi complicata per inquadrare la malattia di Lucy, una bambina di sei anni ricoverata per una pericardite. Dopo l'intervento, la piccola continua a peggiorare e nessuno dei test a cui viene sottoposta da' risposte risolutive..</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261216074900 +0000" stop="20261216084800 +0000" channel="Mediaset20.custom">
+    <title lang="it">Dr. House Medical Division</title>
+    <sub-title lang="it">Una Lezione Per House</sub-title>
+    <desc lang="it">Lupe, ventottenne artista della truffa, si sente male nel bel mezzo di una partita a carte: un attacco ischemico transitorio le fa perdere la capacita' decisionale e il libero arbitrio. Ricoverata in ospedale, House la affida alle cure del dottor Foreman. I sintomi della ragazza all'inizio sembrano legati all'abuso di droghe ma la prognosi ben presto peggiora..</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261216084800 +0000" stop="20261216091500 +0000" channel="Mediaset20.custom">
+    <title lang="it">The Big Bang Theory</title>
+    <sub-title lang="it">La Congettura Del Grillo Parlante</sub-title>
+    <desc lang="it">Leonard e Penny cercano di rimediare ad un imbarazzante primo incontro mentre Sheldon e Howard si giocano un importante album di fumetti per determinare chi di loro conosce la razza esatta di un grillo.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261216091500 +0000" stop="20261216094500 +0000" channel="Mediaset20.custom">
+    <title lang="it">The Big Bang Theory</title>
+    <sub-title lang="it">Tecniche Di Condizionamento</sub-title>
+    <desc lang="it">Howard e Raj vanno in un night club per incontrare delle ragazze mentre Sheldon cerca di cambiare le abitudini di Penny attraverso la cioccolata.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261216094500 +0000" stop="20261216104300 +0000" channel="Mediaset20.custom">
+    <title lang="it">The Flash</title>
+    <sub-title lang="it">Fantasmi</sub-title>
+    <desc lang="it">Barry e il Team Flash continuano a investigare su uno sfuggente serial killer di metaumani che usa un fuoco alimentato da fusione fredda per uccidere le sue vittime.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261216104300 +0000" stop="20261216113500 +0000" channel="Mediaset20.custom">
+    <title lang="it">The Flash</title>
+    <sub-title lang="it">Sconsideratezza</sub-title>
+    <desc lang="it">Frost viene presa di mira dal Fuoco Nero e vuole sfruttare la cosa a vantaggio del Team per farlo catturare, ma un primo tentativo quasi le costa la vita.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261216113500 +0000" stop="20261216123200 +0000" channel="Mediaset20.custom">
+    <title lang="it">Chicago Fire</title>
+    <sub-title lang="it">La Nuova Arrivata</sub-title>
+    <desc lang="it">Un brutto incendio rade al suolo degli studi discografici. Severide ritiene sia doloso e indaga insieme a Van Meter sul caso. Nel frattempo, Lizzy Novak, la collega provvisoria di Violet, si dimostra alquanto disinibita ma tosta sul lavoro.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261216123200 +0000" stop="20261216133500 +0000" channel="Mediaset20.custom">
+    <title lang="it">Chicago Med</title>
+    <sub-title lang="it">La Distanza Fra Di Noi</sub-title>
+    <desc lang="it">Un'auto sfonda le porte dell'ingresso ambulanze. Ethan deve prendere alcune decisioni difficili nel tentativo di salvare un dipendente dell'ospedale intrappolato sotto il rottame dell'auto e April, anch'essa in pericolo. Will e Natalie si trovano ad affrontare un caso disperato. Connor e Ava sono alle prese con un impossibile intervento sul cuore.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261216133500 +0000" stop="20261216143100 +0000" channel="Mediaset20.custom">
+    <title lang="it">Chicago Med</title>
+    <sub-title lang="it">Dimmi La Verita'</sub-title>
+    <desc lang="it">ETHAN E NATALIE SI OCCUPANO DI JENNY, UNA RAGAZZA CHE NON HA RIVELATO AI SUOI GENITORI DI ESSERE INCINTA ED E' RICORSA A VIE ILLEGALI PER ABORTIRE. SAM, UN AGENTE SPECIALE DELL'FBI, ARRIVA IN OSPEDALE CON DELLE LESIONI TROPPO ESTESE PER ESSERE STATE CAUSATE DA UN INCIDENTE D'AUTO, COME RIPORTATO. WILL SI INSOSPETTISCE E CHIEDE A UNA COLLEGA DELL'UOMO DI RIVELARGLI LA VERITA'. NEL FRATTEMPO, CONNOR VIENE SCELTO PER OPERARE UN PAZIENTE FACOLTOSO, MA DURANTE L'INTERVENTO RICEVE UNA TELEFONATA E LASCIA CHE SIA AVA A COMPLETARE L'OPERAZIONE.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261216143100 +0000" stop="20261216153000 +0000" channel="Mediaset20.custom">
+    <title lang="it">The Cleaning Lady</title>
+    <sub-title lang="it">La Veglia</sub-title>
+    <desc lang="it">Ramona è sempre più preoccupata per il coinvolgimento di Thony nella vita di Arman e sospetta che Thony e Nadia mettano in pericolo i suoi piani e quelli di Jorge. Nel frattempo, Jeremy si offre volontario per installare le apparecchiature di sicurezza a casa di Fiona.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261216153000 +0000" stop="20261216162900 +0000" channel="Mediaset20.custom">
+    <title lang="it">The Cleaning Lady</title>
+    <sub-title lang="it">Conosci Il Tuo Nemico</sub-title>
+    <desc lang="it">Mentre Thony inizia a perdere colpi, Fiona si stanca delle sue buffonate e chiede aiuto a Russo. Nel frattempo, Ramona e Jorge si concentrano sulla pulizia di Arman, assicurandosi che nulla possa essere ricondotto a loro.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261216162900 +0000" stop="20261216172800 +0000" channel="Mediaset20.custom">
+    <title lang="it">Dr. House Medical Division</title>
+    <sub-title lang="it">Bambini Precoci</sub-title>
+    <desc lang="it">House si trova alle prese con una diagnosi complicata per inquadrare la malattia di Lucy, una bambina di sei anni ricoverata per una pericardite. Dopo l'intervento, la piccola continua a peggiorare e nessuno dei test a cui viene sottoposta da' risposte risolutive..</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261216172800 +0000" stop="20261216182100 +0000" channel="Mediaset20.custom">
+    <title lang="it">Dr. House Medical Division</title>
+    <sub-title lang="it">Una Lezione Per House</sub-title>
+    <desc lang="it">Lupe, ventottenne artista della truffa, si sente male nel bel mezzo di una partita a carte: un attacco ischemico transitorio le fa perdere la capacita' decisionale e il libero arbitrio. Ricoverata in ospedale, House la affida alle cure del dottor Foreman. I sintomi della ragazza all'inizio sembrano legati all'abuso di droghe ma la prognosi ben presto peggiora..</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261216182100 +0000" stop="20261216191200 +0000" channel="Mediaset20.custom">
+    <title lang="it">Chicago Fire</title>
+    <sub-title lang="it">La Nuova Arrivata</sub-title>
+    <desc lang="it">Un brutto incendio rade al suolo degli studi discografici. Severide ritiene sia doloso e indaga insieme a Van Meter sul caso. Nel frattempo, Lizzy Novak, la collega provvisoria di Violet, si dimostra alquanto disinibita ma tosta sul lavoro.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261216191200 +0000" stop="20261216193800 +0000" channel="Mediaset20.custom">
+    <title lang="it">The Big Bang Theory</title>
+    <sub-title lang="it">La Congettura Del Grillo Parlante</sub-title>
+    <desc lang="it">Leonard e Penny cercano di rimediare ad un imbarazzante primo incontro mentre Sheldon e Howard si giocano un importante album di fumetti per determinare chi di loro conosce la razza esatta di un grillo.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261216193800 +0000" stop="20261216201000 +0000" channel="Mediaset20.custom">
+    <title lang="it">The Big Bang Theory</title>
+    <sub-title lang="it">Tecniche Di Condizionamento</sub-title>
+    <desc lang="it">Howard e Raj vanno in un night club per incontrare delle ragazze mentre Sheldon cerca di cambiare le abitudini di Penny attraverso la cioccolata.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261216201000 +0000" stop="20261216223000 +0000" channel="Mediaset20.custom">
+    <title lang="it">Rampage: Furia Animale</title>
+    <desc lang="it">Un gorilla dal pelo argentato, un lupo e un rettile si trasformano in creature mostruose a causa di un esperimento genetico sfuggito al controllo. Il dottor Davis Okoye, un noto primatologo, si unisce alle forze armate per impedire il disastro e salvare il suo amico gorilla. Basato sull'omonimo videogioco degli anni '80.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261216223000 +0000" stop="20261217012000 +0000" channel="Mediaset20.custom">
+    <title lang="it">La Guerra Di Domani</title>
+    <desc lang="it">"La specie umana sparirà dalla faccia della Terra". Dall'anno 2051 un gruppo di viaggiatori porta un terrificante messaggio: l'umanità sta perdendo una guerra contro una specie aliena mortale e in poco tempo sarà annientata. Solo Dan e altre reclute provenienti dal passato possono dare una speranza al mondo.</desc>
+    <category lang="en">Entertainment</category>
   </programme>
   <programme start="20261213223733 +0000" stop="20261214004100 +0000" channel="MovieItaly.custom">
     <title lang="it">Falchi: Falcons Special Squad</title>
