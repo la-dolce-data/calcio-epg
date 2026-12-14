@@ -75,6 +75,21 @@ DIVIDER_DESC = "This row only separates channel groups in the list. It is not a 
 FILLERS = [
     ("KissKissTV.custom", ["IT| KISS KISS TV HD", "Kiss Kiss TV (Italy)"], 1, "Music Videos",
      "Italian and international music videos.", "Music"),
+    # DAZN's goals-show and showcase channels (Dec 13, 2026): no guide source lists them, so the row read
+    # "No information" all day. Plain 6-hour blocks; the titles name no league and no team, so they can never
+    # match a game.
+    ("DAZNDirettaGolSerieA.custom", ["IT: DAZN DIRETTA GOL SERIE A 4K", "DAZN Diretta Gol Serie A (Italy)"], 6,
+     "Diretta Gol", "DAZN's live goals show. On air only while several games are played at the same time; "
+     "off air the rest of the time. No schedule is published for this channel.", "Sports"),
+    ("DAZNDirettaGolSerieB.custom", ["IT: DAZN DIRETTA GOL SERIE B 4K", "DAZN Diretta Gol Serie B (Italy)"], 6,
+     "Diretta Gol", "DAZN's live goals show. On air only while several games are played at the same time; "
+     "off air the rest of the time. No schedule is published for this channel.", "Sports"),
+    ("DAZNDirettaGolEuropaLeague.custom", ["IT: DAZN DIRETTA GOL EUROPA LEAGUE 4K",
+                                           "DAZN Diretta Gol Europa League (Italy)"], 6,
+     "Diretta Gol", "DAZN's live goals show. On air only while several games are played at the same time; "
+     "off air the rest of the time. No schedule is published for this channel.", "Sports"),
+    ("VetrinaDAZN.custom", ["IT: VETRINA DAZN", "Vetrina DAZN (Italy)"], 6,
+     "Vetrina DAZN", "DAZN's showcase channel. No schedule is published for this channel.", "Sports"),
 ]
 
 # Channels with a fixed weekly schedule (US Central clock) and a plain title between the live shows.
