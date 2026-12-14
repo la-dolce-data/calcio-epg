@@ -1,11 +1,11 @@
 {
- "built_utc": "2026-12-14T02:28:48+00:00",
+ "built_utc": "2026-12-14T05:12:54+00:00",
  "channels": 45,
- "programmes": 4313,
- "bytes": 1777453,
- "body_sha256": "ac3a17b246426317734e4a37bdc082879a30f7ffd48b1a7c4a694b38916e8ad6",
+ "programmes": 4187,
+ "bytes": 1714036,
+ "body_sha256": "cd12cdf577ddedfc4474ca478e80caef420f681a96c8257ae299d311f92b8f01",
  "espn_games": 748,
- "live_games_titled": 37,
+ "live_games_titled": 23,
  "divider_channel": "Divider.custom",
  "filler_channels": [
   "KissKissTV.custom",
@@ -42,9 +42,9 @@
  },
  "merged_channels": {
   "MovieItaly.custom": {
-   "programmes": 47,
+   "programmes": 46,
    "hole_blocks": 2,
-   "hours_ahead": 70.0,
+   "hours_ahead": 67.2,
    "from_each_source": [
     46,
     10
@@ -55,113 +55,113 @@
   {
    "guide_id": "beIN_SPORTS_1_FR.custom",
    "feed": "France",
-   "programmes": 205,
+   "programmes": 191,
    "live_games": 2,
    "last_stop": "20261221070000 +0000"
   },
   {
    "guide_id": "beIN_SPORTS_2_FR.custom",
    "feed": "France",
-   "programmes": 181,
-   "live_games": 5,
+   "programmes": 163,
+   "live_games": 3,
    "last_stop": "20261221070000 +0000"
   },
   {
    "guide_id": "beIN_SPORTS_3_FR.custom",
    "feed": "France",
-   "programmes": 165,
+   "programmes": 145,
    "live_games": 0,
    "last_stop": "20261221070000 +0000"
   },
   {
    "guide_id": "beIN_SPORTS_MAX_4_FR.custom",
    "feed": "France",
-   "programmes": 75,
-   "live_games": 5,
+   "programmes": 67,
+   "live_games": 3,
    "last_stop": "20261221080000 +0000"
   },
   {
    "guide_id": "beIN_SPORTS_MAX_5_FR.custom",
    "feed": "France",
-   "programmes": 71,
-   "live_games": 1,
+   "programmes": 62,
+   "live_games": 2,
    "last_stop": "20261221080000 +0000"
   },
   {
    "guide_id": "beIN_SPORTS_MAX_6_FR.custom",
    "feed": "France",
-   "programmes": 69,
-   "live_games": 4,
+   "programmes": 60,
+   "live_games": 2,
    "last_stop": "20261221080000 +0000"
   },
   {
    "guide_id": "beIN_SPORTS_MAX_7_FR.custom",
    "feed": "France",
-   "programmes": 66,
-   "live_games": 2,
+   "programmes": 59,
+   "live_games": 1,
    "last_stop": "20261221080000 +0000"
   },
   {
    "guide_id": "beIN_SPORTS_MAX_8_FR.custom",
    "feed": "France",
-   "programmes": 63,
-   "live_games": 2,
+   "programmes": 56,
+   "live_games": 1,
    "last_stop": "20261221080000 +0000"
   },
   {
    "guide_id": "beIN_SPORTS_MAX_9_FR.custom",
    "feed": "France",
-   "programmes": 63,
-   "live_games": 2,
+   "programmes": 56,
+   "live_games": 1,
    "last_stop": "20261221080000 +0000"
   },
   {
    "guide_id": "beIN_SPORTS_MAX_10_FR.custom",
    "feed": "France",
-   "programmes": 61,
+   "programmes": 54,
    "live_games": 1,
    "last_stop": "20261221080000 +0000"
   },
   {
    "guide_id": "Ligue1Plus_FR.custom",
    "feed": "France (Ligue 1+)",
-   "programmes": 215,
-   "live_games": 4,
-   "last_stop": "20261219231500 +0000"
+   "programmes": 227,
+   "live_games": 3,
+   "last_stop": "20261220234100 +0000"
   },
   {
    "guide_id": "Ligue1Plus_2_FR.custom",
    "feed": "France (Ligue 1+)",
    "programmes": 66,
-   "live_games": 2,
+   "live_games": 1,
    "last_stop": "20261221060000 +0000"
   },
   {
    "guide_id": "Ligue1Plus_3_FR.custom",
    "feed": "France (Ligue 1+)",
-   "programmes": 67,
-   "live_games": 2,
-   "last_stop": "20261221060000 +0000"
+   "programmes": 71,
+   "live_games": 1,
+   "last_stop": "20261221080000 +0000"
   },
   {
    "guide_id": "Ligue1Plus_4_FR.custom",
    "feed": "France (Ligue 1+)",
-   "programmes": 67,
-   "live_games": 2,
+   "programmes": 66,
+   "live_games": 1,
    "last_stop": "20261221060000 +0000"
   },
   {
    "guide_id": "Ligue1Plus_5_FR.custom",
    "feed": "France (Ligue 1+)",
-   "programmes": 66,
-   "live_games": 1,
+   "programmes": 65,
+   "live_games": 0,
    "last_stop": "20261221060000 +0000"
   },
   {
    "guide_id": "Ligue1Plus_6_FR.custom",
    "feed": "France (Ligue 1+)",
-   "programmes": 66,
-   "live_games": 1,
+   "programmes": 65,
+   "live_games": 0,
    "last_stop": "20261221060000 +0000"
   },
   {
@@ -195,7 +195,7 @@
   {
    "guide_id": "BSmartTV.fr",
    "feed": "France",
-   "programmes": 449,
+   "programmes": 417,
    "live_games": 0,
    "last_stop": "20261221060000 +0000"
   }
