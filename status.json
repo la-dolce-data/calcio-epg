@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-14T18:10:30+00:00",
+ "built_utc": "2026-12-14T19:49:06+00:00",
  "channels": 87,
  "programmes": 6588,
- "bytes": 2701414,
- "body_sha256": "6177ac26d72489d059fe74df588b5345cb64fc4951ff92193d9daf37fc0e7aa4",
+ "bytes": 2703452,
+ "body_sha256": "28143f5bed6372cb1c8db11a244fcf265eb62539d1424a6416c97c0148521296",
  "unknown_teams": [],
  "missing_known_teams": [],
  "teams_with_no_upcoming": [],
@@ -87,7 +87,7 @@
    "name": "Juventus",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 24
+   "upcoming_in_season": 23
   },
   {
    "espn_id": "112",
@@ -123,7 +123,7 @@
    "name": "Monza",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 24
+   "upcoming_in_season": 23
   },
   {
    "espn_id": "114",

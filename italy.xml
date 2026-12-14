@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261214181030 +0000">
+<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261214194906 +0000">
   <channel id="Calcio_Atalanta.custom">
     <display-name lang="it">IT| DAZN : SERIE A 8 Atalanta</display-name>
     <display-name lang="en">Atalanta (Serie A)</display-name>
@@ -368,165 +368,165 @@
     <display-name lang="en">US: Schwab Network</display-name>
   </channel>
   <programme start="20261213060000 +0000" stop="20261213120000 +0000" channel="Calcio_Atalanta.custom">
-    <title lang="en">Next game: Genoa at Atalanta, Mon 12/14 11:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Atalanta on Monday, December 14, 2026 at 11:30 AM CT (18:30 in Italy). New Balance Arena, Bergamo. Last game: Lazio 2-2 Atalanta (Dec 6).</desc>
+    <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo. Last game: Lazio 2-2 Atalanta (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213120000 +0000" stop="20261213180000 +0000" channel="Calcio_Atalanta.custom">
-    <title lang="en">Next game: Genoa at Atalanta, Mon 12/14 11:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Atalanta on Monday, December 14, 2026 at 11:30 AM CT (18:30 in Italy). New Balance Arena, Bergamo. Last game: Lazio 2-2 Atalanta (Dec 6).</desc>
+    <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo. Last game: Lazio 2-2 Atalanta (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213180000 +0000" stop="20261214000000 +0000" channel="Calcio_Atalanta.custom">
-    <title lang="en">Next game: Genoa at Atalanta, Mon 12/14 11:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Atalanta on Monday, December 14, 2026 at 11:30 AM CT (18:30 in Italy). New Balance Arena, Bergamo. Last game: Lazio 2-2 Atalanta (Dec 6).</desc>
+    <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo. Last game: Lazio 2-2 Atalanta (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214000000 +0000" stop="20261214060000 +0000" channel="Calcio_Atalanta.custom">
-    <title lang="en">Next game: Genoa at Atalanta, Mon 12/14 11:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Atalanta on Monday, December 14, 2026 at 11:30 AM CT (18:30 in Italy). New Balance Arena, Bergamo. Last game: Lazio 2-2 Atalanta (Dec 6).</desc>
+    <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo. Last game: Lazio 2-2 Atalanta (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214060000 +0000" stop="20261214120000 +0000" channel="Calcio_Atalanta.custom">
-    <title lang="en">Next game: Genoa at Atalanta, Mon 12/14 11:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Atalanta on Monday, December 14, 2026 at 11:30 AM CT (18:30 in Italy). New Balance Arena, Bergamo. Last game: Lazio 2-2 Atalanta (Dec 6).</desc>
+    <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo. Last game: Lazio 2-2 Atalanta (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214120000 +0000" stop="20261214173000 +0000" channel="Calcio_Atalanta.custom">
-    <title lang="en">Next game: Genoa at Atalanta, Mon 12/14 11:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Atalanta on Monday, December 14, 2026 at 11:30 AM CT (18:30 in Italy). New Balance Arena, Bergamo. Last game: Lazio 2-2 Atalanta (Dec 6).</desc>
+    <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo. Last game: Lazio 2-2 Atalanta (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214173000 +0000" stop="20261214193000 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Genoa at Atalanta</title>
     <sub-title lang="en">Serie A, live on DAZN</sub-title>
-    <desc lang="en">Serie A. Genoa at Atalanta. New Balance Arena, Bergamo. Kickoff 11:30 AM CT (18:30 in Italy).</desc>
+    <desc lang="en">Serie A. Genoa at Atalanta. New Balance Arena, Bergamo. Kickoff 11:30 AM CT (18:30 in Italy). Final: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261214193000 +0000" stop="20261214233000 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214233000 +0000" stop="20261215053000 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261215053000 +0000" stop="20261215113000 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261215113000 +0000" stop="20261215173000 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261215173000 +0000" stop="20261215233000 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261215233000 +0000" stop="20261216053000 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216053000 +0000" stop="20261216113000 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216113000 +0000" stop="20261216173000 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216173000 +0000" stop="20261216233000 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216233000 +0000" stop="20261217053000 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261217053000 +0000" stop="20261217113000 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261217113000 +0000" stop="20261217173000 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261217173000 +0000" stop="20261217233000 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261217233000 +0000" stop="20261218053000 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261218053000 +0000" stop="20261218113000 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261218113000 +0000" stop="20261218173000 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261218173000 +0000" stop="20261218233000 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261218233000 +0000" stop="20261219053000 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219053000 +0000" stop="20261219113000 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219113000 +0000" stop="20261219173000 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219173000 +0000" stop="20261219233000 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219233000 +0000" stop="20261220053000 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220053000 +0000" stop="20261220113000 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220113000 +0000" stop="20261220173000 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220173000 +0000" stop="20261220194500 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220194500 +0000" stop="20261220214500 +0000" channel="Calcio_Atalanta.custom">
@@ -1899,160 +1899,160 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213060000 +0000" stop="20261213120000 +0000" channel="Calcio_Genoa.custom">
-    <title lang="en">Next game: Genoa at Atalanta, Mon 12/14 11:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Atalanta on Monday, December 14, 2026 at 11:30 AM CT (18:30 in Italy). New Balance Arena, Bergamo. Last game: Genoa 2-2 Torino (Dec 6).</desc>
+    <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Genoa 2-2 Torino (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213120000 +0000" stop="20261213180000 +0000" channel="Calcio_Genoa.custom">
-    <title lang="en">Next game: Genoa at Atalanta, Mon 12/14 11:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Atalanta on Monday, December 14, 2026 at 11:30 AM CT (18:30 in Italy). New Balance Arena, Bergamo. Last game: Genoa 2-2 Torino (Dec 6).</desc>
+    <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Genoa 2-2 Torino (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213180000 +0000" stop="20261214000000 +0000" channel="Calcio_Genoa.custom">
-    <title lang="en">Next game: Genoa at Atalanta, Mon 12/14 11:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Atalanta on Monday, December 14, 2026 at 11:30 AM CT (18:30 in Italy). New Balance Arena, Bergamo. Last game: Genoa 2-2 Torino (Dec 6).</desc>
+    <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Genoa 2-2 Torino (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214000000 +0000" stop="20261214060000 +0000" channel="Calcio_Genoa.custom">
-    <title lang="en">Next game: Genoa at Atalanta, Mon 12/14 11:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Atalanta on Monday, December 14, 2026 at 11:30 AM CT (18:30 in Italy). New Balance Arena, Bergamo. Last game: Genoa 2-2 Torino (Dec 6).</desc>
+    <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Genoa 2-2 Torino (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214060000 +0000" stop="20261214120000 +0000" channel="Calcio_Genoa.custom">
-    <title lang="en">Next game: Genoa at Atalanta, Mon 12/14 11:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Atalanta on Monday, December 14, 2026 at 11:30 AM CT (18:30 in Italy). New Balance Arena, Bergamo. Last game: Genoa 2-2 Torino (Dec 6).</desc>
+    <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Genoa 2-2 Torino (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214120000 +0000" stop="20261214173000 +0000" channel="Calcio_Genoa.custom">
-    <title lang="en">Next game: Genoa at Atalanta, Mon 12/14 11:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Atalanta on Monday, December 14, 2026 at 11:30 AM CT (18:30 in Italy). New Balance Arena, Bergamo. Last game: Genoa 2-2 Torino (Dec 6).</desc>
+    <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Genoa 2-2 Torino (Dec 6).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214173000 +0000" stop="20261214193000 +0000" channel="Calcio_Genoa.custom">
     <title lang="en">Genoa at Atalanta</title>
     <sub-title lang="en">Serie A, live on DAZN</sub-title>
-    <desc lang="en">Serie A. Genoa at Atalanta. New Balance Arena, Bergamo. Kickoff 11:30 AM CT (18:30 in Italy).</desc>
+    <desc lang="en">Serie A. Genoa at Atalanta. New Balance Arena, Bergamo. Kickoff 11:30 AM CT (18:30 in Italy). Final: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261214193000 +0000" stop="20261214233000 +0000" channel="Calcio_Genoa.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261214233000 +0000" stop="20261215053000 +0000" channel="Calcio_Genoa.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261215053000 +0000" stop="20261215113000 +0000" channel="Calcio_Genoa.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261215113000 +0000" stop="20261215173000 +0000" channel="Calcio_Genoa.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261215173000 +0000" stop="20261215233000 +0000" channel="Calcio_Genoa.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261215233000 +0000" stop="20261216053000 +0000" channel="Calcio_Genoa.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216053000 +0000" stop="20261216113000 +0000" channel="Calcio_Genoa.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216113000 +0000" stop="20261216173000 +0000" channel="Calcio_Genoa.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216173000 +0000" stop="20261216233000 +0000" channel="Calcio_Genoa.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216233000 +0000" stop="20261217053000 +0000" channel="Calcio_Genoa.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261217053000 +0000" stop="20261217113000 +0000" channel="Calcio_Genoa.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261217113000 +0000" stop="20261217173000 +0000" channel="Calcio_Genoa.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261217173000 +0000" stop="20261217233000 +0000" channel="Calcio_Genoa.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261217233000 +0000" stop="20261218053000 +0000" channel="Calcio_Genoa.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261218053000 +0000" stop="20261218113000 +0000" channel="Calcio_Genoa.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261218113000 +0000" stop="20261218173000 +0000" channel="Calcio_Genoa.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261218173000 +0000" stop="20261218233000 +0000" channel="Calcio_Genoa.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261218233000 +0000" stop="20261219053000 +0000" channel="Calcio_Genoa.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219053000 +0000" stop="20261219113000 +0000" channel="Calcio_Genoa.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219113000 +0000" stop="20261219173000 +0000" channel="Calcio_Genoa.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219173000 +0000" stop="20261219233000 +0000" channel="Calcio_Genoa.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219233000 +0000" stop="20261220053000 +0000" channel="Calcio_Genoa.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220053000 +0000" stop="20261220113000 +0000" channel="Calcio_Genoa.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220113000 +0000" stop="20261220170000 +0000" channel="Calcio_Genoa.custom">
     <title lang="en">Next game: Udinese at Genoa, Sun 12/20 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova.</desc>
+    <desc lang="en">Next Serie A game: Udinese at Genoa on Sunday, December 20, 2026 at 11:00 AM CT (18:00 in Italy). Stadio Luigi Ferraris, Genova. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220170000 +0000" stop="20261220190000 +0000" channel="Calcio_Genoa.custom">
