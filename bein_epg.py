@@ -156,7 +156,10 @@ COPIES = [
       ("Sky.Sport.Uno.it", "SkySportUno.custom", ["Sky Sport Uno (Italy)", "IT: SKY SPORT UNO FHD"], "Sports", "it"),
       ("Sky.Sport.Max.it", "SkySportMax.custom", ["Sky Sport Max (Italy)", "IT: SKY SPORT MAX FHD"], "Sports", "it"),
       ("Sky.Sport.Arena.it", "SkySportArena.custom", ["Sky Sport Arena (Italy)", "IT: SKY SPORT ARENA FHD"], "Sports",
-       "it")]),
+       "it"),
+      # 20 Mediaset added Dec 14, 2026: the premium listing has an evening hole (8:15 to 9:19 PM US Central);
+      # this source lists the same programmes gap-free about 3 days ahead.
+      ("20.it", "Mediaset20.custom", ["20 Mediaset (Italy)", "IT| 20 MEDIASET HD"], "Entertainment", "it")]),
 ]
 
 # Channels built from more than one public guide, in order of trust. The first source that lists a time wins; a
@@ -244,7 +247,12 @@ L1P_IDLE_DESC = "Event channel. A match is listed here when one is scheduled on 
 # The guide id is xmltvfr's own id, so guide ids already set in TVLok keep working. Added Dec 4, 2026.
 EXTRA = [
     ("BSmartTV.fr", "BSmartTV.fr", ["B Smart (France)", "B SMART"], "News"),
+    # franceinfo added Dec 14, 2026: a playlist's premium listing had a 6-hour afternoon hole (US Central) that
+    # this source fills, same programmes minute for minute elsewhere. A custom id, so the playlist takes it whole.
+    ("FranceInfo.fr", "FranceInfo.custom", ["franceinfo (France)", "FR: France Info FHD"], "News"),
 ]
+# Plain blocks for times an EXTRA channel's source leaves empty (a 24-hour news channel is never off air).
+EXTRA_HOLES = {"FranceInfo.custom": ("franceinfo", "Rolling news from franceinfo.")}
 CATEGORY = {gid: cat for _, gid, _, cat in EXTRA}
 CATEGORY.update({f[0]: f[5] for f in FILLERS})
 CATEGORY.update({w[0]: w[2] for w in WEEKLY})
@@ -706,6 +714,8 @@ def main():
         if not built:
             print(f"note: no programmes for {src}; left out", file=sys.stderr)
             continue
+        if gid in EXTRA_HOLES:
+            built = fill_gaps(built, built[0][0], built[-1][1], *EXTRA_HOLES[gid], "fr")
         chans.append((gid, names, None))
         allprogs += [(gid,) + p for p in built]
         rows.append({"guide_id": gid, "feed": "France", "programmes": len(built), "live_games": 0,
