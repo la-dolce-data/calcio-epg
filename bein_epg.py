@@ -90,6 +90,16 @@ FILLERS = [
      "off air the rest of the time. No schedule is published for this channel.", "Sports"),
     ("VetrinaDAZN.custom", ["IT: VETRINA DAZN", "Vetrina DAZN (Italy)"], 6,
      "Vetrina DAZN", "DAZN's showcase channel. No schedule is published for this channel.", "Sports"),
+    # 24/7 single-title channels whose own guide lists one title and then nothing (Dec 13, 2026): one block a day
+    # named for the channel, like the "all day on this channel" rows the other 24/7 channels already show.
+    ("AllDay_JackieChan.custom", ["Jackie Chan", "Jackie Chan 24/7"], 24,
+     "Jackie Chan", "Jackie Chan films all day on this channel.", "Movie"),
+    ("AllDay_Sherlock2010.custom", ["Sherlock (2010)", "Sherlock 24/7"], 24,
+     "Sherlock", "Sherlock all day on this channel.", "Entertainment"),
+    ("AllDay_ChristmasVacation.custom", ["Christmas Vacation", "Christmas Vacation 24/7"], 24,
+     "Christmas Vacation", "Christmas Vacation all day on this channel.", "Movie"),
+    ("AllDay_Elf.custom", ["Elf", "Elf 24/7"], 24,
+     "Elf", "Elf all day on this channel.", "Movie"),
 ]
 
 # Channels with a fixed weekly schedule (US Central clock) and a plain title between the live shows.
