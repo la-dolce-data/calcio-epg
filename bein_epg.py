@@ -184,6 +184,13 @@ WEB = [
      "https://www.mymovies.it/tv/la7cinema/{day}", ["ieri/", "", "domani/", "dopodomani/"]),
 ]
 
+# Backup guide for a WEB channel: fills only the times the listings pages leave empty. Added Dec 14, 2026: MYmovies'
+# La7 Cinema "domani" page came back with no schedule (Dec 13 and 14), leaving a 25-hour hole; epgshare01 IT1 lists
+# La7 Cinema gap-free about 3 days ahead with the same films.
+WEB_BACKUP = {
+    "La7Cinema.custom": ("https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz", "LA7.CINEMA.it"),
+}
+
 # Schwab Network added Dec 12, 2026: no guide source lists it (epgshare01's Schwab.Network.distro has no programmes;
 # TVLok's TDAmeritrade.us listing did not match what was on air). Today's lineup comes from the network's own schedule
 # (schwabnetwork.com/api/schedule, which answers for the current Central day only, with show names from /api/show).
@@ -798,6 +805,20 @@ def main():
         chans.append((gid, names, None))
         progs = [p for p in web_channel(gid, url, days, now) if p[2] > keep_from and p[1] < keep_to]
         web_counts[gid] = len(progs)
+        if gid in WEB_BACKUP:
+            burl, bsrc = WEB_BACKUP[gid]
+            try:
+                if burl not in src_cache:
+                    src_cache[burl] = get(burl, timeout=120)
+                got = parse_xmltv(src_cache[burl], {bsrc})[0].get(bsrc, [])
+            except Exception as e:
+                print(f"note: {burl} unreadable ({e}); no backup for {gid}", file=sys.stderr)
+                got = []
+            if got:
+                mine = [(p[1], p[2], p[3], None, None) for p in progs]
+                built = copy_channel(merge_sources([mine, got]), names[0], keep_from, keep_to, "it")
+                web_counts[gid + " (with backup)"] = len(built)
+                progs = [(gid,) + p for p in built]
         if not progs:
             d = day0 - timedelta(days=a.days_back)
             while d < keep_to:
