@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-14T11:23:24+00:00",
+ "built_utc": "2026-12-14T18:08:22+00:00",
  "channels": 85,
- "programmes": 6299,
- "bytes": 2600854,
- "body_sha256": "67dab01e9124e546e5b5e85ca5a5dae89f476406c56ca4531778b60976672003",
+ "programmes": 6316,
+ "bytes": 2607536,
+ "body_sha256": "0162c6a3a011c6606715b5618092701ea105c88929fedfceafb9d4fe5ccb5f73",
  "unknown_teams": [],
  "missing_known_teams": [],
  "teams_with_no_upcoming": [],
@@ -15,7 +15,7 @@
    "name": "Atalanta",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 24
+   "upcoming_in_season": 23
   },
   {
    "espn_id": "107",
@@ -69,7 +69,7 @@
    "name": "Genoa",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 24
+   "upcoming_in_season": 23
   },
   {
    "espn_id": "110",
@@ -373,6 +373,6 @@
   "file": "bein.xml",
   "from_this_run": true,
   "channels": 45,
-  "programmes": 4272
+  "programmes": 4289
  }
 }
