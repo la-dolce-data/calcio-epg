@@ -159,7 +159,13 @@ COPIES = [
        "it"),
       # 20 Mediaset added Dec 14, 2026: the premium listing has an evening hole (8:15 to 9:19 PM US Central);
       # this source lists the same programmes gap-free about 3 days ahead.
-      ("20.it", "Mediaset20.custom", ["20 Mediaset (Italy)", "IT| 20 MEDIASET HD"], "Entertainment", "it")]),
+      ("20.it", "Mediaset20.custom", ["20 Mediaset (Italy)", "IT| 20 MEDIASET HD"], "Entertainment", "it"),
+      # Rai 1, Rai 4, Tgcom24 and TV8 added Dec 15, 2026: the premium listing has overnight and morning holes (35 min
+      # to 2 h 40 min, US Central). Rai 1 uses this source's Sky listing: its Rai1.it leaves out the 1:30 and 8 PM news.
+      ("Rai.1.HD..101.it", "Rai1.custom", ["Rai 1 (Italy)", "IT| RAI 1 HD"], "Entertainment", "it"),
+      ("Rai4.it", "Rai4.custom", ["Rai 4 (Italy)", "IT| RAI 4 HD"], "Entertainment", "it"),
+      ("TGCom.it", "Tgcom24.custom", ["Tgcom24 (Italy)", "IT| TGCOM24 HD"], "News", "it"),
+      ("TV8.HD.it", "TV8Italy.custom", ["TV8 (Italy)", "IT| TV8 HD"], "Entertainment", "it")]),
 ]
 
 # Channels built from more than one public guide, in order of trust. The first source that lists a time wins; a
