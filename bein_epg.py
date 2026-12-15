@@ -127,7 +127,7 @@ WEEKLY = [
 
 # Channels copied as they are from a public guide whose own channel id collides (case-insensitively) with a
 # thinner listing in a playlist's top guide source, so the playlist would take the thin one.
-# (source url, [(source channel id, guide id, names, category, language)]). Nove added Dec 7, 2026: Mega's
+# (source url, [(source channel id, guide id, names, category, language)]). Nove added Dec 7, 2026: one
 # premium guide lists nove.it with a 2 h 20 min hole at midday, and TVLok matched Nove.it to it. A custom id
 # (Nove.custom) is in no premium guide, so the playlist takes it from this file whole.
 COPIES = [
@@ -859,7 +859,7 @@ def main():
 
     if not allprogs:
         raise SystemExit("no programmes; not writing")
-    data = render(chans, allprogs, now, "xmltvfr.fr (beIN SPORTS France, Ligue 1+), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove, Rai Premium, Rai Storia, Rai 2, Rai 5, Rai Movie, Sky TG24, Class CNBC), Plex via epgshare01 and i.mjh.nz (Movieitaly Channel), Salem News Channel program guide, Schwab Network schedule")
+    data = render(chans, allprogs, now, "xmltvfr.fr (beIN SPORTS France, Ligue 1+, Arte, franceinfo), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove, Rai Premium, Rai Storia, Rai 2, Rai 5, Rai Movie, Sky TG24, Class CNBC, Rai News 24, Sky Sport Golf), Plex via epgshare01 and i.mjh.nz (Movieitaly Channel), Salem News Channel program guide, Schwab Network schedule")
     tmp = a.out + ".tmp"
     with open(tmp, "wb") as f:
         f.write(data)
