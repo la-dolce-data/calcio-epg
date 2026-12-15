@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261215072519 +0000">
+<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261215082613 +0000">
   <channel id="Calcio_Atalanta.custom">
     <display-name lang="it">IT| DAZN : SERIE A 8 Atalanta</display-name>
     <display-name lang="en">Atalanta (Serie A)</display-name>
@@ -14556,9 +14556,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261218165300 +0000" stop="20261218190000 +0000" channel="beIN_SPORTS_MAX_8_FR.custom">
-    <title lang="fr">Football : Coupe de France | Reims / Rouen</title>
-    <desc lang="fr">Courses cyclistes, Kreizh Breizh Elites, Courses au large, événements traditionnels, festivals, langue bretonne : pour tout savoir sur les événements culturels bretons.</desc>
+    <title lang="en">Rouen at Stade de Reims</title>
+    <sub-title lang="en">Coupe de France, live on beIN SPORTS MAX 8</sub-title>
+    <desc lang="en">Stade de Reims vs Rouen. Kickoff Fri Dec 18, 11:00 AM CT. At Stade Auguste Delaune. Listed as: Football : Coupe de France | Reims / Rouen. Courses cyclistes, Kreizh Breizh Elites, Courses au large, événements traditionnels, festivals, langue bretonne : pour tout savoir sur les événements culturels bretons.</desc>
     <category lang="en">Sports</category>
+    <category lang="en">Soccer</category>
   </programme>
   <programme start="20261218190000 +0000" stop="20261218193800 +0000" channel="beIN_SPORTS_MAX_8_FR.custom">
     <title lang="fr">beIN SPORTS, le plus grand des spectacles</title>
