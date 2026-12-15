@@ -165,7 +165,12 @@ COPIES = [
       ("Rai.1.HD..101.it", "Rai1.custom", ["Rai 1 (Italy)", "IT| RAI 1 HD"], "Entertainment", "it"),
       ("Rai4.it", "Rai4.custom", ["Rai 4 (Italy)", "IT| RAI 4 HD"], "Entertainment", "it"),
       ("TGCom.it", "Tgcom24.custom", ["Tgcom24 (Italy)", "IT| TGCOM24 HD"], "News", "it"),
-      ("TV8.HD.it", "TV8Italy.custom", ["TV8 (Italy)", "IT| TV8 HD"], "Entertainment", "it")]),
+      ("TV8.HD.it", "TV8Italy.custom", ["TV8 (Italy)", "IT| TV8 HD"], "Entertainment", "it"),
+      # Rai News 24 and Sky Sport Golf added Dec 15, 2026: the premium listings have early-morning holes (Rai News 24)
+      # and 30-minute holes every day (Sky Sport Golf); this source lists both gap-free about 2 days ahead.
+      ("Rai.News.24..508.it", "RaiNews24.custom", ["Rai News 24 (Italy)", "IT| RAI NEWS 24 HD"], "News", "it"),
+      ("Sky.Sport.Golf.it", "SkySportGolf.custom", ["Sky Sport Golf (Italy)", "IT: SKY SPORT GOLF FHD"], "Sports",
+       "it")]),
 ]
 
 # Channels built from more than one public guide, in order of trust. The first source that lists a time wins; a
@@ -256,9 +261,13 @@ EXTRA = [
     # franceinfo added Dec 14, 2026: a playlist's premium listing had a 6-hour afternoon hole (US Central) that
     # this source fills, same programmes minute for minute elsewhere. A custom id, so the playlist takes it whole.
     ("FranceInfo.fr", "FranceInfo.custom", ["franceinfo (France)", "FR: France Info FHD"], "News"),
+    # Arte added Dec 15, 2026: the premium listing (and epgshare01 FR1, the same data) has evening holes a few times a
+    # week; this source names the programme in them and otherwise lists the same schedule minute for minute.
+    ("Arte.fr", "Arte.custom", ["Arte (France)", "FR: Arte FHD"], "Entertainment"),
 ]
 # Plain blocks for times an EXTRA channel's source leaves empty (a 24-hour news channel is never off air).
-EXTRA_HOLES = {"FranceInfo.custom": ("franceinfo", "Rolling news from franceinfo.")}
+EXTRA_HOLES = {"FranceInfo.custom": ("franceinfo", "Rolling news from franceinfo."),
+               "Arte.custom": ("Arte", "Le titre de ce programme n'a pas encore été publié.")}
 CATEGORY = {gid: cat for _, gid, _, cat in EXTRA}
 CATEGORY.update({f[0]: f[5] for f in FILLERS})
 CATEGORY.update({w[0]: w[2] for w in WEEKLY})
