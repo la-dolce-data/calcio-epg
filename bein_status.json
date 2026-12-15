@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-15T08:26:25+00:00",
- "channels": 51,
- "programmes": 5086,
- "bytes": 2050152,
- "body_sha256": "658ab76a83f1aea3d9961b855880e52689211fdec50e94e55a49d1a38c6cf931",
+ "built_utc": "2026-12-15T18:14:02+00:00",
+ "channels": 54,
+ "programmes": 5666,
+ "bytes": 2256996,
+ "body_sha256": "6733cad5e485ecfe580c7d6f8ff9b0a79d11e0919c8ec2aa544a177bcb27c4fa",
  "espn_games": 584,
  "live_games_titled": 24,
  "divider_channel": "Divider.custom",
@@ -44,13 +44,15 @@
   "Rai1.custom": 126,
   "Rai4.custom": 97,
   "Tgcom24.custom": 183,
-  "TV8Italy.custom": 105
+  "TV8Italy.custom": 105,
+  "RaiNews24.custom": 278,
+  "SkySportGolf.custom": 44
  },
  "merged_channels": {
   "MovieItaly.custom": {
    "programmes": 48,
    "hole_blocks": 1,
-   "hours_ahead": 88.4,
+   "hours_ahead": 78.6,
    "from_each_source": [
     47,
     10
@@ -211,6 +213,13 @@
    "programmes": 170,
    "live_games": 0,
    "last_stop": "20261223064000 +0000"
+  },
+  {
+   "guide_id": "Arte.custom",
+   "feed": "France",
+   "programmes": 258,
+   "live_games": 0,
+   "last_stop": "20261223065000 +0000"
   }
  ]
 }
