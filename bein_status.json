@@ -1,10 +1,10 @@
 {
- "built_utc": "2026-12-15T18:14:02+00:00",
+ "built_utc": "2026-12-16T01:34:48+00:00",
  "channels": 54,
- "programmes": 5666,
- "bytes": 2256996,
- "body_sha256": "6733cad5e485ecfe580c7d6f8ff9b0a79d11e0919c8ec2aa544a177bcb27c4fa",
- "espn_games": 584,
+ "programmes": 5715,
+ "bytes": 2306752,
+ "body_sha256": "1ec8e1cf3068b1dfc2dae699f26eeae94c3e98964604b7d218b744f8f224014b",
+ "espn_games": 585,
  "live_games_titled": 24,
  "divider_channel": "Divider.custom",
  "filler_channels": [
@@ -23,36 +23,36 @@
   "today_from_schedule": true
  },
  "web_channels": {
-  "La7Cinema.custom": 46,
-  "La7Cinema.custom (with backup)": 63
+  "La7Cinema.custom": 41,
+  "La7Cinema.custom (with backup)": 56
  },
  "copied_channels": {
-  "Nove.custom": 95,
-  "RaiPremium.custom": 81,
-  "RaiStoria.custom": 146,
-  "Sky.TG24.it": 250,
-  "Class.CNBC.it": 79,
-  "Rai2.custom": 131,
-  "Rai5.custom": 103,
-  "RaiMovie.custom": 50,
+  "Nove.custom": 98,
+  "RaiPremium.custom": 84,
+  "RaiStoria.custom": 160,
+  "Sky.TG24.it": 253,
+  "Class.CNBC.it": 80,
+  "Rai2.custom": 145,
+  "Rai5.custom": 113,
+  "RaiMovie.custom": 53,
   "SkyCinemaComedy.custom": 64,
-  "SkyCinemaCollection.custom": 64,
-  "SkySportUno.custom": 87,
-  "SkySportMax.custom": 82,
-  "SkySportArena.custom": 89,
-  "Mediaset20.custom": 110,
-  "Rai1.custom": 126,
-  "Rai4.custom": 97,
-  "Tgcom24.custom": 183,
-  "TV8Italy.custom": 105,
-  "RaiNews24.custom": 278,
-  "SkySportGolf.custom": 44
+  "SkyCinemaCollection.custom": 60,
+  "SkySportUno.custom": 88,
+  "SkySportMax.custom": 86,
+  "SkySportArena.custom": 83,
+  "Mediaset20.custom": 108,
+  "Rai1.custom": 124,
+  "Rai4.custom": 105,
+  "Tgcom24.custom": 178,
+  "TV8Italy.custom": 107,
+  "RaiNews24.custom": 284,
+  "SkySportGolf.custom": 47
  },
  "merged_channels": {
   "MovieItaly.custom": {
    "programmes": 48,
    "hole_blocks": 1,
-   "hours_ahead": 78.6,
+   "hours_ahead": 71.3,
    "from_each_source": [
     47,
     10
