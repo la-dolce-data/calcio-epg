@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261217100737 +0000">
+<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261217190432 +0000">
   <channel id="Calcio_Atalanta.custom">
     <display-name lang="it">IT| DAZN : SERIE A 8 Atalanta</display-name>
     <display-name lang="en">Atalanta (Serie A)</display-name>
@@ -295,6 +295,18 @@
     <display-name lang="en">IT: VETRINA DAZN</display-name>
     <display-name lang="en">Vetrina DAZN (Italy)</display-name>
   </channel>
+  <channel id="Rete7.custom">
+    <display-name lang="en">IT: RETE 7</display-name>
+    <display-name lang="en">Rete 7 (Italy)</display-name>
+  </channel>
+  <channel id="Byoblu.custom">
+    <display-name lang="en">IT - BYOBLU</display-name>
+    <display-name lang="en">Byoblu (Italy)</display-name>
+  </channel>
+  <channel id="Videolina.custom">
+    <display-name lang="en">IT| VIDEOLINA HD</display-name>
+    <display-name lang="en">Videolina (Italy)</display-name>
+  </channel>
   <channel id="AlexJonesNetwork.custom">
     <display-name lang="en">The Alex Jones Network</display-name>
     <display-name lang="en">Alex Jones Network</display-name>
@@ -394,6 +406,18 @@
   <channel id="SchwabNetwork.custom">
     <display-name lang="en">Schwab Network</display-name>
     <display-name lang="en">US: Schwab Network</display-name>
+  </channel>
+  <channel id="SkyCinemaStories.custom">
+    <display-name lang="en">IT: Sky Cinema Stories</display-name>
+    <display-name lang="en">Sky Cinema Stories (Italy)</display-name>
+  </channel>
+  <channel id="RDSSocialTV.custom">
+    <display-name lang="en">IT| RDS SOCIAL TV HD</display-name>
+    <display-name lang="en">RDS Social TV (Italy)</display-name>
+  </channel>
+  <channel id="TVAVicenza.custom">
+    <display-name lang="en">IT: TVA (VICENZA) HD</display-name>
+    <display-name lang="en">TVA Vicenza (Italy)</display-name>
   </channel>
   <programme start="20261216060000 +0000" stop="20261216120000 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
@@ -25958,6 +25982,546 @@ Le jeune et audacieux Joseph Rouletabille (Denis Podalydès), reporter au journa
     <desc lang="en">DAZN's showcase channel. No schedule is published for this channel.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261216060000 +0000" stop="20261216120000 +0000" channel="Rete7.custom">
+    <title lang="en">Rete 7</title>
+    <desc lang="en">Italian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261216120000 +0000" stop="20261216180000 +0000" channel="Rete7.custom">
+    <title lang="en">Rete 7</title>
+    <desc lang="en">Italian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261216180000 +0000" stop="20261217000000 +0000" channel="Rete7.custom">
+    <title lang="en">Rete 7</title>
+    <desc lang="en">Italian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261217000000 +0000" stop="20261217060000 +0000" channel="Rete7.custom">
+    <title lang="en">Rete 7</title>
+    <desc lang="en">Italian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261217060000 +0000" stop="20261217120000 +0000" channel="Rete7.custom">
+    <title lang="en">Rete 7</title>
+    <desc lang="en">Italian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261217120000 +0000" stop="20261217180000 +0000" channel="Rete7.custom">
+    <title lang="en">Rete 7</title>
+    <desc lang="en">Italian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261217180000 +0000" stop="20261218000000 +0000" channel="Rete7.custom">
+    <title lang="en">Rete 7</title>
+    <desc lang="en">Italian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261218000000 +0000" stop="20261218060000 +0000" channel="Rete7.custom">
+    <title lang="en">Rete 7</title>
+    <desc lang="en">Italian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261218060000 +0000" stop="20261218120000 +0000" channel="Rete7.custom">
+    <title lang="en">Rete 7</title>
+    <desc lang="en">Italian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261218120000 +0000" stop="20261218180000 +0000" channel="Rete7.custom">
+    <title lang="en">Rete 7</title>
+    <desc lang="en">Italian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261218180000 +0000" stop="20261219000000 +0000" channel="Rete7.custom">
+    <title lang="en">Rete 7</title>
+    <desc lang="en">Italian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261219000000 +0000" stop="20261219060000 +0000" channel="Rete7.custom">
+    <title lang="en">Rete 7</title>
+    <desc lang="en">Italian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261219060000 +0000" stop="20261219120000 +0000" channel="Rete7.custom">
+    <title lang="en">Rete 7</title>
+    <desc lang="en">Italian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261219120000 +0000" stop="20261219180000 +0000" channel="Rete7.custom">
+    <title lang="en">Rete 7</title>
+    <desc lang="en">Italian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261219180000 +0000" stop="20261220000000 +0000" channel="Rete7.custom">
+    <title lang="en">Rete 7</title>
+    <desc lang="en">Italian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261220000000 +0000" stop="20261220060000 +0000" channel="Rete7.custom">
+    <title lang="en">Rete 7</title>
+    <desc lang="en">Italian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261220060000 +0000" stop="20261220120000 +0000" channel="Rete7.custom">
+    <title lang="en">Rete 7</title>
+    <desc lang="en">Italian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261220120000 +0000" stop="20261220180000 +0000" channel="Rete7.custom">
+    <title lang="en">Rete 7</title>
+    <desc lang="en">Italian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261220180000 +0000" stop="20261221000000 +0000" channel="Rete7.custom">
+    <title lang="en">Rete 7</title>
+    <desc lang="en">Italian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261221000000 +0000" stop="20261221060000 +0000" channel="Rete7.custom">
+    <title lang="en">Rete 7</title>
+    <desc lang="en">Italian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261221060000 +0000" stop="20261221120000 +0000" channel="Rete7.custom">
+    <title lang="en">Rete 7</title>
+    <desc lang="en">Italian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261221120000 +0000" stop="20261221180000 +0000" channel="Rete7.custom">
+    <title lang="en">Rete 7</title>
+    <desc lang="en">Italian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261221180000 +0000" stop="20261222000000 +0000" channel="Rete7.custom">
+    <title lang="en">Rete 7</title>
+    <desc lang="en">Italian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261222000000 +0000" stop="20261222060000 +0000" channel="Rete7.custom">
+    <title lang="en">Rete 7</title>
+    <desc lang="en">Italian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261222060000 +0000" stop="20261222120000 +0000" channel="Rete7.custom">
+    <title lang="en">Rete 7</title>
+    <desc lang="en">Italian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261222120000 +0000" stop="20261222180000 +0000" channel="Rete7.custom">
+    <title lang="en">Rete 7</title>
+    <desc lang="en">Italian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261222180000 +0000" stop="20261223000000 +0000" channel="Rete7.custom">
+    <title lang="en">Rete 7</title>
+    <desc lang="en">Italian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261223000000 +0000" stop="20261223060000 +0000" channel="Rete7.custom">
+    <title lang="en">Rete 7</title>
+    <desc lang="en">Italian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261223060000 +0000" stop="20261223120000 +0000" channel="Rete7.custom">
+    <title lang="en">Rete 7</title>
+    <desc lang="en">Italian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261223120000 +0000" stop="20261223180000 +0000" channel="Rete7.custom">
+    <title lang="en">Rete 7</title>
+    <desc lang="en">Italian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261223180000 +0000" stop="20261224000000 +0000" channel="Rete7.custom">
+    <title lang="en">Rete 7</title>
+    <desc lang="en">Italian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261224000000 +0000" stop="20261224060000 +0000" channel="Rete7.custom">
+    <title lang="en">Rete 7</title>
+    <desc lang="en">Italian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261224060000 +0000" stop="20261224120000 +0000" channel="Rete7.custom">
+    <title lang="en">Rete 7</title>
+    <desc lang="en">Italian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261224120000 +0000" stop="20261224180000 +0000" channel="Rete7.custom">
+    <title lang="en">Rete 7</title>
+    <desc lang="en">Italian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261224180000 +0000" stop="20261225000000 +0000" channel="Rete7.custom">
+    <title lang="en">Rete 7</title>
+    <desc lang="en">Italian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261225000000 +0000" stop="20261225060000 +0000" channel="Rete7.custom">
+    <title lang="en">Rete 7</title>
+    <desc lang="en">Italian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261216060000 +0000" stop="20261216120000 +0000" channel="Byoblu.custom">
+    <title lang="en">Byoblu</title>
+    <desc lang="en">Italian news and talk channel. No schedule is published for this channel.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261216120000 +0000" stop="20261216180000 +0000" channel="Byoblu.custom">
+    <title lang="en">Byoblu</title>
+    <desc lang="en">Italian news and talk channel. No schedule is published for this channel.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261216180000 +0000" stop="20261217000000 +0000" channel="Byoblu.custom">
+    <title lang="en">Byoblu</title>
+    <desc lang="en">Italian news and talk channel. No schedule is published for this channel.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261217000000 +0000" stop="20261217060000 +0000" channel="Byoblu.custom">
+    <title lang="en">Byoblu</title>
+    <desc lang="en">Italian news and talk channel. No schedule is published for this channel.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261217060000 +0000" stop="20261217120000 +0000" channel="Byoblu.custom">
+    <title lang="en">Byoblu</title>
+    <desc lang="en">Italian news and talk channel. No schedule is published for this channel.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261217120000 +0000" stop="20261217180000 +0000" channel="Byoblu.custom">
+    <title lang="en">Byoblu</title>
+    <desc lang="en">Italian news and talk channel. No schedule is published for this channel.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261217180000 +0000" stop="20261218000000 +0000" channel="Byoblu.custom">
+    <title lang="en">Byoblu</title>
+    <desc lang="en">Italian news and talk channel. No schedule is published for this channel.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261218000000 +0000" stop="20261218060000 +0000" channel="Byoblu.custom">
+    <title lang="en">Byoblu</title>
+    <desc lang="en">Italian news and talk channel. No schedule is published for this channel.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261218060000 +0000" stop="20261218120000 +0000" channel="Byoblu.custom">
+    <title lang="en">Byoblu</title>
+    <desc lang="en">Italian news and talk channel. No schedule is published for this channel.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261218120000 +0000" stop="20261218180000 +0000" channel="Byoblu.custom">
+    <title lang="en">Byoblu</title>
+    <desc lang="en">Italian news and talk channel. No schedule is published for this channel.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261218180000 +0000" stop="20261219000000 +0000" channel="Byoblu.custom">
+    <title lang="en">Byoblu</title>
+    <desc lang="en">Italian news and talk channel. No schedule is published for this channel.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219000000 +0000" stop="20261219060000 +0000" channel="Byoblu.custom">
+    <title lang="en">Byoblu</title>
+    <desc lang="en">Italian news and talk channel. No schedule is published for this channel.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219060000 +0000" stop="20261219120000 +0000" channel="Byoblu.custom">
+    <title lang="en">Byoblu</title>
+    <desc lang="en">Italian news and talk channel. No schedule is published for this channel.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219120000 +0000" stop="20261219180000 +0000" channel="Byoblu.custom">
+    <title lang="en">Byoblu</title>
+    <desc lang="en">Italian news and talk channel. No schedule is published for this channel.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261219180000 +0000" stop="20261220000000 +0000" channel="Byoblu.custom">
+    <title lang="en">Byoblu</title>
+    <desc lang="en">Italian news and talk channel. No schedule is published for this channel.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261220000000 +0000" stop="20261220060000 +0000" channel="Byoblu.custom">
+    <title lang="en">Byoblu</title>
+    <desc lang="en">Italian news and talk channel. No schedule is published for this channel.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261220060000 +0000" stop="20261220120000 +0000" channel="Byoblu.custom">
+    <title lang="en">Byoblu</title>
+    <desc lang="en">Italian news and talk channel. No schedule is published for this channel.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261220120000 +0000" stop="20261220180000 +0000" channel="Byoblu.custom">
+    <title lang="en">Byoblu</title>
+    <desc lang="en">Italian news and talk channel. No schedule is published for this channel.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261220180000 +0000" stop="20261221000000 +0000" channel="Byoblu.custom">
+    <title lang="en">Byoblu</title>
+    <desc lang="en">Italian news and talk channel. No schedule is published for this channel.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261221000000 +0000" stop="20261221060000 +0000" channel="Byoblu.custom">
+    <title lang="en">Byoblu</title>
+    <desc lang="en">Italian news and talk channel. No schedule is published for this channel.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261221060000 +0000" stop="20261221120000 +0000" channel="Byoblu.custom">
+    <title lang="en">Byoblu</title>
+    <desc lang="en">Italian news and talk channel. No schedule is published for this channel.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261221120000 +0000" stop="20261221180000 +0000" channel="Byoblu.custom">
+    <title lang="en">Byoblu</title>
+    <desc lang="en">Italian news and talk channel. No schedule is published for this channel.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261221180000 +0000" stop="20261222000000 +0000" channel="Byoblu.custom">
+    <title lang="en">Byoblu</title>
+    <desc lang="en">Italian news and talk channel. No schedule is published for this channel.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261222000000 +0000" stop="20261222060000 +0000" channel="Byoblu.custom">
+    <title lang="en">Byoblu</title>
+    <desc lang="en">Italian news and talk channel. No schedule is published for this channel.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261222060000 +0000" stop="20261222120000 +0000" channel="Byoblu.custom">
+    <title lang="en">Byoblu</title>
+    <desc lang="en">Italian news and talk channel. No schedule is published for this channel.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261222120000 +0000" stop="20261222180000 +0000" channel="Byoblu.custom">
+    <title lang="en">Byoblu</title>
+    <desc lang="en">Italian news and talk channel. No schedule is published for this channel.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261222180000 +0000" stop="20261223000000 +0000" channel="Byoblu.custom">
+    <title lang="en">Byoblu</title>
+    <desc lang="en">Italian news and talk channel. No schedule is published for this channel.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261223000000 +0000" stop="20261223060000 +0000" channel="Byoblu.custom">
+    <title lang="en">Byoblu</title>
+    <desc lang="en">Italian news and talk channel. No schedule is published for this channel.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261223060000 +0000" stop="20261223120000 +0000" channel="Byoblu.custom">
+    <title lang="en">Byoblu</title>
+    <desc lang="en">Italian news and talk channel. No schedule is published for this channel.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261223120000 +0000" stop="20261223180000 +0000" channel="Byoblu.custom">
+    <title lang="en">Byoblu</title>
+    <desc lang="en">Italian news and talk channel. No schedule is published for this channel.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261223180000 +0000" stop="20261224000000 +0000" channel="Byoblu.custom">
+    <title lang="en">Byoblu</title>
+    <desc lang="en">Italian news and talk channel. No schedule is published for this channel.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261224000000 +0000" stop="20261224060000 +0000" channel="Byoblu.custom">
+    <title lang="en">Byoblu</title>
+    <desc lang="en">Italian news and talk channel. No schedule is published for this channel.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261224060000 +0000" stop="20261224120000 +0000" channel="Byoblu.custom">
+    <title lang="en">Byoblu</title>
+    <desc lang="en">Italian news and talk channel. No schedule is published for this channel.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261224120000 +0000" stop="20261224180000 +0000" channel="Byoblu.custom">
+    <title lang="en">Byoblu</title>
+    <desc lang="en">Italian news and talk channel. No schedule is published for this channel.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261224180000 +0000" stop="20261225000000 +0000" channel="Byoblu.custom">
+    <title lang="en">Byoblu</title>
+    <desc lang="en">Italian news and talk channel. No schedule is published for this channel.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261225000000 +0000" stop="20261225060000 +0000" channel="Byoblu.custom">
+    <title lang="en">Byoblu</title>
+    <desc lang="en">Italian news and talk channel. No schedule is published for this channel.</desc>
+    <category lang="en">News</category>
+  </programme>
+  <programme start="20261216060000 +0000" stop="20261216120000 +0000" channel="Videolina.custom">
+    <title lang="en">Videolina</title>
+    <desc lang="en">Sardinian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261216120000 +0000" stop="20261216180000 +0000" channel="Videolina.custom">
+    <title lang="en">Videolina</title>
+    <desc lang="en">Sardinian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261216180000 +0000" stop="20261217000000 +0000" channel="Videolina.custom">
+    <title lang="en">Videolina</title>
+    <desc lang="en">Sardinian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261217000000 +0000" stop="20261217060000 +0000" channel="Videolina.custom">
+    <title lang="en">Videolina</title>
+    <desc lang="en">Sardinian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261217060000 +0000" stop="20261217120000 +0000" channel="Videolina.custom">
+    <title lang="en">Videolina</title>
+    <desc lang="en">Sardinian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261217120000 +0000" stop="20261217180000 +0000" channel="Videolina.custom">
+    <title lang="en">Videolina</title>
+    <desc lang="en">Sardinian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261217180000 +0000" stop="20261218000000 +0000" channel="Videolina.custom">
+    <title lang="en">Videolina</title>
+    <desc lang="en">Sardinian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261218000000 +0000" stop="20261218060000 +0000" channel="Videolina.custom">
+    <title lang="en">Videolina</title>
+    <desc lang="en">Sardinian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261218060000 +0000" stop="20261218120000 +0000" channel="Videolina.custom">
+    <title lang="en">Videolina</title>
+    <desc lang="en">Sardinian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261218120000 +0000" stop="20261218180000 +0000" channel="Videolina.custom">
+    <title lang="en">Videolina</title>
+    <desc lang="en">Sardinian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261218180000 +0000" stop="20261219000000 +0000" channel="Videolina.custom">
+    <title lang="en">Videolina</title>
+    <desc lang="en">Sardinian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261219000000 +0000" stop="20261219060000 +0000" channel="Videolina.custom">
+    <title lang="en">Videolina</title>
+    <desc lang="en">Sardinian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261219060000 +0000" stop="20261219120000 +0000" channel="Videolina.custom">
+    <title lang="en">Videolina</title>
+    <desc lang="en">Sardinian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261219120000 +0000" stop="20261219180000 +0000" channel="Videolina.custom">
+    <title lang="en">Videolina</title>
+    <desc lang="en">Sardinian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261219180000 +0000" stop="20261220000000 +0000" channel="Videolina.custom">
+    <title lang="en">Videolina</title>
+    <desc lang="en">Sardinian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261220000000 +0000" stop="20261220060000 +0000" channel="Videolina.custom">
+    <title lang="en">Videolina</title>
+    <desc lang="en">Sardinian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261220060000 +0000" stop="20261220120000 +0000" channel="Videolina.custom">
+    <title lang="en">Videolina</title>
+    <desc lang="en">Sardinian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261220120000 +0000" stop="20261220180000 +0000" channel="Videolina.custom">
+    <title lang="en">Videolina</title>
+    <desc lang="en">Sardinian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261220180000 +0000" stop="20261221000000 +0000" channel="Videolina.custom">
+    <title lang="en">Videolina</title>
+    <desc lang="en">Sardinian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261221000000 +0000" stop="20261221060000 +0000" channel="Videolina.custom">
+    <title lang="en">Videolina</title>
+    <desc lang="en">Sardinian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261221060000 +0000" stop="20261221120000 +0000" channel="Videolina.custom">
+    <title lang="en">Videolina</title>
+    <desc lang="en">Sardinian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261221120000 +0000" stop="20261221180000 +0000" channel="Videolina.custom">
+    <title lang="en">Videolina</title>
+    <desc lang="en">Sardinian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261221180000 +0000" stop="20261222000000 +0000" channel="Videolina.custom">
+    <title lang="en">Videolina</title>
+    <desc lang="en">Sardinian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261222000000 +0000" stop="20261222060000 +0000" channel="Videolina.custom">
+    <title lang="en">Videolina</title>
+    <desc lang="en">Sardinian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261222060000 +0000" stop="20261222120000 +0000" channel="Videolina.custom">
+    <title lang="en">Videolina</title>
+    <desc lang="en">Sardinian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261222120000 +0000" stop="20261222180000 +0000" channel="Videolina.custom">
+    <title lang="en">Videolina</title>
+    <desc lang="en">Sardinian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261222180000 +0000" stop="20261223000000 +0000" channel="Videolina.custom">
+    <title lang="en">Videolina</title>
+    <desc lang="en">Sardinian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261223000000 +0000" stop="20261223060000 +0000" channel="Videolina.custom">
+    <title lang="en">Videolina</title>
+    <desc lang="en">Sardinian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261223060000 +0000" stop="20261223120000 +0000" channel="Videolina.custom">
+    <title lang="en">Videolina</title>
+    <desc lang="en">Sardinian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261223120000 +0000" stop="20261223180000 +0000" channel="Videolina.custom">
+    <title lang="en">Videolina</title>
+    <desc lang="en">Sardinian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261223180000 +0000" stop="20261224000000 +0000" channel="Videolina.custom">
+    <title lang="en">Videolina</title>
+    <desc lang="en">Sardinian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261224000000 +0000" stop="20261224060000 +0000" channel="Videolina.custom">
+    <title lang="en">Videolina</title>
+    <desc lang="en">Sardinian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261224060000 +0000" stop="20261224120000 +0000" channel="Videolina.custom">
+    <title lang="en">Videolina</title>
+    <desc lang="en">Sardinian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261224120000 +0000" stop="20261224180000 +0000" channel="Videolina.custom">
+    <title lang="en">Videolina</title>
+    <desc lang="en">Sardinian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261224180000 +0000" stop="20261225000000 +0000" channel="Videolina.custom">
+    <title lang="en">Videolina</title>
+    <desc lang="en">Sardinian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261225000000 +0000" stop="20261225060000 +0000" channel="Videolina.custom">
+    <title lang="en">Videolina</title>
+    <desc lang="en">Sardinian regional channel. No schedule is published for this channel.</desc>
+    <category lang="en">General</category>
+  </programme>
   <programme start="20261216060000 +0000" stop="20261216170000 +0000" channel="AlexJonesNetwork.custom">
     <title lang="en">The Alex Jones Network</title>
     <desc lang="en">Rebroadcasts and news reports between the live shows.</desc>
@@ -39028,5 +39592,2693 @@ Le jeune et audacieux Joseph Rouletabille (Denis Podalydès), reporter au journa
     <title lang="en">Next Gen Investing</title>
     <desc lang="en">Replay.</desc>
     <category lang="en">News</category>
+  </programme>
+  <programme start="20261217002500 +0000" stop="20261217021000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Ave, Cesare!</title>
+    <desc lang="it">Il genio dei fratelli Coen al servizio di una divertente commedia dal cast stellare. Anni 50, Eddie Mannix e' un fixer, ovvero colui che tiene le star lontane dagli scandali (USA 2016)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261217021000 +0000" stop="20261217035000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Living</title>
+    <desc lang="it">Nomination agli Oscar 2023 per la sceneggiatura di Kazuo Ishiguro e per Bill Nighy nel remake del film di Kurosawa. Londra, 1952: un burocrate, malato terminale, decide di riscattarsi (GBR 2022)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261217035000 +0000" stop="20261217054000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">I figli degli uomini</title>
+    <desc lang="it">Sci-Fi distopico di Alfonso Cuaron, con Clive Owen, Julianne Moore e Michael Caine. 2027: un ex attivista protegge l'unica donna rimasta incinta in un'umanita' colpita dall'infertilita' (USA/GBR 2006)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261217054000 +0000" stop="20261217080000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">War - La guerra desiderata</title>
+    <desc lang="it">War-dramedy di Gianni Zanasi con Edoardo Leo, Miriam Leone, Giuseppe Battiston. La guerra tra Italia e Spagna unisce le vite di un allevatore di vongole e della figlia di un politico (ITA/FRA 2022)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261217080000 +0000" stop="20261217100000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Giurato numero 2</title>
+    <desc lang="it">Successo in sala per Clint Eastwood che si interroga sulla morale in un film con Nicholas Hoult. Un uomo con un passato da alcolista e' convocato come giurato in un caso di omicidio (USA 2024)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261217100000 +0000" stop="20261217120000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">L'ultima regina: Firebrand</title>
+    <desc lang="it">Alicia Vikander e Jude Law alla corte dei Tudor, nella pellicola presentata a Cannes che traccia il ritratto di Catherine Parr, sesta e ultima moglie del crudele Enrico VIII (GBR 2023)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261217120000 +0000" stop="20261217141000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Maria Regina di Scozia</title>
+    <desc lang="it">Saoirse Ronan e Margot Robbie in un biopic alla corte d'Inghilterra. Maria Stuarda lascia la corona di Francia e torna in patria per rivendicare il trono su cui siede Elisabetta I (USA/GBR 2018)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261217141000 +0000" stop="20261217155500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">L'orchestra stonata</title>
+    <desc lang="it">Pellicola presentata a Cannes che celebra la musica come linguaggio universale. Divisi dalla vita, due fratelli imparano a conoscersi e a volersi bene grazie al potere della musica (FRA 2024)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261217155500 +0000" stop="20261217181500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Mickey 17</title>
+    <desc lang="it">Bong Joon-ho (Parasite) dirige Robert Pattinson in un film visionario. 2054: ogni volta che muore, il clone Mickey viene rigenerato, ma con la 17esima ristampa qualcosa va storto (USA/GBR 2025)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261217181500 +0000" stop="20261217201500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">I segreti di Wind River</title>
+    <desc lang="it">Jeremy Renner ed Elizabeth Olsen in un thriller premiato a Cannes. Un cacciatore collabora con una giovane agente dell'FBI per scoprire il killer di una ragazza nativo-americana (USA/CAN 2017)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261217201500 +0000" stop="20261217230500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">La Grande Bellezza - Versione Integrale</title>
+    <desc lang="it">La grande bellezza (ITA/FRA 2013)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261217230500 +0000" stop="20261218005000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Le Déluge: Gli ultimi giorni di Maria Antonietta</title>
+    <desc lang="it">... Maria Antonietta. - Gianluca Jodice dirige una pellicola, premiata con 4 David e 2 Nastri d'Argento, che indaga le psicologie di Luigi XVI (Guillaume Canet) e Maria Antonietta (Melanie Laurent) (IT/FR 2024)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261218005000 +0000" stop="20261218025000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Jeanne du Barry - La favorita del Re</title>
+    <desc lang="it">Johnny Depp nel film ispirato alla vita dell'ultima amante di Luigi XV. Una ragazza di umili origini usa la sua bellezza per introdursi nei salotti mondani fino alla corte di Versailles (GBR/FRA 2023)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261218025000 +0000" stop="20261218050500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Apollo 13</title>
+    <desc lang="it">2 Oscar alla pellicola di Ron Howard con Tom Hanks sulla sfortunata missione spaziale. 1970: il viaggio verso la Luna della navicella Apollo 13 viene interrotto da un'esplosione (USA 1995)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261218050500 +0000" stop="20261218074000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">The Fabelmans</title>
+    <desc lang="it">Michelle Williams e Paul Dano nel film piu' intimo e autobiografico di Steven Spielberg. Quando l'armonia della sua famiglia si incrina, Sammy si rifugia nella settima arte (USA 2022)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261218074000 +0000" stop="20261218105500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Schindler's List - La lista di Schindler</title>
+    <desc lang="it">7 Oscar al kolossal di Steven Spielberg con Liam Neeson e Ben Kingsley. La vera storia del tedesco Oskar Schindler che salvo' centinaia di ebrei dalla Shoah, impiegandoli nella sua fabbrica (USA 1993)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261218105500 +0000" stop="20261218134500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Salvate il soldato Ryan</title>
+    <desc lang="it">5 Oscar per il film di guerra firmato Steven Spielberg, con Tom Hanks e Matt Damon. Dopo lo sbarco in Normandia, un plotone va in cerca dell'unico soldato superstite di quattro fratelli (USA 1998)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261218134500 +0000" stop="20261218155500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">The Terminal</title>
+    <desc lang="it">Tom Hanks e Catherine Zeta-Jones in una commedia romantica di Steven Spielberg. Bloccato a New York per motivi politici, un turista si stabilisce in aeroporto e si innamora di una hostess (USA 2004)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261218155500 +0000" stop="20261218181500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Prova a prendermi</title>
+    <desc lang="it">Leonardo DiCaprio e Tom Hanks in un biopic diretto da Steven Spielberg. La vera storia di Frank Abagnale, geniale truffatore sulle cui tracce si mette un caparbio agente dell'FBI (USA 2002)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261218181500 +0000" stop="20261218201500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">E.T. L'extra-terrestre</title>
+    <desc lang="it">4 Oscar all'emozionante capolavoro di fantascienza di Steven Spielberg. Un bambino protegge dagli scienziati un alieno rimasto sulla Terra e lo aiuta a tornare sul suo pianeta (USA 1982)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261218201500 +0000" stop="20261218222000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Jurassic Park</title>
+    <desc lang="it">3 Oscar al cult di Steven Spielberg, dal romanzo di Michael Crichton. Uno scienziato crea un parco a tema preistorico, popolato da animali estinti generati in laboratorio (USA 1993)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261218222000 +0000" stop="20261219003500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Il mondo perduto: Jurassic Park</title>
+    <desc lang="it">Secondo capitolo diretto da Steven Spielberg, con Jeff Goldblum e Julianne Moore. Due scienziati ostacolano un criminale che vuole trasportare i feroci dinosauri nello zoo di San Diego (USA 1997)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261219003500 +0000" stop="20261219023000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">La guerra dei mondi</title>
+    <desc lang="it">Steven Spielberg dirige Tom Cruise nello spettacolare remake di un grande classico della fantascienza. Un operaio difende la famiglia da un'invasione aliena (USA 2005)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261219023000 +0000" stop="20261219040000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Duel</title>
+    <desc lang="it">L'opera prima di Steven Spielberg e' un magnifico thriller 'on the road'. Un automobilista ingaggia una sfida mortale, tra sorpassi e agguati, con il misterioso autista di un camion (USA 1971)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261219040000 +0000" stop="20261219055500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">The Post</title>
+    <desc lang="it">Steven Spielberg dirige Meryl Streep e Tom Hanks in un capolavoro sulla liberta' di stampa. 1971: il Washington Post entra in possesso di documenti del Pentagono sulla guerra in Vietnam (USA 2017)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261219055500 +0000" stop="20261219075000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Colette</title>
+    <desc lang="it">Keira Knightley nel biopic sulla scrittrice Gabrielle Sidonie Colette. Protagonista della scena artistica nella Parigi della Belle Epoque, divenne un modello di emancipazione femminile (USA/GBR 2018)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261219075000 +0000" stop="20261219100000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Resistance</title>
+    <desc lang="it">Jesse Eisenberg, Ed Harris e Clemence Poesy nel biopic su Marcel Marceau. Nella Francia occupata dai nazisti, il mimo si unisce alla Resistenza per salvare centinaia di bambini ebrei (USA/FRA 2020)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261219100000 +0000" stop="20261219121000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Emily</title>
+    <desc lang="it">Frances O'Connor esordisce alla regia con il biopic sull'autrice di 'Cime tempestose', interpretata da Emma Mackey. L'equilibrio della famiglia Bronte e' scosso dall'arrivo del nuovo Pastore (GBR 2022)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261219121000 +0000" stop="20261219141000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">La guerra dei mondi</title>
+    <desc lang="it">Steven Spielberg dirige Tom Cruise nello spettacolare remake di un grande classico della fantascienza. Un operaio difende la famiglia da un'invasione aliena (USA 2005)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261219141000 +0000" stop="20261219162000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Will Hunting - Genio ribelle</title>
+    <desc lang="it">Oscar a Robin Williams e alla sceneggiatura per il capolavoro di Gus Van Sant con Matt Damon e Ben Affleck. Un genio allo sbando incontra uno psicologo. La sua vita cambiera' per sempre (USA 1997)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261219162000 +0000" stop="20261219180500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Chi segna vince</title>
+    <desc lang="it">Commedia sportiva dell'ironico Taika Waititi con Michael Fassbender. Dopo un'umiliante sconfitta, la nazionale delle Samoa Americane ingaggia un nuovo allenatore (USA/GBR 2023)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261219180500 +0000" stop="20261219201500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">L'ora più buia</title>
+    <desc lang="it">Oscar al trucco e a Gary Oldman nei panni dell'uomo che fermo' Hitler. 1940: l'avanzata nazista induce il Primo Ministro Churchill a prendere decisioni drammatiche per il bene del paese (GBR 2017)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261219201500 +0000" stop="20261219222500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">L'arma Dell'inganno - Operazione Mincemeat</title>
+    <desc lang="it">Spy story di John Madden con Colin Firth e Matthew MacFadyen. Londra, 1943: due ufficiali del controspionaggio britannico escogitano un piano ingegnoso per depistare i nazisti (USA/GBR 2021)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261219222500 +0000" stop="20261220004500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Il texano dagli occhi di ghiaccio</title>
+    <desc lang="it">Leggendario western diretto e interpretato da Clint Eastwood. Alla fine della Guerra di Secessione, una banda di nordisti si accanisce contro un contadino sudista e la sua famiglia (USA 1976)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261220004500 +0000" stop="20261220023000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">L'attachement: La tenerezza</title>
+    <desc lang="it">Valeria Bruni Tedeschi in un emozionante film premiato con 3 Cesar. Accudendo i figli del vicino di casa, colpito da un grave lutto, Sandra scopre la forza del legame familiare (FRA/BEL 2024)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261220023000 +0000" stop="20261220041500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Chi segna vince</title>
+    <desc lang="it">Commedia sportiva dell'ironico Taika Waititi con Michael Fassbender. Dopo un'umiliante sconfitta, la nazionale delle Samoa Americane ingaggia un nuovo allenatore (USA/GBR 2023)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261220041500 +0000" stop="20261220054500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Educazione fisica</title>
+    <desc lang="it">Giovanna Mezzogiorno, Claudio Santamaria e Sergio Rubini in un film sceneggiato dai fratelli D'Innocenzo. Una preside convoca un gruppo di genitori con una notizia choc sui loro figli (ITA/POL 2022)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261220054500 +0000" stop="20261220074000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Amarga Navidad</title>
+    <desc lang="it">Il ritorno di Pedro Almodovar alla cultura spagnola in una pellicola presentata a Cannes. La vita di Elsa si intreccia a quella del regista Raul in un gioco tra realta' e finzione (ES 2026)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261220074000 +0000" stop="20261220095000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Harry Haft: Storia di un sopravvissuto</title>
+    <desc lang="it">Biopic di Barry Levinson con Ben Foster. Rinchiuso ad Auschwitz, il pugile polacco Harry Haft e' costretto a combattere con i suoi compagni di prigionia per intrattenere i nazisti (USA/CAN 2021)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261220095000 +0000" stop="20261220113000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Cento Domeniche</title>
+    <desc lang="it">Antonio Albanese dirige e interpreta con sensibilita' una storia universale che ha riguardato migliaia di piccoli risparmiatori, traditi dall'avidita' e dai crack bancari (ITA 2023)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261220113000 +0000" stop="20261220134000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">L'arma Dell'inganno - Operazione Mincemeat</title>
+    <desc lang="it">Spy story di John Madden con Colin Firth e Matthew MacFadyen. Londra, 1943: due ufficiali del controspionaggio britannico escogitano un piano ingegnoso per depistare i nazisti (USA/GBR 2021)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261220134000 +0000" stop="20261220160000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Invictus - L'invincibile</title>
+    <desc lang="it">Clint Eastwood dirige Morgan Freeman e Matt Damon in un biopic sportivo. Sudafrica, 1995. Per il presidente Mandela, la coppa del mondo di rugby e' l'occasione per unire bianchi e neri (USA 2009)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261220160000 +0000" stop="20261220183500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Romanzo criminale</title>
+    <desc lang="it">Michele Placido dirige Favino, Rossi Stuart, Accorsi, Scamarcio, Santamaria, Fresi e Germano per raccontare ascesa e caduta della Banda della Magliana nell'Italia degli anni 70 (ITA/GBR 2005)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261220183500 +0000" stop="20261220201500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Sully</title>
+    <desc lang="it">Clint Eastwood dirige un intenso biopic con Tom Hanks. Dopo aver salvato i passeggeri del suo aereo con una coraggiosa manovra, nel 2009 il capitano Sullenberger fu messo sotto accusa (USA 2016)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261220201500 +0000" stop="20261220221000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Amarga Navidad</title>
+    <desc lang="it">Il ritorno di Pedro Almodovar alla cultura spagnola in una pellicola presentata a Cannes. La vita di Elsa si intreccia a quella del regista Raul in un gioco tra realta' e finzione (ES 2026)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261220221000 +0000" stop="20261221001500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">The Untouchables - Gli intoccabili</title>
+    <desc lang="it">Oscar e Golden Globe a Sean Connery, nel capolavoro di Brian De Palma con Kevin Costner e Robert De Niro. Chicago, 1930: una squadra speciale viene incaricata di incastrare Al Capone (USA 1987)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261221001500 +0000" stop="20261221021500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Jarhead</title>
+    <desc lang="it">Jake Gyllenhaal e Jamie Foxx nel film di Sam Mendes tratto dal romanzo di un ex marine. L'addestramento e le battaglie di un gruppo di soldati dell'operazione Desert Storm (USA 2005)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261221021500 +0000" stop="20261221050500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Alexander</title>
+    <desc lang="it">Oliver Stone dirige Colin Farrell nel kolossal che racconta l'ascesa e il tragico destino di Alessandro Magno, il glorioso condottiero che conquisto' tutto il mondo conosciuto (ITA/USA 2004)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261221050500 +0000" stop="20261221071000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">1917</title>
+    <desc lang="it">3 Oscar al capolavoro bellico di Sam Mendes con George MacKay e un grande cast. Due soldati inglesi sono incaricati di portare in territorio nemico un messaggio che salverebbe molte vite (USA/CAN 2019)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261221071000 +0000" stop="20261221092000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">World Trade Center</title>
+    <desc lang="it">Oliver Stone dirige Nicolas Cage e racconta la tragedia dell'11 settembre. Durante le operazioni di salvataggio, due poliziotti rimangono intrappolati fra le macerie delle Torri Gemelle (USA 2006)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261221092000 +0000" stop="20261221114000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">J. Edgar</title>
+    <desc lang="it">Leonardo DiCaprio nel capolavoro di Clint Eastwood che racconta la vita del leggendario capo dell'FBI, John Edgar Hoover. Il ritratto di un uomo e della sua lotta contro la criminalita' (USA 2011)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261221114000 +0000" stop="20261221133000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Frankie &amp; Alice</title>
+    <desc lang="it">Halle Berry in un dramma psicologico tratto da una storia vera. Una ballerina di night club scava nel proprio passato per guarire dal disturbo dissociativo dell'identita' da cui e' affetta (CAN 2010)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261221133000 +0000" stop="20261221152500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Amarga Navidad</title>
+    <desc lang="it">Il ritorno di Pedro Almodovar alla cultura spagnola in una pellicola presentata a Cannes. La vita di Elsa si intreccia a quella del regista Raul in un gioco tra realta' e finzione (ES 2026)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261221152500 +0000" stop="20261221182500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Alexander</title>
+    <desc lang="it">Oliver Stone dirige Colin Farrell nel kolossal che racconta l'ascesa e il tragico destino di Alessandro Magno, il glorioso condottiero che conquisto' tutto il mondo conosciuto (ITA/USA 2004)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261221182500 +0000" stop="20261221201500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Il filo del ricatto: Dead Man's Wire</title>
+    <desc lang="it">Bill Skarsgard e Al Pacino nell'intenso film di Gus Van Sant ispirato a una storia vera. Per vendicarsi dei soprusi subiti, un uomo disperato prende un ostaggio in diretta TV (US 2025)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261221201500 +0000" stop="20261221223500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Fly Me to the Moon - Le due facce della Luna</title>
+    <desc lang="it">... della Luna. - Scarlett Johansson e Channing Tatum interpretano un'esperta di marketing e un direttore di lancio della NASA alle prese con una missione (USA 2024)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261221223500 +0000" stop="20261222003500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Fuga per la vittoria</title>
+    <desc lang="it">Sylvester Stallone, Michael Caine e Pele' nel cult di John Huston. I prigionieri di un lager sfidano i soldati nazisti in una partita di calcio sperando di approfittarne per evadere (USA 1981)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261222003500 +0000" stop="20261222024000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Il quinto potere</title>
+    <desc lang="it">Il fenomeno WikiLeaks nel thriller biografico con Benedict Cumberbatch. La storia della piattaforma online e del suo fondatore Julian Assange che ha fatto tremare i governi del mondo (USA/BEL 2013)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261222024000 +0000" stop="20261222050500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Quei bravi ragazzi</title>
+    <desc lang="it">Robert De Niro e Ray Liotta in un capolavoro di Martin Scorsese, miglior regia a Venezia. Lo spietato mondo della mafia newyorkese raccontato da un gangster pentito. Oscar a Joe Pesci (USA 1990)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261222050500 +0000" stop="20261222052000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Questo O Quello - Sergio Leone</title>
+    <desc lang="it">S1 Ep235 Sergio Leone - Francesco Castelnuovo e Gianni Canova  ci raccontano le pellicole di quello che viene riconosciuto in tutto il mondo come uno dei piu' importanti cineasti della storia del cinema.</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261222052000 +0000" stop="20261222074500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Casa Howard</title>
+    <desc lang="it">3 Oscar e 1 Golden Globe per un raffinato dramma con Anthony Hopkins ed Emma Thompson. Una casa di campagna e' al centro di un susseguirsi di eventi nell'Inghilterra del primo '900 (USA/GBR 1992)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261222074500 +0000" stop="20261222095500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Il caso Spotlight</title>
+    <desc lang="it">Due Oscar al dramma d'inchiesta con Mark Ruffalo, Rachel McAdams e Michael Keaton. Un team di giornalisti di Boston indaga sugli abusi sessuali perpetrati da oltre 70 sacerdoti (USA/CAN 2015)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261222095500 +0000" stop="20261222114500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Dieci minuti</title>
+    <desc lang="it">Maria Sole Tognazzi dirige Barbara Ronchi e Margherita Buy in una storia di rinascita. Per superare una crisi esistenziale, Bianca dedica dieci minuti al giorno a nuove esperienze (ITA 2024)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261222114500 +0000" stop="20261222134500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Fuga per la vittoria</title>
+    <desc lang="it">Sylvester Stallone, Michael Caine e Pele' nel cult di John Huston. I prigionieri di un lager sfidano i soldati nazisti in una partita di calcio sperando di approfittarne per evadere (USA 1981)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261222134500 +0000" stop="20261222160500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">La battaglia di Hacksaw Ridge</title>
+    <desc lang="it">2 Oscar al War movie di Mel Gibson con Andrew Garfield, da una storia vera. Seconda guerra mondiale: un soldato ottiene la medaglia al valore malgrado il rifiuto di impugnare le armi (USA 2016)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261222160500 +0000" stop="20261222181500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">The History of Sound: Sulle note di un amore</title>
+    <desc lang="it">... un amore. - Paul Mescal e Josh O'Connor nel film presentato a Cannes. USA, 1917: quando al conservatorio Lionel incontra David, nasce un'amicizia grazie all'amore condiviso per la musica folk (ITA/USA 2025)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261222181500 +0000" stop="20261222201500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Savage House</title>
+    <desc lang="it">Claire Foy e Richard E. Grant in un'audace pellicola ambientata nel Settecento inglese. Sir Chauncey e Lady Savage cercano disperatamente di ridare lustro alla loro casata (GB 2026)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261222201500 +0000" stop="20261222215500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Old Man &amp; the Gun</title>
+    <desc lang="it">Robert Redford, Casey Affleck e Sissy Spacek nella biografia del criminale 'gentiluomo' Forrest Tucker. Autore di numerose rapine ed evasioni, a 77 anni tenta la fuga da San Quintino (USA 2018)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261222215500 +0000" stop="20261222235000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Civil War</title>
+    <desc lang="it">Kirsten Dunst, Wagner Moura e Cailee Spaeny nel potente film distopico di Alex Garland. In un'America sull'orlo del collasso, un gruppo di reporter cerca di immortalare la verita' (USA/GBR 2024)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261222235000 +0000" stop="20261223022500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Giu' la testa</title>
+    <desc lang="it">Western restaurato di Sergio Leone con James Coburn e Rod Steiger. Un fuorilegge messicano si allea con un rapinatore irlandese e si trova a combattere per la Rivoluzione di Villa e Zapata (ITA 1971)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261223022500 +0000" stop="20261223052000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">The Wolf of Wall Street</title>
+    <desc lang="it">Golden Globe a Leonardo DiCaprio nel biopic di Martin Scorsese con Margot Robbie. L'incredibile ascesa di Jordan Belfort, un broker attratto dalla sete di potere e da una vita dissoluta (USA 2013)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261223052000 +0000" stop="20261223065500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Lady Bird</title>
+    <desc lang="it">Greta Gerwig dirige Saoirse Ronan in una commedia di formazione. Stufa della sua vita a Sacramento, la ribelle Christine si iscrive a un corso di teatro mentre sogna di volare a New York (USA 2017)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261223065500 +0000" stop="20261223071000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Il Signore degli Anelli</title>
+    <desc lang="it">S1 Ep253 Il Signore degli Anelli - Francesco Castelnuovo e Gianni Canova ci portano alla scoperta dell'epica trilogia di Peter Jackson, disponibile su Sky Cinema e Sky On Demand.</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261223071000 +0000" stop="20261223094000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Into the Wild - Nelle terre selvagge</title>
+    <desc lang="it">Le musiche di Eddie Vedder e la regia di Sean Penn per un film che celebra la ricerca della liberta'. Un diciottenne lascia agi e vincoli familiari per un intimo viaggio a contatto con la natura (USA 2007)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261223094000 +0000" stop="20261223113000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">La torta del presidente</title>
+    <desc lang="it">Premiato a Cannes per la migliore opera prima, il film racconta l'Iraq di Saddam Hussein attraverso gli occhi di una bambina (US/QA 2026)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261223113000 +0000" stop="20261223131000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Old Man &amp; the Gun</title>
+    <desc lang="it">Robert Redford, Casey Affleck e Sissy Spacek nella biografia del criminale 'gentiluomo' Forrest Tucker. Autore di numerose rapine ed evasioni, a 77 anni tenta la fuga da San Quintino (USA 2018)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261223131000 +0000" stop="20261223151000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Barry Seal - Una storia americana</title>
+    <desc lang="it">Tom Cruise e Domhnall Gleeson in un action tratto da una storia vera. Un pilota accusato di narcotraffico viene reclutato dalla Cia per svolgere missioni sotto copertura in Centro America (USA 2017)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261223151000 +0000" stop="20261223181500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Il giovane Hitler</title>
+    <desc lang="it">Robert Carlyle nel biopic vincitore di 2 Emmy. L'ascesa al potere del Fuhrer nella Germania colpita dalla crisi economica si intreccia con il racconto della sua vita privata (USA/CAN 2003)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261223181500 +0000" stop="20261223201500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">C'era una volta a New York</title>
+    <desc lang="it">Nella New York degli anni Venti, le sorelle polacche Ewa e Magda emigrano dalla Polonia a New York. Giunte a Ellis Island, scoprono che Magda e' malata di tubercolosi e viene messa in quarantena. Ewa si ritrova sola e indifesa (US/FR 2014)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261223201500 +0000" stop="20261223215500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Lady Bird</title>
+    <desc lang="it">Greta Gerwig dirige Saoirse Ronan in una commedia di formazione. Stufa della sua vita a Sacramento, la ribelle Christine si iscrive a un corso di teatro mentre sogna di volare a New York (USA 2017)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261223215500 +0000" stop="20261224012000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Killers of the Flower Moon</title>
+    <desc lang="it">Monumentale opera di Martin Scorsese con Leonardo DiCaprio e Robert De Niro. Una misteriosa serie di omicidi tra i nativi americani Osage obbliga il governo a intervenire (USA 2023)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261224012000 +0000" stop="20261224030000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Alla Festa Della Rivoluzione</title>
+    <desc lang="it">Valentina Romani, Nicolas Maupas, Riccardo Scamarcio e Maurizio Lombardi nel film di Arnaldo Catinari. Fiume, 1919: intrighi e vendette sullo sfondo della rivoluzione di D'Annunzio (IT 2026)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261224030000 +0000" stop="20261224051000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Rapito</title>
+    <desc lang="it">6 Nastri d'Argento al dramma storico di Marco Bellocchio con Barbara Ronchi. Bologna, 1858: il Vaticano sottrae un bambino ebreo alla famiglia per imporgli un'educazione cattolica (ITA/FRA 2023)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261224051000 +0000" stop="20261224070500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">The Lost King</title>
+    <desc lang="it">Stephen Frears dirige Sally Hawkins e Steve Coogan in un film Sky Original. Ispirata dal Riccardo III shakespeariano, una donna si mette alla ricerca delle perdute spoglie del sovrano (GBR 2022)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261224070500 +0000" stop="20261224084500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Lady Bird</title>
+    <desc lang="it">Greta Gerwig dirige Saoirse Ronan in una commedia di formazione. Stufa della sua vita a Sacramento, la ribelle Christine si iscrive a un corso di teatro mentre sogna di volare a New York (USA 2017)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261224084500 +0000" stop="20261224114500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Il Signore degli Anelli - La compagnia dell'anello</title>
+    <desc lang="it">... compagnia dell'anello. - 4 Oscar al primo capitolo della saga di Peter Jackson dal romanzo di J.R.R. Tolkien. Un giovane hobbit entra in possesso di un anello dai poteri straordinari (USA/NZL 2001)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261224114500 +0000" stop="20261224132500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Il ritratto del Duca</title>
+    <desc lang="it">Commedia biografica con Jim Broadbent, Helen Mirren e Matthew Goode. Londra: un tassista ruba un prezioso quadro dalla National Gallery e chiede al governo un riscatto inconsueto (GBR 2020)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261224132500 +0000" stop="20261224154500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Fly Me to the Moon - Le due facce della Luna</title>
+    <desc lang="it">... della Luna. - Scarlett Johansson e Channing Tatum interpretano un'esperta di marketing e un direttore di lancio della NASA alle prese con una missione (USA 2024)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261224154500 +0000" stop="20261224182000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Le Mans '66 - La grande sfida</title>
+    <desc lang="it">2 Oscar per il biopic con Christian Bale e Matt Damon. 1966: il progettista Carroll Shelby e il pilota Ken Miles vengono ingaggiati dalla Ford per battere la Ferrari alla 24 ore di Le Mans (USA/FRA 2019)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261224182000 +0000" stop="20261224201500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Amarga Navidad</title>
+    <desc lang="it">Il ritorno di Pedro Almodovar alla cultura spagnola in una pellicola presentata a Cannes. La vita di Elsa si intreccia a quella del regista Raul in un gioco tra realta' e finzione (ES 2026)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261224201500 +0000" stop="20261224220500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Pele'</title>
+    <desc lang="it">Biografia del leggendario calciatore brasiliano. Dall'infanzia nella poverta' fino al goal siglato, a 17 anni, nella finale del 1958 che regalo' ai verde-oro la prima Coppa del mondo (USA 2016)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261224220500 +0000" stop="20261224234500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Antartica: Quasi una fiaba</title>
+    <desc lang="it">Silvio Orlando, Barbara Ronchi e Valentina Belle' nel film d'esordio di Lucia Calamaro. In una base in Antartide, l'arrivo della scienziata Maria stravolge i piani del suo mentore (ITA 2025)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261224234500 +0000" stop="20261225024000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Il Signore degli Anelli - La compagnia dell'anello</title>
+    <desc lang="it">... compagnia dell'anello. - 4 Oscar al primo capitolo della saga di Peter Jackson dal romanzo di J.R.R. Tolkien. Un giovane hobbit entra in possesso di un anello dai poteri straordinari (USA/NZL 2001)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261225024000 +0000" stop="20261225025500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Il Signore degli Anelli</title>
+    <desc lang="it">S1 Ep253 Il Signore degli Anelli - Francesco Castelnuovo e Gianni Canova ci portano alla scoperta dell'epica trilogia di Peter Jackson, disponibile su Sky Cinema e Sky On Demand.</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261225025500 +0000" stop="20261225052000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Hurricane - Il grido dell'innocenza</title>
+    <desc lang="it">Un magnifico Denzel Washington, vincitore del Golden Globe e premiato a Berlino, per la travolgente biografia del pugile nero Rubin "Hurricane" Carter. All'apice della carriera, l'uomo viene accusato ingiustamente di omicidio. E' l'inizio del match piu' difficile della sua vita. Dramm. Di N. Jewison. Con D. Washington, L. Schreiber (USA 1999)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261225052000 +0000" stop="20261225070500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">The Last Rifleman - Ritorno in Normandia</title>
+    <desc lang="it">Pellicola Sky Original con Pierce Brosnan protagonista. Un veterano della Seconda guerra mondiale fugge dalla casa di cura per partecipare al 75 anniversario dello sbarco in Normandia (GBR 2023)</desc>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261216060000 +0000" stop="20261216120000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Sky Cinema Stories</title>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261216120000 +0000" stop="20261216180000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Sky Cinema Stories</title>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261216180000 +0000" stop="20261217000000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Sky Cinema Stories</title>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261216060000 +0000" stop="20261216090000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Tutti Pazzi per RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261216090000 +0000" stop="20261216110000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta Fiore &amp; Sergio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261216110000 +0000" stop="20261216130000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Leo &amp; Petra</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261216130000 +0000" stop="20261216140000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Petra &amp; Giovanni</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261216140000 +0000" stop="20261216180000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta &amp; Claudio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261216180000 +0000" stop="20261216210000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Francesca &amp; Renzo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261216210000 +0000" stop="20261217000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Party RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261217000000 +0000" stop="20261217040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Corrado Trisoglio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261217040000 +0000" stop="20261217080000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Max Del Buono</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261217080000 +0000" stop="20261217120000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Chiara &amp; Leo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261217120000 +0000" stop="20261217160000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Elisabetta &amp; Jason</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261217160000 +0000" stop="20261217200000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Francesca &amp; Renzo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261217200000 +0000" stop="20261218000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Francesca Romana &amp; Paolo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261218000000 +0000" stop="20261218040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Corrado Trisoglio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261218040000 +0000" stop="20261218060000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Beppe &amp; Melania</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261218060000 +0000" stop="20261218090000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Tutti Pazzi per RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261218090000 +0000" stop="20261218110000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Anna &amp; Sergio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261218110000 +0000" stop="20261218140000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Petra &amp; Giovanni</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261218140000 +0000" stop="20261218180000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta &amp; Claudio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261218180000 +0000" stop="20261218210000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Chiara &amp; Mauro</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261218210000 +0000" stop="20261219000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Elisabetta &amp; Jason</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219000000 +0000" stop="20261219040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Alessandro &amp; Filippo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219040000 +0000" stop="20261219060000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Beppe &amp; Melania</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219060000 +0000" stop="20261219090000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Tutti Pazzi per RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219090000 +0000" stop="20261219110000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Anna &amp; Sergio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219110000 +0000" stop="20261219140000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Petra &amp; Giovanni</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219140000 +0000" stop="20261219180000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta &amp; Claudio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219180000 +0000" stop="20261219210000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Chiara &amp; Mauro</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219210000 +0000" stop="20261220000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Elisabetta &amp; Jason</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220000000 +0000" stop="20261220040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Alessandro &amp; Filippo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220040000 +0000" stop="20261220060000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Beppe &amp; Melania</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220060000 +0000" stop="20261220090000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Tutti Pazzi per RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220090000 +0000" stop="20261220110000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Anna &amp; Sergio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220110000 +0000" stop="20261220140000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Petra &amp; Giovanni</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220140000 +0000" stop="20261220180000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta &amp; Claudio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220180000 +0000" stop="20261220210000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Chiara &amp; Mauro</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220210000 +0000" stop="20261221000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Elisabetta &amp; Jason</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221000000 +0000" stop="20261221040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Alessandro &amp; Filippo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221040000 +0000" stop="20261221060000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Beppe &amp; Melania</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221060000 +0000" stop="20261221090000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Tutti Pazzi per RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221090000 +0000" stop="20261221110000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Anna &amp; Sergio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221110000 +0000" stop="20261221140000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Petra &amp; Giovanni</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221140000 +0000" stop="20261221180000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta &amp; Claudio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221180000 +0000" stop="20261221210000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Chiara &amp; Mauro</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221210000 +0000" stop="20261222000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Elisabetta &amp; Jason</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222000000 +0000" stop="20261222040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Alessandro &amp; Filippo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222040000 +0000" stop="20261222060000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Beppe &amp; Melania</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222060000 +0000" stop="20261222090000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Tutti Pazzi per RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222090000 +0000" stop="20261222110000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Anna &amp; Sergio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222110000 +0000" stop="20261222140000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Petra &amp; Giovanni</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222140000 +0000" stop="20261222180000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta &amp; Claudio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222180000 +0000" stop="20261222210000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Mauro &amp; Roberta Fiore</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222210000 +0000" stop="20261223000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Elisabetta &amp; Paolo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223000000 +0000" stop="20261223040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Alessandro &amp; Filippo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223040000 +0000" stop="20261223060000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Max Del Buono</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223060000 +0000" stop="20261223090000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Tutti Pazzi per RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223090000 +0000" stop="20261223110000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Anna &amp; Sergio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223110000 +0000" stop="20261223130000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Petra &amp; Paolo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223130000 +0000" stop="20261223140000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Petra &amp; Giovanni</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223140000 +0000" stop="20261223180000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta &amp; Claudio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223180000 +0000" stop="20261223210000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Francesca &amp; Renzo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223210000 +0000" stop="20261224000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Party RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224000000 +0000" stop="20261224040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Corrado Trisoglio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224040000 +0000" stop="20261224080000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Max Del Buono</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224080000 +0000" stop="20261224120000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Chiara &amp; Leo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224120000 +0000" stop="20261224160000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Elisabetta &amp; Jason</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224160000 +0000" stop="20261224200000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Renzo &amp; Roberta Fiore</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224200000 +0000" stop="20261225000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Francesca Romana &amp; Paolo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261225000000 +0000" stop="20261225040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Corrado Trisoglio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261225040000 +0000" stop="20261225060000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Max Del Buono</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261216060000 +0000" stop="20261216090000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Tutti Pazzi per RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261216090000 +0000" stop="20261216110000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta Fiore &amp; Sergio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261216110000 +0000" stop="20261216130000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Leo &amp; Petra</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261216130000 +0000" stop="20261216140000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Petra &amp; Giovanni</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261216140000 +0000" stop="20261216180000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta &amp; Claudio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261216180000 +0000" stop="20261216210000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Francesca &amp; Mauro</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261216210000 +0000" stop="20261217000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Francesca Romana &amp; Paolo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261217000000 +0000" stop="20261217040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Alessandro &amp; Filippo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261217040000 +0000" stop="20261217060000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Max Del Buono</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261217060000 +0000" stop="20261217090000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Tutti Pazzi per RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261217090000 +0000" stop="20261217110000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta Fiore &amp; Sergio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261217110000 +0000" stop="20261217130000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Leo &amp; Petra</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261217130000 +0000" stop="20261217140000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Petra &amp; Giovanni</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261217140000 +0000" stop="20261217180000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta &amp; Claudio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261217180000 +0000" stop="20261217210000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Francesca &amp; Renzo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261217210000 +0000" stop="20261218000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Party RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261218000000 +0000" stop="20261218040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Corrado Trisoglio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261218040000 +0000" stop="20261218080000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Max Del Buono</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261218080000 +0000" stop="20261218120000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Chiara &amp; Leo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261218120000 +0000" stop="20261218160000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Elisabetta &amp; Jason</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261218160000 +0000" stop="20261218200000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Francesca &amp; Renzo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261218200000 +0000" stop="20261219000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Francesca Romana &amp; Paolo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219000000 +0000" stop="20261219040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Corrado Trisoglio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219040000 +0000" stop="20261219060000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Beppe &amp; Melania</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219060000 +0000" stop="20261219090000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Tutti Pazzi per RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219090000 +0000" stop="20261219110000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Anna &amp; Sergio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219110000 +0000" stop="20261219140000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Petra &amp; Giovanni</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219140000 +0000" stop="20261219180000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta &amp; Claudio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219180000 +0000" stop="20261219210000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Chiara &amp; Mauro</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219210000 +0000" stop="20261220000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Elisabetta &amp; Jason</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220000000 +0000" stop="20261220040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Alessandro &amp; Filippo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220040000 +0000" stop="20261220060000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Beppe &amp; Melania</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220060000 +0000" stop="20261220090000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Tutti Pazzi per RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220090000 +0000" stop="20261220110000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Anna &amp; Sergio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220110000 +0000" stop="20261220140000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Petra &amp; Giovanni</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220140000 +0000" stop="20261220180000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta &amp; Claudio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220180000 +0000" stop="20261220210000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Chiara &amp; Mauro</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220210000 +0000" stop="20261221000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Elisabetta &amp; Jason</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221000000 +0000" stop="20261221040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Alessandro &amp; Filippo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221040000 +0000" stop="20261221060000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Beppe &amp; Melania</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221060000 +0000" stop="20261221090000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Tutti Pazzi per RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221090000 +0000" stop="20261221110000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Anna &amp; Sergio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221110000 +0000" stop="20261221140000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Petra &amp; Giovanni</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221140000 +0000" stop="20261221180000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta &amp; Claudio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221180000 +0000" stop="20261221210000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Chiara &amp; Mauro</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221210000 +0000" stop="20261222000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Elisabetta &amp; Jason</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222000000 +0000" stop="20261222040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Alessandro &amp; Filippo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222040000 +0000" stop="20261222060000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Beppe &amp; Melania</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222060000 +0000" stop="20261222090000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Tutti Pazzi per RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222090000 +0000" stop="20261222110000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Anna &amp; Sergio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222110000 +0000" stop="20261222140000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Petra &amp; Giovanni</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222140000 +0000" stop="20261222180000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta &amp; Claudio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222180000 +0000" stop="20261222210000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Chiara &amp; Mauro</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222210000 +0000" stop="20261223000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Elisabetta &amp; Jason</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223000000 +0000" stop="20261223040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Alessandro &amp; Filippo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223040000 +0000" stop="20261223060000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Beppe &amp; Melania</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223060000 +0000" stop="20261223090000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Tutti Pazzi per RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223090000 +0000" stop="20261223110000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Anna &amp; Sergio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223110000 +0000" stop="20261223140000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Petra &amp; Giovanni</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223140000 +0000" stop="20261223180000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta &amp; Claudio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223180000 +0000" stop="20261223210000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Mauro &amp; Roberta Fiore</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223210000 +0000" stop="20261224000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Elisabetta &amp; Paolo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224000000 +0000" stop="20261224040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Alessandro &amp; Filippo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224040000 +0000" stop="20261224060000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Max Del Buono</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224060000 +0000" stop="20261224090000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Tutti Pazzi per RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224090000 +0000" stop="20261224110000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Anna &amp; Sergio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224110000 +0000" stop="20261224130000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Petra &amp; Paolo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224130000 +0000" stop="20261224140000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Petra &amp; Giovanni</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224140000 +0000" stop="20261224180000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta &amp; Claudio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224180000 +0000" stop="20261224210000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Francesca &amp; Renzo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224210000 +0000" stop="20261225000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Party RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261225000000 +0000" stop="20261225040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Corrado Trisoglio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261225040000 +0000" stop="20261225080000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Max Del Buono</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261217040000 +0000" stop="20261217060000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Beppe &amp; Melania</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261217060000 +0000" stop="20261217090000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Tutti Pazzi per RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261217090000 +0000" stop="20261217110000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta Fiore &amp; Sergio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261217110000 +0000" stop="20261217130000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Leo &amp; Petra</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261217130000 +0000" stop="20261217140000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Petra &amp; Giovanni</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261217140000 +0000" stop="20261217180000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta &amp; Claudio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261217180000 +0000" stop="20261217210000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Francesca &amp; Mauro</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261217210000 +0000" stop="20261218000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Francesca Romana &amp; Paolo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261218000000 +0000" stop="20261218040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Alessandro &amp; Filippo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261218040000 +0000" stop="20261218060000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Max Del Buono</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261218060000 +0000" stop="20261218090000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Tutti Pazzi per RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261218090000 +0000" stop="20261218110000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta Fiore &amp; Sergio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261218110000 +0000" stop="20261218130000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Leo &amp; Petra</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261218130000 +0000" stop="20261218140000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Petra &amp; Giovanni</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261218140000 +0000" stop="20261218180000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta &amp; Claudio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261218180000 +0000" stop="20261218210000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Francesca &amp; Renzo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261218210000 +0000" stop="20261219000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Party RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219000000 +0000" stop="20261219040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Corrado Trisoglio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219040000 +0000" stop="20261219080000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Max Del Buono</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219080000 +0000" stop="20261219120000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Chiara &amp; Leo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219120000 +0000" stop="20261219160000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Elisabetta &amp; Jason</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219160000 +0000" stop="20261219200000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Francesca &amp; Renzo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219200000 +0000" stop="20261220000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Francesca Romana &amp; Paolo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220000000 +0000" stop="20261220040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Corrado Trisoglio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220040000 +0000" stop="20261220060000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Beppe &amp; Melania</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220060000 +0000" stop="20261220090000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Tutti Pazzi per RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220090000 +0000" stop="20261220110000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Anna &amp; Sergio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220110000 +0000" stop="20261220140000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Petra &amp; Giovanni</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220140000 +0000" stop="20261220180000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta &amp; Claudio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220180000 +0000" stop="20261220210000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Chiara &amp; Mauro</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220210000 +0000" stop="20261221000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Elisabetta &amp; Jason</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221000000 +0000" stop="20261221040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Alessandro &amp; Filippo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221040000 +0000" stop="20261221060000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Beppe &amp; Melania</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221060000 +0000" stop="20261221090000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Tutti Pazzi per RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221090000 +0000" stop="20261221110000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Anna &amp; Sergio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221110000 +0000" stop="20261221140000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Petra &amp; Giovanni</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221140000 +0000" stop="20261221180000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta &amp; Claudio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221180000 +0000" stop="20261221210000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Chiara &amp; Mauro</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221210000 +0000" stop="20261222000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Elisabetta &amp; Jason</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222000000 +0000" stop="20261222040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Alessandro &amp; Filippo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222040000 +0000" stop="20261222060000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Beppe &amp; Melania</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222060000 +0000" stop="20261222090000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Tutti Pazzi per RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222090000 +0000" stop="20261222110000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Anna &amp; Sergio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222110000 +0000" stop="20261222140000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Petra &amp; Giovanni</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222140000 +0000" stop="20261222180000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta &amp; Claudio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222180000 +0000" stop="20261222210000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Chiara &amp; Mauro</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222210000 +0000" stop="20261223000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Elisabetta &amp; Jason</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223000000 +0000" stop="20261223040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Alessandro &amp; Filippo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223040000 +0000" stop="20261223060000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Beppe &amp; Melania</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223060000 +0000" stop="20261223090000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Tutti Pazzi per RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223090000 +0000" stop="20261223110000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Anna &amp; Sergio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223110000 +0000" stop="20261223140000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Petra &amp; Giovanni</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223140000 +0000" stop="20261223180000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta &amp; Claudio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223180000 +0000" stop="20261223210000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Chiara &amp; Mauro</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223210000 +0000" stop="20261224000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Elisabetta &amp; Jason</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224000000 +0000" stop="20261224040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Alessandro &amp; Filippo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224040000 +0000" stop="20261224060000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Beppe &amp; Melania</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224060000 +0000" stop="20261224090000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Tutti Pazzi per RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224090000 +0000" stop="20261224110000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Anna &amp; Sergio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224110000 +0000" stop="20261224140000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Petra &amp; Giovanni</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224140000 +0000" stop="20261224180000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta &amp; Claudio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224180000 +0000" stop="20261224210000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Mauro &amp; Roberta Fiore</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224210000 +0000" stop="20261225000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Elisabetta &amp; Paolo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261225000000 +0000" stop="20261225040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Alessandro &amp; Filippo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261225040000 +0000" stop="20261225060000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Max Del Buono</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261218040000 +0000" stop="20261218060000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Beppe &amp; Melania</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261218060000 +0000" stop="20261218090000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Tutti Pazzi per RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261218090000 +0000" stop="20261218110000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta Fiore &amp; Sergio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261218110000 +0000" stop="20261218130000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Leo &amp; Petra</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261218130000 +0000" stop="20261218140000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Petra &amp; Giovanni</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261218140000 +0000" stop="20261218180000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta &amp; Claudio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261218180000 +0000" stop="20261218210000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Francesca &amp; Mauro</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261218210000 +0000" stop="20261219000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Francesca Romana &amp; Paolo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219000000 +0000" stop="20261219040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Alessandro &amp; Filippo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219040000 +0000" stop="20261219060000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Max Del Buono</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219060000 +0000" stop="20261219090000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Tutti Pazzi per RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219090000 +0000" stop="20261219110000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta Fiore &amp; Sergio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219110000 +0000" stop="20261219130000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Leo &amp; Petra</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219130000 +0000" stop="20261219140000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Petra &amp; Giovanni</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219140000 +0000" stop="20261219180000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta &amp; Claudio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219180000 +0000" stop="20261219210000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Francesca &amp; Renzo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219210000 +0000" stop="20261220000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Party RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220000000 +0000" stop="20261220040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Corrado Trisoglio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220040000 +0000" stop="20261220080000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Max Del Buono</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220080000 +0000" stop="20261220120000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Chiara &amp; Leo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220120000 +0000" stop="20261220160000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Elisabetta &amp; Jason</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220160000 +0000" stop="20261220200000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Francesca &amp; Renzo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220200000 +0000" stop="20261221000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Francesca Romana &amp; Paolo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221000000 +0000" stop="20261221040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Corrado Trisoglio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221040000 +0000" stop="20261221060000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Beppe &amp; Melania</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221060000 +0000" stop="20261221090000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Tutti Pazzi per RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221090000 +0000" stop="20261221110000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Anna &amp; Sergio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221110000 +0000" stop="20261221140000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Petra &amp; Giovanni</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221140000 +0000" stop="20261221180000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta &amp; Claudio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221180000 +0000" stop="20261221210000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Chiara &amp; Mauro</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221210000 +0000" stop="20261222000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Elisabetta &amp; Jason</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222000000 +0000" stop="20261222040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Alessandro &amp; Filippo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222040000 +0000" stop="20261222060000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Beppe &amp; Melania</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222060000 +0000" stop="20261222090000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Tutti Pazzi per RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222090000 +0000" stop="20261222110000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Anna &amp; Sergio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222110000 +0000" stop="20261222140000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Petra &amp; Giovanni</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222140000 +0000" stop="20261222180000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta &amp; Claudio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222180000 +0000" stop="20261222210000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Chiara &amp; Mauro</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222210000 +0000" stop="20261223000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Elisabetta &amp; Jason</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223000000 +0000" stop="20261223040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Alessandro &amp; Filippo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223040000 +0000" stop="20261223060000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Beppe &amp; Melania</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223060000 +0000" stop="20261223090000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Tutti Pazzi per RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223090000 +0000" stop="20261223110000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Anna &amp; Sergio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223110000 +0000" stop="20261223140000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Petra &amp; Giovanni</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223140000 +0000" stop="20261223180000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta &amp; Claudio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223180000 +0000" stop="20261223210000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Chiara &amp; Mauro</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223210000 +0000" stop="20261224000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Elisabetta &amp; Jason</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224000000 +0000" stop="20261224040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Alessandro &amp; Filippo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224040000 +0000" stop="20261224060000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Beppe &amp; Melania</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224060000 +0000" stop="20261224090000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Tutti Pazzi per RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224090000 +0000" stop="20261224110000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Anna &amp; Sergio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224110000 +0000" stop="20261224140000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Petra &amp; Giovanni</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224140000 +0000" stop="20261224180000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta &amp; Claudio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224180000 +0000" stop="20261224210000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Chiara &amp; Mauro</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224210000 +0000" stop="20261225000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Elisabetta &amp; Jason</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261225000000 +0000" stop="20261225040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Alessandro &amp; Filippo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261225040000 +0000" stop="20261225060000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Beppe &amp; Melania</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221040000 +0000" stop="20261221060000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Beppe &amp; Melania</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221060000 +0000" stop="20261221090000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Tutti Pazzi per RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221090000 +0000" stop="20261221110000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta Fiore &amp; Sergio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221110000 +0000" stop="20261221130000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Leo &amp; Petra</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221130000 +0000" stop="20261221140000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Petra &amp; Giovanni</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221140000 +0000" stop="20261221180000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta &amp; Claudio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221180000 +0000" stop="20261221210000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Francesca &amp; Mauro</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221210000 +0000" stop="20261222000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Francesca Romana &amp; Paolo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222000000 +0000" stop="20261222040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Alessandro &amp; Filippo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222040000 +0000" stop="20261222060000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Max Del Buono</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222060000 +0000" stop="20261222090000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Tutti Pazzi per RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222090000 +0000" stop="20261222110000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta Fiore &amp; Sergio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222110000 +0000" stop="20261222130000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Leo &amp; Petra</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222130000 +0000" stop="20261222140000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Petra &amp; Giovanni</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222140000 +0000" stop="20261222180000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta &amp; Claudio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222180000 +0000" stop="20261222210000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Francesca &amp; Renzo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222210000 +0000" stop="20261223000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Party RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223000000 +0000" stop="20261223040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Corrado Trisoglio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223040000 +0000" stop="20261223080000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Max Del Buono</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223080000 +0000" stop="20261223120000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Chiara &amp; Leo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223120000 +0000" stop="20261223160000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Elisabetta &amp; Jason</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223160000 +0000" stop="20261223200000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Francesca &amp; Renzo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223200000 +0000" stop="20261224000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Francesca Romana &amp; Paolo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224000000 +0000" stop="20261224040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Corrado Trisoglio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224040000 +0000" stop="20261224060000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Beppe &amp; Melania</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224060000 +0000" stop="20261224090000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Tutti Pazzi per RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224090000 +0000" stop="20261224110000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Anna &amp; Sergio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224110000 +0000" stop="20261224140000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Petra &amp; Giovanni</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224140000 +0000" stop="20261224180000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta &amp; Claudio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224180000 +0000" stop="20261224210000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Chiara &amp; Mauro</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224210000 +0000" stop="20261225000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Elisabetta &amp; Jason</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261225000000 +0000" stop="20261225040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Alessandro &amp; Filippo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261225040000 +0000" stop="20261225060000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Beppe &amp; Melania</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222040000 +0000" stop="20261222060000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Beppe &amp; Melania</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222060000 +0000" stop="20261222090000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Tutti Pazzi per RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222090000 +0000" stop="20261222110000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta Fiore &amp; Sergio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222110000 +0000" stop="20261222130000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Leo &amp; Petra</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222130000 +0000" stop="20261222140000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Petra &amp; Giovanni</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222140000 +0000" stop="20261222180000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta &amp; Claudio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222180000 +0000" stop="20261222210000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Francesca &amp; Mauro</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222210000 +0000" stop="20261223000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Francesca Romana &amp; Paolo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223000000 +0000" stop="20261223040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Alessandro &amp; Filippo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223040000 +0000" stop="20261223060000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Max Del Buono</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223060000 +0000" stop="20261223090000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Tutti Pazzi per RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223090000 +0000" stop="20261223110000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta Fiore &amp; Sergio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223110000 +0000" stop="20261223130000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Leo &amp; Petra</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223130000 +0000" stop="20261223140000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Petra &amp; Giovanni</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223140000 +0000" stop="20261223180000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta &amp; Claudio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223180000 +0000" stop="20261223210000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Francesca &amp; Renzo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223210000 +0000" stop="20261224000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Party RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224000000 +0000" stop="20261224040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Corrado Trisoglio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224040000 +0000" stop="20261224080000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Max Del Buono</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224080000 +0000" stop="20261224120000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Chiara &amp; Leo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224120000 +0000" stop="20261224160000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Elisabetta &amp; Jason</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224160000 +0000" stop="20261224200000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Francesca &amp; Renzo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224200000 +0000" stop="20261225000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Francesca Romana &amp; Paolo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261225000000 +0000" stop="20261225040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Corrado Trisoglio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261225040000 +0000" stop="20261225060000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Beppe &amp; Melania</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223040000 +0000" stop="20261223060000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Beppe &amp; Melania</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223060000 +0000" stop="20261223090000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Tutti Pazzi per RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223090000 +0000" stop="20261223110000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta Fiore &amp; Sergio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223110000 +0000" stop="20261223130000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Leo &amp; Petra</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223130000 +0000" stop="20261223140000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Petra &amp; Giovanni</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223140000 +0000" stop="20261223180000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta &amp; Claudio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223180000 +0000" stop="20261223210000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Francesca &amp; Mauro</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223210000 +0000" stop="20261224000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Francesca Romana &amp; Paolo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224000000 +0000" stop="20261224040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Alessandro &amp; Filippo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224040000 +0000" stop="20261224060000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Max Del Buono</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224060000 +0000" stop="20261224090000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Tutti Pazzi per RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224090000 +0000" stop="20261224110000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta Fiore &amp; Sergio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224110000 +0000" stop="20261224130000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Leo &amp; Petra</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224130000 +0000" stop="20261224140000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Petra &amp; Giovanni</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224140000 +0000" stop="20261224180000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta &amp; Claudio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224180000 +0000" stop="20261224210000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Francesca &amp; Renzo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224210000 +0000" stop="20261225000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Party RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261225000000 +0000" stop="20261225040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Corrado Trisoglio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261225040000 +0000" stop="20261225080000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Max Del Buono</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224040000 +0000" stop="20261224060000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Beppe &amp; Melania</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224060000 +0000" stop="20261224090000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Tutti Pazzi per RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224090000 +0000" stop="20261224110000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta Fiore &amp; Sergio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224110000 +0000" stop="20261224130000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Leo &amp; Petra</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224130000 +0000" stop="20261224140000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Petra &amp; Giovanni</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224140000 +0000" stop="20261224180000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta &amp; Claudio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224180000 +0000" stop="20261224210000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Francesca &amp; Mauro</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224210000 +0000" stop="20261225000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Francesca Romana &amp; Paolo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261225000000 +0000" stop="20261225040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Alessandro &amp; Filippo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261225040000 +0000" stop="20261225060000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Max Del Buono</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261225040000 +0000" stop="20261225060000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Beppe &amp; Melania</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261217045500 +0000" stop="20261217053000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261217053000 +0000" stop="20261217060000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">7 Giorni 7 Bassano Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261217060000 +0000" stop="20261217063000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261217063000 +0000" stop="20261217070000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">7 Giorni 7 Bassano Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261217070000 +0000" stop="20261217073000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Tg Veneto News 7 giorni</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261217073000 +0000" stop="20261217081000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Ginnastica per la Terza Età</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261217081000 +0000" stop="20261217100000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Film: Parla Piu' Forte</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261217100000 +0000" stop="20261217103500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Beker</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261217103500 +0000" stop="20261217110000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">L'Edicola di Videomedia</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261217110000 +0000" stop="20261217113000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie Live</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261217113000 +0000" stop="20261217120500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Tg Veneto News</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261217120500 +0000" stop="20261217124500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie Prima edizione</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261217124500 +0000" stop="20261217133000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">ImpresaDiretta</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261217133000 +0000" stop="20261217151000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie Prima edizione</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261217151000 +0000" stop="20261217170000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Film: Only - Minaccia Letale</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261217170000 +0000" stop="20261217173500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Tg Veneto News</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261217173500 +0000" stop="20261217175500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Bassano Notizie Live</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261217175500 +0000" stop="20261217182500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Bassano Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261217182500 +0000" stop="20261217191500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261217191500 +0000" stop="20261217193500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Bassano Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261217193500 +0000" stop="20261217201500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261217201500 +0000" stop="20261217220000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Rigorosamente Calcio</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261217220000 +0000" stop="20261217224000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Famila Basket</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261217224000 +0000" stop="20261218003000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261218003000 +0000" stop="20261218005000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Bassano Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261218005000 +0000" stop="20261218013000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Tg Veneto News</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261218013000 +0000" stop="20261218045500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261218045500 +0000" stop="20261218053000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261218053000 +0000" stop="20261218060000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Bassano Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261218060000 +0000" stop="20261218063500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261218063500 +0000" stop="20261218070000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Bassano Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261218070000 +0000" stop="20261218073000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Tg Veneto News</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261218073000 +0000" stop="20261218081000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Ginnastica per la Terza Età</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261218081000 +0000" stop="20261218100000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Film: La Femme En Bleu</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261218100000 +0000" stop="20261218103500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Beker</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261218103500 +0000" stop="20261218110000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">L'Edicola di Videomedia</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261218110000 +0000" stop="20261218113000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie Live</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261218113000 +0000" stop="20261218120500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Tg Veneto News</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261218120500 +0000" stop="20261218124500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie Prima edizione</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261218124500 +0000" stop="20261218130000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Al Centro la Salute</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261218130000 +0000" stop="20261218133000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TG Agricoltura</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261218133000 +0000" stop="20261218151000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie Prima edizione</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261218151000 +0000" stop="20261218170000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Film: Toto' Contro Il Pirata Nero</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261218170000 +0000" stop="20261218173500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Tg Veneto News</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261218173500 +0000" stop="20261218175500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Bassano Notizie Live</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261218175500 +0000" stop="20261218182500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Bassano Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261218182500 +0000" stop="20261218191500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261218191500 +0000" stop="20261218193500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Bassano Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261218193500 +0000" stop="20261218201500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261218201500 +0000" stop="20261218214000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Film: Amber Alert - Allarme Minori Scomparsi</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261218214000 +0000" stop="20261218223000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Erre sport</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261218223000 +0000" stop="20261219003000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261219003000 +0000" stop="20261219005000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Bassano Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261219005000 +0000" stop="20261219013000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Tg Veneto News</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261219013000 +0000" stop="20261219045500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261219045500 +0000" stop="20261219053000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261219053000 +0000" stop="20261219060000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Bassano Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261219060000 +0000" stop="20261219063500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261219063500 +0000" stop="20261219070000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Bassano Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261219070000 +0000" stop="20261219073000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Tg Veneto News</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261219073000 +0000" stop="20261219081000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Ginnastica per la Terza Età</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261219081000 +0000" stop="20261219100000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Film: I Senza Dio</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261219100000 +0000" stop="20261219103500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Beker</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261219103500 +0000" stop="20261219110000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">L'Edicola di Videomedia</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261219110000 +0000" stop="20261219113000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie Live</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261219113000 +0000" stop="20261219120500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Tg Veneto News</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261219120500 +0000" stop="20261219124500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie Prima edizione</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261219124500 +0000" stop="20261219130000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Vita e Salute</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261219130000 +0000" stop="20261219133000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Erre sport</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261219133000 +0000" stop="20261219151000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie Prima edizione</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261219151000 +0000" stop="20261219170000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Film: Demonio Dalla Faccia D'angelo</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261219170000 +0000" stop="20261219173500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Tg Veneto News</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261219173500 +0000" stop="20261219175500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Bassano Notizie Live</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261219175500 +0000" stop="20261219182500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Bassano Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261219182500 +0000" stop="20261219191500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261219191500 +0000" stop="20261219193500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Bassano Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261219193500 +0000" stop="20261219201500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261219201500 +0000" stop="20261219220000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Prima serata</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261219220000 +0000" stop="20261219224000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261219224000 +0000" stop="20261220003000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Film: Tamara Drewe - Tradimenti All'inglese</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261220003000 +0000" stop="20261220005000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Bassano Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261220005000 +0000" stop="20261220013000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Tg Veneto News</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261220013000 +0000" stop="20261220045500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261220045500 +0000" stop="20261220053000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261220053000 +0000" stop="20261220060000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Bassano Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261220060000 +0000" stop="20261220063000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261220063000 +0000" stop="20261220070000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Bassano Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261220070000 +0000" stop="20261220073000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Tg Veneto News</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261220073000 +0000" stop="20261220081000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Ginnastica per la Terza Età</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261220081000 +0000" stop="20261220100000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Film: Tamara Drewe - Tradimenti All'inglese</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261220100000 +0000" stop="20261220103500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Beker</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261220103500 +0000" stop="20261220110000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">L'Edicola di Videomedia</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261220110000 +0000" stop="20261220113000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie Live</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261220113000 +0000" stop="20261220120500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Tg Veneto News</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261220120500 +0000" stop="20261220124000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie Prima edizione</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261220124000 +0000" stop="20261220133000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Confcommercio Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261220133000 +0000" stop="20261220151000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie Prima edizione</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261220151000 +0000" stop="20261220170000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Film: La Grande Sfida</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261220170000 +0000" stop="20261220173500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Tg Veneto News</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261220173500 +0000" stop="20261220175500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Bassano Notizie Live</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261220175500 +0000" stop="20261220182500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Bassano Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261220182500 +0000" stop="20261220191500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261220191500 +0000" stop="20261220193500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Bassano Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261220193500 +0000" stop="20261220201500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261220201500 +0000" stop="20261220220000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Film: Che - L'argentino</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261220220000 +0000" stop="20261220224000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261220224000 +0000" stop="20261221003000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Film: Infuso D'amore</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261221003000 +0000" stop="20261221005000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Bassano Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261221005000 +0000" stop="20261221013000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Tg Veneto News</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261221013000 +0000" stop="20261221045500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261221045500 +0000" stop="20261221053500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261221053500 +0000" stop="20261221060000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Bassano Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261221060000 +0000" stop="20261221063500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261221063500 +0000" stop="20261221070000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Bassano Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261221070000 +0000" stop="20261221073000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Tg Veneto News</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261221073000 +0000" stop="20261221081000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Ginnastica per la Terza Età</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261221081000 +0000" stop="20261221100000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Film: Le Nuove Avventure Di Pippi Calzelunghe</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261221100000 +0000" stop="20261221103500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Beker</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261221103500 +0000" stop="20261221110000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">L'Edicola di Videomedia</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261221110000 +0000" stop="20261221113000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie Live</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261221113000 +0000" stop="20261221120500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Tg Veneto News</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261221120500 +0000" stop="20261221124000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261221124000 +0000" stop="20261221131500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Confcommercio Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261221131500 +0000" stop="20261221133000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Vita e Salute</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261221133000 +0000" stop="20261221151000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261221151000 +0000" stop="20261221163000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Film: Micidiale</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261221163000 +0000" stop="20261221170000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Salutaria</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261221170000 +0000" stop="20261221173500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Tg Veneto News</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261221173500 +0000" stop="20261221175500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Bassano Notizie Live</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261221175500 +0000" stop="20261221182500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Bassano Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261221182500 +0000" stop="20261221191500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261221191500 +0000" stop="20261221193500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Bassano Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261221193500 +0000" stop="20261221201500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261221201500 +0000" stop="20261221220000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Film: Kept Woman - Rapita</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261221220000 +0000" stop="20261221224000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Famila Basket</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261221224000 +0000" stop="20261222003000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261222003000 +0000" stop="20261222005000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Bassano Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261222005000 +0000" stop="20261222013000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Tg Veneto News</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261222013000 +0000" stop="20261222045500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261222045500 +0000" stop="20261222053000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261222053000 +0000" stop="20261222060000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Bassano Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261222060000 +0000" stop="20261222063500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261222063500 +0000" stop="20261222070000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Bassano Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261222070000 +0000" stop="20261222073000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Tg Veneto News</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261222073000 +0000" stop="20261222081000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Ginnastica per la Terza Età</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261222081000 +0000" stop="20261222110000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Film: Il Cacciatore Di Fortuna</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261222110000 +0000" stop="20261222113000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie Live</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261222113000 +0000" stop="20261222120500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Tg Veneto News</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261222120500 +0000" stop="20261222124500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie Prima edizione</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261222124500 +0000" stop="20261222133000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Zimbar Earde</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261222133000 +0000" stop="20261222140000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie Prima edizione</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261222140000 +0000" stop="20261222160000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Film: A Cena Col Lupo</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261222160000 +0000" stop="20261222163000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Diretta biancorossa</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261222163000 +0000" stop="20261222182500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TG Agricoltura</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261222182500 +0000" stop="20261222190000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261222190000 +0000" stop="20261222203500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Diretta biancorossa</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261222203500 +0000" stop="20261222221500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Film: Un Americano In Cina</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261222221500 +0000" stop="20261222223000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Zimbar Earde</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261222223000 +0000" stop="20261222231500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261222231500 +0000" stop="20261222233000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Documentario</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261222233000 +0000" stop="20261223003000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261223003000 +0000" stop="20261223005000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Bassano Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261223005000 +0000" stop="20261223013000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Tg Veneto News</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261223013000 +0000" stop="20261223055500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261223055500 +0000" stop="20261223063500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261223063500 +0000" stop="20261223070000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Bassano Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261223070000 +0000" stop="20261223074000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Tg Veneto News</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261223074000 +0000" stop="20261223093000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Voce e Parola</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261223093000 +0000" stop="20261223110000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Santa Messa</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261223110000 +0000" stop="20261223113000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Tg Veneto News 7 giorni</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261223113000 +0000" stop="20261223120500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie Prima edizione</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261223120500 +0000" stop="20261223122500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">7 Giorni 7 Bassano Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261223122500 +0000" stop="20261223133000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">generico</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261223133000 +0000" stop="20261223151500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Film: My All American - Ali Tarpate</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261223151500 +0000" stop="20261223170000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Film: I Diavoli Del Pacifico</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261223170000 +0000" stop="20261223173500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Tg Veneto News 7 giorni</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261223173500 +0000" stop="20261223175500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Al Centro la Salute</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261223175500 +0000" stop="20261223182500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Rigorosamente Calcio</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261223182500 +0000" stop="20261223191500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261223191500 +0000" stop="20261223201500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">ImpresaDiretta</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261223201500 +0000" stop="20261223212500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Racola</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261223212500 +0000" stop="20261223214500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Mosaico</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261223214500 +0000" stop="20261223220000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">ImpresaDiretta</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261223220000 +0000" stop="20261223224000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261223224000 +0000" stop="20261224003000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Film: Parla Piu' Forte</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261224003000 +0000" stop="20261224005000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">7 Giorni 7 Bassano Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261224005000 +0000" stop="20261224013000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Tg Veneto News</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261224013000 +0000" stop="20261224045000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261224045000 +0000" stop="20261224055000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261216060000 +0000" stop="20261216120000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TVA Vicenza</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261216120000 +0000" stop="20261216180000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TVA Vicenza</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261216180000 +0000" stop="20261217000000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TVA Vicenza</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261224060000 +0000" stop="20261224120000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TVA Vicenza</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261224120000 +0000" stop="20261224180000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TVA Vicenza</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261224180000 +0000" stop="20261225000000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TVA Vicenza</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261225000000 +0000" stop="20261225060000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TVA Vicenza</title>
+    <category lang="en">General</category>
   </programme>
 </tv>
