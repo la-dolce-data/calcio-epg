@@ -90,6 +90,11 @@ FILLERS = [
      "off air the rest of the time. No schedule is published for this channel.", "Sports"),
     ("VetrinaDAZN.custom", ["IT: VETRINA DAZN", "Vetrina DAZN (Italy)"], 6,
      "Vetrina DAZN", "DAZN's showcase channel. No schedule is published for this channel.", "Sports"),
+    # Italian channels with no listing in any public guide source (Dec 17, 2026): plain 6-hour blocks so the guide row
+    # is not empty. Titles name the channel only, so they can never match a game.
+    ("Rete7.custom", ["IT: RETE 7", "Rete 7 (Italy)"], 6, "Rete 7", "Italian regional channel. No schedule is published for this channel.", "General"),
+    ("Byoblu.custom", ["IT - BYOBLU", "Byoblu (Italy)"], 6, "Byoblu", "Italian news and talk channel. No schedule is published for this channel.", "News"),
+    ("Videolina.custom", ["IT| VIDEOLINA HD", "Videolina (Italy)"], 6, "Videolina", "Sardinian regional channel. No schedule is published for this channel.", "General"),
 ]
 
 # Channels with a fixed weekly schedule (US Central clock) and a plain title between the live shows.
@@ -272,6 +277,7 @@ CATEGORY = {gid: cat for _, gid, _, cat in EXTRA}
 CATEGORY.update({f[0]: f[5] for f in FILLERS})
 CATEGORY.update({w[0]: w[2] for w in WEEKLY})
 CATEGORY.update({w[0]: w[2] for w in WEB})
+CATEGORY.update({"SkyCinemaStories.custom": "Movies", "TVAVicenza.custom": "General"})
 CATEGORY.update({c[1]: c[3] for _, cl in COPIES for c in cl})
 CATEGORY.update({m[0]: m[2] for m in MERGED})
 CATEGORY[SCHWAB_ID] = "News"
@@ -543,6 +549,138 @@ def merge_sources(lists):
             fixed[-1] = (fixed[-1][0], p[0]) + tuple(fixed[-1][2:])
         fixed.append(p)
     return fixed
+
+
+# Channels read from the channel's own public schedule (Dec 17, 2026). Sky Cinema Stories: Sky Italia's public guide
+# (apid.sky.it, the same data as guidatv.sky.it; channel 9034, Sky channel 302), 7-day windows. TVA Vicenza: the
+# channel's own palinsesto pages (guida-tv-11a1-ita.php?gg=1..7, Rome time, today first).
+SKY_API = "https://apid.sky.it/gtv/v1/events?from={a}&to={b}&pageSize=100&pageNum=0&env=DTH&channels={ch}"
+SKYGUIDE = [("SkyCinemaStories.custom", ["IT: Sky Cinema Stories", "Sky Cinema Stories (Italy)"], "Movie", 9034)]
+TVA_URL = "https://tvavicenza.gruppovideomedia.it/it/guida-tv/guida-tv-11a1-ita.php?gg={n}"
+TVA = ("TVAVicenza.custom", ["IT: TVA (VICENZA) HD", "TVA Vicenza (Italy)"], "General")
+
+
+def sky_channel(gid, ch, now):
+    """[(gid, start UTC, stop UTC, title, None, synopsis, False, "it")] from Sky's public guide, or []."""
+    d0 = now.astimezone(UTC).replace(hour=0, minute=0, second=0, microsecond=0)
+    fmt = lambda d: d.strftime("%Y-%m-%dT%H:%M:%SZ")
+    seen, out = set(), []
+    for a, b in ((d0, d0 + timedelta(days=7)), (d0 + timedelta(days=7), d0 + timedelta(days=9))):
+        try:
+            j = json.loads(get(SKY_API.format(a=fmt(a), b=fmt(b), ch=ch), timeout=60, ua=BROWSER_UA))
+        except Exception as e:
+            print(f"WARN {gid}: Sky guide {fmt(a)}: {e}", file=sys.stderr)
+            continue
+        for e in j.get("events", []):
+            try:
+                st = datetime.strptime(e["starttime"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=UTC)
+                en = datetime.strptime(e["endtime"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=UTC)
+            except Exception:
+                continue
+            if st in seen or en <= st:
+                continue
+            seen.add(st)
+            out.append((gid, st, en, e.get("eventTitle") or "Film", None, e.get("eventSynopsis"), False, "it"))
+    return sorted(out, key=lambda x: x[1])
+
+
+def tva_channel(gid, now):
+    """TVA Vicenza from its own palinsesto pages; each programme runs to the next start. [] if unreadable."""
+    today = now.astimezone(ROME).date()
+    starts = []
+    for n in range(1, 8):
+        try:
+            t = get(TVA_URL.format(n=n), timeout=60, ua=BROWSER_UA).decode("cp1252", "ignore")
+        except Exception as e:
+            print(f"WARN {gid}: day {n}: {e}", file=sys.stderr)
+            continue
+        body = t.split("Palinsesto TVA", 1)[-1] if "Palinsesto TVA" in t else t
+        body = body.split("GRUPPO VIDEOMEDIA", 1)[0]
+        lines = [html.unescape(re.sub(r"<[^>]+>", "\n", body)).strip()]
+        lines = [x.strip() for x in lines[0].split("\n") if x.strip()]
+        day, prev, cur = today + timedelta(days=n - 1), None, None
+        for ln in lines:
+            m = re.match(r"^(\d{1,2}):(\d{2})\s*-\s*(.+)$", ln)
+            if m:
+                hh, mm = int(m.group(1)), int(m.group(2))
+                if prev is not None and (hh, mm) < prev:
+                    day = day + timedelta(days=1)
+                prev = (hh, mm)
+                cur = [datetime(day.year, day.month, day.day, hh, mm, tzinfo=ROME).astimezone(UTC), m.group(3).strip()]
+                starts.append(cur)
+            elif cur is not None and len(ln) < 80 and not ln.startswith("Palinsesto") and cur[1] in ("Film", "Telefilm", "Serie tv"):
+                cur[1] = cur[1] + ": " + nice_title(ln)
+    uniq = {}
+    for st, title in starts:
+        uniq.setdefault(st, title)
+    seq = sorted(uniq.items())
+    progs = []
+    for i, (st, title) in enumerate(seq):
+        nxt = seq[i + 1][0] if i + 1 < len(seq) else st + timedelta(hours=1)
+        if timedelta(minutes=1) <= nxt - st <= timedelta(hours=8):
+            progs.append((gid, st, nxt, title, None, None, False, "it"))
+    return progs
+
+
+RDS_URL = "https://www.rds.it/palinsesto"
+RDS = ("RDSSocialTV.custom", ["IT| RDS SOCIAL TV HD", "RDS Social TV (Italy)"], "Music")
+
+
+def rds_today(now):
+    """[(start Rome datetime, title)] for today from RDS's own palinsesto page (the radio shows RDS Social TV films)."""
+    try:
+        t = get(RDS_URL, timeout=60, ua=BROWSER_UA).decode("utf-8", "ignore")
+    except Exception as e:
+        print(f"WARN RDS: {e}", file=sys.stderr)
+        return []
+    t = re.sub(r"<script.*?</script>|<style.*?</style>", "", t, flags=re.S)
+    lines = [x.strip() for x in html.unescape(re.sub(r"<[^>]+>", "\n", t)).split("\n") if x.strip()]
+    day = now.astimezone(ROME).date()
+    out, prev = [], None
+    for i, ln in enumerate(lines):
+        m = re.match(r"^(\d{1,2}):(\d{2})$", ln)
+        if m and i + 1 < len(lines) and not re.match(r"^\d", lines[i + 1]):
+            hh, mm = int(m.group(1)), int(m.group(2))
+            if prev is not None and (hh, mm) < prev:
+                day = day + timedelta(days=1)
+            prev = (hh, mm)
+            out.append((datetime(day.year, day.month, day.day, hh, mm, tzinfo=ROME), lines[i + 1]))
+    return out if len(out) >= 5 else []
+
+
+def rds_channel(gid, now, keep_from, keep_to):
+    """Today's schedule from RDS, repeated on every other day of the same kind (Mon-Fri or Sat-Sun); other days get
+    plain "RDS Social TV" blocks until a build runs on that kind of day."""
+    today = rds_today(now)
+    progs = []
+    if today:
+        base = today[0][0].date()
+        weekend = base.weekday() >= 5
+        end0 = today[0][0] + timedelta(days=1)
+        d = keep_from.astimezone(ROME).date() - timedelta(days=1)
+        last = keep_to.astimezone(ROME).date() + timedelta(days=1)
+        while d <= last:
+            shift = (d - base).days
+            if (d.weekday() >= 5) == weekend:
+                seq = [(st.replace(tzinfo=None) + timedelta(days=shift), ti) for st, ti in today]
+                seq = [(datetime(x.year, x.month, x.day, x.hour, x.minute, tzinfo=ROME).astimezone(UTC), ti) for x, ti in seq]
+                for i, (st, ti) in enumerate(seq):
+                    nxt = seq[i + 1][0] if i + 1 < len(seq) else seq[0][0] + timedelta(days=1)
+                    if st < keep_to and nxt > keep_from:
+                        progs.append((gid, st, nxt, ti, None, None, False, "it"))
+            d += timedelta(days=1)
+    return progs
+
+
+def title_blocks(gid, title, d, end, covered=()):
+    """Plain 6-hour blocks named for the channel over every stretch the schedule does not cover."""
+    out = []
+    while d < end:
+        nxt = d + timedelta(hours=6)
+        if not any(a0 < nxt and b0 > d for a0, b0 in covered):
+            out.append((gid, d, nxt, title, None, None, False, "it"))
+        d = nxt
+    return out
 
 
 def nice_title(t):
@@ -856,6 +994,18 @@ def main():
     chans.append((SCHWAB_ID, SCHWAB_NAMES, None))
     sprogs, schwab_live = schwab_channel(day0 - timedelta(days=a.days_back), day0 + timedelta(days=min(a.days_ahead, 3) + 1))
     allprogs.extend(sprogs)
+
+    # Channels read from their own public schedule; 6-hour title blocks where the source has nothing.
+    api_counts, start0 = {}, (day0 - timedelta(days=a.days_back)).astimezone(UTC)
+    for gid, names, title, progs in (
+            (SKYGUIDE[0][0], SKYGUIDE[0][1], "Sky Cinema Stories", sky_channel(SKYGUIDE[0][0], SKYGUIDE[0][3], now)),
+            (RDS[0], RDS[1], "RDS Social TV", rds_channel(RDS[0], now, keep_from, keep_to)),
+            (TVA[0], TVA[1], "TVA Vicenza", tva_channel(TVA[0], now))):
+        chans.append((gid, names, None))
+        progs = [p for p in progs if p[2] > keep_from and p[1] < keep_to]
+        api_counts[gid] = len(progs)
+        allprogs.extend(progs + title_blocks(gid, title, start0, keep_to, [(p[1], p[2]) for p in progs]))
+    print("API channels:", api_counts)
 
     if not allprogs:
         raise SystemExit("no programmes; not writing")
