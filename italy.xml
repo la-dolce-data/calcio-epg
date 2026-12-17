@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261217072746 +0000">
+<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261217100737 +0000">
   <channel id="Calcio_Atalanta.custom">
     <display-name lang="it">IT| DAZN : SERIE A 8 Atalanta</display-name>
     <display-name lang="en">Atalanta (Serie A)</display-name>
@@ -13807,7 +13807,7 @@
   <programme start="20261220162300 +0000" stop="20261220182500 +0000" channel="beIN_SPORTS_MAX_5_FR.custom">
     <title lang="en">AS Monaco at Riviera</title>
     <sub-title lang="en">Coupe de France, live on beIN SPORTS MAX 5</sub-title>
-    <desc lang="en">Riviera vs AS Monaco. Kickoff Sun Dec 20, 10:30 AM CT. Listed as: Football : Coupe de France | Riviera / Monaco. Courses cyclistes, Kreizh Breizh Elites, Courses au large, événements traditionnels, festivals, langue bretonne : pour tout savoir sur les événements culturels bretons.</desc>
+    <desc lang="en">Riviera vs AS Monaco. Kickoff Sun Dec 20, 10:30 AM CT. At Stade Charles Ehrmann. Listed as: Football : Coupe de France | Riviera / Monaco. Courses cyclistes, Kreizh Breizh Elites, Courses au large, événements traditionnels, festivals, langue bretonne : pour tout savoir sur les événements culturels bretons.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Soccer</category>
   </programme>
