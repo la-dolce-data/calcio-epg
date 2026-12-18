@@ -178,7 +178,16 @@ COPIES = [
       # and 30-minute holes every day (Sky Sport Golf); this source lists both gap-free about 2 days ahead.
       ("Rai.News.24..508.it", "RaiNews24.custom", ["Rai News 24 (Italy)", "IT| RAI NEWS 24 HD"], "News", "it"),
       ("Sky.Sport.Golf.it", "SkySportGolf.custom", ["Sky Sport Golf (Italy)", "IT: SKY SPORT GOLF FHD"], "Sports",
-       "it")]),
+       "it"),
+      # Mediaset Italia EU and US added Dec 18, 2026. EU: the premium listings end the Eros Ramazzotti concert at
+      # 4:23 PM US Central, but it was still on at 4:42 PM; this source lists it to 4:54 PM. US: this source has
+      # the same times as the premium one, but the feed runs about 4.5 minutes behind them (Studio Aperto Mag
+      # listed 5:06 PM, on air at 5:10:30; Dentro La Notizia listed 5:38, on air 5:43:08), so the 6th field shifts
+      # it later by that many seconds (5 minutes).
+      ("Mediaset.Italia.-.Europa.e.Africa.it", "MediasetItaliaEU.custom",
+       ["Mediaset Italia EU (Italy)", "Mediaset Italia (Europe)"], "Entertainment", "it"),
+      ("Mediaset.Italia.-.America.it", "MediasetItaliaUS.custom",
+       ["Mediaset Italia US (Italy)", "Mediaset Italia (America)"], "Entertainment", "it", 300)]),
 ]
 
 # Channels built from more than one public guide, in order of trust. The first source that lists a time wins; a
@@ -929,8 +938,11 @@ def main():
         except Exception as e:
             print(f"note: {url} unreadable ({e}); its channels left out", file=sys.stderr)
             cprogs = {}
-        for src, gid, names, _, lang in clist:
+        for src, gid, names, _, lang, *extra in clist:
             built = copy_channel(cprogs.get(src, []), names[0], keep_from, keep_to, lang)
+            if extra:  # optional shift in seconds (feed runs behind its guide)
+                sh = timedelta(seconds=extra[0])
+                built = [(p[0] + sh, p[1] + sh) + tuple(p[2:]) for p in built]
             copy_counts[gid] = len(built)
             if not built:
                 print(f"note: no programmes for {src}; left out", file=sys.stderr)
