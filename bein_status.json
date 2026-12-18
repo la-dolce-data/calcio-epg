@@ -1,10 +1,10 @@
 {
- "built_utc": "2026-12-18T19:13:58+00:00",
- "channels": 61,
- "programmes": 6351,
- "bytes": 2376235,
- "body_sha256": "7c9e414a02d4ac0890fa2a4138cc7d2d659a578f506bc26a2fce81b1158b60f7",
- "espn_games": 497,
+ "built_utc": "2026-12-18T23:48:41+00:00",
+ "channels": 63,
+ "programmes": 6489,
+ "bytes": 2499842,
+ "body_sha256": "fa63e73c5c51ed438be310c94d1e291a8d96f4611246da93156a2e12b4bd2bb6",
+ "espn_games": 499,
  "live_games_titled": 48,
  "divider_channel": "Divider.custom",
  "filler_channels": [
@@ -26,37 +26,39 @@
   "today_from_schedule": true
  },
  "web_channels": {
-  "La7Cinema.custom": 53,
-  "La7Cinema.custom (with backup)": 53
+  "La7Cinema.custom": 49,
+  "La7Cinema.custom (with backup)": 54
  },
  "copied_channels": {
-  "Nove.custom": 81,
-  "RaiPremium.custom": 77,
-  "RaiStoria.custom": 148,
-  "Sky.TG24.it": 241,
-  "Class.CNBC.it": 49,
-  "Rai2.custom": 136,
-  "Rai5.custom": 102,
+  "Nove.custom": 86,
+  "RaiPremium.custom": 82,
+  "RaiStoria.custom": 161,
+  "Sky.TG24.it": 243,
+  "Class.CNBC.it": 134,
+  "Rai2.custom": 147,
+  "Rai5.custom": 109,
   "RaiMovie.custom": 50,
-  "SkyCinemaComedy.custom": 65,
-  "SkyCinemaCollection.custom": 55,
-  "SkySportUno.custom": 76,
-  "SkySportMax.custom": 78,
+  "SkyCinemaComedy.custom": 64,
+  "SkyCinemaCollection.custom": 53,
+  "SkySportUno.custom": 74,
+  "SkySportMax.custom": 83,
   "SkySportArena.custom": 86,
-  "Mediaset20.custom": 97,
-  "Rai1.custom": 115,
-  "Rai4.custom": 97,
-  "Tgcom24.custom": 159,
+  "Mediaset20.custom": 99,
+  "Rai1.custom": 114,
+  "Rai4.custom": 104,
+  "Tgcom24.custom": 156,
   "TV8Italy.custom": 98,
-  "Iris.custom": 51,
-  "RaiNews24.custom": 279,
-  "SkySportGolf.custom": 47
+  "Iris.custom": 53,
+  "RaiNews24.custom": 284,
+  "SkySportGolf.custom": 45,
+  "MediasetItaliaEU.custom": 108,
+  "MediasetItaliaUS.custom": 107
  },
  "merged_channels": {
   "MovieItaly.custom": {
    "programmes": 48,
    "hole_blocks": 1,
-   "hours_ahead": 77.9,
+   "hours_ahead": 73.3,
    "from_each_source": [
     47,
     20
