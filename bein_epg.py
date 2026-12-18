@@ -171,6 +171,9 @@ COPIES = [
       ("Rai4.it", "Rai4.custom", ["Rai 4 (Italy)", "IT| RAI 4 HD"], "Entertainment", "it"),
       ("TGCom.it", "Tgcom24.custom", ["Tgcom24 (Italy)", "IT| TGCOM24 HD"], "News", "it"),
       ("TV8.HD.it", "TV8Italy.custom", ["TV8 (Italy)", "IT| TV8 HD"], "Entertainment", "it"),
+      # Iris added Dec 17, 2026: one premium listing runs about 20 minutes late (a film it ended at 7:26 PM US Central
+      # rolled its credits at 7:07 PM); this source had the right time.
+      ("Iris.it", "Iris.custom", ["Iris (Italy)", "IT: IRIS FHD"], "Movie", "it"),
       # Rai News 24 and Sky Sport Golf added Dec 15, 2026: the premium listings have early-morning holes (Rai News 24)
       # and 30-minute holes every day (Sky Sport Golf); this source lists both gap-free about 2 days ahead.
       ("Rai.News.24..508.it", "RaiNews24.custom", ["Rai News 24 (Italy)", "IT| RAI NEWS 24 HD"], "News", "it"),
