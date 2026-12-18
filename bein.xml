@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="bein-epg" source-info-name="xmltvfr.fr (beIN SPORTS France, Ligue 1+, Arte, franceinfo), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove, Rai Premium, Rai Storia, Rai 2, Rai 5, Rai Movie, Sky TG24, Class CNBC, Rai News 24, Sky Sport Golf), Plex via epgshare01 and i.mjh.nz (Movieitaly Channel), Salem News Channel program guide, Schwab Network schedule" date="20261218012246 +0000">
+<tv generator-info-name="bein-epg" source-info-name="xmltvfr.fr (beIN SPORTS France, Ligue 1+, Arte, franceinfo), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove, Rai Premium, Rai Storia, Rai 2, Rai 5, Rai Movie, Sky TG24, Class CNBC, Rai News 24, Sky Sport Golf), Plex via epgshare01 and i.mjh.nz (Movieitaly Channel), Salem News Channel program guide, Schwab Network schedule" date="20261218040841 +0000">
   <channel id="beIN_SPORTS_1_FR.custom">
     <display-name lang="en">beIN SPORTS 1 (France)</display-name>
   </channel>
@@ -28506,11 +28506,6 @@ Le jeune et audacieux Joseph Rouletabille (Denis Podalydès), reporter au journa
     <title lang="it">AfrAsia Bank Mauritius Open: Giorno 4</title>
     <desc lang="it">Dal Mont Choisy Le Golf Course, Mauritius.</desc>
     <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261216230714 +0000" stop="20261217005900 +0000" channel="MovieItaly.custom">
-    <title lang="it">A hole between the eyes</title>
-    <desc lang="it">Rival gunfighters collide in a violent search for playing cards that unlock a buried fortune.</desc>
-    <category lang="en">Movie</category>
   </programme>
   <programme start="20261217005900 +0000" stop="20261217025400 +0000" channel="MovieItaly.custom">
     <title lang="it">Eugenio, I Love You</title>
