@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-18T15:57:01+00:00",
+ "built_utc": "2026-12-18T19:13:46+00:00",
  "channels": 101,
- "programmes": 8378,
- "bytes": 3214186,
- "body_sha256": "2cec00f15e99afbe43298ce2734766e0d54670793c8d46a9be956a005b985c11",
+ "programmes": 8379,
+ "bytes": 3214331,
+ "body_sha256": "e3c8e7a3e58d34d8992784f7e122b4f11291f4ffac1b234a8e030a52570ace94",
  "unknown_teams": [],
  "missing_known_teams": [],
  "teams_with_no_upcoming": [],
@@ -60,7 +60,7 @@
    "name": "Frosinone",
    "known": true,
    "games_in_window": 1,
-   "upcoming_in_season": 23
+   "upcoming_in_season": 22
   },
   {
    "espn_id": "3263",
@@ -96,7 +96,7 @@
    "name": "Lazio",
    "known": true,
    "games_in_window": 1,
-   "upcoming_in_season": 23
+   "upcoming_in_season": 22
   },
   {
    "espn_id": "113",
@@ -373,6 +373,6 @@
   "file": "bein.xml",
   "from_this_run": true,
   "channels": 61,
-  "programmes": 6350
+  "programmes": 6351
  }
 }
