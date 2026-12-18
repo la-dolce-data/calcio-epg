@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-18T19:13:46+00:00",
+ "built_utc": "2026-12-18T21:54:56+00:00",
  "channels": 101,
  "programmes": 8379,
- "bytes": 3214331,
- "body_sha256": "e3c8e7a3e58d34d8992784f7e122b4f11291f4ffac1b234a8e030a52570ace94",
+ "bytes": 3225080,
+ "body_sha256": "97d03966bc3ed4e749964de91e09bad84a0319f045bdbd25e7e04c4960a82586",
  "unknown_teams": [],
  "missing_known_teams": [],
  "teams_with_no_upcoming": [],
@@ -78,7 +78,7 @@
    "name": "Inter",
    "known": true,
    "games_in_window": 1,
-   "upcoming_in_season": 23
+   "upcoming_in_season": 22
   },
   {
    "espn_id": "111",
@@ -105,7 +105,7 @@
    "name": "Lecce",
    "known": true,
    "games_in_window": 1,
-   "upcoming_in_season": 23
+   "upcoming_in_season": 22
   },
   {
    "espn_id": "103",
@@ -258,7 +258,7 @@
    "name": "Cremonese",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 21
+   "upcoming_in_season": 20
   },
   {
    "espn_id": "2574",
@@ -276,7 +276,7 @@
    "name": "Hellas Verona",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 21
+   "upcoming_in_season": 20
   },
   {
    "espn_id": "3975",
