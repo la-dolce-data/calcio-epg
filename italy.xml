@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261218073201 +0000">
+<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261218155701 +0000">
   <channel id="Calcio_Atalanta.custom">
     <display-name lang="it">IT| DAZN : SERIE A 8 Atalanta</display-name>
     <display-name lang="en">Atalanta (Serie A)</display-name>
@@ -39147,7 +39147,7 @@ Réalisateur(s) : Galina Breitkreuz</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261218230000 +0000" stop="20261219000000 +0000" channel="SchwabNetwork.custom">
-    <title lang="en">Fast Market</title>
+    <title lang="en">2027 Market Outlook</title>
     <desc lang="en">Replay.</desc>
     <category lang="en">News</category>
   </programme>
