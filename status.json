@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-19T19:00:38+00:00",
+ "built_utc": "2026-12-19T21:51:13+00:00",
  "channels": 103,
- "programmes": 8407,
- "bytes": 3286802,
- "body_sha256": "5f1065991e7498b7f921661e05e535a5a9a8087d7661ca44d56f9a874d2493a7",
+ "programmes": 8409,
+ "bytes": 3295195,
+ "body_sha256": "d9762fd0bfe4ef997b7013ba8e6f2d148fcfdaae6808fa6212e8c4f83f4dbf6d",
  "unknown_teams": [],
  "missing_known_teams": [],
  "teams_with_no_upcoming": [],
@@ -87,7 +87,7 @@
    "name": "Juventus",
    "known": true,
    "games_in_window": 1,
-   "upcoming_in_season": 23
+   "upcoming_in_season": 22
   },
   {
    "espn_id": "112",
@@ -113,7 +113,7 @@
    "league": "ita.1",
    "name": "Milan",
    "known": true,
-   "games_in_window": 0,
+   "games_in_window": 1,
    "upcoming_in_season": 22
   },
   {
@@ -150,7 +150,7 @@
    "name": "Roma",
    "known": true,
    "games_in_window": 1,
-   "upcoming_in_season": 23
+   "upcoming_in_season": 22
   },
   {
    "espn_id": "3997",
