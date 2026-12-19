@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-19T07:16:42+00:00",
+ "built_utc": "2026-12-19T19:00:38+00:00",
  "channels": 103,
- "programmes": 8409,
- "bytes": 3266275,
- "body_sha256": "b209764d36dec75dd05f697970005dda1329eebe76e2975683c2e64df67d3830",
+ "programmes": 8407,
+ "bytes": 3286802,
+ "body_sha256": "5f1065991e7498b7f921661e05e535a5a9a8087d7661ca44d56f9a874d2493a7",
  "unknown_teams": [],
  "missing_known_teams": [],
  "teams_with_no_upcoming": [],
@@ -42,7 +42,7 @@
    "name": "Como",
    "known": true,
    "games_in_window": 1,
-   "upcoming_in_season": 23
+   "upcoming_in_season": 22
   },
   {
    "espn_id": "109",
@@ -113,8 +113,8 @@
    "league": "ita.1",
    "name": "Milan",
    "known": true,
-   "games_in_window": 1,
-   "upcoming_in_season": 23
+   "games_in_window": 0,
+   "upcoming_in_season": 22
   },
   {
    "espn_id": "4007",
@@ -141,7 +141,7 @@
    "name": "Parma",
    "known": true,
    "games_in_window": 1,
-   "upcoming_in_season": 23
+   "upcoming_in_season": 22
   },
   {
    "espn_id": "104",
@@ -159,7 +159,7 @@
    "name": "Sassuolo",
    "known": true,
    "games_in_window": 1,
-   "upcoming_in_season": 23
+   "upcoming_in_season": 22
   },
   {
    "espn_id": "239",
@@ -204,7 +204,7 @@
    "name": "Ascoli",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 21
+   "upcoming_in_season": 20
   },
   {
    "espn_id": "4055",
@@ -213,7 +213,7 @@
    "name": "Avellino",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 21
+   "upcoming_in_season": 20
   },
   {
    "espn_id": "4059",
@@ -222,7 +222,7 @@
    "name": "Benevento",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 21
+   "upcoming_in_season": 20
   },
   {
    "espn_id": "3988",
@@ -231,7 +231,7 @@
    "name": "Carrarese",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 21
+   "upcoming_in_season": 20
   },
   {
    "espn_id": "3257",
@@ -249,7 +249,7 @@
    "name": "Cesena",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 21
+   "upcoming_in_season": 20
   },
   {
    "espn_id": "4050",
@@ -267,7 +267,7 @@
    "name": "Empoli",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 21
+   "upcoming_in_season": 20
   },
   {
    "espn_id": "119",
@@ -285,7 +285,7 @@
    "name": "Juve Stabia",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 21
+   "upcoming_in_season": 20
   },
   {
    "espn_id": "3991",
@@ -294,7 +294,7 @@
    "name": "Mantova",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 21
+   "upcoming_in_season": 20
   },
   {
    "espn_id": "2573",
@@ -303,7 +303,7 @@
    "name": "Modena",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 21
+   "upcoming_in_season": 20
   },
   {
    "espn_id": "3952",
@@ -312,7 +312,7 @@
    "name": "Padova",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 21
+   "upcoming_in_season": 20
   },
   {
    "espn_id": "2923",
@@ -330,7 +330,7 @@
    "name": "Pisa",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 21
+   "upcoming_in_season": 20
   },
   {
    "espn_id": "2734",
@@ -339,7 +339,7 @@
    "name": "Sampdoria",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 21
+   "upcoming_in_season": 20
   },
   {
    "espn_id": "11139",
@@ -348,7 +348,7 @@
    "name": "Südtirol",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 21
+   "upcoming_in_season": 20
   },
   {
    "espn_id": "120",
@@ -357,7 +357,7 @@
    "name": "Vicenza",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 21
+   "upcoming_in_season": 20
   },
   {
    "espn_id": "11137",
