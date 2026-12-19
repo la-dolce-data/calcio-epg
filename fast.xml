@@ -1,105 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="fast-epg" source-info-name="Gracenote TV listings" date="20261218073307 +0000">
+<tv generator-info-name="fast-epg" source-info-name="Gracenote TV listings" date="20261219012634 +0000">
   <channel id="RiffTrax_PrimeVideo.custom">
     <display-name lang="en">Amazon US: RiffTrax</display-name>
     <display-name lang="en">RiffTrax (Prime Video)</display-name>
     <icon src="https://m.media-amazon.com/images/G/01/digital/video/Linear_Clean_Slate/rifftrax.png" />
   </channel>
-  <programme start="20261217234000 +0000" stop="20261218010000 +0000" channel="RiffTrax_PrimeVideo.custom">
-    <title lang="en">RiffTrax: Feeders 2: Slay Bells</title>
-    <desc lang="en">Bill Corbett, Kevin Murphy, and Michael J. Nelson riff on "Feeders 2: Slay Bells."</desc>
-    <category lang="en">Comedy</category>
-    <icon src="https://dtil.tmsimg.com/assets/p25948006_b_v13_aa.jpg?w=480&amp;h=360" />
-  </programme>
-  <programme start="20261218010000 +0000" stop="20261218023500 +0000" channel="RiffTrax_PrimeVideo.custom">
-    <title lang="en">RiffTrax: A Dangerous Man</title>
-    <desc lang="en">A parody containing the original movie combined with comedic commentary by Mike, Kevin and Bill from MST3K.</desc>
-    <date>2022</date>
-    <category lang="en">Comedy</category>
-    <category lang="en">Movie</category>
-    <icon src="https://dtil.tmsimg.com/assets/p32865568_v_v13_aa.jpg?w=480&amp;h=360" />
-  </programme>
-  <programme start="20261218023500 +0000" stop="20261218040200 +0000" channel="RiffTrax_PrimeVideo.custom">
-    <title lang="en">RiffTrax: Omega Cop</title>
-    <desc lang="en">Spanning exotic, post-apocalyptic locations such as the city dump and the bleachers at the local high school, 1990 "Omega Cop" is a feast for the senses with comedic commentary by Mike, Kevin and Bill.</desc>
-    <category lang="en">Comedy</category>
-    <icon src="https://dtil.tmsimg.com/assets/p10080677_b_v13_ab.jpg?w=480&amp;h=360" />
-  </programme>
-  <programme start="20261218040200 +0000" stop="20261218052900 +0000" channel="RiffTrax_PrimeVideo.custom">
-    <title lang="en">RiffTrax: Hijacked Flight 285</title>
-    <desc lang="en">The original movie combined with comedic commentary.</desc>
-    <category lang="en">Comedy</category>
-    <icon src="https://dtil.tmsimg.com/assets/p25839299_b_v13_aa.jpg?w=480&amp;h=360" />
-  </programme>
-  <programme start="20261218052900 +0000" stop="20261218073900 +0000" channel="RiffTrax_PrimeVideo.custom">
-    <title lang="en">RiffTrax Live: Jack the Giant Killer</title>
-    <desc lang="en">The original movie combined with a comedic commentary by Mike, Kevin and Bill from RiffTrax; performed live.</desc>
-    <category lang="en">Comedy</category>
-    <icon src="https://dtil.tmsimg.com/assets/p17652763_b_v9_ac.jpg?w=480&amp;h=360" />
-  </programme>
-  <programme start="20261218073900 +0000" stop="20261218092100 +0000" channel="RiffTrax_PrimeVideo.custom">
-    <title lang="en">RiffTrax: Night of the Lepus</title>
-    <desc lang="en">The guys riff on "Night of the Lepus," a film about nature gone amok.</desc>
-    <category lang="en">Comedy</category>
-    <icon src="https://dtil.tmsimg.com/assets/p10080677_b_v13_ab.jpg?w=480&amp;h=360" />
-  </programme>
-  <programme start="20261218092100 +0000" stop="20261218110600 +0000" channel="RiffTrax_PrimeVideo.custom">
-    <title lang="en">RiffTrax: Retro Puppet Master</title>
-    <desc lang="en">Original movie combined with comedic commentary by Mike, Kevin, and Bill from RiffTrax.</desc>
-    <category lang="en">Comedy</category>
-    <icon src="https://dtil.tmsimg.com/assets/p17542033_b_v10_aa.jpg?w=480&amp;h=360" />
-  </programme>
-  <programme start="20261218110600 +0000" stop="20261218124400 +0000" channel="RiffTrax_PrimeVideo.custom">
-    <title lang="en">RiffTrax: The Incredible Two-Headed Transplant</title>
-    <desc lang="en">Contains the original movie combined with a comedic commentary by Mike, Kevin, and Bill from "RiffTrax."</desc>
-    <category lang="en">Comedy</category>
-    <icon src="https://dtil.tmsimg.com/assets/p20575043_b_v13_ae.jpg?w=480&amp;h=360" />
-  </programme>
-  <programme start="20261218124400 +0000" stop="20261218144600 +0000" channel="RiffTrax_PrimeVideo.custom">
-    <title lang="en">RiffTrax: It's a Wonderful Life</title>
-    <desc lang="en">Everyone can agree that It's a Wonderful Life is one of the most famous Christmas movies of all time. This feature is a parody and contains the original movie combined with a comedic commentary by Mike, Kevin and Bill from RiffTrax.</desc>
-    <category lang="en">Comedy</category>
-    <category lang="en">Movie</category>
-    <icon src="https://dtil.tmsimg.com/assets/p32818979_v_v9_ab.jpg?w=480&amp;h=360" />
-  </programme>
-  <programme start="20261218144600 +0000" stop="20261218162200 +0000" channel="RiffTrax_PrimeVideo.custom">
-    <title lang="en">RiffTrax: Firehead</title>
-    <desc lang="en">The guys bring their comedic riffing treatment to this hilariously bad movie, where Estonian cyborgs shoot lasers out of their eyes.</desc>
-    <category lang="en">Comedy</category>
-    <icon src="https://dtil.tmsimg.com/assets/p21349983_b_v13_ab.jpg?w=480&amp;h=360" />
-  </programme>
-  <programme start="20261218162200 +0000" stop="20261218174900 +0000" channel="RiffTrax_PrimeVideo.custom">
-    <title lang="en">RiffTrax: Light Blast</title>
-    <desc lang="en">An 80s fever dream of explosions, car chases and Light Blasting; join Mike, Kevin and Bill and whatever you do: watch out for scoreboards!</desc>
-    <category lang="en">Comedy</category>
-    <icon src="https://dtil.tmsimg.com/assets/p25948043_b_v13_aa.jpg?w=480&amp;h=360" />
-  </programme>
-  <programme start="20261218174900 +0000" stop="20261218192400 +0000" channel="RiffTrax_PrimeVideo.custom">
-    <title lang="en">RiffTrax: Planet of Dinosaurs</title>
-    <desc lang="en">1977s "Planet of Dinosaurs."</desc>
-    <category lang="en">Comedy</category>
-    <icon src="https://dtil.tmsimg.com/assets/p10080677_b_v13_ab.jpg?w=480&amp;h=360" />
-  </programme>
-  <programme start="20261218192400 +0000" stop="20261218204300 +0000" channel="RiffTrax_PrimeVideo.custom">
-    <title lang="en">RiffTrax Presents: Sherlock Holmes and the Secret Weapon</title>
-    <desc lang="en">Original movie combined with comedic commentary by Mike, Kevin and Bill from RiffTrax.</desc>
-    <category lang="en">Comedy</category>
-    <icon src="https://dtil.tmsimg.com/assets/p27850817_b_v13_aa.jpg?w=480&amp;h=360" />
-  </programme>
-  <programme start="20261218204300 +0000" stop="20261218220000 +0000" channel="RiffTrax_PrimeVideo.custom">
-    <title lang="en">RiffTrax: Winterbeast</title>
-    <desc lang="en">Try to figure out who, what and why the Winterbeast is, with RiffTrax!</desc>
-    <date>2022</date>
-    <category lang="en">Comedy</category>
-    <category lang="en">Movie</category>
-    <icon src="https://dtil.tmsimg.com/assets/p32755092_v_v10_ab.jpg?w=480&amp;h=360" />
-  </programme>
-  <programme start="20261218220000 +0000" stop="20261218233700 +0000" channel="RiffTrax_PrimeVideo.custom">
-    <title lang="en">RiffTrax: Deadly Prey</title>
-    <desc lang="en">A kind of budget film people come to expect from the guy who donned a mesh belly shirt to play David Carradine's son in Future Zone.</desc>
-    <category lang="en">Comedy</category>
-    <icon src="https://dtil.tmsimg.com/assets/p10080677_b_v13_ab.jpg?w=480&amp;h=360" />
-  </programme>
   <programme start="20261218233700 +0000" stop="20261219012300 +0000" channel="RiffTrax_PrimeVideo.custom">
     <title lang="en">RiffTrax: Ator the Fighting Eagle</title>
     <desc lang="en">A comedic riff on the film featuring dopey warrior Ator, who faces off against an evil spider priest of some kind.</desc>
@@ -1341,5 +1246,101 @@
     <desc lang="en">1986's "Terror at Tenkiller."</desc>
     <category lang="en">Comedy</category>
     <icon src="https://dtil.tmsimg.com/assets/p10080677_b_v13_ab.jpg?w=480&amp;h=360" />
+  </programme>
+  <programme start="20270101012300 +0000" stop="20270101030100 +0000" channel="RiffTrax_PrimeVideo.custom">
+    <title lang="en">RiffTrax: The Guy From Harlem</title>
+    <desc lang="en">The tale of a private investigator takes place in a seamy society of characters with names like Big Daddy.</desc>
+    <category lang="en">Comedy</category>
+    <icon src="https://dtil.tmsimg.com/assets/p10080677_b_v13_ab.jpg?w=480&amp;h=360" />
+  </programme>
+  <programme start="20270101030100 +0000" stop="20270101042800 +0000" channel="RiffTrax_PrimeVideo.custom">
+    <title lang="en">RiffTrax: Trucker's Woman</title>
+    <desc lang="en">A parody of "Trucker's Woman" with comedic commentary by Mike, Kevin and Bill from MST3K.</desc>
+    <category lang="en">Comedy</category>
+    <icon src="https://dtil.tmsimg.com/assets/p20844480_b_v13_aa.jpg?w=480&amp;h=360" />
+  </programme>
+  <programme start="20270101042800 +0000" stop="20270101044700 +0000" channel="RiffTrax_PrimeVideo.custom">
+    <title lang="en">RiffTrax: Rapid Assault</title>
+    <desc lang="en">Mike Nelson, Kevin Murphy and Bill Corbett riff about a sci-fi portraying the battle between a military agent and a terrorist who wants to blow up the entire world.</desc>
+    <category lang="en">Comedy</category>
+    <icon src="https://dtil.tmsimg.com/assets/p22201532_b_v13_ab.jpg?w=480&amp;h=360" />
+  </programme>
+  <programme start="20270101044700 +0000" stop="20270101060600 +0000" channel="RiffTrax_PrimeVideo.custom">
+    <title lang="en">RiffTrax Presents High School Hero</title>
+    <desc lang="en">Bridget and Mary Jo leave it all on the field with "High School Hero," featuring zero teenagers.</desc>
+    <category lang="en">Comedy</category>
+    <icon src="https://dtil.tmsimg.com/assets/p20650708_b_v9_ac.jpg?w=480&amp;h=360" />
+  </programme>
+  <programme start="20270101060600 +0000" stop="20270101082000 +0000" channel="RiffTrax_PrimeVideo.custom">
+    <title lang="en">RiffTrax Live: House on Haunted Hill</title>
+    <desc lang="en">Mike, Kevin, and Bill from RiffTrax are joined onstage by Paul F. Tompkins to offer live comedic commentary as they watch the horror classic "House on Haunted Hill."</desc>
+    <category lang="en">Comedy</category>
+    <icon src="https://dtil.tmsimg.com/assets/p20714345_b_v10_ab.jpg?w=480&amp;h=360" />
+  </programme>
+  <programme start="20270101082000 +0000" stop="20270101095600 +0000" channel="RiffTrax_PrimeVideo.custom">
+    <title lang="en">RiffTrax</title>
+    <desc lang="en">A series of well-known comedians make fun of a selection of cheesy movies and comment on the details of these productions.</desc>
+    <category lang="en">Comedy</category>
+    <icon src="https://dtil.tmsimg.com/assets/p10080677_b_v13_ab.jpg?w=480&amp;h=360" />
+  </programme>
+  <programme start="20270101095600 +0000" stop="20270101113000 +0000" channel="RiffTrax_PrimeVideo.custom">
+    <title lang="en">RiffTrax</title>
+    <desc lang="en">A series of well-known comedians make fun of a selection of cheesy movies and comment on the details of these productions.</desc>
+    <category lang="en">Comedy</category>
+    <icon src="https://dtil.tmsimg.com/assets/p10080677_b_v13_ab.jpg?w=480&amp;h=360" />
+  </programme>
+  <programme start="20270101113000 +0000" stop="20270101125200 +0000" channel="RiffTrax_PrimeVideo.custom">
+    <title lang="en">RiffTrax</title>
+    <desc lang="en">A series of well-known comedians make fun of a selection of cheesy movies and comment on the details of these productions.</desc>
+    <category lang="en">Comedy</category>
+    <icon src="https://dtil.tmsimg.com/assets/p10080677_b_v13_ab.jpg?w=480&amp;h=360" />
+  </programme>
+  <programme start="20270101125200 +0000" stop="20270101141400 +0000" channel="RiffTrax_PrimeVideo.custom">
+    <title lang="en">RiffTrax: Vengeance of the Dead</title>
+    <desc lang="en">Vengeance of the Dead is the bone-chilling tale of a young man visiting his grandpa, and several other grandpas!</desc>
+    <category lang="en">Comedy</category>
+    <icon src="https://dtil.tmsimg.com/assets/p25912556_b_v13_aa.jpg?w=480&amp;h=360" />
+  </programme>
+  <programme start="20270101141400 +0000" stop="20270101152200 +0000" channel="RiffTrax_PrimeVideo.custom">
+    <title lang="en">Rifftrax: Aladdin</title>
+    <desc lang="en">Mike, Kevin and Bill riff about a lesser-known musical version of a Disney classic that tells the story of how a genie changed a poor young boy's life.</desc>
+    <category lang="en">Comedy</category>
+    <icon src="https://dtil.tmsimg.com/assets/p20684010_b_v9_ad.jpg?w=480&amp;h=360" />
+  </programme>
+  <programme start="20270101152200 +0000" stop="20270101172700 +0000" channel="RiffTrax_PrimeVideo.custom">
+    <title lang="en">RiffTrax Live: Giant Spider Invasion</title>
+    <desc lang="en">A parody that contains the original movie combined with a comedic commentary by Mike, Kevin and Bill from "MST3K."</desc>
+    <category lang="en">Comedy</category>
+    <icon src="https://dtil.tmsimg.com/assets/p25903762_b_v13_aa.jpg?w=480&amp;h=360" />
+  </programme>
+  <programme start="20270101172700 +0000" stop="20270101191100 +0000" channel="RiffTrax_PrimeVideo.custom">
+    <title lang="en">RiffTrax: Cyber Tracker</title>
+    <desc lang="en">A parody of "Terminator" containing the original movie and comedic commentary provided by Mike, Kevin and Bill from MST3K.</desc>
+    <category lang="en">Comedy</category>
+    <icon src="https://dtil.tmsimg.com/assets/p21349880_b_v13_ab.jpg?w=480&amp;h=360" />
+  </programme>
+  <programme start="20270101191100 +0000" stop="20270101204900 +0000" channel="RiffTrax_PrimeVideo.custom">
+    <title lang="en">RiffTrax: Breaker Breaker</title>
+    <desc lang="en">Original movie combined with comedic commentary by Mike, Kevin and Bill from RiffTrax.</desc>
+    <category lang="en">Comedy</category>
+    <icon src="https://dtil.tmsimg.com/assets/p17824070_b_v10_ab.jpg?w=480&amp;h=360" />
+  </programme>
+  <programme start="20270101204900 +0000" stop="20270101223300 +0000" channel="RiffTrax_PrimeVideo.custom">
+    <title lang="en">RiffTrax</title>
+    <desc lang="en">A series of well-known comedians make fun of a selection of cheesy movies and comment on the details of these productions.</desc>
+    <category lang="en">Comedy</category>
+    <icon src="https://dtil.tmsimg.com/assets/p10080677_b_v13_ab.jpg?w=480&amp;h=360" />
+  </programme>
+  <programme start="20270101223300 +0000" stop="20270101235200 +0000" channel="RiffTrax_PrimeVideo.custom">
+    <title lang="en">RiffTrax: Junior Prom</title>
+    <desc lang="en">Original movie combined with comedic commentary by Bridget and Mary Jo from RiffTrax.</desc>
+    <category lang="en">Comedy</category>
+    <icon src="https://dtil.tmsimg.com/assets/p17541991_b_v9_ab.jpg?w=480&amp;h=360" />
+  </programme>
+  <programme start="20270101235200 +0000" stop="20270102014700 +0000" channel="RiffTrax_PrimeVideo.custom">
+    <title lang="en">RiffTrax: No Retreat, No Surrender</title>
+    <desc lang="en">Organized crime is trying to shut down dojos, and it is up to the new kid and his sidekick to stop them, taking a look at a parody version of "No Retreat, No Surrender."</desc>
+    <category lang="en">Comedy</category>
+    <icon src="https://dtil.tmsimg.com/assets/p19108716_b_v9_aa.jpg?w=480&amp;h=360" />
   </programme>
 </tv>
