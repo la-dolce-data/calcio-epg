@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="bein-epg" source-info-name="xmltvfr.fr (beIN SPORTS France, Ligue 1+, Arte, franceinfo), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove, Rai Premium, Rai Storia, Rai 2, Rai 5, Rai Movie, Sky TG24, Class CNBC, Rai News 24, Sky Sport Golf), Plex via epgshare01 and i.mjh.nz (Movieitaly Channel), Salem News Channel program guide, Schwab Network schedule" date="20261218234841 +0000">
+<tv generator-info-name="bein-epg" source-info-name="xmltvfr.fr (beIN SPORTS France, Ligue 1+, Arte, franceinfo), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove, Rai Premium, Rai Storia, Rai 2, Rai 5, Rai Movie, Sky TG24, Class CNBC, Rai News 24, Sky Sport Golf), Plex via epgshare01 and i.mjh.nz (Movieitaly Channel), Salem News Channel program guide, Schwab Network schedule" date="20261219012554 +0000">
   <channel id="beIN_SPORTS_1_FR.custom">
     <display-name lang="en">beIN SPORTS 1 (France)</display-name>
   </channel>
@@ -29883,11 +29883,6 @@ Réalisateur(s) : Galina Breitkreuz</desc>
     <desc lang="it">Approfondimenti di cronaca, attualita' e molto altro con Gianluigi Nuzzi.</desc>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20261217223818 +0000" stop="20261218011700 +0000" channel="MovieItaly.custom">
-    <title lang="it">Hammamet</title>
-    <desc lang="it">Pierfrancesco Favino stars as fallen Italian Prime Minister Bettino Craxi in his final year of exile.</desc>
-    <category lang="en">Movie</category>
-  </programme>
   <programme start="20261218011700 +0000" stop="20261218031100 +0000" channel="MovieItaly.custom">
     <title lang="it">O Cangaceiro</title>
     <desc lang="it">In the Brazilian backlands, a legendary bandit becomes a symbol of rebellion and resistance.</desc>
@@ -30849,56 +30844,6 @@ Réalisateur(s) : Galina Breitkreuz</desc>
     <desc lang="en">Replays of the network's market shows.</desc>
     <category lang="en">News</category>
   </programme>
-  <programme start="20261218005000 +0000" stop="20261218025000 +0000" channel="SkyCinemaStories.custom">
-    <title lang="it">Jeanne du Barry - La favorita del Re</title>
-    <desc lang="it">Johnny Depp nel film ispirato alla vita dell'ultima amante di Luigi XV. Una ragazza di umili origini usa la sua bellezza per introdursi nei salotti mondani fino alla corte di Versailles (GBR/FRA 2023)</desc>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20261218025000 +0000" stop="20261218050500 +0000" channel="SkyCinemaStories.custom">
-    <title lang="it">Apollo 13</title>
-    <desc lang="it">2 Oscar alla pellicola di Ron Howard con Tom Hanks sulla sfortunata missione spaziale. 1970: il viaggio verso la Luna della navicella Apollo 13 viene interrotto da un'esplosione (USA 1995)</desc>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20261218050500 +0000" stop="20261218074000 +0000" channel="SkyCinemaStories.custom">
-    <title lang="it">The Fabelmans</title>
-    <desc lang="it">Michelle Williams e Paul Dano nel film piu' intimo e autobiografico di Steven Spielberg. Quando l'armonia della sua famiglia si incrina, Sammy si rifugia nella settima arte (USA 2022)</desc>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20261218074000 +0000" stop="20261218105500 +0000" channel="SkyCinemaStories.custom">
-    <title lang="it">Schindler's List - La lista di Schindler</title>
-    <desc lang="it">7 Oscar al kolossal di Steven Spielberg con Liam Neeson e Ben Kingsley. La vera storia del tedesco Oskar Schindler che salvo' centinaia di ebrei dalla Shoah, impiegandoli nella sua fabbrica (USA 1993)</desc>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20261218105500 +0000" stop="20261218134500 +0000" channel="SkyCinemaStories.custom">
-    <title lang="it">Salvate il soldato Ryan</title>
-    <desc lang="it">5 Oscar per il film di guerra firmato Steven Spielberg, con Tom Hanks e Matt Damon. Dopo lo sbarco in Normandia, un plotone va in cerca dell'unico soldato superstite di quattro fratelli (USA 1998)</desc>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20261218134500 +0000" stop="20261218155500 +0000" channel="SkyCinemaStories.custom">
-    <title lang="it">The Terminal</title>
-    <desc lang="it">Tom Hanks e Catherine Zeta-Jones in una commedia romantica di Steven Spielberg. Bloccato a New York per motivi politici, un turista si stabilisce in aeroporto e si innamora di una hostess (USA 2004)</desc>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20261218155500 +0000" stop="20261218181500 +0000" channel="SkyCinemaStories.custom">
-    <title lang="it">Prova a prendermi</title>
-    <desc lang="it">Leonardo DiCaprio e Tom Hanks in un biopic diretto da Steven Spielberg. La vera storia di Frank Abagnale, geniale truffatore sulle cui tracce si mette un caparbio agente dell'FBI (USA 2002)</desc>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20261218181500 +0000" stop="20261218201500 +0000" channel="SkyCinemaStories.custom">
-    <title lang="it">E.T. L'extra-terrestre</title>
-    <desc lang="it">4 Oscar all'emozionante capolavoro di fantascienza di Steven Spielberg. Un bambino protegge dagli scienziati un alieno rimasto sulla Terra e lo aiuta a tornare sul suo pianeta (USA 1982)</desc>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20261218201500 +0000" stop="20261218222000 +0000" channel="SkyCinemaStories.custom">
-    <title lang="it">Jurassic Park</title>
-    <desc lang="it">3 Oscar al cult di Steven Spielberg, dal romanzo di Michael Crichton. Uno scienziato crea un parco a tema preistorico, popolato da animali estinti generati in laboratorio (USA 1993)</desc>
-    <category lang="en">Movies</category>
-  </programme>
-  <programme start="20261218222000 +0000" stop="20261219003500 +0000" channel="SkyCinemaStories.custom">
-    <title lang="it">Il mondo perduto: Jurassic Park</title>
-    <desc lang="it">Secondo capitolo diretto da Steven Spielberg, con Jeff Goldblum e Julianne Moore. Due scienziati ostacolano un criminale che vuole trasportare i feroci dinosauri nello zoo di San Diego (USA 1997)</desc>
-    <category lang="en">Movies</category>
-  </programme>
   <programme start="20261219003500 +0000" stop="20261219023000 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">La guerra dei mondi</title>
     <desc lang="it">Steven Spielberg dirige Tom Cruise nello spettacolare remake di un grande classico della fantascienza. Un operaio difende la famiglia da un'invasione aliena (USA 2005)</desc>
@@ -31336,40 +31281,244 @@ Réalisateur(s) : Galina Breitkreuz</desc>
     <title lang="it">Sky Cinema Stories</title>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261219040000 +0000" stop="20261219060000 +0000" channel="RDSSocialTV.custom">
+  <programme start="20261218000000 +0000" stop="20261218060000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Sky Cinema Stories</title>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261218060000 +0000" stop="20261218120000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Sky Cinema Stories</title>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261218120000 +0000" stop="20261218180000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Sky Cinema Stories</title>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261218180000 +0000" stop="20261219000000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Sky Cinema Stories</title>
+    <category lang="en">Movies</category>
+  </programme>
+  <programme start="20261219040000 +0000" stop="20261219080000 +0000" channel="RDSSocialTV.custom">
     <title lang="it">Max Del Buono</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261219060000 +0000" stop="20261219090000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Tutti Pazzi per RDS</title>
+  <programme start="20261219080000 +0000" stop="20261219120000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Chiara &amp; Leo</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261219090000 +0000" stop="20261219110000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Roberta Fiore &amp; Sergio</title>
+  <programme start="20261219120000 +0000" stop="20261219160000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Elisabetta &amp; Jason</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261219110000 +0000" stop="20261219130000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Leo &amp; Petra</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261219130000 +0000" stop="20261219140000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Petra &amp; Giovanni</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261219140000 +0000" stop="20261219180000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Roberta &amp; Claudio</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261219180000 +0000" stop="20261219210000 +0000" channel="RDSSocialTV.custom">
+  <programme start="20261219160000 +0000" stop="20261219200000 +0000" channel="RDSSocialTV.custom">
     <title lang="it">Francesca &amp; Renzo</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261219210000 +0000" stop="20261220000000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Party RDS</title>
+  <programme start="20261219200000 +0000" stop="20261220000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Francesca Romana &amp; Paolo</title>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220000000 +0000" stop="20261220040000 +0000" channel="RDSSocialTV.custom">
     <title lang="it">Corrado Trisoglio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220040000 +0000" stop="20261220060000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Beppe &amp; Melania</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220060000 +0000" stop="20261220090000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Tutti Pazzi per RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220090000 +0000" stop="20261220110000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Anna &amp; Sergio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220110000 +0000" stop="20261220140000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Petra &amp; Giovanni</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220140000 +0000" stop="20261220180000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta &amp; Claudio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220180000 +0000" stop="20261220210000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Chiara &amp; Mauro</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220210000 +0000" stop="20261221000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Elisabetta &amp; Jason</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221000000 +0000" stop="20261221040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Alessandro &amp; Filippo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221040000 +0000" stop="20261221060000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Beppe &amp; Melania</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221060000 +0000" stop="20261221090000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Tutti Pazzi per RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221090000 +0000" stop="20261221110000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Anna &amp; Sergio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221110000 +0000" stop="20261221140000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Petra &amp; Giovanni</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221140000 +0000" stop="20261221180000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta &amp; Claudio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221180000 +0000" stop="20261221210000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Chiara &amp; Mauro</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221210000 +0000" stop="20261222000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Elisabetta &amp; Jason</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222000000 +0000" stop="20261222040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Alessandro &amp; Filippo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222040000 +0000" stop="20261222060000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Beppe &amp; Melania</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222060000 +0000" stop="20261222090000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Tutti Pazzi per RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222090000 +0000" stop="20261222110000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Anna &amp; Sergio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222110000 +0000" stop="20261222140000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Petra &amp; Giovanni</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222140000 +0000" stop="20261222180000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta &amp; Claudio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222180000 +0000" stop="20261222210000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Chiara &amp; Mauro</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222210000 +0000" stop="20261223000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Elisabetta &amp; Jason</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223000000 +0000" stop="20261223040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Alessandro &amp; Filippo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223040000 +0000" stop="20261223060000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Beppe &amp; Melania</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223060000 +0000" stop="20261223090000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Tutti Pazzi per RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223090000 +0000" stop="20261223110000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Anna &amp; Sergio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223110000 +0000" stop="20261223140000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Petra &amp; Giovanni</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223140000 +0000" stop="20261223180000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta &amp; Claudio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223180000 +0000" stop="20261223210000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Chiara &amp; Mauro</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261223210000 +0000" stop="20261224000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Elisabetta &amp; Jason</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224000000 +0000" stop="20261224040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Alessandro &amp; Filippo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224040000 +0000" stop="20261224060000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Beppe &amp; Melania</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224060000 +0000" stop="20261224090000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Tutti Pazzi per RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224090000 +0000" stop="20261224110000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Anna &amp; Sergio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224110000 +0000" stop="20261224140000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Petra &amp; Giovanni</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224140000 +0000" stop="20261224180000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta &amp; Claudio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224180000 +0000" stop="20261224210000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Mauro &amp; Roberta Fiore</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224210000 +0000" stop="20261225000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Francesca Romana &amp; Paolo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261225000000 +0000" stop="20261225040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Alessandro &amp; Filippo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261225040000 +0000" stop="20261225060000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Max Del Buono</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261225060000 +0000" stop="20261225090000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Tutti Pazzi per RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261225090000 +0000" stop="20261225110000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Anna &amp; Sergio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261225110000 +0000" stop="20261225130000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Petra &amp; Paolo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261225130000 +0000" stop="20261225140000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Petra &amp; Giovanni</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261225140000 +0000" stop="20261225180000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Roberta &amp; Claudio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261225180000 +0000" stop="20261225210000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Francesca &amp; Renzo</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261225210000 +0000" stop="20261226000000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Party RDS</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261226000000 +0000" stop="20261226040000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Corrado Trisoglio</title>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261226040000 +0000" stop="20261226080000 +0000" channel="RDSSocialTV.custom">
+    <title lang="it">Max Del Buono</title>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220040000 +0000" stop="20261220080000 +0000" channel="RDSSocialTV.custom">
@@ -31560,199 +31709,7 @@ Réalisateur(s) : Galina Breitkreuz</desc>
     <title lang="it">Max Del Buono</title>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261220040000 +0000" stop="20261220060000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Max Del Buono</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220060000 +0000" stop="20261220090000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Tutti Pazzi per RDS</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220090000 +0000" stop="20261220110000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Roberta Fiore &amp; Sergio</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220110000 +0000" stop="20261220130000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Leo &amp; Petra</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220130000 +0000" stop="20261220140000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Petra &amp; Giovanni</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220140000 +0000" stop="20261220180000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Roberta &amp; Claudio</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220180000 +0000" stop="20261220210000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Francesca &amp; Renzo</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220210000 +0000" stop="20261221000000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Party RDS</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261221000000 +0000" stop="20261221040000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Corrado Trisoglio</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261221040000 +0000" stop="20261221080000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Max Del Buono</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261221080000 +0000" stop="20261221120000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Chiara &amp; Leo</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261221120000 +0000" stop="20261221160000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Elisabetta &amp; Jason</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261221160000 +0000" stop="20261221200000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Francesca &amp; Renzo</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261221200000 +0000" stop="20261222000000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Francesca Romana &amp; Paolo</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261222000000 +0000" stop="20261222040000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Corrado Trisoglio</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261222040000 +0000" stop="20261222060000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Beppe &amp; Melania</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261222060000 +0000" stop="20261222090000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Tutti Pazzi per RDS</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261222090000 +0000" stop="20261222110000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Anna &amp; Sergio</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261222110000 +0000" stop="20261222140000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Petra &amp; Giovanni</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261222140000 +0000" stop="20261222180000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Roberta &amp; Claudio</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261222180000 +0000" stop="20261222210000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Chiara &amp; Mauro</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261222210000 +0000" stop="20261223000000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Elisabetta &amp; Jason</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261223000000 +0000" stop="20261223040000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Alessandro &amp; Filippo</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261223040000 +0000" stop="20261223060000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Beppe &amp; Melania</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261223060000 +0000" stop="20261223090000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Tutti Pazzi per RDS</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261223090000 +0000" stop="20261223110000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Anna &amp; Sergio</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261223110000 +0000" stop="20261223140000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Petra &amp; Giovanni</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261223140000 +0000" stop="20261223180000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Roberta &amp; Claudio</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261223180000 +0000" stop="20261223210000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Chiara &amp; Mauro</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261223210000 +0000" stop="20261224000000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Elisabetta &amp; Jason</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261224000000 +0000" stop="20261224040000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Alessandro &amp; Filippo</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261224040000 +0000" stop="20261224060000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Beppe &amp; Melania</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261224060000 +0000" stop="20261224090000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Tutti Pazzi per RDS</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261224090000 +0000" stop="20261224110000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Anna &amp; Sergio</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261224110000 +0000" stop="20261224140000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Petra &amp; Giovanni</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261224140000 +0000" stop="20261224180000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Roberta &amp; Claudio</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261224180000 +0000" stop="20261224210000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Chiara &amp; Mauro</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261224210000 +0000" stop="20261225000000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Elisabetta &amp; Jason</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225040000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Alessandro &amp; Filippo</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261225040000 +0000" stop="20261225060000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Beppe &amp; Melania</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261225060000 +0000" stop="20261225090000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Tutti Pazzi per RDS</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261225090000 +0000" stop="20261225110000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Anna &amp; Sergio</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261225110000 +0000" stop="20261225140000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Petra &amp; Giovanni</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261225140000 +0000" stop="20261225180000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Roberta &amp; Claudio</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261225180000 +0000" stop="20261225210000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Chiara &amp; Mauro</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261225210000 +0000" stop="20261226000000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Elisabetta &amp; Jason</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261226000000 +0000" stop="20261226040000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Alessandro &amp; Filippo</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261226040000 +0000" stop="20261226060000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Beppe &amp; Melania</title>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261226040000 +0000" stop="20261226060000 +0000" channel="RDSSocialTV.custom">
+  <programme start="20261226040000 +0000" stop="20261226080000 +0000" channel="RDSSocialTV.custom">
     <title lang="it">Max Del Buono</title>
     <category lang="en">Sports</category>
   </programme>
