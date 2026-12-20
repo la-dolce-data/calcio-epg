@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-20T01:40:25+00:00",
+ "built_utc": "2026-12-20T07:21:58+00:00",
  "channels": 103,
- "programmes": 8467,
- "bytes": 3334788,
- "body_sha256": "a705cb6984a245c531c61162837676d7943d776b1cb9785610deeb8690366ef4",
+ "programmes": 8360,
+ "bytes": 3269916,
+ "body_sha256": "70717386948e0093ec559d3c52a8a63fbbe4f1ac4e141a0ed0352daca5fb17bf",
  "unknown_teams": [],
  "missing_known_teams": [],
  "teams_with_no_upcoming": [],
@@ -59,7 +59,7 @@
    "league": "ita.1",
    "name": "Frosinone",
    "known": true,
-   "games_in_window": 1,
+   "games_in_window": 0,
    "upcoming_in_season": 22
   },
   {
@@ -77,7 +77,7 @@
    "league": "ita.1",
    "name": "Inter",
    "known": true,
-   "games_in_window": 1,
+   "games_in_window": 0,
    "upcoming_in_season": 22
   },
   {
@@ -95,7 +95,7 @@
    "league": "ita.1",
    "name": "Lazio",
    "known": true,
-   "games_in_window": 1,
+   "games_in_window": 0,
    "upcoming_in_season": 22
   },
   {
@@ -104,7 +104,7 @@
    "league": "ita.1",
    "name": "Lecce",
    "known": true,
-   "games_in_window": 1,
+   "games_in_window": 0,
    "upcoming_in_season": 22
   },
   {
@@ -257,7 +257,7 @@
    "league": "ita.2",
    "name": "Cremonese",
    "known": true,
-   "games_in_window": 2,
+   "games_in_window": 1,
    "upcoming_in_season": 20
   },
   {
@@ -275,7 +275,7 @@
    "league": "ita.2",
    "name": "Hellas Verona",
    "known": true,
-   "games_in_window": 2,
+   "games_in_window": 1,
    "upcoming_in_season": 20
   },
   {
@@ -373,6 +373,6 @@
   "file": "bein.xml",
   "from_this_run": true,
   "channels": 63,
-  "programmes": 6439
+  "programmes": 6343
  }
 }
