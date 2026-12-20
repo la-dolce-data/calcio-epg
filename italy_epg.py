@@ -302,7 +302,9 @@ def render(chans, allprogs, now):
         if sub:
             out.append(f'    <sub-title lang="en">{escape(sub)}</sub-title>')
         out.append(f'    <desc lang="en">{escape(desc)}</desc>')
-        out.append('    <category lang="en">Sports</category>')
+        # Dec 19, 2026: only a game block is Sports (green in the guide). "Next game" filler is Other, the default
+        # color, so the live game stands out when scrolling the list.
+        out.append('    <category lang="en">%s</category>' % ("Sports" if is_game else "Other"))
         if is_game:
             out.append('    <category lang="en">Soccer</category>')
         out.append("  </programme>")

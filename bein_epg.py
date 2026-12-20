@@ -80,16 +80,16 @@ FILLERS = [
     # match a game.
     ("DAZNDirettaGolSerieA.custom", ["IT: DAZN DIRETTA GOL SERIE A 4K", "DAZN Diretta Gol Serie A (Italy)"], 6,
      "Diretta Gol", "DAZN's live goals show. On air only while several games are played at the same time; "
-     "off air the rest of the time. No schedule is published for this channel.", "Sports"),
+     "off air the rest of the time. No schedule is published for this channel.", "Other"),
     ("DAZNDirettaGolSerieB.custom", ["IT: DAZN DIRETTA GOL SERIE B 4K", "DAZN Diretta Gol Serie B (Italy)"], 6,
      "Diretta Gol", "DAZN's live goals show. On air only while several games are played at the same time; "
-     "off air the rest of the time. No schedule is published for this channel.", "Sports"),
+     "off air the rest of the time. No schedule is published for this channel.", "Other"),
     ("DAZNDirettaGolEuropaLeague.custom", ["IT: DAZN DIRETTA GOL EUROPA LEAGUE 4K",
                                            "DAZN Diretta Gol Europa League (Italy)"], 6,
      "Diretta Gol", "DAZN's live goals show. On air only while several games are played at the same time; "
-     "off air the rest of the time. No schedule is published for this channel.", "Sports"),
+     "off air the rest of the time. No schedule is published for this channel.", "Other"),
     ("VetrinaDAZN.custom", ["IT: VETRINA DAZN", "Vetrina DAZN (Italy)"], 6,
-     "Vetrina DAZN", "DAZN's showcase channel. No schedule is published for this channel.", "Sports"),
+     "Vetrina DAZN", "DAZN's showcase channel. No schedule is published for this channel.", "Other"),
     # Italian channels with no listing in any public guide source (Dec 17, 2026): plain 6-hour blocks so the guide row
     # is not empty. Titles name the channel only, so they can never match a game.
     ("Rete7.custom", ["IT: RETE 7", "Rete 7 (Italy)"], 6, "Rete 7", "Italian regional channel. No schedule is published for this channel.", "General"),
@@ -788,6 +788,25 @@ def schwab_channel(day_from, day_to):
     return progs, bool(live_today)
 
 
+SPORT_PREFIX = re.compile(r"^(football|foot |basket|handball|rugby|hockey|volley|tennis|golf|boxe|cyclisme|futsal|baseball)[^:|]*\s:\s", re.I)
+
+
+def sports_block(title, sub, is_game):
+    """Dec 19, 2026: True when a French sports-channel block is a game or live event (green in the guide); False for idle
+    filler, studio shows, magazines, pre-match and post-match blocks, which get the default color so a live game stands out."""
+    if is_game:
+        return True
+    t = (title or "").strip()
+    low = t.lower()
+    if low.startswith("esport") or re.search(r"(avant|apr[eè]s)-match", low):
+        return False
+    if re.search(r"\svs\s", t):                       # "Home vs Away"
+        return True
+    if " : " not in t and " / " in t:                   # "Home / Away"
+        return True
+    return bool(SPORT_PREFIX.match(t))                  # "Football : League | Home / Away", "Basket-ball : NBA"
+
+
 def render(chans, allprogs, now, source_info):
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
            f'<tv generator-info-name="bein-epg" source-info-name={quoteattr(source_info)} '
@@ -807,6 +826,8 @@ def render(chans, allprogs, now, source_info):
         if desc:
             out.append(f'    <desc lang="{lang}">{escape(desc)}</desc>')
         cat = "Other" if gid == DIVIDER_ID else CATEGORY.get(gid, "Sports")
+        if gid not in CATEGORY and not sports_block(title, sub, is_game):
+            cat = "Other"
         out.append(f'    <category lang="en">{cat}</category>')
         if is_game:
             out.append('    <category lang="en">Soccer</category>')
