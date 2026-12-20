@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261220072158 +0000">
+<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261220155646 +0000">
   <channel id="Calcio_Atalanta.custom">
     <display-name lang="it">IT| DAZN : SERIE A 8 Atalanta</display-name>
     <display-name lang="en">Atalanta (Serie A)</display-name>
@@ -684,507 +684,507 @@
     <category lang="en">Other</category>
   </programme>
   <programme start="20261219060000 +0000" stop="20261219120000 +0000" channel="Calcio_Bologna.custom">
-    <title lang="en">Next game: Bologna at Fiorentina, Sun 12/20 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Bologna at Fiorentina on Sunday, December 20, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Artemio Franchi, Firenze. Last game: Como 2-1 Bologna (Dec 12).</desc>
+    <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Como 2-1 Bologna (Dec 12).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261219120000 +0000" stop="20261219180000 +0000" channel="Calcio_Bologna.custom">
-    <title lang="en">Next game: Bologna at Fiorentina, Sun 12/20 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Bologna at Fiorentina on Sunday, December 20, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Artemio Franchi, Firenze. Last game: Como 2-1 Bologna (Dec 12).</desc>
+    <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Como 2-1 Bologna (Dec 12).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261219180000 +0000" stop="20261220000000 +0000" channel="Calcio_Bologna.custom">
-    <title lang="en">Next game: Bologna at Fiorentina, Sun 12/20 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Bologna at Fiorentina on Sunday, December 20, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Artemio Franchi, Firenze. Last game: Como 2-1 Bologna (Dec 12).</desc>
+    <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Como 2-1 Bologna (Dec 12).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261220000000 +0000" stop="20261220060000 +0000" channel="Calcio_Bologna.custom">
-    <title lang="en">Next game: Bologna at Fiorentina, Sun 12/20 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Bologna at Fiorentina on Sunday, December 20, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Artemio Franchi, Firenze. Last game: Como 2-1 Bologna (Dec 12).</desc>
+    <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Como 2-1 Bologna (Dec 12).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261220060000 +0000" stop="20261220113000 +0000" channel="Calcio_Bologna.custom">
-    <title lang="en">Next game: Bologna at Fiorentina, Sun 12/20 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Bologna at Fiorentina on Sunday, December 20, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Artemio Franchi, Firenze. Last game: Como 2-1 Bologna (Dec 12).</desc>
+    <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Como 2-1 Bologna (Dec 12).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261220113000 +0000" stop="20261220133000 +0000" channel="Calcio_Bologna.custom">
     <title lang="en">Bologna at Fiorentina</title>
     <sub-title lang="en">Serie A, live on DAZN</sub-title>
-    <desc lang="en">Serie A. Bologna at Fiorentina. Stadio Artemio Franchi, Firenze. Kickoff 5:30 AM CT (12:30 in Italy).</desc>
+    <desc lang="en">Serie A. Bologna at Fiorentina. Stadio Artemio Franchi, Firenze. Kickoff 5:30 AM CT (12:30 in Italy). Final: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Sports</category>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261220133000 +0000" stop="20261220173000 +0000" channel="Calcio_Bologna.custom">
     <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna.</desc>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261220173000 +0000" stop="20261220233000 +0000" channel="Calcio_Bologna.custom">
     <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna.</desc>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261220233000 +0000" stop="20261221053000 +0000" channel="Calcio_Bologna.custom">
     <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna.</desc>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261221053000 +0000" stop="20261221113000 +0000" channel="Calcio_Bologna.custom">
     <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna.</desc>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261221113000 +0000" stop="20261221173000 +0000" channel="Calcio_Bologna.custom">
     <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna.</desc>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261221173000 +0000" stop="20261221233000 +0000" channel="Calcio_Bologna.custom">
     <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna.</desc>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261221233000 +0000" stop="20261222053000 +0000" channel="Calcio_Bologna.custom">
     <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna.</desc>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261222053000 +0000" stop="20261222113000 +0000" channel="Calcio_Bologna.custom">
     <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna.</desc>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261222113000 +0000" stop="20261222173000 +0000" channel="Calcio_Bologna.custom">
     <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna.</desc>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261222173000 +0000" stop="20261222233000 +0000" channel="Calcio_Bologna.custom">
     <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna.</desc>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261222233000 +0000" stop="20261223053000 +0000" channel="Calcio_Bologna.custom">
     <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna.</desc>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261223053000 +0000" stop="20261223113000 +0000" channel="Calcio_Bologna.custom">
     <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna.</desc>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261223113000 +0000" stop="20261223173000 +0000" channel="Calcio_Bologna.custom">
     <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna.</desc>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261223173000 +0000" stop="20261223233000 +0000" channel="Calcio_Bologna.custom">
     <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna.</desc>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261223233000 +0000" stop="20261224053000 +0000" channel="Calcio_Bologna.custom">
     <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna.</desc>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261224053000 +0000" stop="20261224113000 +0000" channel="Calcio_Bologna.custom">
     <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna.</desc>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261224113000 +0000" stop="20261224173000 +0000" channel="Calcio_Bologna.custom">
     <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna.</desc>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261224173000 +0000" stop="20261224233000 +0000" channel="Calcio_Bologna.custom">
     <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna.</desc>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261224233000 +0000" stop="20261225053000 +0000" channel="Calcio_Bologna.custom">
     <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna.</desc>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261225053000 +0000" stop="20261225113000 +0000" channel="Calcio_Bologna.custom">
     <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna.</desc>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261225113000 +0000" stop="20261225173000 +0000" channel="Calcio_Bologna.custom">
     <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna.</desc>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261225173000 +0000" stop="20261225233000 +0000" channel="Calcio_Bologna.custom">
     <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna.</desc>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261225233000 +0000" stop="20261226053000 +0000" channel="Calcio_Bologna.custom">
     <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna.</desc>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261226053000 +0000" stop="20261226113000 +0000" channel="Calcio_Bologna.custom">
     <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna.</desc>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261226113000 +0000" stop="20261226173000 +0000" channel="Calcio_Bologna.custom">
     <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna.</desc>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261226173000 +0000" stop="20261226233000 +0000" channel="Calcio_Bologna.custom">
     <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna.</desc>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261226233000 +0000" stop="20261227053000 +0000" channel="Calcio_Bologna.custom">
     <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna.</desc>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261227053000 +0000" stop="20261227113000 +0000" channel="Calcio_Bologna.custom">
     <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna.</desc>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261227113000 +0000" stop="20261227173000 +0000" channel="Calcio_Bologna.custom">
     <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna.</desc>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261227173000 +0000" stop="20261227233000 +0000" channel="Calcio_Bologna.custom">
     <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna.</desc>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261227233000 +0000" stop="20261228053000 +0000" channel="Calcio_Bologna.custom">
     <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna.</desc>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261228053000 +0000" stop="20261228113000 +0000" channel="Calcio_Bologna.custom">
     <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna.</desc>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261228113000 +0000" stop="20261228173000 +0000" channel="Calcio_Bologna.custom">
     <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna.</desc>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261228173000 +0000" stop="20261228233000 +0000" channel="Calcio_Bologna.custom">
     <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna.</desc>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261228233000 +0000" stop="20261229053000 +0000" channel="Calcio_Bologna.custom">
     <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna.</desc>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261229053000 +0000" stop="20261229113000 +0000" channel="Calcio_Bologna.custom">
     <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna.</desc>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261229113000 +0000" stop="20261229173000 +0000" channel="Calcio_Bologna.custom">
     <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna.</desc>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261229173000 +0000" stop="20261229233000 +0000" channel="Calcio_Bologna.custom">
     <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna.</desc>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261229233000 +0000" stop="20261230053000 +0000" channel="Calcio_Bologna.custom">
     <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna.</desc>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261230053000 +0000" stop="20261230113000 +0000" channel="Calcio_Bologna.custom">
     <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna.</desc>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261230113000 +0000" stop="20261230173000 +0000" channel="Calcio_Bologna.custom">
     <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna.</desc>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261230173000 +0000" stop="20261230233000 +0000" channel="Calcio_Bologna.custom">
     <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna.</desc>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261230233000 +0000" stop="20261231053000 +0000" channel="Calcio_Bologna.custom">
     <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna.</desc>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261231053000 +0000" stop="20261231113000 +0000" channel="Calcio_Bologna.custom">
     <title lang="en">Next game: Juventus at Bologna, Sun 1/3 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna.</desc>
+    <desc lang="en">Next Serie A game: Juventus at Bologna on Sunday, January 3, 2027 at 1:45 PM CT (20:45 in Italy). Renato Dall'Ara, Bologna. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261219060000 +0000" stop="20261219120000 +0000" channel="Calcio_Cagliari.custom">
-    <title lang="en">Next game: Cagliari at Torino, Sun 12/20 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Cagliari at Torino on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Cagliari 0-0 Venezia (Dec 12).</desc>
+    <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Cagliari 0-0 Venezia (Dec 12).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261219120000 +0000" stop="20261219180000 +0000" channel="Calcio_Cagliari.custom">
-    <title lang="en">Next game: Cagliari at Torino, Sun 12/20 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Cagliari at Torino on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Cagliari 0-0 Venezia (Dec 12).</desc>
+    <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Cagliari 0-0 Venezia (Dec 12).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261219180000 +0000" stop="20261220000000 +0000" channel="Calcio_Cagliari.custom">
-    <title lang="en">Next game: Cagliari at Torino, Sun 12/20 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Cagliari at Torino on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Cagliari 0-0 Venezia (Dec 12).</desc>
+    <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Cagliari 0-0 Venezia (Dec 12).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261220000000 +0000" stop="20261220060000 +0000" channel="Calcio_Cagliari.custom">
-    <title lang="en">Next game: Cagliari at Torino, Sun 12/20 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Cagliari at Torino on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Cagliari 0-0 Venezia (Dec 12).</desc>
+    <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Cagliari 0-0 Venezia (Dec 12).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261220060000 +0000" stop="20261220120000 +0000" channel="Calcio_Cagliari.custom">
-    <title lang="en">Next game: Cagliari at Torino, Sun 12/20 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Cagliari at Torino on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Cagliari 0-0 Venezia (Dec 12).</desc>
+    <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Cagliari 0-0 Venezia (Dec 12).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261220120000 +0000" stop="20261220140000 +0000" channel="Calcio_Cagliari.custom">
-    <title lang="en">Next game: Cagliari at Torino, Sun 12/20 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Cagliari at Torino on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Cagliari 0-0 Venezia (Dec 12).</desc>
+    <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Cagliari 0-0 Venezia (Dec 12).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261220140000 +0000" stop="20261220160000 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Cagliari at Torino</title>
     <sub-title lang="en">Serie A, live on DAZN</sub-title>
-    <desc lang="en">Serie A. Cagliari at Torino. Stadio Olimpico Grande Torino, Torino. Kickoff 8:00 AM CT (15:00 in Italy).</desc>
+    <desc lang="en">Serie A. Cagliari at Torino. Stadio Olimpico Grande Torino, Torino. Kickoff 8:00 AM CT (15:00 in Italy). Final: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Sports</category>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261220160000 +0000" stop="20261220200000 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261220200000 +0000" stop="20261221020000 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261221020000 +0000" stop="20261221080000 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261221080000 +0000" stop="20261221140000 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261221140000 +0000" stop="20261221200000 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261221200000 +0000" stop="20261222020000 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261222020000 +0000" stop="20261222080000 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261222080000 +0000" stop="20261222140000 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261222140000 +0000" stop="20261222200000 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261222200000 +0000" stop="20261223020000 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261223020000 +0000" stop="20261223080000 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261223080000 +0000" stop="20261223140000 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261223140000 +0000" stop="20261223200000 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261223200000 +0000" stop="20261224020000 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261224020000 +0000" stop="20261224080000 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261224080000 +0000" stop="20261224140000 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261224140000 +0000" stop="20261224200000 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261224200000 +0000" stop="20261225020000 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261225020000 +0000" stop="20261225080000 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261225080000 +0000" stop="20261225140000 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261225140000 +0000" stop="20261225200000 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261225200000 +0000" stop="20261226020000 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261226020000 +0000" stop="20261226080000 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261226080000 +0000" stop="20261226140000 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261226140000 +0000" stop="20261226200000 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261226200000 +0000" stop="20261227020000 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261227020000 +0000" stop="20261227080000 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261227080000 +0000" stop="20261227140000 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261227140000 +0000" stop="20261227200000 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261227200000 +0000" stop="20261228020000 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261228020000 +0000" stop="20261228080000 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261228080000 +0000" stop="20261228140000 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261228140000 +0000" stop="20261228200000 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261228200000 +0000" stop="20261229020000 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261229020000 +0000" stop="20261229080000 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261229080000 +0000" stop="20261229140000 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261229140000 +0000" stop="20261229200000 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261229200000 +0000" stop="20261230020000 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261230020000 +0000" stop="20261230080000 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261230080000 +0000" stop="20261230140000 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261230140000 +0000" stop="20261230200000 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261230200000 +0000" stop="20261231020000 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261231020000 +0000" stop="20261231080000 +0000" channel="Calcio_Cagliari.custom">
     <title lang="en">Next game: Genoa at Cagliari, Sat 1/2 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari.</desc>
+    <desc lang="en">Next Serie A game: Genoa at Cagliari on Saturday, January 2, 2027 at 5:30 AM CT (12:30 in Italy). Unipol Domus, Cagliari. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261219060000 +0000" stop="20261219120000 +0000" channel="Calcio_Como.custom">
@@ -1440,255 +1440,255 @@
     <category lang="en">Other</category>
   </programme>
   <programme start="20261219060000 +0000" stop="20261219120000 +0000" channel="Calcio_Fiorentina.custom">
-    <title lang="en">Next game: Bologna at Fiorentina, Sun 12/20 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Bologna at Fiorentina on Sunday, December 20, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Artemio Franchi, Firenze. Last game: Parma 1-0 Fiorentina (Dec 13).</desc>
+    <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Parma 1-0 Fiorentina (Dec 13).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261219120000 +0000" stop="20261219180000 +0000" channel="Calcio_Fiorentina.custom">
-    <title lang="en">Next game: Bologna at Fiorentina, Sun 12/20 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Bologna at Fiorentina on Sunday, December 20, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Artemio Franchi, Firenze. Last game: Parma 1-0 Fiorentina (Dec 13).</desc>
+    <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Parma 1-0 Fiorentina (Dec 13).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261219180000 +0000" stop="20261220000000 +0000" channel="Calcio_Fiorentina.custom">
-    <title lang="en">Next game: Bologna at Fiorentina, Sun 12/20 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Bologna at Fiorentina on Sunday, December 20, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Artemio Franchi, Firenze. Last game: Parma 1-0 Fiorentina (Dec 13).</desc>
+    <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Parma 1-0 Fiorentina (Dec 13).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261220000000 +0000" stop="20261220060000 +0000" channel="Calcio_Fiorentina.custom">
-    <title lang="en">Next game: Bologna at Fiorentina, Sun 12/20 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Bologna at Fiorentina on Sunday, December 20, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Artemio Franchi, Firenze. Last game: Parma 1-0 Fiorentina (Dec 13).</desc>
+    <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Parma 1-0 Fiorentina (Dec 13).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261220060000 +0000" stop="20261220113000 +0000" channel="Calcio_Fiorentina.custom">
-    <title lang="en">Next game: Bologna at Fiorentina, Sun 12/20 5:30 AM CT</title>
-    <desc lang="en">Next Serie A game: Bologna at Fiorentina on Sunday, December 20, 2026 at 5:30 AM CT (12:30 in Italy). Stadio Artemio Franchi, Firenze. Last game: Parma 1-0 Fiorentina (Dec 13).</desc>
+    <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Parma 1-0 Fiorentina (Dec 13).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261220113000 +0000" stop="20261220133000 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Bologna at Fiorentina</title>
     <sub-title lang="en">Serie A, live on DAZN</sub-title>
-    <desc lang="en">Serie A. Bologna at Fiorentina. Stadio Artemio Franchi, Firenze. Kickoff 5:30 AM CT (12:30 in Italy).</desc>
+    <desc lang="en">Serie A. Bologna at Fiorentina. Stadio Artemio Franchi, Firenze. Kickoff 5:30 AM CT (12:30 in Italy). Final: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Sports</category>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261220133000 +0000" stop="20261220173000 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261220173000 +0000" stop="20261220233000 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261220233000 +0000" stop="20261221053000 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261221053000 +0000" stop="20261221113000 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261221113000 +0000" stop="20261221173000 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261221173000 +0000" stop="20261221233000 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261221233000 +0000" stop="20261222053000 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261222053000 +0000" stop="20261222113000 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261222113000 +0000" stop="20261222173000 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261222173000 +0000" stop="20261222233000 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261222233000 +0000" stop="20261223053000 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261223053000 +0000" stop="20261223113000 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261223113000 +0000" stop="20261223173000 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261223173000 +0000" stop="20261223233000 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261223233000 +0000" stop="20261224053000 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261224053000 +0000" stop="20261224113000 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261224113000 +0000" stop="20261224173000 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261224173000 +0000" stop="20261224233000 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261224233000 +0000" stop="20261225053000 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261225053000 +0000" stop="20261225113000 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261225113000 +0000" stop="20261225173000 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261225173000 +0000" stop="20261225233000 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261225233000 +0000" stop="20261226053000 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261226053000 +0000" stop="20261226113000 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261226113000 +0000" stop="20261226173000 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261226173000 +0000" stop="20261226233000 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261226233000 +0000" stop="20261227053000 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261227053000 +0000" stop="20261227113000 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261227113000 +0000" stop="20261227173000 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261227173000 +0000" stop="20261227233000 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261227233000 +0000" stop="20261228053000 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261228053000 +0000" stop="20261228113000 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261228113000 +0000" stop="20261228173000 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261228173000 +0000" stop="20261228233000 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261228233000 +0000" stop="20261229053000 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261229053000 +0000" stop="20261229113000 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261229113000 +0000" stop="20261229173000 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261229173000 +0000" stop="20261229233000 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261229233000 +0000" stop="20261230053000 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261230053000 +0000" stop="20261230113000 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261230113000 +0000" stop="20261230173000 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261230173000 +0000" stop="20261230233000 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261230233000 +0000" stop="20261231053000 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261231053000 +0000" stop="20261231113000 +0000" channel="Calcio_Fiorentina.custom">
     <title lang="en">Next game: Lazio at Fiorentina, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze.</desc>
+    <desc lang="en">Next Serie A game: Lazio at Fiorentina on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Artemio Franchi, Firenze. Last game: Fiorentina 1-3 Bologna (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261219060000 +0000" stop="20261219120000 +0000" channel="Calcio_Frosinone.custom">
@@ -3408,255 +3408,243 @@
     <category lang="en">Other</category>
   </programme>
   <programme start="20261219060000 +0000" stop="20261219120000 +0000" channel="Calcio_Monza.custom">
-    <title lang="en">Next game: Monza at Venezia, Sun 12/20 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Monza at Venezia on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Pier Luigi Penzo, Venezia. Last game: Juventus 1-2 Monza (Dec 14).</desc>
+    <title lang="en">Next game: AC Milan at Monza, Sat 1/2 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza. Last game: Juventus 1-2 Monza (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261219120000 +0000" stop="20261219180000 +0000" channel="Calcio_Monza.custom">
-    <title lang="en">Next game: Monza at Venezia, Sun 12/20 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Monza at Venezia on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Pier Luigi Penzo, Venezia. Last game: Juventus 1-2 Monza (Dec 14).</desc>
+    <title lang="en">Next game: AC Milan at Monza, Sat 1/2 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza. Last game: Juventus 1-2 Monza (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261219180000 +0000" stop="20261220000000 +0000" channel="Calcio_Monza.custom">
-    <title lang="en">Next game: Monza at Venezia, Sun 12/20 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Monza at Venezia on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Pier Luigi Penzo, Venezia. Last game: Juventus 1-2 Monza (Dec 14).</desc>
+    <title lang="en">Next game: AC Milan at Monza, Sat 1/2 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza. Last game: Juventus 1-2 Monza (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261220000000 +0000" stop="20261220060000 +0000" channel="Calcio_Monza.custom">
-    <title lang="en">Next game: Monza at Venezia, Sun 12/20 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Monza at Venezia on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Pier Luigi Penzo, Venezia. Last game: Juventus 1-2 Monza (Dec 14).</desc>
+    <title lang="en">Next game: AC Milan at Monza, Sat 1/2 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza. Last game: Juventus 1-2 Monza (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261220060000 +0000" stop="20261220120000 +0000" channel="Calcio_Monza.custom">
-    <title lang="en">Next game: Monza at Venezia, Sun 12/20 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Monza at Venezia on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Pier Luigi Penzo, Venezia. Last game: Juventus 1-2 Monza (Dec 14).</desc>
-    <category lang="en">Other</category>
-  </programme>
-  <programme start="20261220120000 +0000" stop="20261220140000 +0000" channel="Calcio_Monza.custom">
-    <title lang="en">Next game: Monza at Venezia, Sun 12/20 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Monza at Venezia on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Pier Luigi Penzo, Venezia. Last game: Juventus 1-2 Monza (Dec 14).</desc>
-    <category lang="en">Other</category>
-  </programme>
-  <programme start="20261220140000 +0000" stop="20261220160000 +0000" channel="Calcio_Monza.custom">
-    <title lang="en">Monza at Venezia</title>
-    <sub-title lang="en">Serie A, live on DAZN</sub-title>
-    <desc lang="en">Serie A. Monza at Venezia. Stadio Pier Luigi Penzo, Venezia. Kickoff 8:00 AM CT (15:00 in Italy).</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Soccer</category>
-  </programme>
-  <programme start="20261220160000 +0000" stop="20261220200000 +0000" channel="Calcio_Monza.custom">
     <title lang="en">Next game: AC Milan at Monza, Sat 1/2 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza.</desc>
+    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza. Last game: Juventus 1-2 Monza (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261221020000 +0000" channel="Calcio_Monza.custom">
+  <programme start="20261220120000 +0000" stop="20261220180000 +0000" channel="Calcio_Monza.custom">
     <title lang="en">Next game: AC Milan at Monza, Sat 1/2 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza.</desc>
+    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza. Last game: Juventus 1-2 Monza (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261221020000 +0000" stop="20261221080000 +0000" channel="Calcio_Monza.custom">
+  <programme start="20261220180000 +0000" stop="20261221000000 +0000" channel="Calcio_Monza.custom">
     <title lang="en">Next game: AC Milan at Monza, Sat 1/2 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza.</desc>
+    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza. Last game: Juventus 1-2 Monza (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261221080000 +0000" stop="20261221140000 +0000" channel="Calcio_Monza.custom">
+  <programme start="20261221000000 +0000" stop="20261221060000 +0000" channel="Calcio_Monza.custom">
     <title lang="en">Next game: AC Milan at Monza, Sat 1/2 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza.</desc>
+    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza. Last game: Juventus 1-2 Monza (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261221140000 +0000" stop="20261221200000 +0000" channel="Calcio_Monza.custom">
+  <programme start="20261221060000 +0000" stop="20261221120000 +0000" channel="Calcio_Monza.custom">
     <title lang="en">Next game: AC Milan at Monza, Sat 1/2 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza.</desc>
+    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza. Last game: Juventus 1-2 Monza (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261221200000 +0000" stop="20261222020000 +0000" channel="Calcio_Monza.custom">
+  <programme start="20261221120000 +0000" stop="20261221180000 +0000" channel="Calcio_Monza.custom">
     <title lang="en">Next game: AC Milan at Monza, Sat 1/2 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza.</desc>
+    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza. Last game: Juventus 1-2 Monza (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261222020000 +0000" stop="20261222080000 +0000" channel="Calcio_Monza.custom">
+  <programme start="20261221180000 +0000" stop="20261222000000 +0000" channel="Calcio_Monza.custom">
     <title lang="en">Next game: AC Milan at Monza, Sat 1/2 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza.</desc>
+    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza. Last game: Juventus 1-2 Monza (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261222080000 +0000" stop="20261222140000 +0000" channel="Calcio_Monza.custom">
+  <programme start="20261222000000 +0000" stop="20261222060000 +0000" channel="Calcio_Monza.custom">
     <title lang="en">Next game: AC Milan at Monza, Sat 1/2 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza.</desc>
+    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza. Last game: Juventus 1-2 Monza (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261222140000 +0000" stop="20261222200000 +0000" channel="Calcio_Monza.custom">
+  <programme start="20261222060000 +0000" stop="20261222120000 +0000" channel="Calcio_Monza.custom">
     <title lang="en">Next game: AC Milan at Monza, Sat 1/2 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza.</desc>
+    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza. Last game: Juventus 1-2 Monza (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261222200000 +0000" stop="20261223020000 +0000" channel="Calcio_Monza.custom">
+  <programme start="20261222120000 +0000" stop="20261222180000 +0000" channel="Calcio_Monza.custom">
     <title lang="en">Next game: AC Milan at Monza, Sat 1/2 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza.</desc>
+    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza. Last game: Juventus 1-2 Monza (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261223020000 +0000" stop="20261223080000 +0000" channel="Calcio_Monza.custom">
+  <programme start="20261222180000 +0000" stop="20261223000000 +0000" channel="Calcio_Monza.custom">
     <title lang="en">Next game: AC Milan at Monza, Sat 1/2 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza.</desc>
+    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza. Last game: Juventus 1-2 Monza (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261223080000 +0000" stop="20261223140000 +0000" channel="Calcio_Monza.custom">
+  <programme start="20261223000000 +0000" stop="20261223060000 +0000" channel="Calcio_Monza.custom">
     <title lang="en">Next game: AC Milan at Monza, Sat 1/2 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza.</desc>
+    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza. Last game: Juventus 1-2 Monza (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261223140000 +0000" stop="20261223200000 +0000" channel="Calcio_Monza.custom">
+  <programme start="20261223060000 +0000" stop="20261223120000 +0000" channel="Calcio_Monza.custom">
     <title lang="en">Next game: AC Milan at Monza, Sat 1/2 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza.</desc>
+    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza. Last game: Juventus 1-2 Monza (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261223200000 +0000" stop="20261224020000 +0000" channel="Calcio_Monza.custom">
+  <programme start="20261223120000 +0000" stop="20261223180000 +0000" channel="Calcio_Monza.custom">
     <title lang="en">Next game: AC Milan at Monza, Sat 1/2 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza.</desc>
+    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza. Last game: Juventus 1-2 Monza (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261224020000 +0000" stop="20261224080000 +0000" channel="Calcio_Monza.custom">
+  <programme start="20261223180000 +0000" stop="20261224000000 +0000" channel="Calcio_Monza.custom">
     <title lang="en">Next game: AC Milan at Monza, Sat 1/2 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza.</desc>
+    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza. Last game: Juventus 1-2 Monza (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261224080000 +0000" stop="20261224140000 +0000" channel="Calcio_Monza.custom">
+  <programme start="20261224000000 +0000" stop="20261224060000 +0000" channel="Calcio_Monza.custom">
     <title lang="en">Next game: AC Milan at Monza, Sat 1/2 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza.</desc>
+    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza. Last game: Juventus 1-2 Monza (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261224140000 +0000" stop="20261224200000 +0000" channel="Calcio_Monza.custom">
+  <programme start="20261224060000 +0000" stop="20261224120000 +0000" channel="Calcio_Monza.custom">
     <title lang="en">Next game: AC Milan at Monza, Sat 1/2 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza.</desc>
+    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza. Last game: Juventus 1-2 Monza (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261224200000 +0000" stop="20261225020000 +0000" channel="Calcio_Monza.custom">
+  <programme start="20261224120000 +0000" stop="20261224180000 +0000" channel="Calcio_Monza.custom">
     <title lang="en">Next game: AC Milan at Monza, Sat 1/2 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza.</desc>
+    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza. Last game: Juventus 1-2 Monza (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261225020000 +0000" stop="20261225080000 +0000" channel="Calcio_Monza.custom">
+  <programme start="20261224180000 +0000" stop="20261225000000 +0000" channel="Calcio_Monza.custom">
     <title lang="en">Next game: AC Milan at Monza, Sat 1/2 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza.</desc>
+    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza. Last game: Juventus 1-2 Monza (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261225080000 +0000" stop="20261225140000 +0000" channel="Calcio_Monza.custom">
+  <programme start="20261225000000 +0000" stop="20261225060000 +0000" channel="Calcio_Monza.custom">
     <title lang="en">Next game: AC Milan at Monza, Sat 1/2 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza.</desc>
+    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza. Last game: Juventus 1-2 Monza (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261225140000 +0000" stop="20261225200000 +0000" channel="Calcio_Monza.custom">
+  <programme start="20261225060000 +0000" stop="20261225120000 +0000" channel="Calcio_Monza.custom">
     <title lang="en">Next game: AC Milan at Monza, Sat 1/2 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza.</desc>
+    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza. Last game: Juventus 1-2 Monza (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261225200000 +0000" stop="20261226020000 +0000" channel="Calcio_Monza.custom">
+  <programme start="20261225120000 +0000" stop="20261225180000 +0000" channel="Calcio_Monza.custom">
     <title lang="en">Next game: AC Milan at Monza, Sat 1/2 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza.</desc>
+    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza. Last game: Juventus 1-2 Monza (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261226020000 +0000" stop="20261226080000 +0000" channel="Calcio_Monza.custom">
+  <programme start="20261225180000 +0000" stop="20261226000000 +0000" channel="Calcio_Monza.custom">
     <title lang="en">Next game: AC Milan at Monza, Sat 1/2 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza.</desc>
+    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza. Last game: Juventus 1-2 Monza (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261226080000 +0000" stop="20261226140000 +0000" channel="Calcio_Monza.custom">
+  <programme start="20261226000000 +0000" stop="20261226060000 +0000" channel="Calcio_Monza.custom">
     <title lang="en">Next game: AC Milan at Monza, Sat 1/2 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza.</desc>
+    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza. Last game: Juventus 1-2 Monza (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261226140000 +0000" stop="20261226200000 +0000" channel="Calcio_Monza.custom">
+  <programme start="20261226060000 +0000" stop="20261226120000 +0000" channel="Calcio_Monza.custom">
     <title lang="en">Next game: AC Milan at Monza, Sat 1/2 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza.</desc>
+    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza. Last game: Juventus 1-2 Monza (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261226200000 +0000" stop="20261227020000 +0000" channel="Calcio_Monza.custom">
+  <programme start="20261226120000 +0000" stop="20261226180000 +0000" channel="Calcio_Monza.custom">
     <title lang="en">Next game: AC Milan at Monza, Sat 1/2 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza.</desc>
+    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza. Last game: Juventus 1-2 Monza (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261227020000 +0000" stop="20261227080000 +0000" channel="Calcio_Monza.custom">
+  <programme start="20261226180000 +0000" stop="20261227000000 +0000" channel="Calcio_Monza.custom">
     <title lang="en">Next game: AC Milan at Monza, Sat 1/2 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza.</desc>
+    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza. Last game: Juventus 1-2 Monza (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261227080000 +0000" stop="20261227140000 +0000" channel="Calcio_Monza.custom">
+  <programme start="20261227000000 +0000" stop="20261227060000 +0000" channel="Calcio_Monza.custom">
     <title lang="en">Next game: AC Milan at Monza, Sat 1/2 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza.</desc>
+    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza. Last game: Juventus 1-2 Monza (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261227140000 +0000" stop="20261227200000 +0000" channel="Calcio_Monza.custom">
+  <programme start="20261227060000 +0000" stop="20261227120000 +0000" channel="Calcio_Monza.custom">
     <title lang="en">Next game: AC Milan at Monza, Sat 1/2 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza.</desc>
+    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza. Last game: Juventus 1-2 Monza (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261227200000 +0000" stop="20261228020000 +0000" channel="Calcio_Monza.custom">
+  <programme start="20261227120000 +0000" stop="20261227180000 +0000" channel="Calcio_Monza.custom">
     <title lang="en">Next game: AC Milan at Monza, Sat 1/2 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza.</desc>
+    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza. Last game: Juventus 1-2 Monza (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261228020000 +0000" stop="20261228080000 +0000" channel="Calcio_Monza.custom">
+  <programme start="20261227180000 +0000" stop="20261228000000 +0000" channel="Calcio_Monza.custom">
     <title lang="en">Next game: AC Milan at Monza, Sat 1/2 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza.</desc>
+    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza. Last game: Juventus 1-2 Monza (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261228080000 +0000" stop="20261228140000 +0000" channel="Calcio_Monza.custom">
+  <programme start="20261228000000 +0000" stop="20261228060000 +0000" channel="Calcio_Monza.custom">
     <title lang="en">Next game: AC Milan at Monza, Sat 1/2 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza.</desc>
+    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza. Last game: Juventus 1-2 Monza (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261228140000 +0000" stop="20261228200000 +0000" channel="Calcio_Monza.custom">
+  <programme start="20261228060000 +0000" stop="20261228120000 +0000" channel="Calcio_Monza.custom">
     <title lang="en">Next game: AC Milan at Monza, Sat 1/2 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza.</desc>
+    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza. Last game: Juventus 1-2 Monza (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261228200000 +0000" stop="20261229020000 +0000" channel="Calcio_Monza.custom">
+  <programme start="20261228120000 +0000" stop="20261228180000 +0000" channel="Calcio_Monza.custom">
     <title lang="en">Next game: AC Milan at Monza, Sat 1/2 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza.</desc>
+    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza. Last game: Juventus 1-2 Monza (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261229020000 +0000" stop="20261229080000 +0000" channel="Calcio_Monza.custom">
+  <programme start="20261228180000 +0000" stop="20261229000000 +0000" channel="Calcio_Monza.custom">
     <title lang="en">Next game: AC Milan at Monza, Sat 1/2 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza.</desc>
+    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza. Last game: Juventus 1-2 Monza (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261229080000 +0000" stop="20261229140000 +0000" channel="Calcio_Monza.custom">
+  <programme start="20261229000000 +0000" stop="20261229060000 +0000" channel="Calcio_Monza.custom">
     <title lang="en">Next game: AC Milan at Monza, Sat 1/2 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza.</desc>
+    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza. Last game: Juventus 1-2 Monza (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261229140000 +0000" stop="20261229200000 +0000" channel="Calcio_Monza.custom">
+  <programme start="20261229060000 +0000" stop="20261229120000 +0000" channel="Calcio_Monza.custom">
     <title lang="en">Next game: AC Milan at Monza, Sat 1/2 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza.</desc>
+    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza. Last game: Juventus 1-2 Monza (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261229200000 +0000" stop="20261230020000 +0000" channel="Calcio_Monza.custom">
+  <programme start="20261229120000 +0000" stop="20261229180000 +0000" channel="Calcio_Monza.custom">
     <title lang="en">Next game: AC Milan at Monza, Sat 1/2 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza.</desc>
+    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza. Last game: Juventus 1-2 Monza (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261230020000 +0000" stop="20261230080000 +0000" channel="Calcio_Monza.custom">
+  <programme start="20261229180000 +0000" stop="20261230000000 +0000" channel="Calcio_Monza.custom">
     <title lang="en">Next game: AC Milan at Monza, Sat 1/2 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza.</desc>
+    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza. Last game: Juventus 1-2 Monza (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261230080000 +0000" stop="20261230140000 +0000" channel="Calcio_Monza.custom">
+  <programme start="20261230000000 +0000" stop="20261230060000 +0000" channel="Calcio_Monza.custom">
     <title lang="en">Next game: AC Milan at Monza, Sat 1/2 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza.</desc>
+    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza. Last game: Juventus 1-2 Monza (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261230140000 +0000" stop="20261230200000 +0000" channel="Calcio_Monza.custom">
+  <programme start="20261230060000 +0000" stop="20261230120000 +0000" channel="Calcio_Monza.custom">
     <title lang="en">Next game: AC Milan at Monza, Sat 1/2 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza.</desc>
+    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza. Last game: Juventus 1-2 Monza (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261230200000 +0000" stop="20261231020000 +0000" channel="Calcio_Monza.custom">
+  <programme start="20261230120000 +0000" stop="20261230180000 +0000" channel="Calcio_Monza.custom">
     <title lang="en">Next game: AC Milan at Monza, Sat 1/2 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza.</desc>
+    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza. Last game: Juventus 1-2 Monza (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261231020000 +0000" stop="20261231080000 +0000" channel="Calcio_Monza.custom">
+  <programme start="20261230180000 +0000" stop="20261231000000 +0000" channel="Calcio_Monza.custom">
     <title lang="en">Next game: AC Milan at Monza, Sat 1/2 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza.</desc>
+    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza. Last game: Juventus 1-2 Monza (Dec 14).</desc>
+    <category lang="en">Other</category>
+  </programme>
+  <programme start="20261231000000 +0000" stop="20261231060000 +0000" channel="Calcio_Monza.custom">
+    <title lang="en">Next game: AC Milan at Monza, Sat 1/2 1:45 PM CT</title>
+    <desc lang="en">Next Serie A game: AC Milan at Monza on Saturday, January 2, 2027 at 1:45 PM CT (20:45 in Italy). U-Power Stadium, Monza. Last game: Juventus 1-2 Monza (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261219060000 +0000" stop="20261219120000 +0000" channel="Calcio_Napoli.custom">
@@ -4668,255 +4656,255 @@
     <category lang="en">Other</category>
   </programme>
   <programme start="20261219060000 +0000" stop="20261219120000 +0000" channel="Calcio_Torino.custom">
-    <title lang="en">Next game: Cagliari at Torino, Sun 12/20 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Cagliari at Torino on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Internazionale 3-3 Torino (Dec 13).</desc>
+    <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Internazionale 3-3 Torino (Dec 13).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261219120000 +0000" stop="20261219180000 +0000" channel="Calcio_Torino.custom">
-    <title lang="en">Next game: Cagliari at Torino, Sun 12/20 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Cagliari at Torino on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Internazionale 3-3 Torino (Dec 13).</desc>
+    <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Internazionale 3-3 Torino (Dec 13).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261219180000 +0000" stop="20261220000000 +0000" channel="Calcio_Torino.custom">
-    <title lang="en">Next game: Cagliari at Torino, Sun 12/20 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Cagliari at Torino on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Internazionale 3-3 Torino (Dec 13).</desc>
+    <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Internazionale 3-3 Torino (Dec 13).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261220000000 +0000" stop="20261220060000 +0000" channel="Calcio_Torino.custom">
-    <title lang="en">Next game: Cagliari at Torino, Sun 12/20 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Cagliari at Torino on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Internazionale 3-3 Torino (Dec 13).</desc>
+    <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Internazionale 3-3 Torino (Dec 13).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261220060000 +0000" stop="20261220120000 +0000" channel="Calcio_Torino.custom">
-    <title lang="en">Next game: Cagliari at Torino, Sun 12/20 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Cagliari at Torino on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Internazionale 3-3 Torino (Dec 13).</desc>
+    <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Internazionale 3-3 Torino (Dec 13).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261220120000 +0000" stop="20261220140000 +0000" channel="Calcio_Torino.custom">
-    <title lang="en">Next game: Cagliari at Torino, Sun 12/20 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Cagliari at Torino on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Internazionale 3-3 Torino (Dec 13).</desc>
+    <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Internazionale 3-3 Torino (Dec 13).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261220140000 +0000" stop="20261220160000 +0000" channel="Calcio_Torino.custom">
     <title lang="en">Cagliari at Torino</title>
     <sub-title lang="en">Serie A, live on DAZN</sub-title>
-    <desc lang="en">Serie A. Cagliari at Torino. Stadio Olimpico Grande Torino, Torino. Kickoff 8:00 AM CT (15:00 in Italy).</desc>
+    <desc lang="en">Serie A. Cagliari at Torino. Stadio Olimpico Grande Torino, Torino. Kickoff 8:00 AM CT (15:00 in Italy). Final: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Sports</category>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261220160000 +0000" stop="20261220200000 +0000" channel="Calcio_Torino.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261220200000 +0000" stop="20261221020000 +0000" channel="Calcio_Torino.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261221020000 +0000" stop="20261221080000 +0000" channel="Calcio_Torino.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261221080000 +0000" stop="20261221140000 +0000" channel="Calcio_Torino.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261221140000 +0000" stop="20261221200000 +0000" channel="Calcio_Torino.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261221200000 +0000" stop="20261222020000 +0000" channel="Calcio_Torino.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261222020000 +0000" stop="20261222080000 +0000" channel="Calcio_Torino.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261222080000 +0000" stop="20261222140000 +0000" channel="Calcio_Torino.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261222140000 +0000" stop="20261222200000 +0000" channel="Calcio_Torino.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261222200000 +0000" stop="20261223020000 +0000" channel="Calcio_Torino.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261223020000 +0000" stop="20261223080000 +0000" channel="Calcio_Torino.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261223080000 +0000" stop="20261223140000 +0000" channel="Calcio_Torino.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261223140000 +0000" stop="20261223200000 +0000" channel="Calcio_Torino.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261223200000 +0000" stop="20261224020000 +0000" channel="Calcio_Torino.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261224020000 +0000" stop="20261224080000 +0000" channel="Calcio_Torino.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261224080000 +0000" stop="20261224140000 +0000" channel="Calcio_Torino.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261224140000 +0000" stop="20261224200000 +0000" channel="Calcio_Torino.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261224200000 +0000" stop="20261225020000 +0000" channel="Calcio_Torino.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261225020000 +0000" stop="20261225080000 +0000" channel="Calcio_Torino.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261225080000 +0000" stop="20261225140000 +0000" channel="Calcio_Torino.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261225140000 +0000" stop="20261225200000 +0000" channel="Calcio_Torino.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261225200000 +0000" stop="20261226020000 +0000" channel="Calcio_Torino.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261226020000 +0000" stop="20261226080000 +0000" channel="Calcio_Torino.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261226080000 +0000" stop="20261226140000 +0000" channel="Calcio_Torino.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261226140000 +0000" stop="20261226200000 +0000" channel="Calcio_Torino.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261226200000 +0000" stop="20261227020000 +0000" channel="Calcio_Torino.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261227020000 +0000" stop="20261227080000 +0000" channel="Calcio_Torino.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261227080000 +0000" stop="20261227140000 +0000" channel="Calcio_Torino.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261227140000 +0000" stop="20261227200000 +0000" channel="Calcio_Torino.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261227200000 +0000" stop="20261228020000 +0000" channel="Calcio_Torino.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261228020000 +0000" stop="20261228080000 +0000" channel="Calcio_Torino.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261228080000 +0000" stop="20261228140000 +0000" channel="Calcio_Torino.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261228140000 +0000" stop="20261228200000 +0000" channel="Calcio_Torino.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261228200000 +0000" stop="20261229020000 +0000" channel="Calcio_Torino.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261229020000 +0000" stop="20261229080000 +0000" channel="Calcio_Torino.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261229080000 +0000" stop="20261229140000 +0000" channel="Calcio_Torino.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261229140000 +0000" stop="20261229200000 +0000" channel="Calcio_Torino.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261229200000 +0000" stop="20261230020000 +0000" channel="Calcio_Torino.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261230020000 +0000" stop="20261230080000 +0000" channel="Calcio_Torino.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261230080000 +0000" stop="20261230140000 +0000" channel="Calcio_Torino.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261230140000 +0000" stop="20261230200000 +0000" channel="Calcio_Torino.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261230200000 +0000" stop="20261231020000 +0000" channel="Calcio_Torino.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261231020000 +0000" stop="20261231080000 +0000" channel="Calcio_Torino.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Torino 1-0 Cagliari (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261219060000 +0000" stop="20261219120000 +0000" channel="Calcio_Udinese.custom">
@@ -5172,255 +5160,255 @@
     <category lang="en">Other</category>
   </programme>
   <programme start="20261219060000 +0000" stop="20261219120000 +0000" channel="Calcio_Venezia.custom">
-    <title lang="en">Next game: Monza at Venezia, Sun 12/20 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Monza at Venezia on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Pier Luigi Penzo, Venezia. Last game: Cagliari 0-0 Venezia (Dec 12).</desc>
+    <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Cagliari 0-0 Venezia (Dec 12).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261219120000 +0000" stop="20261219180000 +0000" channel="Calcio_Venezia.custom">
-    <title lang="en">Next game: Monza at Venezia, Sun 12/20 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Monza at Venezia on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Pier Luigi Penzo, Venezia. Last game: Cagliari 0-0 Venezia (Dec 12).</desc>
+    <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Cagliari 0-0 Venezia (Dec 12).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261219180000 +0000" stop="20261220000000 +0000" channel="Calcio_Venezia.custom">
-    <title lang="en">Next game: Monza at Venezia, Sun 12/20 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Monza at Venezia on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Pier Luigi Penzo, Venezia. Last game: Cagliari 0-0 Venezia (Dec 12).</desc>
+    <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Cagliari 0-0 Venezia (Dec 12).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261220000000 +0000" stop="20261220060000 +0000" channel="Calcio_Venezia.custom">
-    <title lang="en">Next game: Monza at Venezia, Sun 12/20 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Monza at Venezia on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Pier Luigi Penzo, Venezia. Last game: Cagliari 0-0 Venezia (Dec 12).</desc>
+    <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Cagliari 0-0 Venezia (Dec 12).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261220060000 +0000" stop="20261220120000 +0000" channel="Calcio_Venezia.custom">
-    <title lang="en">Next game: Monza at Venezia, Sun 12/20 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Monza at Venezia on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Pier Luigi Penzo, Venezia. Last game: Cagliari 0-0 Venezia (Dec 12).</desc>
+    <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Cagliari 0-0 Venezia (Dec 12).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261220120000 +0000" stop="20261220140000 +0000" channel="Calcio_Venezia.custom">
-    <title lang="en">Next game: Monza at Venezia, Sun 12/20 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Monza at Venezia on Sunday, December 20, 2026 at 8:00 AM CT (15:00 in Italy). Stadio Pier Luigi Penzo, Venezia. Last game: Cagliari 0-0 Venezia (Dec 12).</desc>
+    <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Cagliari 0-0 Venezia (Dec 12).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261220140000 +0000" stop="20261220160000 +0000" channel="Calcio_Venezia.custom">
     <title lang="en">Monza at Venezia</title>
     <sub-title lang="en">Serie A, live on DAZN</sub-title>
-    <desc lang="en">Serie A. Monza at Venezia. Stadio Pier Luigi Penzo, Venezia. Kickoff 8:00 AM CT (15:00 in Italy).</desc>
+    <desc lang="en">Serie A. Monza at Venezia. Stadio Pier Luigi Penzo, Venezia. Kickoff 8:00 AM CT (15:00 in Italy). Final: Venezia 1-2 Monza (Dec 20).</desc>
     <category lang="en">Sports</category>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261220160000 +0000" stop="20261220200000 +0000" channel="Calcio_Venezia.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Venezia 1-2 Monza (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261220200000 +0000" stop="20261221020000 +0000" channel="Calcio_Venezia.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Venezia 1-2 Monza (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261221020000 +0000" stop="20261221080000 +0000" channel="Calcio_Venezia.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Venezia 1-2 Monza (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261221080000 +0000" stop="20261221140000 +0000" channel="Calcio_Venezia.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Venezia 1-2 Monza (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261221140000 +0000" stop="20261221200000 +0000" channel="Calcio_Venezia.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Venezia 1-2 Monza (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261221200000 +0000" stop="20261222020000 +0000" channel="Calcio_Venezia.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Venezia 1-2 Monza (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261222020000 +0000" stop="20261222080000 +0000" channel="Calcio_Venezia.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Venezia 1-2 Monza (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261222080000 +0000" stop="20261222140000 +0000" channel="Calcio_Venezia.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Venezia 1-2 Monza (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261222140000 +0000" stop="20261222200000 +0000" channel="Calcio_Venezia.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Venezia 1-2 Monza (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261222200000 +0000" stop="20261223020000 +0000" channel="Calcio_Venezia.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Venezia 1-2 Monza (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261223020000 +0000" stop="20261223080000 +0000" channel="Calcio_Venezia.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Venezia 1-2 Monza (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261223080000 +0000" stop="20261223140000 +0000" channel="Calcio_Venezia.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Venezia 1-2 Monza (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261223140000 +0000" stop="20261223200000 +0000" channel="Calcio_Venezia.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Venezia 1-2 Monza (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261223200000 +0000" stop="20261224020000 +0000" channel="Calcio_Venezia.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Venezia 1-2 Monza (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261224020000 +0000" stop="20261224080000 +0000" channel="Calcio_Venezia.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Venezia 1-2 Monza (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261224080000 +0000" stop="20261224140000 +0000" channel="Calcio_Venezia.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Venezia 1-2 Monza (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261224140000 +0000" stop="20261224200000 +0000" channel="Calcio_Venezia.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Venezia 1-2 Monza (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261224200000 +0000" stop="20261225020000 +0000" channel="Calcio_Venezia.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Venezia 1-2 Monza (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261225020000 +0000" stop="20261225080000 +0000" channel="Calcio_Venezia.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Venezia 1-2 Monza (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261225080000 +0000" stop="20261225140000 +0000" channel="Calcio_Venezia.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Venezia 1-2 Monza (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261225140000 +0000" stop="20261225200000 +0000" channel="Calcio_Venezia.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Venezia 1-2 Monza (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261225200000 +0000" stop="20261226020000 +0000" channel="Calcio_Venezia.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Venezia 1-2 Monza (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261226020000 +0000" stop="20261226080000 +0000" channel="Calcio_Venezia.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Venezia 1-2 Monza (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261226080000 +0000" stop="20261226140000 +0000" channel="Calcio_Venezia.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Venezia 1-2 Monza (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261226140000 +0000" stop="20261226200000 +0000" channel="Calcio_Venezia.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Venezia 1-2 Monza (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261226200000 +0000" stop="20261227020000 +0000" channel="Calcio_Venezia.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Venezia 1-2 Monza (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261227020000 +0000" stop="20261227080000 +0000" channel="Calcio_Venezia.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Venezia 1-2 Monza (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261227080000 +0000" stop="20261227140000 +0000" channel="Calcio_Venezia.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Venezia 1-2 Monza (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261227140000 +0000" stop="20261227200000 +0000" channel="Calcio_Venezia.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Venezia 1-2 Monza (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261227200000 +0000" stop="20261228020000 +0000" channel="Calcio_Venezia.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Venezia 1-2 Monza (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261228020000 +0000" stop="20261228080000 +0000" channel="Calcio_Venezia.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Venezia 1-2 Monza (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261228080000 +0000" stop="20261228140000 +0000" channel="Calcio_Venezia.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Venezia 1-2 Monza (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261228140000 +0000" stop="20261228200000 +0000" channel="Calcio_Venezia.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Venezia 1-2 Monza (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261228200000 +0000" stop="20261229020000 +0000" channel="Calcio_Venezia.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Venezia 1-2 Monza (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261229020000 +0000" stop="20261229080000 +0000" channel="Calcio_Venezia.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Venezia 1-2 Monza (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261229080000 +0000" stop="20261229140000 +0000" channel="Calcio_Venezia.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Venezia 1-2 Monza (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261229140000 +0000" stop="20261229200000 +0000" channel="Calcio_Venezia.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Venezia 1-2 Monza (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261229200000 +0000" stop="20261230020000 +0000" channel="Calcio_Venezia.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Venezia 1-2 Monza (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261230020000 +0000" stop="20261230080000 +0000" channel="Calcio_Venezia.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Venezia 1-2 Monza (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261230080000 +0000" stop="20261230140000 +0000" channel="Calcio_Venezia.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Venezia 1-2 Monza (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261230140000 +0000" stop="20261230200000 +0000" channel="Calcio_Venezia.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Venezia 1-2 Monza (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261230200000 +0000" stop="20261231020000 +0000" channel="Calcio_Venezia.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Venezia 1-2 Monza (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261231020000 +0000" stop="20261231080000 +0000" channel="Calcio_Venezia.custom">
     <title lang="en">Next game: Venezia at Torino, Sat 1/2 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino.</desc>
+    <desc lang="en">Next Serie A game: Venezia at Torino on Saturday, January 2, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Olimpico Grande Torino, Torino. Last game: Venezia 1-2 Monza (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261219060000 +0000" stop="20261219120000 +0000" channel="Calcio_Arezzo.custom">

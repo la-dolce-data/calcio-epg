@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-20T07:21:58+00:00",
+ "built_utc": "2026-12-20T15:56:46+00:00",
  "channels": 103,
- "programmes": 8360,
- "bytes": 3269916,
- "body_sha256": "70717386948e0093ec559d3c52a8a63fbbe4f1ac4e141a0ed0352daca5fb17bf",
+ "programmes": 8358,
+ "bytes": 3279773,
+ "body_sha256": "971dc0a948ca062e1d930b8f5880d83dffb3178a5f1014466a7275c148457efb",
  "unknown_teams": [],
  "missing_known_teams": [],
  "teams_with_no_upcoming": [],
@@ -24,7 +24,7 @@
    "name": "Bologna",
    "known": true,
    "games_in_window": 1,
-   "upcoming_in_season": 23
+   "upcoming_in_season": 22
   },
   {
    "espn_id": "2925",
@@ -33,7 +33,7 @@
    "name": "Cagliari",
    "known": true,
    "games_in_window": 1,
-   "upcoming_in_season": 23
+   "upcoming_in_season": 22
   },
   {
    "espn_id": "2572",
@@ -51,7 +51,7 @@
    "name": "Fiorentina",
    "known": true,
    "games_in_window": 1,
-   "upcoming_in_season": 23
+   "upcoming_in_season": 22
   },
   {
    "espn_id": "4057",
@@ -122,8 +122,8 @@
    "league": "ita.1",
    "name": "Monza",
    "known": true,
-   "games_in_window": 1,
-   "upcoming_in_season": 23
+   "games_in_window": 0,
+   "upcoming_in_season": 22
   },
   {
    "espn_id": "114",
@@ -168,7 +168,7 @@
    "name": "Torino",
    "known": true,
    "games_in_window": 1,
-   "upcoming_in_season": 23
+   "upcoming_in_season": 22
   },
   {
    "espn_id": "118",
@@ -186,7 +186,7 @@
    "name": "Venezia",
    "known": true,
    "games_in_window": 1,
-   "upcoming_in_season": 23
+   "upcoming_in_season": 22
   },
   {
    "espn_id": "3345",
@@ -195,7 +195,7 @@
    "name": "Arezzo",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 21
+   "upcoming_in_season": 20
   },
   {
    "espn_id": "3346",
@@ -240,7 +240,7 @@
    "name": "Catanzaro",
    "known": true,
    "games_in_window": 2,
-   "upcoming_in_season": 21
+   "upcoming_in_season": 20
   },
   {
    "espn_id": "3337",
