@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261220190904 +0000">
+<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261220220301 +0000">
   <channel id="Calcio_Atalanta.custom">
     <display-name lang="it">IT| DAZN : SERIE A 8 Atalanta</display-name>
     <display-name lang="en">Atalanta (Serie A)</display-name>
@@ -432,255 +432,255 @@
     <display-name lang="en">TVA Vicenza (Italy)</display-name>
   </channel>
   <programme start="20261219060000 +0000" stop="20261219120000 +0000" channel="Calcio_Atalanta.custom">
-    <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
+    <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261219120000 +0000" stop="20261219180000 +0000" channel="Calcio_Atalanta.custom">
-    <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
+    <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261219180000 +0000" stop="20261220000000 +0000" channel="Calcio_Atalanta.custom">
-    <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
+    <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261220000000 +0000" stop="20261220060000 +0000" channel="Calcio_Atalanta.custom">
-    <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
+    <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261220060000 +0000" stop="20261220120000 +0000" channel="Calcio_Atalanta.custom">
-    <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
+    <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261220120000 +0000" stop="20261220180000 +0000" channel="Calcio_Atalanta.custom">
-    <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
+    <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261220180000 +0000" stop="20261220194500 +0000" channel="Calcio_Atalanta.custom">
-    <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
+    <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 3-0 Genoa (Dec 14).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261220194500 +0000" stop="20261220214500 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Napoli at Atalanta</title>
     <sub-title lang="en">Serie A, live on DAZN</sub-title>
-    <desc lang="en">Serie A. Napoli at Atalanta. New Balance Arena, Bergamo. Kickoff 1:45 PM CT (20:45 in Italy).</desc>
+    <desc lang="en">Serie A. Napoli at Atalanta. New Balance Arena, Bergamo. Kickoff 1:45 PM CT (20:45 in Italy). Final: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Sports</category>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261220214500 +0000" stop="20261221014500 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261221014500 +0000" stop="20261221074500 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261221074500 +0000" stop="20261221134500 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261221134500 +0000" stop="20261221194500 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261221194500 +0000" stop="20261222014500 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261222014500 +0000" stop="20261222074500 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261222074500 +0000" stop="20261222134500 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261222134500 +0000" stop="20261222194500 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261222194500 +0000" stop="20261223014500 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261223014500 +0000" stop="20261223074500 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261223074500 +0000" stop="20261223134500 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261223134500 +0000" stop="20261223194500 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261223194500 +0000" stop="20261224014500 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261224014500 +0000" stop="20261224074500 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261224074500 +0000" stop="20261224134500 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261224134500 +0000" stop="20261224194500 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261224194500 +0000" stop="20261225014500 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261225014500 +0000" stop="20261225074500 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261225074500 +0000" stop="20261225134500 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261225134500 +0000" stop="20261225194500 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261225194500 +0000" stop="20261226014500 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261226014500 +0000" stop="20261226074500 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261226074500 +0000" stop="20261226134500 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261226134500 +0000" stop="20261226194500 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261226194500 +0000" stop="20261227014500 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261227014500 +0000" stop="20261227074500 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261227074500 +0000" stop="20261227134500 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261227134500 +0000" stop="20261227194500 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261227194500 +0000" stop="20261228014500 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261228014500 +0000" stop="20261228074500 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261228074500 +0000" stop="20261228134500 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261228134500 +0000" stop="20261228194500 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261228194500 +0000" stop="20261229014500 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261229014500 +0000" stop="20261229074500 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261229074500 +0000" stop="20261229134500 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261229134500 +0000" stop="20261229194500 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261229194500 +0000" stop="20261230014500 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261230014500 +0000" stop="20261230074500 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261230074500 +0000" stop="20261230134500 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261230134500 +0000" stop="20261230194500 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261230194500 +0000" stop="20261231014500 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261231014500 +0000" stop="20261231074500 +0000" channel="Calcio_Atalanta.custom">
     <title lang="en">Next game: Atalanta at Udinese, Sun 1/3 8:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine.</desc>
+    <desc lang="en">Next Serie A game: Atalanta at Udinese on Sunday, January 3, 2027 at 8:00 AM CT (15:00 in Italy). Stadio Friuli, Udine. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261219060000 +0000" stop="20261219120000 +0000" channel="Calcio_Bologna.custom">
@@ -3660,255 +3660,255 @@
     <category lang="en">Other</category>
   </programme>
   <programme start="20261219060000 +0000" stop="20261219120000 +0000" channel="Calcio_Napoli.custom">
-    <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo. Last game: Napoli 1-1 AC Milan (Dec 13).</desc>
+    <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Napoli 1-1 AC Milan (Dec 13).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261219120000 +0000" stop="20261219180000 +0000" channel="Calcio_Napoli.custom">
-    <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo. Last game: Napoli 1-1 AC Milan (Dec 13).</desc>
+    <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Napoli 1-1 AC Milan (Dec 13).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261219180000 +0000" stop="20261220000000 +0000" channel="Calcio_Napoli.custom">
-    <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo. Last game: Napoli 1-1 AC Milan (Dec 13).</desc>
+    <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Napoli 1-1 AC Milan (Dec 13).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261220000000 +0000" stop="20261220060000 +0000" channel="Calcio_Napoli.custom">
-    <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo. Last game: Napoli 1-1 AC Milan (Dec 13).</desc>
+    <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Napoli 1-1 AC Milan (Dec 13).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261220060000 +0000" stop="20261220120000 +0000" channel="Calcio_Napoli.custom">
-    <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo. Last game: Napoli 1-1 AC Milan (Dec 13).</desc>
+    <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Napoli 1-1 AC Milan (Dec 13).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261220120000 +0000" stop="20261220180000 +0000" channel="Calcio_Napoli.custom">
-    <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo. Last game: Napoli 1-1 AC Milan (Dec 13).</desc>
+    <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Napoli 1-1 AC Milan (Dec 13).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261220180000 +0000" stop="20261220194500 +0000" channel="Calcio_Napoli.custom">
-    <title lang="en">Next game: Napoli at Atalanta, Sun 12/20 1:45 PM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Atalanta on Sunday, December 20, 2026 at 1:45 PM CT (20:45 in Italy). New Balance Arena, Bergamo. Last game: Napoli 1-1 AC Milan (Dec 13).</desc>
+    <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Napoli 1-1 AC Milan (Dec 13).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261220194500 +0000" stop="20261220214500 +0000" channel="Calcio_Napoli.custom">
     <title lang="en">Napoli at Atalanta</title>
     <sub-title lang="en">Serie A, live on DAZN</sub-title>
-    <desc lang="en">Serie A. Napoli at Atalanta. New Balance Arena, Bergamo. Kickoff 1:45 PM CT (20:45 in Italy).</desc>
+    <desc lang="en">Serie A. Napoli at Atalanta. New Balance Arena, Bergamo. Kickoff 1:45 PM CT (20:45 in Italy). Final: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Sports</category>
     <category lang="en">Soccer</category>
   </programme>
   <programme start="20261220214500 +0000" stop="20261221014500 +0000" channel="Calcio_Napoli.custom">
     <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261221014500 +0000" stop="20261221074500 +0000" channel="Calcio_Napoli.custom">
     <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261221074500 +0000" stop="20261221134500 +0000" channel="Calcio_Napoli.custom">
     <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261221134500 +0000" stop="20261221194500 +0000" channel="Calcio_Napoli.custom">
     <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261221194500 +0000" stop="20261222014500 +0000" channel="Calcio_Napoli.custom">
     <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261222014500 +0000" stop="20261222074500 +0000" channel="Calcio_Napoli.custom">
     <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261222074500 +0000" stop="20261222134500 +0000" channel="Calcio_Napoli.custom">
     <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261222134500 +0000" stop="20261222194500 +0000" channel="Calcio_Napoli.custom">
     <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261222194500 +0000" stop="20261223014500 +0000" channel="Calcio_Napoli.custom">
     <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261223014500 +0000" stop="20261223074500 +0000" channel="Calcio_Napoli.custom">
     <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261223074500 +0000" stop="20261223134500 +0000" channel="Calcio_Napoli.custom">
     <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261223134500 +0000" stop="20261223194500 +0000" channel="Calcio_Napoli.custom">
     <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261223194500 +0000" stop="20261224014500 +0000" channel="Calcio_Napoli.custom">
     <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261224014500 +0000" stop="20261224074500 +0000" channel="Calcio_Napoli.custom">
     <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261224074500 +0000" stop="20261224134500 +0000" channel="Calcio_Napoli.custom">
     <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261224134500 +0000" stop="20261224194500 +0000" channel="Calcio_Napoli.custom">
     <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261224194500 +0000" stop="20261225014500 +0000" channel="Calcio_Napoli.custom">
     <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261225014500 +0000" stop="20261225074500 +0000" channel="Calcio_Napoli.custom">
     <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261225074500 +0000" stop="20261225134500 +0000" channel="Calcio_Napoli.custom">
     <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261225134500 +0000" stop="20261225194500 +0000" channel="Calcio_Napoli.custom">
     <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261225194500 +0000" stop="20261226014500 +0000" channel="Calcio_Napoli.custom">
     <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261226014500 +0000" stop="20261226074500 +0000" channel="Calcio_Napoli.custom">
     <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261226074500 +0000" stop="20261226134500 +0000" channel="Calcio_Napoli.custom">
     <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261226134500 +0000" stop="20261226194500 +0000" channel="Calcio_Napoli.custom">
     <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261226194500 +0000" stop="20261227014500 +0000" channel="Calcio_Napoli.custom">
     <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261227014500 +0000" stop="20261227074500 +0000" channel="Calcio_Napoli.custom">
     <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261227074500 +0000" stop="20261227134500 +0000" channel="Calcio_Napoli.custom">
     <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261227134500 +0000" stop="20261227194500 +0000" channel="Calcio_Napoli.custom">
     <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261227194500 +0000" stop="20261228014500 +0000" channel="Calcio_Napoli.custom">
     <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261228014500 +0000" stop="20261228074500 +0000" channel="Calcio_Napoli.custom">
     <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261228074500 +0000" stop="20261228134500 +0000" channel="Calcio_Napoli.custom">
     <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261228134500 +0000" stop="20261228194500 +0000" channel="Calcio_Napoli.custom">
     <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261228194500 +0000" stop="20261229014500 +0000" channel="Calcio_Napoli.custom">
     <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261229014500 +0000" stop="20261229074500 +0000" channel="Calcio_Napoli.custom">
     <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261229074500 +0000" stop="20261229134500 +0000" channel="Calcio_Napoli.custom">
     <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261229134500 +0000" stop="20261229194500 +0000" channel="Calcio_Napoli.custom">
     <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261229194500 +0000" stop="20261230014500 +0000" channel="Calcio_Napoli.custom">
     <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261230014500 +0000" stop="20261230074500 +0000" channel="Calcio_Napoli.custom">
     <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261230074500 +0000" stop="20261230134500 +0000" channel="Calcio_Napoli.custom">
     <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261230134500 +0000" stop="20261230194500 +0000" channel="Calcio_Napoli.custom">
     <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261230194500 +0000" stop="20261231014500 +0000" channel="Calcio_Napoli.custom">
     <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261231014500 +0000" stop="20261231074500 +0000" channel="Calcio_Napoli.custom">
     <title lang="en">Next game: Napoli at Parma, Sun 1/3 11:00 AM CT</title>
-    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma.</desc>
+    <desc lang="en">Next Serie A game: Napoli at Parma on Sunday, January 3, 2027 at 11:00 AM CT (18:00 in Italy). Ennio Tardini, Parma. Last game: Atalanta 2-2 Napoli (Dec 20).</desc>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261219060000 +0000" stop="20261219120000 +0000" channel="Calcio_Parma.custom">

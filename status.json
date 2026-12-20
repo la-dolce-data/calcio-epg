@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-20T19:09:04+00:00",
+ "built_utc": "2026-12-20T22:03:01+00:00",
  "channels": 103,
  "programmes": 8360,
- "bytes": 3288989,
- "body_sha256": "d9eac7511d7f23d740a16e25ddd99376c08aa48cbffd70daadd36cac745e9368",
+ "bytes": 3292353,
+ "body_sha256": "5c93a19e4178798451260e9ef06dac581fa236bdecd305ff69b4f92f42d227f7",
  "unknown_teams": [],
  "missing_known_teams": [],
  "teams_with_no_upcoming": [],
@@ -15,7 +15,7 @@
    "name": "Atalanta",
    "known": true,
    "games_in_window": 1,
-   "upcoming_in_season": 23
+   "upcoming_in_season": 22
   },
   {
    "espn_id": "107",
@@ -132,7 +132,7 @@
    "name": "Napoli",
    "known": true,
    "games_in_window": 1,
-   "upcoming_in_season": 23
+   "upcoming_in_season": 22
   },
   {
    "espn_id": "115",
