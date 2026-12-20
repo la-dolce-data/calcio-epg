@@ -1,10 +1,10 @@
 {
- "built_utc": "2026-12-19T07:16:57+00:00",
+ "built_utc": "2026-12-20T01:21:29+00:00",
  "channels": 63,
- "programmes": 6381,
- "bytes": 2424190,
- "body_sha256": "86b975e64aa4ebc6b9475de31e8909133d67c932c6ff8d670d2e81af4bdc5241",
- "espn_games": 468,
+ "programmes": 6439,
+ "bytes": 2467517,
+ "body_sha256": "c8490048e7a1daa006d1c6ea6b163073fa37430cc5c81bdccb257b3950fb88f8",
+ "espn_games": 469,
  "live_games_titled": 49,
  "divider_channel": "Divider.custom",
  "filler_channels": [
@@ -26,42 +26,42 @@
   "today_from_schedule": true
  },
  "web_channels": {
-  "La7Cinema.custom": 47,
-  "La7Cinema.custom (with backup)": 52
+  "La7Cinema.custom": 49,
+  "La7Cinema.custom (with backup)": 54
  },
  "copied_channels": {
-  "Nove.custom": 79,
-  "RaiPremium.custom": 77,
-  "RaiStoria.custom": 149,
-  "Sky.TG24.it": 240,
-  "Class.CNBC.it": 134,
-  "Rai2.custom": 138,
-  "Rai5.custom": 101,
-  "RaiMovie.custom": 45,
-  "SkyCinemaComedy.custom": 64,
-  "SkyCinemaCollection.custom": 53,
-  "SkySportUno.custom": 74,
+  "Nove.custom": 80,
+  "RaiPremium.custom": 83,
+  "RaiStoria.custom": 166,
+  "Sky.TG24.it": 242,
+  "Class.CNBC.it": 133,
+  "Rai2.custom": 143,
+  "Rai5.custom": 109,
+  "RaiMovie.custom": 49,
+  "SkyCinemaComedy.custom": 62,
+  "SkyCinemaCollection.custom": 54,
+  "SkySportUno.custom": 77,
   "SkySportMax.custom": 82,
-  "SkySportArena.custom": 85,
-  "Mediaset20.custom": 98,
+  "SkySportArena.custom": 86,
+  "Mediaset20.custom": 95,
   "Rai1.custom": 112,
-  "Rai4.custom": 97,
-  "Tgcom24.custom": 156,
-  "TV8Italy.custom": 95,
-  "Iris.custom": 51,
-  "RaiNews24.custom": 279,
-  "SkySportGolf.custom": 45,
+  "Rai4.custom": 103,
+  "Tgcom24.custom": 159,
+  "TV8Italy.custom": 98,
+  "Iris.custom": 54,
+  "RaiNews24.custom": 284,
+  "SkySportGolf.custom": 44,
   "MediasetItaliaEU.custom": 107,
-  "MediasetItaliaUS.custom": 107
+  "MediasetItaliaUS.custom": 106
  },
  "merged_channels": {
   "MovieItaly.custom": {
-   "programmes": 48,
+   "programmes": 47,
    "hole_blocks": 1,
-   "hours_ahead": 89.8,
+   "hours_ahead": 71.7,
    "from_each_source": [
     47,
-    20
+    10
    ]
   }
  },
