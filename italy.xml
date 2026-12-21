@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261221072654 +0000">
+<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261221101950 +0000">
   <channel id="Calcio_Atalanta.custom">
     <display-name lang="it">IT| DAZN : SERIE A 8 Atalanta</display-name>
     <display-name lang="en">Atalanta (Serie A)</display-name>
@@ -43904,90 +43904,56 @@ Réalisateur(s) : Carl Herdenberg, Claudia Zenkert, Katri Rannastu</desc>
     <title lang="it">La Pupa Del Gangster</title>
     <category lang="en">Movie</category>
   </programme>
-  <programme start="20261223020500 +0000" stop="20261223040500 +0000" channel="La7Cinema.custom">
+  <programme start="20261223020500 +0000" stop="20261223054000 +0000" channel="La7Cinema.custom">
     <title lang="it">The Cave - Acqua Alla Gola</title>
     <category lang="en">Movie</category>
   </programme>
-  <programme start="20261223043500 +0000" stop="20261223050000 +0000" channel="La7Cinema.custom">
-    <title lang="it">Documentario</title>
-    <desc lang="it">Fascia dedicata al documentario.</desc>
-    <category lang="en">Movie</category>
-  </programme>
-  <programme start="20261223050000 +0000" stop="20261223050500 +0000" channel="La7Cinema.custom">
-    <title lang="it">Tg La7</title>
-    <desc lang="it">Le notizie d'attualita' e i fatti di cronaca, di politica, di economia e societa', selezionati dalla redazione di La7.</desc>
-    <category lang="en">Movie</category>
-  </programme>
-  <programme start="20261223050500 +0000" stop="20261223054000 +0000" channel="La7Cinema.custom">
-    <title lang="it">Uozzap Cinema - Stag. 19 Ep. 11</title>
-    <desc lang="it">'La TV in chat' che seleziona i momenti piu' divertenti e ironici dei personaggi piu' amati della televisione.</desc>
-    <category lang="en">Movie</category>
-  </programme>
-  <programme start="20261223054000 +0000" stop="20261223072500 +0000" channel="La7Cinema.custom">
-    <title lang="it">Josephine, ange gardien</title>
-    <sub-title lang="it">Una famiglia per Natale</sub-title>
-    <desc lang="it">Josephine aiuta Sandrine, un'adolescente che va a trascorrere il Natale con il fratellino Julien dal padre Martin. Il genitore convive con un uomo.</desc>
-    <category lang="en">Movie</category>
-  </programme>
-  <programme start="20261223072500 +0000" stop="20261223091000 +0000" channel="La7Cinema.custom">
-    <title lang="it">Josephine, ange gardien</title>
-    <sub-title lang="it">Amicizia e verita'</sub-title>
-    <desc lang="it">Josephine viaggia nel tempo fino agli anni 20 per scoprire la verita' sull'anziana defuta Garance, sospettata dell'omicidio del noto pittore Henri de Fonvielle.</desc>
+  <programme start="20261223054000 +0000" stop="20261223091000 +0000" channel="La7Cinema.custom">
+    <title lang="it">Joséphine, Ange Gardien</title>
     <category lang="en">Movie</category>
   </programme>
   <programme start="20261223091000 +0000" stop="20261223113500 +0000" channel="La7Cinema.custom">
     <title lang="it">L'affittacamere</title>
-    <desc lang="it">Divertenti equivoci e malintesi tra un diplomatico americano, una affittacamere e suo marito, quest'ultimo fintosi scomparso.</desc>
     <category lang="en">Movie</category>
   </programme>
   <programme start="20261223113500 +0000" stop="20261223133000 +0000" channel="La7Cinema.custom">
-    <title lang="it">Un testimone in affitto</title>
-    <desc lang="it">Uno dei comici piu' amati del nuovo millennio, Kevin Hart, e Jorge Garcia ("Lost") in una buffa commedia ricca di equivoci. Alla vigilia delle nozze, il futuro sposo non ha amici a cui affidare il ruolo di testimone. Decide quindi di rivolgersi a un'agenzia specializzata.</desc>
+    <title lang="it">The Wedding Ringer</title>
     <category lang="en">Movie</category>
   </programme>
   <programme start="20261223133000 +0000" stop="20261223160500 +0000" channel="La7Cinema.custom">
-    <title lang="it">L'eta' dell'innocenza</title>
-    <desc lang="it">Martin Scorsese dirige Daniel Day-Lewis e Michelle Pfeiffer. New York, 1870: un avvocato sfida le convenzioni per amore di una contessa. Oscar ai costumi e Golden Globe a Winona Ryder.</desc>
+    <title lang="it">L'età Dell'innocenza</title>
     <category lang="en">Movie</category>
   </programme>
   <programme start="20261223160500 +0000" stop="20261223181000 +0000" channel="La7Cinema.custom">
-    <title lang="it">Il cacciatore di ex</title>
-    <desc lang="it">Graffiante commedia romantica con Gerard Butler e Jennifer Aniston. Un cacciatore di taglie segue le tracce dell'ex moglie, una cronista latitante che sta indagando su un omicidio.</desc>
+    <title lang="it">Il Cacciatore Di Ex</title>
     <category lang="en">Movie</category>
   </programme>
   <programme start="20261223181000 +0000" stop="20261223181500 +0000" channel="La7Cinema.custom">
     <title lang="it">Tg La7</title>
-    <desc lang="it">Le notizie d'attualita' e i fatti di cronaca, di politica, di economia e societa', selezionati dalla redazione di La7.</desc>
     <category lang="en">Movie</category>
   </programme>
   <programme start="20261223181500 +0000" stop="20261223201500 +0000" channel="La7Cinema.custom">
     <title lang="it">Perfect Stranger</title>
-    <desc lang="it">Halle Berry e Bruce Willis in un thriller sui lati oscuri del web. Una giornalista indaga sull'uccisione di un'amica. La scoperta di verita' sconcertanti la portera' a non fidarsi di nessuno.</desc>
     <category lang="en">Movie</category>
   </programme>
   <programme start="20261223201500 +0000" stop="20261223220500 +0000" channel="La7Cinema.custom">
-    <title lang="it">Fuga dal Natale</title>
-    <desc lang="it">Tim Allen, Jamie Lee Curtis e Dan Aykroyd in una briosa commedia natalizia. Una coppia decide di passare il Natale ai Caraibi. Ma il ritorno improvviso della figlia cambierà i loro piani.</desc>
+    <title lang="it">Fuga Dal Natale</title>
     <category lang="en">Movie</category>
   </programme>
   <programme start="20261223220500 +0000" stop="20261223235500 +0000" channel="La7Cinema.custom">
-    <title lang="it">Baby birba - Un giorno in libertà</title>
-    <desc lang="it">L'intraprendenza di un bimbo di nove mesi spiazzera' i rapitori, convinti di ottenere un facile e remunerativo riscatto.</desc>
+    <title lang="it">Baby Birba - Un Giorno In Libertà</title>
     <category lang="en">Movie</category>
   </programme>
   <programme start="20261223235500 +0000" stop="20261224021000 +0000" channel="La7Cinema.custom">
     <title lang="it">Julie &amp; Julia</title>
-    <desc lang="it">Golden Globe a Meryl Streep nella commedia di Nora Ephron con Amy Adams e Stanley Tucci. Una donna annoiata si mette alla prova sperimentando tutte le ricette di una celebre chef francese.</desc>
     <category lang="en">Movie</category>
   </programme>
   <programme start="20261224021000 +0000" stop="20261224041000 +0000" channel="La7Cinema.custom">
-    <title lang="it">Gli infedeli</title>
-    <desc lang="it">Jean Dujardin, premio Oscar come miglior attore per "The Artist", in una commedia irriverente sull'infedelta' maschile. In sei episodi, girati da sette registi, si intrecciano i trionfi e i fiaschi di alcuni uomini, pronti a qualsiasi trucco per un'avventura extraconiugale.</desc>
+    <title lang="it">Gli Infedeli</title>
     <category lang="en">Movie</category>
   </programme>
-  <programme start="20261224041000 +0000" stop="20261224044500 +0000" channel="La7Cinema.custom">
-    <title lang="it">Uozzap Cinema - Stag. 20 Ep. 4</title>
-    <desc lang="it">'La TV in chat' che seleziona i momenti piu' divertenti e ironici dei personaggi piu' amati della televisione.</desc>
+  <programme start="20261224041000 +0000" stop="20261224061000 +0000" channel="La7Cinema.custom">
+    <title lang="it">Uozzap Cinema</title>
     <category lang="en">Movie</category>
   </programme>
   <programme start="20261220060000 +0000" stop="20261220063000 +0000" channel="SchwabNetwork.custom">
