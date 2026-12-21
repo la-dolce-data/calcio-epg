@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261221101950 +0000">
+<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261221132907 +0000">
   <channel id="Calcio_Atalanta.custom">
     <display-name lang="it">IT| DAZN : SERIE A 8 Atalanta</display-name>
     <display-name lang="en">Atalanta (Serie A)</display-name>
@@ -43823,29 +43823,20 @@ Réalisateur(s) : Carl Herdenberg, Claudia Zenkert, Katri Rannastu</desc>
     <title lang="it">Scoprendo Forrester</title>
     <category lang="en">Movie</category>
   </programme>
-  <programme start="20261221153500 +0000" stop="20261221181000 +0000" channel="La7Cinema.custom">
-    <title lang="it">L'eta' dell'innocenza</title>
-    <desc lang="it">Martin Scorsese dirige Daniel Day-Lewis e Michelle Pfeiffer. New York, 1870: un avvocato sfida le convenzioni per amore di una contessa. Oscar ai costumi e Golden Globe a Winona Ryder.</desc>
-    <category lang="en">Movie</category>
-  </programme>
-  <programme start="20261221181000 +0000" stop="20261221181500 +0000" channel="La7Cinema.custom">
-    <title lang="it">Tg La7</title>
-    <desc lang="it">Le notizie d'attualita' e i fatti di cronaca, di politica, di economia e societa', selezionati dalla redazione di La7.</desc>
+  <programme start="20261221153500 +0000" stop="20261221181500 +0000" channel="La7Cinema.custom">
+    <title lang="it">L'età Dell'innocenza</title>
     <category lang="en">Movie</category>
   </programme>
   <programme start="20261221181500 +0000" stop="20261221201500 +0000" channel="La7Cinema.custom">
-    <title lang="it">Mai stata baciata</title>
-    <desc lang="it">Una giornalista si finge liceale per un reportage sulla scuola: ma teme che le umiliazioni di studentessa 'cozza' si possano ripetere. Protagonista e produttrice la brava e attraente Drew Barrymore.</desc>
+    <title lang="it">Mai Stata Baciata</title>
     <category lang="en">Movie</category>
   </programme>
   <programme start="20261221201500 +0000" stop="20261221221500 +0000" channel="La7Cinema.custom">
     <title lang="it">Terminator</title>
-    <desc lang="it">James Cameron dirige Arnold Schwarzenegger in un caposaldo del cinema sci-fi. Un cyborg torna nel passato per uccidere la madre di chi guidera' gli umani alla resistenza dai robot.</desc>
     <category lang="en">Movie</category>
   </programme>
   <programme start="20261221221500 +0000" stop="20261222002000 +0000" channel="La7Cinema.custom">
-    <title lang="it">Wargames - Giochi di guerra</title>
-    <desc lang="it">Precursore dei thriller informatici, un film simbolo degli anni '80. Matthew Broderick, giovanissimo genio del computer, entra nel sistema di difesa del Pentagono e 'gioca' alla guerra termonucleare globale. Lui pensa che sia solo un videogame ma si sbaglia: e' Allarme Rosso!</desc>
+    <title lang="it">Wargames - Giochi Di Guerra</title>
     <category lang="en">Movie</category>
   </programme>
   <programme start="20261222002000 +0000" stop="20261222022500 +0000" channel="La7Cinema.custom">
