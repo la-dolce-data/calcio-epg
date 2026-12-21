@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261221132907 +0000">
+<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261221191332 +0000">
   <channel id="Calcio_Atalanta.custom">
     <display-name lang="it">IT| DAZN : SERIE A 8 Atalanta</display-name>
     <display-name lang="en">Atalanta (Serie A)</display-name>
@@ -44457,62 +44457,62 @@ Réalisateur(s) : Carl Herdenberg, Claudia Zenkert, Katri Rannastu</desc>
     <desc lang="it">Il fenomeno WikiLeaks nel thriller biografico con Benedict Cumberbatch. La storia della piattaforma online e del suo fondatore Julian Assange che ha fatto tremare i governi del mondo (USA/BEL 2013)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261222024000 +0000" stop="20261222050500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261222023500 +0000" stop="20261222050500 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Quei bravi ragazzi</title>
     <desc lang="it">Robert De Niro e Ray Liotta in un capolavoro di Martin Scorsese, miglior regia a Venezia. Lo spietato mondo della mafia newyorkese raccontato da un gangster pentito. Oscar a Joe Pesci (USA 1990)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261222050500 +0000" stop="20261222052000 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261222050500 +0000" stop="20261222052500 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Questo O Quello - Sergio Leone</title>
     <desc lang="it">S1 Ep235 Sergio Leone - Francesco Castelnuovo e Gianni Canova  ci raccontano le pellicole di quello che viene riconosciuto in tutto il mondo come uno dei piu' importanti cineasti della storia del cinema.</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261222052000 +0000" stop="20261222074500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261222052500 +0000" stop="20261222075000 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Casa Howard</title>
     <desc lang="it">3 Oscar e 1 Golden Globe per un raffinato dramma con Anthony Hopkins ed Emma Thompson. Una casa di campagna e' al centro di un susseguirsi di eventi nell'Inghilterra del primo '900 (USA/GBR 1992)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261222074500 +0000" stop="20261222095500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261222075000 +0000" stop="20261222100500 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Il caso Spotlight</title>
     <desc lang="it">Due Oscar al dramma d'inchiesta con Mark Ruffalo, Rachel McAdams e Michael Keaton. Un team di giornalisti di Boston indaga sugli abusi sessuali perpetrati da oltre 70 sacerdoti (USA/CAN 2015)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261222095500 +0000" stop="20261222114500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261222100500 +0000" stop="20261222115000 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Dieci minuti</title>
     <desc lang="it">Maria Sole Tognazzi dirige Barbara Ronchi e Margherita Buy in una storia di rinascita. Per superare una crisi esistenziale, Bianca dedica dieci minuti al giorno a nuove esperienze (ITA 2024)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261222114500 +0000" stop="20261222134500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261222115000 +0000" stop="20261222135000 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Fuga per la vittoria</title>
     <desc lang="it">Sylvester Stallone, Michael Caine e Pele' nel cult di John Huston. I prigionieri di un lager sfidano i soldati nazisti in una partita di calcio sperando di approfittarne per evadere (USA 1981)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261222134500 +0000" stop="20261222160500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261222135000 +0000" stop="20261222161000 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">La battaglia di Hacksaw Ridge</title>
     <desc lang="it">2 Oscar al War movie di Mel Gibson con Andrew Garfield, da una storia vera. Seconda guerra mondiale: un soldato ottiene la medaglia al valore malgrado il rifiuto di impugnare le armi (USA 2016)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261222160500 +0000" stop="20261222181500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261222161000 +0000" stop="20261222182000 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">The History of Sound: Sulle note di un amore</title>
     <desc lang="it">... un amore. - Paul Mescal e Josh O'Connor nel film presentato a Cannes. USA, 1917: quando al conservatorio Lionel incontra David, nasce un'amicizia grazie all'amore condiviso per la musica folk (ITA/USA 2025)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261222181500 +0000" stop="20261222201500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261222182000 +0000" stop="20261222201500 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Savage House</title>
     <desc lang="it">Claire Foy e Richard E. Grant in un'audace pellicola ambientata nel Settecento inglese. Sir Chauncey e Lady Savage cercano disperatamente di ridare lustro alla loro casata (GB 2026)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261222201500 +0000" stop="20261222215500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261222201500 +0000" stop="20261222215000 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Old Man &amp; the Gun</title>
     <desc lang="it">Robert Redford, Casey Affleck e Sissy Spacek nella biografia del criminale 'gentiluomo' Forrest Tucker. Autore di numerose rapine ed evasioni, a 77 anni tenta la fuga da San Quintino (USA 2018)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261222215500 +0000" stop="20261222235000 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261222215000 +0000" stop="20261222234500 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Civil War</title>
     <desc lang="it">Kirsten Dunst, Wagner Moura e Cailee Spaeny nel potente film distopico di Alex Garland. In un'America sull'orlo del collasso, un gruppo di reporter cerca di immortalare la verita' (USA/GBR 2024)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261222235000 +0000" stop="20261223022500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261222234500 +0000" stop="20261223022000 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Giu' la testa</title>
     <desc lang="it">Western restaurato di Sergio Leone con James Coburn e Rod Steiger. Un fuorilegge messicano si allea con un rapinatore irlandese e si trova a combattere per la Rivoluzione di Villa e Zapata (ITA 1971)</desc>
     <category lang="en">Movies</category>
