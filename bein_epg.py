@@ -84,6 +84,9 @@ FILLERS = [
      "Italian and international music videos.", "Music"),
     ("RTL1025TV.custom", ["IT| RTL 102.5 TV HD", "RTL 102.5 (Italy)"], 1, "Music Videos",
      "Italian and international music videos.", "Music"),
+    # Italian fashion channel with no listing in any guide source (Dec 21, 2026)
+    ("ClassTVModa.custom", ["IT| CLASS TV MODA HD", "Class TV Moda (Italy)"], 1, "Fashion",
+     "Fashion and style programming. No schedule is published for this channel.", "Other"),
     # DAZN's goals-show and showcase channels (Dec 13, 2026): no guide source lists them, so the row read
     # "No information" all day. Plain 6-hour blocks; the titles name no league and no team, so they can never
     # match a game.
