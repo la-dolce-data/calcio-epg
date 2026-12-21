@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="bein-epg" source-info-name="xmltvfr.fr (beIN SPORTS France, Ligue 1+, Arte, franceinfo), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove, Rai Premium, Rai Storia, Rai 2, Rai 5, Rai Movie, Sky TG24, Class CNBC, Rai News 24, Sky Sport Golf), Plex via epgshare01 and i.mjh.nz (Movieitaly Channel), Salem News Channel program guide, Schwab Network schedule" date="20261221191342 +0000">
+<tv generator-info-name="bein-epg" source-info-name="xmltvfr.fr (beIN SPORTS France, Ligue 1+, Arte, franceinfo), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove, Rai Premium, Rai Storia, Rai 2, Rai 5, Rai Movie, Sky TG24, Class CNBC, Rai News 24, Sky Sport Golf), Plex via epgshare01 and i.mjh.nz (Movieitaly Channel), Salem News Channel program guide, Schwab Network schedule" date="20261221215831 +0000">
   <channel id="beIN_SPORTS_1_FR.custom">
     <display-name lang="en">beIN SPORTS 1 (France)</display-name>
   </channel>
@@ -34904,12 +34904,8 @@ Réalisateur(s) : Carl Herdenberg, Claudia Zenkert, Katri Rannastu</desc>
     <title lang="it">Roberta &amp; Claudio</title>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261227180000 +0000" stop="20261227200000 +0000" channel="RDSSocialTV.custom">
+  <programme start="20261227180000 +0000" stop="20261227210000 +0000" channel="RDSSocialTV.custom">
     <title lang="it">Francesca Romana &amp; Renzo</title>
-    <category lang="en">Other</category>
-  </programme>
-  <programme start="20261227200000 +0000" stop="20261227210000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Francesca Romana &amp; Paolo</title>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261227210000 +0000" stop="20261228000000 +0000" channel="RDSSocialTV.custom">
@@ -35164,12 +35160,8 @@ Réalisateur(s) : Carl Herdenberg, Claudia Zenkert, Katri Rannastu</desc>
     <title lang="it">Roberta &amp; Claudio</title>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261228180000 +0000" stop="20261228200000 +0000" channel="RDSSocialTV.custom">
+  <programme start="20261228180000 +0000" stop="20261228210000 +0000" channel="RDSSocialTV.custom">
     <title lang="it">Francesca Romana &amp; Renzo</title>
-    <category lang="en">Other</category>
-  </programme>
-  <programme start="20261228200000 +0000" stop="20261228210000 +0000" channel="RDSSocialTV.custom">
-    <title lang="it">Francesca Romana &amp; Paolo</title>
     <category lang="en">Other</category>
   </programme>
   <programme start="20261228210000 +0000" stop="20261229000000 +0000" channel="RDSSocialTV.custom">
