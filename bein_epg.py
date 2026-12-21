@@ -75,6 +75,15 @@ DIVIDER_DESC = "This row only separates channel groups in the list. It is not a 
 FILLERS = [
     ("KissKissTV.custom", ["IT| KISS KISS TV HD", "Kiss Kiss TV (Italy)"], 1, "Music Videos",
      "Italian and international music videos.", "Music"),
+    # Italian music TV and radio-visual channels with no listing in any guide source (Dec 20, 2026; Matthew: same blocks as Kiss Kiss TV)
+    ("RadioZeta.custom", ["IT| RADIO ZETA FHD", "Radio Zeta (Italy)"], 1, "Music Videos",
+     "Italian and international music videos.", "Music"),
+    ("DeejayTV.custom", ["IT| DEEJAY TV HD", "Deejay TV (Italy)"], 1, "Music Videos",
+     "Italian and international music videos.", "Music"),
+    ("RadioItaliaTV.custom", ["IT| RADIO ITALIA TV HD", "Radio Italia TV (Italy)"], 1, "Music Videos",
+     "Italian and international music videos.", "Music"),
+    ("RTL1025TV.custom", ["IT| RTL 102.5 TV HD", "RTL 102.5 (Italy)"], 1, "Music Videos",
+     "Italian and international music videos.", "Music"),
     # DAZN's goals-show and showcase channels (Dec 13, 2026): no guide source lists them, so the row read
     # "No information" all day. Plain 6-hour blocks; the titles name no league and no team, so they can never
     # match a game.
