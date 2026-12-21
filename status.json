@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-21T01:51:06+00:00",
- "channels": 103,
- "programmes": 8384,
- "bytes": 3305187,
- "body_sha256": "52b5eff6b54a5b33f9f26faedb19f273407e3f1f36a04728488428fc33cbe43e",
+ "built_utc": "2026-12-21T07:26:54+00:00",
+ "channels": 107,
+ "programmes": 9271,
+ "bytes": 3545891,
+ "body_sha256": "90eec7e1b4f0bc492cc4089165f2e85bde7df4c3bcdccc433885eecc85004666",
  "unknown_teams": [],
  "missing_known_teams": [],
  "teams_with_no_upcoming": [],
@@ -41,7 +41,7 @@
    "league": "ita.1",
    "name": "Como",
    "known": true,
-   "games_in_window": 1,
+   "games_in_window": 0,
    "upcoming_in_season": 22
   },
   {
@@ -86,7 +86,7 @@
    "league": "ita.1",
    "name": "Juventus",
    "known": true,
-   "games_in_window": 1,
+   "games_in_window": 0,
    "upcoming_in_season": 22
   },
   {
@@ -113,7 +113,7 @@
    "league": "ita.1",
    "name": "Milan",
    "known": true,
-   "games_in_window": 1,
+   "games_in_window": 0,
    "upcoming_in_season": 22
   },
   {
@@ -140,7 +140,7 @@
    "league": "ita.1",
    "name": "Parma",
    "known": true,
-   "games_in_window": 1,
+   "games_in_window": 0,
    "upcoming_in_season": 22
   },
   {
@@ -149,7 +149,7 @@
    "league": "ita.1",
    "name": "Roma",
    "known": true,
-   "games_in_window": 1,
+   "games_in_window": 0,
    "upcoming_in_season": 22
   },
   {
@@ -158,7 +158,7 @@
    "league": "ita.1",
    "name": "Sassuolo",
    "known": true,
-   "games_in_window": 1,
+   "games_in_window": 0,
    "upcoming_in_season": 22
   },
   {
@@ -203,7 +203,7 @@
    "league": "ita.2",
    "name": "Ascoli",
    "known": true,
-   "games_in_window": 2,
+   "games_in_window": 1,
    "upcoming_in_season": 20
   },
   {
@@ -212,7 +212,7 @@
    "league": "ita.2",
    "name": "Avellino",
    "known": true,
-   "games_in_window": 2,
+   "games_in_window": 1,
    "upcoming_in_season": 20
   },
   {
@@ -221,7 +221,7 @@
    "league": "ita.2",
    "name": "Benevento",
    "known": true,
-   "games_in_window": 2,
+   "games_in_window": 1,
    "upcoming_in_season": 20
   },
   {
@@ -230,7 +230,7 @@
    "league": "ita.2",
    "name": "Carrarese",
    "known": true,
-   "games_in_window": 2,
+   "games_in_window": 1,
    "upcoming_in_season": 20
   },
   {
@@ -248,7 +248,7 @@
    "league": "ita.2",
    "name": "Cesena",
    "known": true,
-   "games_in_window": 2,
+   "games_in_window": 1,
    "upcoming_in_season": 20
   },
   {
@@ -266,7 +266,7 @@
    "league": "ita.2",
    "name": "Empoli",
    "known": true,
-   "games_in_window": 2,
+   "games_in_window": 1,
    "upcoming_in_season": 20
   },
   {
@@ -284,7 +284,7 @@
    "league": "ita.2",
    "name": "Juve Stabia",
    "known": true,
-   "games_in_window": 2,
+   "games_in_window": 1,
    "upcoming_in_season": 20
   },
   {
@@ -293,7 +293,7 @@
    "league": "ita.2",
    "name": "Mantova",
    "known": true,
-   "games_in_window": 2,
+   "games_in_window": 1,
    "upcoming_in_season": 20
   },
   {
@@ -302,7 +302,7 @@
    "league": "ita.2",
    "name": "Modena",
    "known": true,
-   "games_in_window": 2,
+   "games_in_window": 1,
    "upcoming_in_season": 20
   },
   {
@@ -311,7 +311,7 @@
    "league": "ita.2",
    "name": "Padova",
    "known": true,
-   "games_in_window": 2,
+   "games_in_window": 1,
    "upcoming_in_season": 20
   },
   {
@@ -329,7 +329,7 @@
    "league": "ita.2",
    "name": "Pisa",
    "known": true,
-   "games_in_window": 2,
+   "games_in_window": 1,
    "upcoming_in_season": 20
   },
   {
@@ -338,7 +338,7 @@
    "league": "ita.2",
    "name": "Sampdoria",
    "known": true,
-   "games_in_window": 2,
+   "games_in_window": 1,
    "upcoming_in_season": 20
   },
   {
@@ -347,7 +347,7 @@
    "league": "ita.2",
    "name": "Südtirol",
    "known": true,
-   "games_in_window": 2,
+   "games_in_window": 1,
    "upcoming_in_season": 20
   },
   {
@@ -356,7 +356,7 @@
    "league": "ita.2",
    "name": "Vicenza",
    "known": true,
-   "games_in_window": 2,
+   "games_in_window": 1,
    "upcoming_in_season": 20
   },
   {
@@ -372,7 +372,7 @@
  "included": {
   "file": "bein.xml",
   "from_this_run": true,
-  "channels": 63,
-  "programmes": 6367
+  "channels": 67,
+  "programmes": 7286
  }
 }
