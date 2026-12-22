@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="bein-epg" source-info-name="xmltvfr.fr (beIN SPORTS France, Ligue 1+, Arte, franceinfo), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove, Rai Premium, Rai Storia, Rai 2, Rai 5, Rai Movie, Sky TG24, Class CNBC, Rai News 24, Sky Sport Golf), Plex via epgshare01 and i.mjh.nz (Movieitaly Channel), Salem News Channel program guide, Schwab Network schedule" date="20261222100959 +0000">
+<tv generator-info-name="bein-epg" source-info-name="xmltvfr.fr (beIN SPORTS France, Ligue 1+, Arte, franceinfo), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove, Rai Premium, Rai Storia, Rai 2, Rai 5, Rai Movie, Sky TG24, Class CNBC, Rai News 24, Sky Sport Golf), Plex via epgshare01 and i.mjh.nz (Movieitaly Channel), Salem News Channel program guide, Schwab Network schedule" date="20261222191853 +0000">
   <channel id="beIN_SPORTS_1_FR.custom">
     <display-name lang="en">beIN SPORTS 1 (France)</display-name>
   </channel>
@@ -35472,32 +35472,32 @@ Réalisateur(s) : Marko Röhr</desc>
     <desc lang="it">Western restaurato di Sergio Leone con James Coburn e Rod Steiger. Un fuorilegge messicano si allea con un rapinatore irlandese e si trova a combattere per la Rivoluzione di Villa e Zapata (ITA 1971)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261223022500 +0000" stop="20261223052000 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261223022000 +0000" stop="20261223052000 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">The Wolf of Wall Street</title>
     <desc lang="it">Golden Globe a Leonardo DiCaprio nel biopic di Martin Scorsese con Margot Robbie. L'incredibile ascesa di Jordan Belfort, un broker attratto dalla sete di potere e da una vita dissoluta (USA 2013)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261223052000 +0000" stop="20261223065500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261223052000 +0000" stop="20261223070000 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Lady Bird</title>
     <desc lang="it">Greta Gerwig dirige Saoirse Ronan in una commedia di formazione. Stufa della sua vita a Sacramento, la ribelle Christine si iscrive a un corso di teatro mentre sogna di volare a New York (USA 2017)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261223065500 +0000" stop="20261223071000 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261223070000 +0000" stop="20261223071500 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Il Signore degli Anelli</title>
     <desc lang="it">S1 Ep253 Il Signore degli Anelli - Francesco Castelnuovo e Gianni Canova ci portano alla scoperta dell'epica trilogia di Peter Jackson, disponibile su Sky Cinema e Sky On Demand.</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261223071000 +0000" stop="20261223094000 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261223071500 +0000" stop="20261223094500 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Into the Wild - Nelle terre selvagge</title>
     <desc lang="it">Le musiche di Eddie Vedder e la regia di Sean Penn per un film che celebra la ricerca della liberta'. Un diciottenne lascia agi e vincoli familiari per un intimo viaggio a contatto con la natura (USA 2007)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261223094000 +0000" stop="20261223113000 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261223094500 +0000" stop="20261223113500 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">La torta del presidente</title>
     <desc lang="it">Premiato a Cannes per la migliore opera prima, il film racconta l'Iraq di Saddam Hussein attraverso gli occhi di una bambina (US/QA 2026)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261223113000 +0000" stop="20261223131000 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261223113500 +0000" stop="20261223131000 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Old Man &amp; the Gun</title>
     <desc lang="it">Robert Redford, Casey Affleck e Sissy Spacek nella biografia del criminale 'gentiluomo' Forrest Tucker. Autore di numerose rapine ed evasioni, a 77 anni tenta la fuga da San Quintino (USA 2018)</desc>
     <category lang="en">Movies</category>
@@ -35552,22 +35552,22 @@ Réalisateur(s) : Marko Röhr</desc>
     <desc lang="it">... compagnia dell'anello. - 4 Oscar al primo capitolo della saga di Peter Jackson dal romanzo di J.R.R. Tolkien. Un giovane hobbit entra in possesso di un anello dai poteri straordinari (USA/NZL 2001)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261224114500 +0000" stop="20261224132500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261224114500 +0000" stop="20261224133000 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Il ritratto del Duca</title>
     <desc lang="it">Commedia biografica con Jim Broadbent, Helen Mirren e Matthew Goode. Londra: un tassista ruba un prezioso quadro dalla National Gallery e chiede al governo un riscatto inconsueto (GBR 2020)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261224132500 +0000" stop="20261224154500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261224133000 +0000" stop="20261224154500 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Fly Me to the Moon - Le due facce della Luna</title>
     <desc lang="it">... della Luna. - Scarlett Johansson e Channing Tatum interpretano un'esperta di marketing e un direttore di lancio della NASA alle prese con una missione (USA 2024)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261224154500 +0000" stop="20261224182000 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261224154500 +0000" stop="20261224182500 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Le Mans '66 - La grande sfida</title>
     <desc lang="it">2 Oscar per il biopic con Christian Bale e Matt Damon. 1966: il progettista Carroll Shelby e il pilota Ken Miles vengono ingaggiati dalla Ford per battere la Ferrari alla 24 ore di Le Mans (USA/FRA 2019)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261224182000 +0000" stop="20261224201500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261224182500 +0000" stop="20261224201500 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Amarga Navidad</title>
     <desc lang="it">Il ritorno di Pedro Almodovar alla cultura spagnola in una pellicola presentata a Cannes. La vita di Elsa si intreccia a quella del regista Raul in un gioco tra realta' e finzione (ES 2026)</desc>
     <category lang="en">Movies</category>
