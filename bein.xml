@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="bein-epg" source-info-name="xmltvfr.fr (beIN SPORTS France, Ligue 1+, Arte, franceinfo), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove, Rai Premium, Rai Storia, Rai 2, Rai 5, Rai Movie, Sky TG24, Class CNBC, Rai News 24, Sky Sport Golf), Plex via epgshare01 and i.mjh.nz (Movieitaly Channel), Salem News Channel program guide, Schwab Network schedule" date="20261222073608 +0000">
+<tv generator-info-name="bein-epg" source-info-name="xmltvfr.fr (beIN SPORTS France, Ligue 1+, Arte, franceinfo), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove, Rai Premium, Rai Storia, Rai 2, Rai 5, Rai Movie, Sky TG24, Class CNBC, Rai News 24, Sky Sport Golf), Plex via epgshare01 and i.mjh.nz (Movieitaly Channel), Salem News Channel program guide, Schwab Network schedule" date="20261222100959 +0000">
   <channel id="beIN_SPORTS_1_FR.custom">
     <display-name lang="en">beIN SPORTS 1 (France)</display-name>
   </channel>
@@ -37260,7 +37260,7 @@ Réalisateur(s) : Marko Röhr</desc>
     <category lang="en">General</category>
   </programme>
   <programme start="20261223081000 +0000" stop="20261223100000 +0000" channel="TVAVicenza.custom">
-    <title lang="it">Film: La Femme En Bleu</title>
+    <title lang="it">Film: Un Tassinaro A New York</title>
     <category lang="en">General</category>
   </programme>
   <programme start="20261223100000 +0000" stop="20261223103500 +0000" channel="TVAVicenza.custom">
@@ -37296,7 +37296,7 @@ Réalisateur(s) : Marko Röhr</desc>
     <category lang="en">General</category>
   </programme>
   <programme start="20261223151000 +0000" stop="20261223170000 +0000" channel="TVAVicenza.custom">
-    <title lang="it">Film: Toto' Contro Il Pirata Nero</title>
+    <title lang="it">Film: Hold Back The Night</title>
     <category lang="en">General</category>
   </programme>
   <programme start="20261223170000 +0000" stop="20261223173500 +0000" channel="TVAVicenza.custom">
@@ -37323,16 +37323,16 @@ Réalisateur(s) : Marko Röhr</desc>
     <title lang="it">TvA Notizie</title>
     <category lang="en">General</category>
   </programme>
-  <programme start="20261223201500 +0000" stop="20261223214000 +0000" channel="TVAVicenza.custom">
-    <title lang="it">Film: Amber Alert - Allarme Minori Scomparsi</title>
+  <programme start="20261223201500 +0000" stop="20261223223000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Film: Come Se Non Ci Fosse Un Domani</title>
     <category lang="en">General</category>
   </programme>
-  <programme start="20261223214000 +0000" stop="20261223223000 +0000" channel="TVAVicenza.custom">
-    <title lang="it">Erre sport</title>
-    <category lang="en">General</category>
-  </programme>
-  <programme start="20261223223000 +0000" stop="20261224003000 +0000" channel="TVAVicenza.custom">
+  <programme start="20261223223000 +0000" stop="20261223224000 +0000" channel="TVAVicenza.custom">
     <title lang="it">TvA Notizie</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261223224000 +0000" stop="20261224003000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Film: Toto' Contro Il Pirata Nero</title>
     <category lang="en">General</category>
   </programme>
   <programme start="20261224003000 +0000" stop="20261224005000 +0000" channel="TVAVicenza.custom">
@@ -37372,7 +37372,7 @@ Réalisateur(s) : Marko Röhr</desc>
     <category lang="en">General</category>
   </programme>
   <programme start="20261224081000 +0000" stop="20261224100000 +0000" channel="TVAVicenza.custom">
-    <title lang="it">Film: I Senza Dio</title>
+    <title lang="it">Film: Ciliegine</title>
     <category lang="en">General</category>
   </programme>
   <programme start="20261224100000 +0000" stop="20261224103500 +0000" channel="TVAVicenza.custom">
@@ -37395,12 +37395,8 @@ Réalisateur(s) : Marko Röhr</desc>
     <title lang="it">TvA Notizie Prima edizione</title>
     <category lang="en">General</category>
   </programme>
-  <programme start="20261224124500 +0000" stop="20261224130000 +0000" channel="TVAVicenza.custom">
+  <programme start="20261224124500 +0000" stop="20261224133000 +0000" channel="TVAVicenza.custom">
     <title lang="it">Vita e Salute</title>
-    <category lang="en">General</category>
-  </programme>
-  <programme start="20261224130000 +0000" stop="20261224133000 +0000" channel="TVAVicenza.custom">
-    <title lang="it">Erre sport</title>
     <category lang="en">General</category>
   </programme>
   <programme start="20261224133000 +0000" stop="20261224151000 +0000" channel="TVAVicenza.custom">
@@ -37408,7 +37404,7 @@ Réalisateur(s) : Marko Röhr</desc>
     <category lang="en">General</category>
   </programme>
   <programme start="20261224151000 +0000" stop="20261224170000 +0000" channel="TVAVicenza.custom">
-    <title lang="it">Film: Demonio Dalla Faccia D'angelo</title>
+    <title lang="it">Film: Le Nuove Avventure Di Pippi Calzelunghe</title>
     <category lang="en">General</category>
   </programme>
   <programme start="20261224170000 +0000" stop="20261224173500 +0000" channel="TVAVicenza.custom">
@@ -37444,7 +37440,7 @@ Réalisateur(s) : Marko Röhr</desc>
     <category lang="en">General</category>
   </programme>
   <programme start="20261224224000 +0000" stop="20261225003000 +0000" channel="TVAVicenza.custom">
-    <title lang="it">Film: Tamara Drewe - Tradimenti All'inglese</title>
+    <title lang="it">Film: Demonio Dalla Faccia D'angelo</title>
     <category lang="en">General</category>
   </programme>
   <programme start="20261225003000 +0000" stop="20261225005000 +0000" channel="TVAVicenza.custom">
