@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261223073637 +0000">
+<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261223132722 +0000">
   <channel id="Calcio_Atalanta.custom">
     <display-name lang="it">IT| DAZN : SERIE A 8 Atalanta</display-name>
     <display-name lang="en">Atalanta (Serie A)</display-name>
@@ -45434,77 +45434,77 @@ Réalisateur(s) : Myriam Bou-Saha</desc>
     <desc lang="it">Robert Carlyle nel biopic vincitore di 2 Emmy. L'ascesa al potere del Fuhrer nella Germania colpita dalla crisi economica si intreccia con il racconto della sua vita privata (USA/CAN 2003)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261223181500 +0000" stop="20261223201500 +0000" channel="SkyCinemaStories.custom">
-    <title lang="it">C'era una volta a New York</title>
-    <desc lang="it">Nella New York degli anni Venti, le sorelle polacche Ewa e Magda emigrano dalla Polonia a New York. Giunte a Ellis Island, scoprono che Magda e' malata di tubercolosi e viene messa in quarantena. Ewa si ritrova sola e indifesa (US/FR 2014)</desc>
+  <programme start="20261223181500 +0000" stop="20261223184000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Speciale - I delitti del Barlume - Le nuove storie</title>
+    <desc lang="it">... nuove storie. - Una giornata sul set con il cast tra prove, risate, aneddoti e retroscena che raccontano il mondo del Barlume e i nuovi misteri da risolvere</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261223201500 +0000" stop="20261223215500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261223184000 +0000" stop="20261223201500 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Lady Bird</title>
     <desc lang="it">Greta Gerwig dirige Saoirse Ronan in una commedia di formazione. Stufa della sua vita a Sacramento, la ribelle Christine si iscrive a un corso di teatro mentre sogna di volare a New York (USA 2017)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261223215500 +0000" stop="20261224012000 +0000" channel="SkyCinemaStories.custom">
-    <title lang="it">Killers of the Flower Moon</title>
-    <desc lang="it">Monumentale opera di Martin Scorsese con Leonardo DiCaprio e Robert De Niro. Una misteriosa serie di omicidi tra i nativi americani Osage obbliga il governo a intervenire (USA 2023)</desc>
+  <programme start="20261223201500 +0000" stop="20261223221500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Gran Torino</title>
+    <desc lang="it">Clint Eastwood firma l'ennesimo capolavoro della sua folgorante carriera. Un burbero veterano di guerra diventa il mentore di un ragazzo asiatico che ha cercato di rubargli l'automobile (USA 2008)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261224012000 +0000" stop="20261224030000 +0000" channel="SkyCinemaStories.custom">
-    <title lang="it">Alla Festa Della Rivoluzione</title>
-    <desc lang="it">Valentina Romani, Nicolas Maupas, Riccardo Scamarcio e Maurizio Lombardi nel film di Arnaldo Catinari. Fiume, 1919: intrighi e vendette sullo sfondo della rivoluzione di D'Annunzio (IT 2026)</desc>
+  <programme start="20261223221500 +0000" stop="20261224003000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Million Dollar Baby</title>
+    <desc lang="it">4 Oscar al capolavoro diretto e interpretato da Clint Eastwood con Hilary Swank e Morgan Freeman. Un anziano e burbero allenatore di boxe trasforma una tenace ragazza in una campionessa (USA 2004)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261224030000 +0000" stop="20261224051000 +0000" channel="SkyCinemaStories.custom">
-    <title lang="it">Rapito</title>
-    <desc lang="it">6 Nastri d'Argento al dramma storico di Marco Bellocchio con Barbara Ronchi. Bologna, 1858: il Vaticano sottrae un bambino ebreo alla famiglia per imporgli un'educazione cattolica (ITA/FRA 2023)</desc>
+  <programme start="20261224003000 +0000" stop="20261224024000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Il texano dagli occhi di ghiaccio</title>
+    <desc lang="it">Leggendario western diretto e interpretato da Clint Eastwood. Alla fine della Guerra di Secessione, una banda di nordisti si accanisce contro un contadino sudista e la sua famiglia (USA 1976)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261224051000 +0000" stop="20261224070500 +0000" channel="SkyCinemaStories.custom">
-    <title lang="it">The Lost King</title>
-    <desc lang="it">Stephen Frears dirige Sally Hawkins e Steve Coogan in un film Sky Original. Ispirata dal Riccardo III shakespeariano, una donna si mette alla ricerca delle perdute spoglie del sovrano (GBR 2022)</desc>
+  <programme start="20261224024000 +0000" stop="20261224050500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Lettere da Iwo Jima</title>
+    <desc lang="it">Un Oscar e un Golden Globe alla pellicola di Clint Eastwood che, dopo "Flags of Our Fathers", torna ad affrontare la battaglia di Iwo Jima ma questa volta dal punto di vista giapponese (USA 2006)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261224070500 +0000" stop="20261224084500 +0000" channel="SkyCinemaStories.custom">
-    <title lang="it">Lady Bird</title>
-    <desc lang="it">Greta Gerwig dirige Saoirse Ronan in una commedia di formazione. Stufa della sua vita a Sacramento, la ribelle Christine si iscrive a un corso di teatro mentre sogna di volare a New York (USA 2017)</desc>
+  <programme start="20261224050500 +0000" stop="20261224073000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">J. Edgar</title>
+    <desc lang="it">Leonardo DiCaprio nel capolavoro di Clint Eastwood che racconta la vita del leggendario capo dell'FBI, John Edgar Hoover. Il ritratto di un uomo e della sua lotta contro la criminalita' (USA 2011)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261224084500 +0000" stop="20261224114500 +0000" channel="SkyCinemaStories.custom">
-    <title lang="it">Il Signore degli Anelli - La compagnia dell'anello</title>
-    <desc lang="it">... compagnia dell'anello. - 4 Oscar al primo capitolo della saga di Peter Jackson dal romanzo di J.R.R. Tolkien. Un giovane hobbit entra in possesso di un anello dai poteri straordinari (USA/NZL 2001)</desc>
+  <programme start="20261224073000 +0000" stop="20261224095000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Mystic River</title>
+    <desc lang="it">Oscar e Golden Globe a Sean Penn e Tim Robbins, in un capolavoro di Clint Eastwood. L'omicidio di una ragazza riporta alla luce un caso di pedofilia che coinvolse tre bambini di Boston (USA/AUS 2003)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261224114500 +0000" stop="20261224133000 +0000" channel="SkyCinemaStories.custom">
-    <title lang="it">Il ritratto del Duca</title>
-    <desc lang="it">Commedia biografica con Jim Broadbent, Helen Mirren e Matthew Goode. Londra: un tassista ruba un prezioso quadro dalla National Gallery e chiede al governo un riscatto inconsueto (GBR 2020)</desc>
+  <programme start="20261224095000 +0000" stop="20261224115500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Potere assoluto</title>
+    <desc lang="it">Clint Eastwood dirige e interpreta, al fianco di Gene Hackman, un thriller da antologia. Un ladro assiste per caso a un omicidio commesso dal Presidente degli Stati Uniti in persona (USA 1997)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261224133000 +0000" stop="20261224154500 +0000" channel="SkyCinemaStories.custom">
-    <title lang="it">Fly Me to the Moon - Le due facce della Luna</title>
-    <desc lang="it">... della Luna. - Scarlett Johansson e Channing Tatum interpretano un'esperta di marketing e un direttore di lancio della NASA alle prese con una missione (USA 2024)</desc>
+  <programme start="20261224115500 +0000" stop="20261224135500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Giurato numero 2</title>
+    <desc lang="it">Successo in sala per Clint Eastwood che si interroga sulla morale in un film con Nicholas Hoult. Un uomo con un passato da alcolista e' convocato come giurato in un caso di omicidio (USA 2024)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261224154500 +0000" stop="20261224182500 +0000" channel="SkyCinemaStories.custom">
-    <title lang="it">Le Mans '66 - La grande sfida</title>
-    <desc lang="it">2 Oscar per il biopic con Christian Bale e Matt Damon. 1966: il progettista Carroll Shelby e il pilota Ken Miles vengono ingaggiati dalla Ford per battere la Ferrari alla 24 ore di Le Mans (USA/FRA 2019)</desc>
+  <programme start="20261224135500 +0000" stop="20261224161000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Invictus - L'invincibile</title>
+    <desc lang="it">Clint Eastwood dirige Morgan Freeman e Matt Damon in un biopic sportivo. Sudafrica, 1995. Per il presidente Mandela, la coppa del mondo di rugby e' l'occasione per unire bianchi e neri (USA 2009)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261224182500 +0000" stop="20261224201500 +0000" channel="SkyCinemaStories.custom">
-    <title lang="it">Amarga Navidad</title>
-    <desc lang="it">Il ritorno di Pedro Almodovar alla cultura spagnola in una pellicola presentata a Cannes. La vita di Elsa si intreccia a quella del regista Raul in un gioco tra realta' e finzione (ES 2026)</desc>
+  <programme start="20261224161000 +0000" stop="20261224175500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Per un pugno di dollari</title>
+    <desc lang="it">Sergio Leone dirige Clint Eastwood nel primo capitolo restaurato della trilogia del dollaro. Un pistolero risolve la lotta tra due famiglie di contrabbandieri (ITA/ESP 1964)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261224201500 +0000" stop="20261224220500 +0000" channel="SkyCinemaStories.custom">
-    <title lang="it">Pele'</title>
-    <desc lang="it">Biografia del leggendario calciatore brasiliano. Dall'infanzia nella poverta' fino al goal siglato, a 17 anni, nella finale del 1958 che regalo' ai verde-oro la prima Coppa del mondo (USA 2016)</desc>
+  <programme start="20261224175500 +0000" stop="20261224201500 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Per qualche dollaro in piu'</title>
+    <desc lang="it">Secondo capitolo restaurato della trilogia western di Sergio Leone con Clint Eastwood e Gian Maria Volonte'. Due pistoleri braccano un bandito messicano sul quale pende una grossa taglia (ITA/ESP 1965)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261224220500 +0000" stop="20261224234500 +0000" channel="SkyCinemaStories.custom">
-    <title lang="it">Antartica: Quasi una fiaba</title>
-    <desc lang="it">Silvio Orlando, Barbara Ronchi e Valentina Belle' nel film d'esordio di Lucia Calamaro. In una base in Antartide, l'arrivo della scienziata Maria stravolge i piani del suo mentore (ITA 2025)</desc>
+  <programme start="20261224201500 +0000" stop="20261224231000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Il buono, il brutto, il cattivo</title>
+    <desc lang="it">Versione restaurata del celebre western di Sergio Leone, con Clint Eastwood, Lee Van Cleef ed Eli Wallach. Guerra di secessione americana: tre pistoleri inseguono un carico d'oro (ITA 1966)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261224234500 +0000" stop="20261225024000 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261224231000 +0000" stop="20261225020500 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Il Signore degli Anelli - La compagnia dell'anello</title>
     <desc lang="it">... compagnia dell'anello. - 4 Oscar al primo capitolo della saga di Peter Jackson dal romanzo di J.R.R. Tolkien. Un giovane hobbit entra in possesso di un anello dai poteri straordinari (USA/NZL 2001)</desc>
     <category lang="en">Movies</category>
@@ -45514,12 +45514,12 @@ Réalisateur(s) : Myriam Bou-Saha</desc>
     <desc lang="it">S1 Ep253 Il Signore degli Anelli - Francesco Castelnuovo e Gianni Canova ci portano alla scoperta dell'epica trilogia di Peter Jackson, disponibile su Sky Cinema e Sky On Demand.</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261225025500 +0000" stop="20261225052000 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261225025500 +0000" stop="20261225052500 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Hurricane - Il grido dell'innocenza</title>
     <desc lang="it">Un magnifico Denzel Washington, vincitore del Golden Globe e premiato a Berlino, per la travolgente biografia del pugile nero Rubin "Hurricane" Carter. All'apice della carriera, l'uomo viene accusato ingiustamente di omicidio. E' l'inizio del match piu' difficile della sua vita. Dramm. Di N. Jewison. Con D. Washington, L. Schreiber (USA 1999)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261225052000 +0000" stop="20261225070500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261225052500 +0000" stop="20261225070500 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">The Last Rifleman - Ritorno in Normandia</title>
     <desc lang="it">Pellicola Sky Original con Pierce Brosnan protagonista. Un veterano della Seconda guerra mondiale fugge dalla casa di cura per partecipare al 75 anniversario dello sbarco in Normandia (GBR 2023)</desc>
     <category lang="en">Movies</category>
