@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261223132722 +0000">
+<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261223191821 +0000">
   <channel id="Calcio_Atalanta.custom">
     <display-name lang="it">IT| DAZN : SERIE A 8 Atalanta</display-name>
     <display-name lang="en">Atalanta (Serie A)</display-name>
@@ -45509,32 +45509,32 @@ Réalisateur(s) : Myriam Bou-Saha</desc>
     <desc lang="it">... compagnia dell'anello. - 4 Oscar al primo capitolo della saga di Peter Jackson dal romanzo di J.R.R. Tolkien. Un giovane hobbit entra in possesso di un anello dai poteri straordinari (USA/NZL 2001)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261225024000 +0000" stop="20261225025500 +0000" channel="SkyCinemaStories.custom">
-    <title lang="it">Il Signore degli Anelli</title>
-    <desc lang="it">S1 Ep253 Il Signore degli Anelli - Francesco Castelnuovo e Gianni Canova ci portano alla scoperta dell'epica trilogia di Peter Jackson, disponibile su Sky Cinema e Sky On Demand.</desc>
+  <programme start="20261225020500 +0000" stop="20261225030000 +0000" channel="SkyCinemaStories.custom">
+    <title lang="it">Starman</title>
+    <desc lang="it">Il docufilm di Gianluca Cerasola dedicato a Luca Parmitano, il primo astronauta italiano a diventare comandante della ISS e a battere il record di permanenza extraveicolare nello Spazio (ITA 2019)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261225025500 +0000" stop="20261225052500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261225030000 +0000" stop="20261225052500 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Hurricane - Il grido dell'innocenza</title>
     <desc lang="it">Un magnifico Denzel Washington, vincitore del Golden Globe e premiato a Berlino, per la travolgente biografia del pugile nero Rubin "Hurricane" Carter. All'apice della carriera, l'uomo viene accusato ingiustamente di omicidio. E' l'inizio del match piu' difficile della sua vita. Dramm. Di N. Jewison. Con D. Washington, L. Schreiber (USA 1999)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261225052500 +0000" stop="20261225070500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261225052500 +0000" stop="20261225071000 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">The Last Rifleman - Ritorno in Normandia</title>
     <desc lang="it">Pellicola Sky Original con Pierce Brosnan protagonista. Un veterano della Seconda guerra mondiale fugge dalla casa di cura per partecipare al 75 anniversario dello sbarco in Normandia (GBR 2023)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261225070500 +0000" stop="20261225091500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261225071000 +0000" stop="20261225092000 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Idoli - Fino all’ultima corsa</title>
     <desc lang="it">L'adrenalina delle due ruote, la voglia di riscatto e un difficile rapporto padre-figlio per un film nel mondo del motociclismo (IT/ES 2025)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261225091500 +0000" stop="20261225121500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261225092000 +0000" stop="20261225122000 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Il Signore degli Anelli - Le due Torri</title>
     <desc lang="it">2 Oscar al secondo capitolo della saga di Peter Jackson, dal romanzo di J.R.R. Tolkien. Dopo la scissione della Compagnia dell'Anello, Gollum insegue Frodo e Sam, diretti a Mordor (USA/NZL 2002)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261225121500 +0000" stop="20261225140500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261225122000 +0000" stop="20261225140500 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Pele'</title>
     <desc lang="it">Biografia del leggendario calciatore brasiliano. Dall'infanzia nella poverta' fino al goal siglato, a 17 anni, nella finale del 1958 che regalo' ai verde-oro la prima Coppa del mondo (USA 2016)</desc>
     <category lang="en">Movies</category>
@@ -45564,42 +45564,42 @@ Réalisateur(s) : Myriam Bou-Saha</desc>
     <desc lang="it">3 Oscar al War Movie di Christopher Nolan che ripercorre la storica Operazione Dynamo. 1940: la difesa degli inglesi, attaccati dai nazisti, viene narrata da un triplice punto di vista (USA/GBR 2017)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261226003500 +0000" stop="20261226033000 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261226003500 +0000" stop="20261226033500 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Il Signore degli Anelli - Le due Torri</title>
     <desc lang="it">2 Oscar al secondo capitolo della saga di Peter Jackson, dal romanzo di J.R.R. Tolkien. Dopo la scissione della Compagnia dell'Anello, Gollum insegue Frodo e Sam, diretti a Mordor (USA/NZL 2002)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261226033000 +0000" stop="20261226050500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261226033500 +0000" stop="20261226051000 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Il sol dell'avvenire</title>
     <desc lang="it">Nanni Moretti dirige e interpreta un film con Margherita Buy, Silvio Orlando e Barbora Bobulova. La crisi personale di un regista disilluso si intreccia con il film che sta girando (ITA/FRA 2023)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261226050500 +0000" stop="20261226070500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261226051000 +0000" stop="20261226071000 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Il Discorso Del Re</title>
     <desc lang="it">4 Oscar al film con Colin Firth e Geoffrey Rush. Un eccentrico logopedista viene incaricato di curare la balbuzie di re Giorgio VI, salito sul trono inglese dopo l'abdicazione del fratello (AUS/GBR 2010)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261226070500 +0000" stop="20261226085500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261226071000 +0000" stop="20261226090000 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Nouvelle Vague</title>
     <desc lang="it">4 Cesar tra cui miglior regia a Richard Linklater che realizza un film sulla nascita della pellicola manifesto della Nouvelle Vague: 'Fino all'ultimo respiro' di Jean-Luc Godard (US/FR 2025)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261226085500 +0000" stop="20261226121500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261226090000 +0000" stop="20261226122000 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Il Signore degli Anelli - Il ritorno del Re</title>
     <desc lang="it">... del re. - 11 Oscar al terzo capitolo della saga tolkeniana di Peter Jackson. Le forze di Sauron preparano l'attacco finale. Frodo e Sam si dirigono verso Monte Fato per distruggere l'Anello (USA/NZL 2003)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261226121500 +0000" stop="20261226144500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261226122000 +0000" stop="20261226145000 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">L'ultimo Samurai</title>
     <desc lang="it">Tom Cruise in un kolossal con Ken Watanabe. 1870: un capitano della cavalleria americana accetta di andare in Giappone per insegnare l'arte della guerra alle truppe dell'Imperatore (USA/JPN 2003)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261226144500 +0000" stop="20261226180000 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261226145000 +0000" stop="20261226180500 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Titanic</title>
     <desc lang="it">11 Oscar al kolossal di James Cameron con Leonardo DiCaprio e Kate Winslet. Amore, passione e tragedia a bordo della celebre nave da crociera colata a picco dopo l'impatto con un iceberg (USA 1997)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261226180000 +0000" stop="20261226201500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261226180500 +0000" stop="20261226201500 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Challengers</title>
     <desc lang="it">Luca Guadagnino dirige Zendaya in un film ambientato nel mondo del tennis. Rivalita' sportiva e un tormentato triangolo amoroso si intrecciano sul campo, tra passato e presente (ITA/USA 2024)</desc>
     <category lang="en">Movies</category>
