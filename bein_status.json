@@ -1,10 +1,10 @@
 {
- "built_utc": "2026-12-22T19:18:53+00:00",
+ "built_utc": "2026-12-23T01:31:42+00:00",
  "channels": 68,
- "programmes": 7537,
- "bytes": 2775306,
- "body_sha256": "96d3140dd018afcdb3ebdc7deb32aa2410c458d42918380ee0060ca89ceffb60",
- "espn_games": 318,
+ "programmes": 7582,
+ "bytes": 2812509,
+ "body_sha256": "ba56a2c3cbea7191998ede1aa6394aca39f0e436be48f8b6f67be4d9f603388f",
+ "espn_games": 321,
  "live_games_titled": 4,
  "divider_channel": "Divider.custom",
  "filler_channels": [
@@ -31,42 +31,42 @@
   "today_from_schedule": true
  },
  "web_channels": {
-  "La7Cinema.custom": 49,
-  "La7Cinema.custom (with backup)": 49
+  "La7Cinema.custom": 52,
+  "La7Cinema.custom (with backup)": 53
  },
  "copied_channels": {
-  "Nove.custom": 76,
-  "RaiPremium.custom": 80,
-  "RaiStoria.custom": 159,
-  "Sky.TG24.it": 240,
-  "Class.CNBC.it": 64,
-  "Rai2.custom": 134,
-  "Rai5.custom": 109,
-  "RaiMovie.custom": 48,
-  "SkyCinemaComedy.custom": 58,
-  "SkyCinemaCollection.custom": 59,
-  "SkySportUno.custom": 98,
-  "SkySportMax.custom": 93,
-  "SkySportArena.custom": 89,
-  "Mediaset20.custom": 103,
-  "Rai1.custom": 110,
-  "Rai4.custom": 101,
-  "Tgcom24.custom": 180,
-  "TV8Italy.custom": 99,
-  "Iris.custom": 56,
-  "RaiNews24.custom": 278,
-  "SkySportGolf.custom": 44,
-  "MediasetItaliaEU.custom": 113,
-  "MediasetItaliaUS.custom": 116
+  "Nove.custom": 83,
+  "RaiPremium.custom": 83,
+  "RaiStoria.custom": 176,
+  "Sky.TG24.it": 241,
+  "Class.CNBC.it": 49,
+  "Rai2.custom": 139,
+  "Rai5.custom": 119,
+  "RaiMovie.custom": 51,
+  "SkyCinemaComedy.custom": 56,
+  "SkyCinemaCollection.custom": 57,
+  "SkySportUno.custom": 97,
+  "SkySportMax.custom": 97,
+  "SkySportArena.custom": 102,
+  "Mediaset20.custom": 104,
+  "Rai1.custom": 114,
+  "Rai4.custom": 95,
+  "Tgcom24.custom": 156,
+  "TV8Italy.custom": 107,
+  "Iris.custom": 60,
+  "RaiNews24.custom": 284,
+  "SkySportGolf.custom": 45,
+  "MediasetItaliaEU.custom": 121,
+  "MediasetItaliaUS.custom": 122
  },
  "merged_channels": {
   "MovieItaly.custom": {
-   "programmes": 48,
+   "programmes": 47,
    "hole_blocks": 1,
-   "hours_ahead": 78.0,
+   "hours_ahead": 71.8,
    "from_each_source": [
     47,
-    19
+    10
    ]
   }
  },
