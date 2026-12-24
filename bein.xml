@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="bein-epg" source-info-name="xmltvfr.fr (beIN SPORTS France, Ligue 1+, Arte, franceinfo), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove, Rai Premium, Rai Storia, Rai 2, Rai 5, Rai Movie, Sky TG24, Class CNBC, Rai News 24, Sky Sport Golf), Plex via epgshare01 and i.mjh.nz (Movieitaly Channel), Salem News Channel program guide, Schwab Network schedule" date="20261224073613 +0000">
+<tv generator-info-name="bein-epg" source-info-name="xmltvfr.fr (beIN SPORTS France, Ligue 1+, Arte, franceinfo), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove, Rai Premium, Rai Storia, Rai 2, Rai 5, Rai Movie, Sky TG24, Class CNBC, Rai News 24, Sky Sport Golf), Plex via epgshare01 and i.mjh.nz (Movieitaly Channel), Salem News Channel program guide, Schwab Network schedule" date="20261224160808 +0000">
   <channel id="beIN_SPORTS_1_FR.custom">
     <display-name lang="en">beIN SPORTS 1 (France)</display-name>
   </channel>
@@ -4505,172 +4505,156 @@
     <desc lang="fr">Smail Bouabdellah a enfilé les crampons pour une séance avec le latéral niçois, qui lui livre les secrets de son jeu.</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261226005000 +0000" stop="20261226010100 +0000" channel="Ligue1Plus_FR.custom">
+  <programme start="20261225230800 +0000" stop="20261226010100 +0000" channel="Ligue1Plus_FR.custom">
+    <title lang="fr">Nice vs Lens</title>
+    <sub-title lang="fr">Ligue 1 McDonald's</sub-title>
+    <desc lang="fr">1ère période du match de la Journée 14 du Championnat de France de Ligue 1 McDonald's 2026/27 opposant OGC Nice et RC Lens</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261226010100 +0000" stop="20261226011300 +0000" channel="Ligue1Plus_FR.custom">
     <title lang="fr">Club profile</title>
     <sub-title lang="fr">Le Havre</sub-title>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261226010100 +0000" stop="20261226025100 +0000" channel="Ligue1Plus_FR.custom">
+  <programme start="20261226011300 +0000" stop="20261226030700 +0000" channel="Ligue1Plus_FR.custom">
     <title lang="fr">Le Havre vs Le Mans</title>
     <sub-title lang="fr">Ligue 1 McDonald's</sub-title>
     <desc lang="fr">1ère période du match de la Journée 14 du Championnat de France de Ligue 1 McDonald's 2026/27 opposant Havre AC et Le Mans FC</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261226025100 +0000" stop="20261226040000 +0000" channel="Ligue1Plus_FR.custom">
+  <programme start="20261226030700 +0000" stop="20261226035300 +0000" channel="Ligue1Plus_FR.custom">
     <title lang="fr">Archer vise juste</title>
     <desc lang="fr">3e meilleur buteur du championnat, Cameron Archer signe ses buts par une célébration mimant le tir à l'arc, en référence à son nom de famille. Alors Oscar Bertrand est allé lui proposer une \" interview-tir à l'arc \" : une cible / un thème. Pour revenir sur ses performances et son parcours. Un beau moment pour découvrir un des nouveaux visages de la Ligue 1.</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261226040000 +0000" stop="20261226055000 +0000" channel="Ligue1Plus_FR.custom">
+  <programme start="20261226035300 +0000" stop="20261226054900 +0000" channel="Ligue1Plus_FR.custom">
     <title lang="fr">Marseille vs Nice</title>
     <sub-title lang="fr">Ligue 1 McDonald's</sub-title>
     <desc lang="fr">1ère période du match de la Journée 13 du Championnat de France de Ligue 1 McDonald's 2026/27 opposant Olympique de Marseille et OGC Nice</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261226055000 +0000" stop="20261226060000 +0000" channel="Ligue1Plus_FR.custom">
+  <programme start="20261226054900 +0000" stop="20261226060000 +0000" channel="Ligue1Plus_FR.custom">
     <title lang="fr">Atelier centres</title>
     <sub-title lang="fr">Jonathan Clauss</sub-title>
     <desc lang="fr">Smail Bouabdellah a enfilé les crampons pour une séance avec le latéral niçois, qui lui livre les secrets de son jeu.</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261226060000 +0000" stop="20261226062500 +0000" channel="Ligue1Plus_FR.custom">
+  <programme start="20261226060000 +0000" stop="20261226062400 +0000" channel="Ligue1Plus_FR.custom">
     <title lang="fr">Ma super Ligue 1</title>
     <desc lang="fr">Ma Super Ligue 1 - Saison 2 Episode 3</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261226062500 +0000" stop="20261226064500 +0000" channel="Ligue1Plus_FR.custom">
+  <programme start="20261226062400 +0000" stop="20261226064700 +0000" channel="Ligue1Plus_FR.custom">
     <title lang="fr">Ma super Ligue 1</title>
     <desc lang="fr">Ma Super Ligue 1 - Saison 2 Episode 12</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261226064500 +0000" stop="20261226070700 +0000" channel="Ligue1Plus_FR.custom">
+  <programme start="20261226064700 +0000" stop="20261226070900 +0000" channel="Ligue1Plus_FR.custom">
     <title lang="fr">Ma super Ligue 1</title>
     <desc lang="fr">Ma Super Ligue 1 - Saison 2 Episode 11</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261226070700 +0000" stop="20261226073000 +0000" channel="Ligue1Plus_FR.custom">
+  <programme start="20261226070900 +0000" stop="20261226073100 +0000" channel="Ligue1Plus_FR.custom">
     <title lang="fr">Ma super Ligue 1</title>
     <desc lang="fr">Ma Super Ligue 1 - Saison 2 Episode 4</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261226073000 +0000" stop="20261226075200 +0000" channel="Ligue1Plus_FR.custom">
+  <programme start="20261226073100 +0000" stop="20261226075400 +0000" channel="Ligue1Plus_FR.custom">
     <title lang="fr">Ma super Ligue 1</title>
     <desc lang="fr">Ma Super Ligue 1 - Saison 2 Episode 10</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261226075200 +0000" stop="20261226081300 +0000" channel="Ligue1Plus_FR.custom">
+  <programme start="20261226075400 +0000" stop="20261226081500 +0000" channel="Ligue1Plus_FR.custom">
     <title lang="fr">Ma super Ligue 1</title>
     <desc lang="fr">Ma Super Ligue 1 - Saison 2 Episode 9</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261226081300 +0000" stop="20261226083800 +0000" channel="Ligue1Plus_FR.custom">
+  <programme start="20261226081500 +0000" stop="20261226084000 +0000" channel="Ligue1Plus_FR.custom">
     <title lang="fr">Ma super Ligue 1</title>
     <desc lang="fr">Ma Super Ligue 1 - Saison 2 Episode 5</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261226083800 +0000" stop="20261226090100 +0000" channel="Ligue1Plus_FR.custom">
+  <programme start="20261226084000 +0000" stop="20261226090300 +0000" channel="Ligue1Plus_FR.custom">
     <title lang="fr">Ma super Ligue 1</title>
     <desc lang="fr">Ma Super Ligue 1 - Saison 2 Episode 8</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261226090100 +0000" stop="20261226092400 +0000" channel="Ligue1Plus_FR.custom">
+  <programme start="20261226090300 +0000" stop="20261226092600 +0000" channel="Ligue1Plus_FR.custom">
     <title lang="fr">Ma super Ligue 1</title>
     <desc lang="fr">Ma Super Ligue 1 - Saison 2 Episode 7</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261226092400 +0000" stop="20261226094800 +0000" channel="Ligue1Plus_FR.custom">
+  <programme start="20261226092600 +0000" stop="20261226094900 +0000" channel="Ligue1Plus_FR.custom">
     <title lang="fr">Ma super Ligue 1</title>
     <desc lang="fr">Ma Super Ligue 1 - Saison 2 Episode 6</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261226094800 +0000" stop="20261226101100 +0000" channel="Ligue1Plus_FR.custom">
+  <programme start="20261226094900 +0000" stop="20261226101200 +0000" channel="Ligue1Plus_FR.custom">
     <title lang="fr">Ma super Ligue 1</title>
     <desc lang="fr">Ma Super Ligue 1 - Saison 2 Episode 4</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261226101100 +0000" stop="20261226103600 +0000" channel="Ligue1Plus_FR.custom">
+  <programme start="20261226101200 +0000" stop="20261226103800 +0000" channel="Ligue1Plus_FR.custom">
     <title lang="fr">Ma super Ligue 1</title>
     <desc lang="fr">Ma Super Ligue 1 - Saison 2 Episode 5</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261226103600 +0000" stop="20261226105900 +0000" channel="Ligue1Plus_FR.custom">
+  <programme start="20261226103800 +0000" stop="20261226110000 +0000" channel="Ligue1Plus_FR.custom">
     <title lang="fr">Ma super Ligue 1</title>
     <desc lang="fr">Ma Super Ligue 1 - Saison 2 Episode 7</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261226105900 +0000" stop="20261226110500 +0000" channel="Ligue1Plus_FR.custom">
+  <programme start="20261226110000 +0000" stop="20261226110800 +0000" channel="Ligue1Plus_FR.custom">
     <title lang="fr">Best of Ligue 1</title>
     <sub-title lang="fr">Top 20 buts David Trezeguet</sub-title>
     <desc lang="fr">Retrouvez les 20 plus beaux buts de David Trezeguet en Ligue 1 McDonald's</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261226110500 +0000" stop="20261226125500 +0000" channel="Ligue1Plus_FR.custom">
+  <programme start="20261226110800 +0000" stop="20261226130000 +0000" channel="Ligue1Plus_FR.custom">
     <title lang="fr">Monaco vs Angers</title>
     <sub-title lang="fr">Ligue 1 McDonald's</sub-title>
     <desc lang="fr">1ère période du match de la Journée 13 du Championnat de France de Ligue 1 McDonald's 2026/27 opposant AS Monaco et Angers SCO</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261226125500 +0000" stop="20261226130000 +0000" channel="Ligue1Plus_FR.custom">
+  <programme start="20261226130000 +0000" stop="20261226130700 +0000" channel="Ligue1Plus_FR.custom">
     <title lang="fr">Haraldsson, une affaire de famille</title>
     <desc lang="fr">Reportage en Islande auprès aux côtés des parents et du frère du milieu lillois, tous footballeurs de haut niveau !</desc>
     <category lang="en">Other</category>
   </programme>
-  <programme start="20261226130000 +0000" stop="20261226145100 +0000" channel="Ligue1Plus_FR.custom">
+  <programme start="20261226130700 +0000" stop="20261226150000 +0000" channel="Ligue1Plus_FR.custom">
     <title lang="fr">Lorient vs Lille</title>
     <sub-title lang="fr">Ligue 1 McDonald's</sub-title>
     <desc lang="fr">1ère période du match de la Journée 14 du Championnat de France de Ligue 1 McDonald's 2026/27 opposant FC Lorient et LOSC Lille</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261226145100 +0000" stop="20261226150000 +0000" channel="Ligue1Plus_FR.custom">
-    <title lang="fr">Joueurs de légende</title>
-    <sub-title lang="fr">Mario Balotelli</sub-title>
-    <desc lang="fr">Revivez la folie et les buts de Mario Balotelli en Ligue 1 McDonald's</desc>
-    <category lang="en">Other</category>
-  </programme>
-  <programme start="20261226150000 +0000" stop="20261226170000 +0000" channel="Ligue1Plus_FR.custom">
+  <programme start="20261226150000 +0000" stop="20261226170300 +0000" channel="Ligue1Plus_FR.custom">
     <title lang="fr">Nice vs Paris-SG</title>
     <sub-title lang="fr">Ligue 1 McDonald's</sub-title>
     <desc lang="fr">1ère période du match de la Journée 11 du Championnat de France de Ligue 1 McDonald's 2026/27 opposant OGC Nice et Paris Saint-Germain</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261226170000 +0000" stop="20261226185500 +0000" channel="Ligue1Plus_FR.custom">
+  <programme start="20261226170300 +0000" stop="20261226190100 +0000" channel="Ligue1Plus_FR.custom">
     <title lang="fr">Lyon vs Monaco</title>
     <sub-title lang="fr">Ligue 1 McDonald's</sub-title>
     <desc lang="fr">1ère période du match de la Journée 12 du Championnat de France de Ligue 1 McDonald's 2026/27 opposant Olympique Lyonnais et AS Monaco</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261226185500 +0000" stop="20261226190000 +0000" channel="Ligue1Plus_FR.custom">
-    <title lang="fr">Joao Neves, maître à penser</title>
-    <desc lang="fr">Entretien avec le milieu de terrain parisien, qui entre dans le détail de intelligence de jeu au-dessus de la moyenne.</desc>
-    <category lang="en">Other</category>
-  </programme>
-  <programme start="20261226190000 +0000" stop="20261226210000 +0000" channel="Ligue1Plus_FR.custom">
+  <programme start="20261226190100 +0000" stop="20261226210400 +0000" channel="Ligue1Plus_FR.custom">
     <title lang="fr">Nice vs Paris-SG</title>
     <sub-title lang="fr">Ligue 1 McDonald's</sub-title>
     <desc lang="fr">1ère période du match de la Journée 11 du Championnat de France de Ligue 1 McDonald's 2026/27 opposant OGC Nice et Paris Saint-Germain</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261226210000 +0000" stop="20261226225200 +0000" channel="Ligue1Plus_FR.custom">
+  <programme start="20261226210400 +0000" stop="20261226225900 +0000" channel="Ligue1Plus_FR.custom">
     <title lang="fr">Auxerre vs Marseille</title>
     <sub-title lang="fr">Ligue 1 McDonald's</sub-title>
     <desc lang="fr">1ère période du match de la Journée 12 du Championnat de France de Ligue 1 McDonald's 2026/27 opposant AJ Auxerre et Olympique de Marseille</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261226225200 +0000" stop="20261226225600 +0000" channel="Ligue1Plus_FR.custom">
+  <programme start="20261226225900 +0000" stop="20261226230400 +0000" channel="Ligue1Plus_FR.custom">
     <title lang="fr">Amine Gouiri, l'interview évènement</title>
     <desc lang="fr">Smail Bouabdellah s'est entretenu avec l'attaquant de l'OM pour revenir avec lui sur le début de saison marseillais, des remous de l'été jusqu'à la belle série en cours de 4 succès, et sur son rôle prépondérant dans le renouveau du club.</desc>
     <category lang="en">Other</category>
-  </programme>
-  <programme start="20261226225600 +0000" stop="20261226230000 +0000" channel="Ligue1Plus_FR.custom">
-    <title lang="fr">Interview exclusive de Jeffrey de Lange</title>
-    <desc lang="fr">Le gardien néerlandais avait-il le niveau pour garder les buts de l'OM ? Après 10 journées, il a mis tout le monde d'accord. Issu d'une lignée de gardiens, De Lange raconte avec émotion son parcours et son rôle prépondérant dans le renouveau de l'OM.</desc>
-    <category lang="en">Other</category>
-  </programme>
-  <programme start="20261226230000 +0000" stop="20261227005000 +0000" channel="Ligue1Plus_FR.custom">
-    <title lang="fr">Rennes vs Brest</title>
-    <sub-title lang="fr">Ligue 1 McDonald's</sub-title>
-    <desc lang="fr">1ère période du match de la Journée 13 du Championnat de France de Ligue 1 McDonald's 2026/27 opposant Stade Rennais FC et Stade Brestois 29</desc>
-    <category lang="en">Sports</category>
   </programme>
   <programme start="20261227005000 +0000" stop="20261227010000 +0000" channel="Ligue1Plus_FR.custom">
     <title lang="fr">Best of Ligue 1</title>
@@ -35606,17 +35590,17 @@ Réalisateur(s) : Jean-Baptiste Péretié</desc>
     <desc lang="it">Oscar alla sceneggiatura per la biografia di Alan Turing, interpretato da Benedict Cumberbatch. Genio indiscusso del XX secolo, fu incaricato di decrittare il codice Enigma dei nazisti (USA/GBR 2014)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261227072500 +0000" stop="20261227091000 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261227072500 +0000" stop="20261227091500 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Per un pugno di dollari</title>
     <desc lang="it">Sergio Leone dirige Clint Eastwood nel primo capitolo restaurato della trilogia del dollaro. Un pistolero risolve la lotta tra due famiglie di contrabbandieri (ITA/ESP 1964)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261227091000 +0000" stop="20261227111000 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261227091500 +0000" stop="20261227111500 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Il postino</title>
     <desc lang="it">Il commovente addio al cinema di Massimo Troisi in un film premiato con l'Oscar alla miglior colonna sonora. Un umile postino viene iniziato ai segreti della poesia da Pablo Neruda (ITA/FRA 1994)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261227111000 +0000" stop="20261227132000 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261227111500 +0000" stop="20261227132000 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Hamnet - Nel nome del figlio</title>
     <desc lang="it">Dall'omonimo romanzo, Chloe' Zhao dirige Jessie Buckley, premiata con l'Oscar, e Paul Mescal nel film che racconta uno degli episodi piu' tragici nella vita dei coniugi Shakespeare (US/GB 2025)</desc>
     <category lang="en">Movies</category>
@@ -35651,7 +35635,7 @@ Réalisateur(s) : Jean-Baptiste Péretié</desc>
     <desc lang="it">Il ritmo da thriller su un teso dramma familiare che ruota attorno alla nascita di un nuovo e controverso movimento politico (US 2025)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261228020000 +0000" stop="20261228034500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261228020000 +0000" stop="20261228035000 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Il Concorso</title>
     <desc lang="it">Keira Knightley e Gugu Mbatha-Raw nel biopic su una storica battaglia femminista. Londra, 1970: il 'Women's Liberation Movement' irrompe in segno di protesta al concorso per Miss Mondo (GBR/FRA 2020)</desc>
     <category lang="en">Movies</category>

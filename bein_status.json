@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-24T07:36:13+00:00",
+ "built_utc": "2026-12-24T16:08:08+00:00",
  "channels": 68,
- "programmes": 7590,
- "bytes": 2792401,
- "body_sha256": "b229628a62f785d874d744c0881eef9b6d2f46361d379b9355c0cffce10f381f",
+ "programmes": 7587,
+ "bytes": 2791146,
+ "body_sha256": "e933a709fb4b2c4b73ab208864c121298b5c86ca62d87412f6b5aef75250178c",
  "espn_games": 259,
  "live_games_titled": 2,
  "divider_channel": "Divider.custom",
@@ -63,7 +63,7 @@
   "MovieItaly.custom": {
    "programmes": 48,
    "hole_blocks": 1,
-   "hours_ahead": 89.6,
+   "hours_ahead": 81.0,
    "from_each_source": [
     47,
     20
@@ -144,7 +144,7 @@
   {
    "guide_id": "Ligue1Plus_FR.custom",
    "feed": "France (Ligue 1+)",
-   "programmes": 239,
+   "programmes": 236,
    "live_games": 0,
    "last_stop": "20261230230000 +0000"
   },
