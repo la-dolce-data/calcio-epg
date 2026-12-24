@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="bein-epg" source-info-name="xmltvfr.fr (beIN SPORTS France, Ligue 1+, Arte, franceinfo), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove, Rai Premium, Rai Storia, Rai 2, Rai 5, Rai Movie, Sky TG24, Class CNBC, Rai News 24, Sky Sport Golf), Plex via epgshare01 and i.mjh.nz (Movieitaly Channel), Salem News Channel program guide, Schwab Network schedule" date="20261224160808 +0000">
+<tv generator-info-name="bein-epg" source-info-name="xmltvfr.fr (beIN SPORTS France, Ligue 1+, Arte, franceinfo), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove, Rai Premium, Rai Storia, Rai 2, Rai 5, Rai Movie, Sky TG24, Class CNBC, Rai News 24, Sky Sport Golf), Plex via epgshare01 and i.mjh.nz (Movieitaly Channel), Salem News Channel program guide, Schwab Network schedule" date="20261224191318 +0000">
   <channel id="beIN_SPORTS_1_FR.custom">
     <display-name lang="en">beIN SPORTS 1 (France)</display-name>
   </channel>
@@ -35640,7 +35640,7 @@ Réalisateur(s) : Jean-Baptiste Péretié</desc>
     <desc lang="it">Keira Knightley e Gugu Mbatha-Raw nel biopic su una storica battaglia femminista. Londra, 1970: il 'Women's Liberation Movement' irrompe in segno di protesta al concorso per Miss Mondo (GBR/FRA 2020)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261228034500 +0000" stop="20261228054000 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261228035000 +0000" stop="20261228054000 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Addio, Signor Haffmann</title>
     <desc lang="it">Daniel Auteuil, Gilles Lellouche e Sara Giraudeau in una pellicola nella Parigi dell'occupazione nazista. Un gioielliere ebreo cede il negozio a un dipendente in cambio di un nascondiglio (FRA 2021)</desc>
     <category lang="en">Movies</category>
@@ -35650,22 +35650,22 @@ Réalisateur(s) : Jean-Baptiste Péretié</desc>
     <desc lang="it">Coppa Volpi a Cailee Spaeny nella pellicola di Sofia Coppola che racconta il grande e turbolento amore tra Priscilla Beaulieu e il re del rock and roll Elvis Presley (Jacob Elordi) (USA 2024)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261228074000 +0000" stop="20261228075500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261228074000 +0000" stop="20261228080000 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Questo O Quello - Sergio Leone</title>
     <desc lang="it">S1 Ep235 Sergio Leone - Francesco Castelnuovo e Gianni Canova  ci raccontano le pellicole di quello che viene riconosciuto in tutto il mondo come uno dei piu' importanti cineasti della storia del cinema.</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261228075500 +0000" stop="20261228101000 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261228080000 +0000" stop="20261228101500 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Per qualche dollaro in piu'</title>
     <desc lang="it">Secondo capitolo restaurato della trilogia western di Sergio Leone con Clint Eastwood e Gian Maria Volonte'. Due pistoleri braccano un bandito messicano sul quale pende una grossa taglia (ITA/ESP 1965)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261228101000 +0000" stop="20261228122000 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261228101500 +0000" stop="20261228122500 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">L'ora più buia</title>
     <desc lang="it">Oscar al trucco e a Gary Oldman nei panni dell'uomo che fermo' Hitler. 1940: l'avanzata nazista induce il Primo Ministro Churchill a prendere decisioni drammatiche per il bene del paese (GBR 2017)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261228122000 +0000" stop="20261228142000 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261228122500 +0000" stop="20261228142000 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">The Imitation Game</title>
     <desc lang="it">Oscar alla sceneggiatura per la biografia di Alan Turing, interpretato da Benedict Cumberbatch. Genio indiscusso del XX secolo, fu incaricato di decrittare il codice Enigma dei nazisti (USA/GBR 2014)</desc>
     <category lang="en">Movies</category>
