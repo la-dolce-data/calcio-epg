@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-25T01:29:58+00:00",
+ "built_utc": "2026-12-25T07:36:13+00:00",
  "channels": 108,
- "programmes": 9674,
- "bytes": 3692209,
- "body_sha256": "08d5fe4798d5419e5ef3afbc044a239cf3fa8b8eeca2df523dbd31b153e1dcb0",
+ "programmes": 9571,
+ "bytes": 3661636,
+ "body_sha256": "fc7888733caaf8f8e5abee13ec5c3ae4f4f954a3cc180f43073923e81c4984a2",
  "unknown_teams": [],
  "missing_known_teams": [],
  "teams_with_no_upcoming": [],
@@ -373,6 +373,6 @@
   "file": "bein.xml",
   "from_this_run": true,
   "channels": 68,
-  "programmes": 7674
+  "programmes": 7571
  }
 }
