@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-26T07:25:57+00:00",
+ "built_utc": "2026-12-26T19:06:54+00:00",
  "channels": 108,
  "programmes": 9328,
- "bytes": 3653411,
- "body_sha256": "5c8d80afea05d29649d33ffe3ffae8f809f829f367e4c1bd99966739e72f41b8",
+ "bytes": 3657931,
+ "body_sha256": "28fbb9a44815cfb38e5e5039cd20a96918cf7b44740a68f2771eca96bbdfed41",
  "unknown_teams": [],
  "missing_known_teams": [],
  "teams_with_no_upcoming": [],
@@ -213,7 +213,7 @@
    "name": "Avellino",
    "known": true,
    "games_in_window": 1,
-   "upcoming_in_season": 20
+   "upcoming_in_season": 19
   },
   {
    "espn_id": "4059",
@@ -285,7 +285,7 @@
    "name": "Juve Stabia",
    "known": true,
    "games_in_window": 1,
-   "upcoming_in_season": 20
+   "upcoming_in_season": 19
   },
   {
    "espn_id": "3991",
