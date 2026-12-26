@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-26T04:07:04+00:00",
+ "built_utc": "2026-12-26T07:25:57+00:00",
  "channels": 108,
- "programmes": 9227,
- "bytes": 3629492,
- "body_sha256": "dc5e425979779a1370de08b45cf7dbf0c9131ddb27921f7cd88b52a544eaff43",
+ "programmes": 9328,
+ "bytes": 3653411,
+ "body_sha256": "5c8d80afea05d29649d33ffe3ffae8f809f829f367e4c1bd99966739e72f41b8",
  "unknown_teams": [],
  "missing_known_teams": [],
  "teams_with_no_upcoming": [],
@@ -50,7 +50,7 @@
    "league": "ita.1",
    "name": "Fiorentina",
    "known": true,
-   "games_in_window": 1,
+   "games_in_window": 2,
    "upcoming_in_season": 22
   },
   {
@@ -68,7 +68,7 @@
    "league": "ita.1",
    "name": "Genoa",
    "known": true,
-   "games_in_window": 1,
+   "games_in_window": 2,
    "upcoming_in_season": 22
   },
   {
@@ -113,7 +113,7 @@
    "league": "ita.1",
    "name": "Milan",
    "known": true,
-   "games_in_window": 1,
+   "games_in_window": 2,
    "upcoming_in_season": 22
   },
   {
@@ -122,7 +122,7 @@
    "league": "ita.1",
    "name": "Monza",
    "known": true,
-   "games_in_window": 1,
+   "games_in_window": 2,
    "upcoming_in_season": 22
   },
   {
@@ -149,7 +149,7 @@
    "league": "ita.1",
    "name": "Roma",
    "known": true,
-   "games_in_window": 1,
+   "games_in_window": 2,
    "upcoming_in_season": 22
   },
   {
@@ -185,7 +185,7 @@
    "league": "ita.1",
    "name": "Venezia",
    "known": true,
-   "games_in_window": 1,
+   "games_in_window": 2,
    "upcoming_in_season": 22
   },
   {
@@ -373,6 +373,6 @@
   "file": "bein.xml",
   "from_this_run": true,
   "channels": 68,
-  "programmes": 7227
+  "programmes": 7319
  }
 }
