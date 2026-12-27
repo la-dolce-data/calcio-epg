@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-27T04:13:13+00:00",
+ "built_utc": "2026-12-27T07:26:02+00:00",
  "channels": 108,
- "programmes": 9220,
- "bytes": 3658876,
- "body_sha256": "e06d6185335f40e8c640c0b7e5cd1d3dca0b35d118f1d284a3c52082989b1c49",
+ "programmes": 9327,
+ "bytes": 3686485,
+ "body_sha256": "cdb155ae80853cbe982ae0feea7307c5fba2de7c1d0115eff29d75090de4f7ed",
  "unknown_teams": [],
  "missing_known_teams": [],
  "teams_with_no_upcoming": [],
@@ -14,7 +14,7 @@
    "league": "ita.1",
    "name": "Atalanta",
    "known": true,
-   "games_in_window": 1,
+   "games_in_window": 2,
    "upcoming_in_season": 22
   },
   {
@@ -23,7 +23,7 @@
    "league": "ita.1",
    "name": "Bologna",
    "known": true,
-   "games_in_window": 1,
+   "games_in_window": 2,
    "upcoming_in_season": 22
   },
   {
@@ -41,7 +41,7 @@
    "league": "ita.1",
    "name": "Como",
    "known": true,
-   "games_in_window": 1,
+   "games_in_window": 2,
    "upcoming_in_season": 22
   },
   {
@@ -59,7 +59,7 @@
    "league": "ita.1",
    "name": "Frosinone",
    "known": true,
-   "games_in_window": 1,
+   "games_in_window": 2,
    "upcoming_in_season": 22
   },
   {
@@ -77,7 +77,7 @@
    "league": "ita.1",
    "name": "Inter",
    "known": true,
-   "games_in_window": 1,
+   "games_in_window": 2,
    "upcoming_in_season": 22
   },
   {
@@ -86,7 +86,7 @@
    "league": "ita.1",
    "name": "Juventus",
    "known": true,
-   "games_in_window": 1,
+   "games_in_window": 2,
    "upcoming_in_season": 22
   },
   {
@@ -95,7 +95,7 @@
    "league": "ita.1",
    "name": "Lazio",
    "known": true,
-   "games_in_window": 1,
+   "games_in_window": 2,
    "upcoming_in_season": 22
   },
   {
@@ -104,7 +104,7 @@
    "league": "ita.1",
    "name": "Lecce",
    "known": true,
-   "games_in_window": 1,
+   "games_in_window": 2,
    "upcoming_in_season": 22
   },
   {
@@ -140,7 +140,7 @@
    "league": "ita.1",
    "name": "Parma",
    "known": true,
-   "games_in_window": 1,
+   "games_in_window": 2,
    "upcoming_in_season": 22
   },
   {
@@ -167,7 +167,7 @@
    "league": "ita.1",
    "name": "Torino",
    "known": true,
-   "games_in_window": 1,
+   "games_in_window": 2,
    "upcoming_in_season": 22
   },
   {
@@ -373,6 +373,6 @@
   "file": "bein.xml",
   "from_this_run": true,
   "channels": 68,
-  "programmes": 7211
+  "programmes": 7303
  }
 }
