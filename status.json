@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-27T15:54:54+00:00",
+ "built_utc": "2026-12-27T19:07:40+00:00",
  "channels": 108,
- "programmes": 9325,
- "bytes": 3696874,
- "body_sha256": "f9204ef428b555b8564ceffb2d0df736b2bcd08aea7cc8fc78eeb0b4e30ed76f",
+ "programmes": 9327,
+ "bytes": 3716082,
+ "body_sha256": "229e89a127e17c0be6286ae29c294b50517dde8cca0f230e1426ec0af3165204",
  "unknown_teams": [],
  "missing_known_teams": [],
  "teams_with_no_upcoming": [],
@@ -230,7 +230,7 @@
    "league": "ita.2",
    "name": "Carrarese",
    "known": true,
-   "games_in_window": 0,
+   "games_in_window": 1,
    "upcoming_in_season": 19
   },
   {
@@ -249,7 +249,7 @@
    "name": "Cesena",
    "known": true,
    "games_in_window": 1,
-   "upcoming_in_season": 20
+   "upcoming_in_season": 19
   },
   {
    "espn_id": "4050",
@@ -276,7 +276,7 @@
    "name": "Hellas Verona",
    "known": true,
    "games_in_window": 1,
-   "upcoming_in_season": 20
+   "upcoming_in_season": 19
   },
   {
    "espn_id": "3975",
@@ -330,7 +330,7 @@
    "name": "Pisa",
    "known": true,
    "games_in_window": 1,
-   "upcoming_in_season": 20
+   "upcoming_in_season": 19
   },
   {
    "espn_id": "2734",
@@ -339,7 +339,7 @@
    "name": "Sampdoria",
    "known": true,
    "games_in_window": 1,
-   "upcoming_in_season": 20
+   "upcoming_in_season": 19
   },
   {
    "espn_id": "11139",
