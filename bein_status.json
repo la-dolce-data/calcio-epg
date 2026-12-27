@@ -1,10 +1,10 @@
 {
- "built_utc": "2026-12-26T07:26:15+00:00",
+ "built_utc": "2026-12-27T01:28:26+00:00",
  "channels": 68,
- "programmes": 7319,
- "bytes": 2806575,
- "body_sha256": "b359c8d8ff1ef18ec67a7653d0a12d65842b836be7f4d587b2e0215229de136e",
- "espn_games": 338,
+ "programmes": 7359,
+ "bytes": 2831448,
+ "body_sha256": "fb6485511a98d6978a09b4f5f68ecca5b9dc792a74a694085a9f000f083e7899",
+ "espn_games": 340,
  "live_games_titled": 8,
  "divider_channel": "Divider.custom",
  "filler_channels": [
@@ -35,38 +35,38 @@
   "La7Cinema.custom (with backup)": 50
  },
  "copied_channels": {
-  "Nove.custom": 69,
-  "RaiPremium.custom": 71,
-  "RaiStoria.custom": 149,
-  "Sky.TG24.it": 233,
-  "Class.CNBC.it": 158,
-  "Rai2.custom": 125,
-  "Rai5.custom": 104,
-  "RaiMovie.custom": 50,
+  "Nove.custom": 76,
+  "RaiPremium.custom": 76,
+  "RaiStoria.custom": 160,
+  "Sky.TG24.it": 239,
+  "Class.CNBC.it": 139,
+  "Rai2.custom": 130,
+  "Rai5.custom": 110,
+  "RaiMovie.custom": 53,
   "SkyCinemaComedy.custom": 56,
-  "SkyCinemaCollection.custom": 52,
-  "SkySportUno.custom": 108,
-  "SkySportMax.custom": 112,
-  "SkySportArena.custom": 112,
-  "Mediaset20.custom": 99,
-  "Rai1.custom": 117,
-  "Rai4.custom": 83,
-  "Tgcom24.custom": 128,
-  "TV8Italy.custom": 96,
+  "SkyCinemaCollection.custom": 55,
+  "SkySportUno.custom": 112,
+  "SkySportMax.custom": 106,
+  "SkySportArena.custom": 106,
+  "Mediaset20.custom": 100,
+  "Rai1.custom": 121,
+  "Rai4.custom": 98,
+  "Tgcom24.custom": 145,
+  "TV8Italy.custom": 99,
   "Iris.custom": 51,
-  "RaiNews24.custom": 277,
-  "SkySportGolf.custom": 46,
-  "MediasetItaliaEU.custom": 108,
-  "MediasetItaliaUS.custom": 109
+  "RaiNews24.custom": 281,
+  "SkySportGolf.custom": 45,
+  "MediasetItaliaEU.custom": 101,
+  "MediasetItaliaUS.custom": 97
  },
  "merged_channels": {
   "MovieItaly.custom": {
-   "programmes": 48,
+   "programmes": 47,
    "hole_blocks": 1,
-   "hours_ahead": 89.7,
+   "hours_ahead": 71.7,
    "from_each_source": [
     47,
-    20
+    10
    ]
   }
  },
