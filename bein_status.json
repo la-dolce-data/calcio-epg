@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-27T21:54:39+00:00",
+ "built_utc": "2026-12-28T01:38:46+00:00",
  "channels": 68,
- "programmes": 7303,
- "bytes": 2834882,
- "body_sha256": "4ea70480cb969b2ea8b7e19db31f95217be4cf2c4f04eaa8296cb2ad873a2a2f",
+ "programmes": 7477,
+ "bytes": 2905174,
+ "body_sha256": "9f5549c719a407c4400bf1116861169083a91eac9dba5ff81563d6b49712ed55",
  "espn_games": 350,
  "live_games_titled": 15,
  "divider_channel": "Divider.custom",
@@ -31,42 +31,42 @@
   "today_from_schedule": true
  },
  "web_channels": {
-  "La7Cinema.custom": 48,
+  "La7Cinema.custom": 36,
   "La7Cinema.custom (with backup)": 48
  },
  "copied_channels": {
-  "Nove.custom": 68,
-  "RaiPremium.custom": 72,
-  "RaiStoria.custom": 148,
-  "Sky.TG24.it": 236,
-  "Class.CNBC.it": 139,
-  "Rai2.custom": 118,
-  "Rai5.custom": 101,
-  "RaiMovie.custom": 50,
-  "SkyCinemaComedy.custom": 56,
+  "Nove.custom": 76,
+  "RaiPremium.custom": 81,
+  "RaiStoria.custom": 158,
+  "Sky.TG24.it": 242,
+  "Class.CNBC.it": 112,
+  "Rai2.custom": 136,
+  "Rai5.custom": 111,
+  "RaiMovie.custom": 54,
+  "SkyCinemaComedy.custom": 57,
   "SkyCinemaCollection.custom": 55,
-  "SkySportUno.custom": 112,
-  "SkySportMax.custom": 105,
-  "SkySportArena.custom": 106,
-  "Mediaset20.custom": 99,
-  "Rai1.custom": 120,
-  "Rai4.custom": 93,
-  "Tgcom24.custom": 145,
-  "TV8Italy.custom": 96,
-  "Iris.custom": 49,
-  "RaiNews24.custom": 277,
+  "SkySportUno.custom": 116,
+  "SkySportMax.custom": 97,
+  "SkySportArena.custom": 102,
+  "Mediaset20.custom": 103,
+  "Rai1.custom": 115,
+  "Rai4.custom": 103,
+  "Tgcom24.custom": 160,
+  "TV8Italy.custom": 102,
+  "Iris.custom": 54,
+  "RaiNews24.custom": 283,
   "SkySportGolf.custom": 45,
-  "MediasetItaliaEU.custom": 100,
-  "MediasetItaliaUS.custom": 97
+  "MediasetItaliaEU.custom": 97,
+  "MediasetItaliaUS.custom": 98
  },
  "merged_channels": {
   "MovieItaly.custom": {
-   "programmes": 48,
+   "programmes": 47,
    "hole_blocks": 1,
-   "hours_ahead": 75.2,
+   "hours_ahead": 71.5,
    "from_each_source": [
     47,
-    20
+    10
    ]
   }
  },
