@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261228161100 +0000">
+<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261228191641 +0000">
   <channel id="Calcio_Atalanta.custom">
     <display-name lang="it">IT| DAZN : SERIE A 8 Atalanta</display-name>
     <display-name lang="en">Atalanta (Serie A)</display-name>
@@ -45686,12 +45686,12 @@ Réalisateur(s) : Florencia Dávila, Mariano Baez</desc>
     <desc lang="it">Oscar a Brad Pitt nel film di Quentin Tarantino con Leonardo DiCaprio e Margot Robbie. 1969: le vicende di Sharon Tate si intrecciano con quelle di un attore in declino e del suo stuntman (USA/GBR 2019)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261229201500 +0000" stop="20261229223000 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261229201500 +0000" stop="20261229222500 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Confidenza</title>
     <desc lang="it">Successo in sala per la pellicola di Daniele Luchetti con Elio Germano, Federica Rosellini e Vittoria Puccini. Un segreto mai rivelato cambiera' la vita di uno stimato professore di liceo (ITA 2024)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261229223000 +0000" stop="20261230004500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261229222500 +0000" stop="20261230004500 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Captain Phillips - Attacco in mare aperto</title>
     <desc lang="it">Tom Hanks nel film tratto da una storia vera, nominato a 6 premi Oscar. Il capitano di una nave americana assalita dai pirati si offre come ostaggio per salvare il suo equipaggio (USA 2013)</desc>
     <category lang="en">Movies</category>
