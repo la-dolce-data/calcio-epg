@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="bein-epg" source-info-name="xmltvfr.fr (beIN SPORTS France, Ligue 1+, Arte, franceinfo), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove, Rai Premium, Rai Storia, Rai 2, Rai 5, Rai Movie, Sky TG24, Class CNBC, Rai News 24, Sky Sport Golf), Plex via epgshare01 and i.mjh.nz (Movieitaly Channel), Salem News Channel program guide, Schwab Network schedule" date="20261228133304 +0000">
+<tv generator-info-name="bein-epg" source-info-name="xmltvfr.fr (beIN SPORTS France, Ligue 1+, Arte, franceinfo), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove, Rai Premium, Rai Storia, Rai 2, Rai 5, Rai Movie, Sky TG24, Class CNBC, Rai News 24, Sky Sport Golf), Plex via epgshare01 and i.mjh.nz (Movieitaly Channel), Salem News Channel program guide, Schwab Network schedule" date="20261228161111 +0000">
   <channel id="beIN_SPORTS_1_FR.custom">
     <display-name lang="en">beIN SPORTS 1 (France)</display-name>
   </channel>
@@ -36725,12 +36725,12 @@ Réalisateur(s) : Florencia Dávila, Mariano Baez</desc>
     <title lang="it">Rigorosamente Calcio</title>
     <category lang="en">General</category>
   </programme>
-  <programme start="20261228220000 +0000" stop="20261228224000 +0000" channel="TVAVicenza.custom">
-    <title lang="it">Famila Basket</title>
+  <programme start="20261228220000 +0000" stop="20261228224500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">TvA Notizie</title>
     <category lang="en">General</category>
   </programme>
-  <programme start="20261228224000 +0000" stop="20261229003000 +0000" channel="TVAVicenza.custom">
-    <title lang="it">TvA Notizie</title>
+  <programme start="20261228224500 +0000" stop="20261229003000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Film: Tradimenti All'inglese</title>
     <category lang="en">General</category>
   </programme>
   <programme start="20261229003000 +0000" stop="20261229005000 +0000" channel="TVAVicenza.custom">
@@ -36830,7 +36830,7 @@ Réalisateur(s) : Florencia Dávila, Mariano Baez</desc>
     <category lang="en">General</category>
   </programme>
   <programme start="20261229201500 +0000" stop="20261229223000 +0000" channel="TVAVicenza.custom">
-    <title lang="it">Film: Viaggio Al Centro Della Terra</title>
+    <title lang="it">Film: Criminali Come Noi</title>
     <category lang="en">General</category>
   </programme>
   <programme start="20261229223000 +0000" stop="20261229224000 +0000" channel="TVAVicenza.custom">
@@ -37238,7 +37238,7 @@ Réalisateur(s) : Florencia Dávila, Mariano Baez</desc>
     <category lang="en">General</category>
   </programme>
   <programme start="20270102201500 +0000" stop="20270102221500 +0000" channel="TVAVicenza.custom">
-    <title lang="it">Film: Criminali Come Noi</title>
+    <title lang="it">Film: Viaggio Al Centro Della Terra</title>
     <category lang="en">General</category>
   </programme>
   <programme start="20270102221500 +0000" stop="20270102223000 +0000" channel="TVAVicenza.custom">
