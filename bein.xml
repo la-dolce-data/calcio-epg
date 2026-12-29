@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="bein-epg" source-info-name="xmltvfr.fr (beIN SPORTS France, Ligue 1+, Arte, franceinfo), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove, Rai Premium, Rai Storia, Rai 2, Rai 5, Rai Movie, Sky TG24, Class CNBC, Rai News 24, Sky Sport Golf), Plex via epgshare01 and i.mjh.nz (Movieitaly Channel), Salem News Channel program guide, Schwab Network schedule" date="20261229074320 +0000">
+<tv generator-info-name="bein-epg" source-info-name="xmltvfr.fr (beIN SPORTS France, Ligue 1+, Arte, franceinfo), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove, Rai Premium, Rai Storia, Rai 2, Rai 5, Rai Movie, Sky TG24, Class CNBC, Rai News 24, Sky Sport Golf), Plex via epgshare01 and i.mjh.nz (Movieitaly Channel), Salem News Channel program guide, Schwab Network schedule" date="20261229101402 +0000">
   <channel id="beIN_SPORTS_1_FR.custom">
     <display-name lang="en">beIN SPORTS 1 (France)</display-name>
   </channel>
@@ -36653,7 +36653,7 @@ Réalisateur(s) : Myriam Bou-Saha</desc>
     <category lang="en">General</category>
   </programme>
   <programme start="20261229081000 +0000" stop="20261229103000 +0000" channel="TVAVicenza.custom">
-    <title lang="it">Film: Prima Che Arrivi L'alba</title>
+    <title lang="it">Film: My All American</title>
     <category lang="en">General</category>
   </programme>
   <programme start="20261229103000 +0000" stop="20261229110000 +0000" channel="TVAVicenza.custom">
@@ -36677,7 +36677,7 @@ Réalisateur(s) : Myriam Bou-Saha</desc>
     <category lang="en">General</category>
   </programme>
   <programme start="20261229151000 +0000" stop="20261229170000 +0000" channel="TVAVicenza.custom">
-    <title lang="it">Film: Licenza Di Uccidere</title>
+    <title lang="it">Film: Fragola E Cioccolato</title>
     <category lang="en">General</category>
   </programme>
   <programme start="20261229170000 +0000" stop="20261229173500 +0000" channel="TVAVicenza.custom">
@@ -36705,15 +36705,19 @@ Réalisateur(s) : Myriam Bou-Saha</desc>
     <category lang="en">General</category>
   </programme>
   <programme start="20261229201500 +0000" stop="20261229220000 +0000" channel="TVAVicenza.custom">
-    <title lang="it">Rigorosamente Calcio</title>
+    <title lang="it">Film: Only - Minaccia Letale</title>
     <category lang="en">General</category>
   </programme>
-  <programme start="20261229220000 +0000" stop="20261229224500 +0000" channel="TVAVicenza.custom">
+  <programme start="20261229220000 +0000" stop="20261229224000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Famila Basket</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20261229224000 +0000" stop="20261229230500 +0000" channel="TVAVicenza.custom">
     <title lang="it">TvA Notizie</title>
     <category lang="en">General</category>
   </programme>
-  <programme start="20261229224500 +0000" stop="20261230003000 +0000" channel="TVAVicenza.custom">
-    <title lang="it">Film: Tradimenti All'inglese</title>
+  <programme start="20261229230500 +0000" stop="20261230003000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Film: Licenza Di Uccidere</title>
     <category lang="en">General</category>
   </programme>
   <programme start="20261230003000 +0000" stop="20261230005000 +0000" channel="TVAVicenza.custom">
@@ -37280,20 +37284,16 @@ Réalisateur(s) : Myriam Bou-Saha</desc>
     <title lang="it">TvA Notizie Prima edizione</title>
     <category lang="en">General</category>
   </programme>
-  <programme start="20270104120500 +0000" stop="20270104122500 +0000" channel="TVAVicenza.custom">
+  <programme start="20270104120500 +0000" stop="20270104133000 +0000" channel="TVAVicenza.custom">
     <title lang="it">7 Giorni 7 Bassano Notizie</title>
     <category lang="en">General</category>
   </programme>
-  <programme start="20270104122500 +0000" stop="20270104133000 +0000" channel="TVAVicenza.custom">
-    <title lang="it">generico</title>
-    <category lang="en">General</category>
-  </programme>
   <programme start="20270104133000 +0000" stop="20270104153000 +0000" channel="TVAVicenza.custom">
-    <title lang="it">Film: Noi Due Sconosciuti</title>
+    <title lang="it">Film: Che - L'argentino</title>
     <category lang="en">General</category>
   </programme>
   <programme start="20270104153000 +0000" stop="20270104170000 +0000" channel="TVAVicenza.custom">
-    <title lang="it">Film: The Trick</title>
+    <title lang="it">Film: Collider</title>
     <category lang="en">General</category>
   </programme>
   <programme start="20270104170000 +0000" stop="20270104173500 +0000" channel="TVAVicenza.custom">
@@ -37305,7 +37305,7 @@ Réalisateur(s) : Myriam Bou-Saha</desc>
     <category lang="en">General</category>
   </programme>
   <programme start="20270104175500 +0000" stop="20270104182500 +0000" channel="TVAVicenza.custom">
-    <title lang="it">Mosaico</title>
+    <title lang="it">7 Giorni 7 Bassano Notizie</title>
     <category lang="en">General</category>
   </programme>
   <programme start="20270104182500 +0000" stop="20270104191500 +0000" channel="TVAVicenza.custom">
@@ -37316,8 +37316,12 @@ Réalisateur(s) : Myriam Bou-Saha</desc>
     <title lang="it">ImpresaDiretta</title>
     <category lang="en">General</category>
   </programme>
-  <programme start="20270104201500 +0000" stop="20270104214500 +0000" channel="TVAVicenza.custom">
+  <programme start="20270104201500 +0000" stop="20270104212500 +0000" channel="TVAVicenza.custom">
     <title lang="it">Racola</title>
+    <category lang="en">General</category>
+  </programme>
+  <programme start="20270104212500 +0000" stop="20270104214500 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Concerto Music Live</title>
     <category lang="en">General</category>
   </programme>
   <programme start="20270104214500 +0000" stop="20270104220000 +0000" channel="TVAVicenza.custom">
@@ -37329,7 +37333,7 @@ Réalisateur(s) : Myriam Bou-Saha</desc>
     <category lang="en">General</category>
   </programme>
   <programme start="20270104224000 +0000" stop="20270105003000 +0000" channel="TVAVicenza.custom">
-    <title lang="it">Film: Diana - La Storia Segreta Di Lady D</title>
+    <title lang="it">Film: Il Messaggio Nella Bottiglia</title>
     <category lang="en">General</category>
   </programme>
   <programme start="20270105003000 +0000" stop="20270105005000 +0000" channel="TVAVicenza.custom">
