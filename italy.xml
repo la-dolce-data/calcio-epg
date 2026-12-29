@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261229101357 +0000">
+<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261229215847 +0000">
   <channel id="Calcio_Atalanta.custom">
     <display-name lang="it">IT| DAZN : SERIE A 8 Atalanta</display-name>
     <display-name lang="en">Atalanta (Serie A)</display-name>
@@ -45221,12 +45221,12 @@ Réalisateur(s) : Myriam Bou-Saha</desc>
     <desc lang="it">Oscar a Brad Pitt nel film di Quentin Tarantino con Leonardo DiCaprio e Margot Robbie. 1969: le vicende di Sharon Tate si intrecciano con quelle di un attore in declino e del suo stuntman (USA/GBR 2019)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261230050000 +0000" stop="20261230051500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261230050000 +0000" stop="20261230052000 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Questo O Quello - Sergio Leone</title>
     <desc lang="it">S1 Ep235 Sergio Leone - Francesco Castelnuovo e Gianni Canova  ci raccontano le pellicole di quello che viene riconosciuto in tutto il mondo come uno dei piu' importanti cineasti della storia del cinema.</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261230051500 +0000" stop="20261230073000 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261230052000 +0000" stop="20261230073000 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Il filo nascosto</title>
     <desc lang="it">Oscar ai costumi per la pellicola di Paul Thomas Anderson con un formidabile Daniel Day-Lewis. Londra, anni 50: la vita di un rinomato stilista viene turbata dall'infatuazione per una donna (USA 2017)</desc>
     <category lang="en">Movies</category>
@@ -45236,32 +45236,32 @@ Réalisateur(s) : Myriam Bou-Saha</desc>
     <desc lang="it">Massimo Ghini interpreta il fondatore di Banca Mediolanum: dall'infanzia a Tombolo fino alle scelte che lo hanno reso l'uomo d'oro della finanza italiana (ITA 2024)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261230094000 +0000" stop="20261230120500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261230094000 +0000" stop="20261230120000 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Prova a prendermi</title>
     <desc lang="it">Leonardo DiCaprio e Tom Hanks in un biopic diretto da Steven Spielberg. La vera storia di Frank Abagnale, geniale truffatore sulle cui tracce si mette un caparbio agente dell'FBI (USA 2002)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261230120500 +0000" stop="20261230150500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261230120000 +0000" stop="20261230150000 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">The Wolf of Wall Street</title>
     <desc lang="it">Golden Globe a Leonardo DiCaprio nel biopic di Martin Scorsese con Margot Robbie. L'incredibile ascesa di Jordan Belfort, un broker attratto dalla sete di potere e da una vita dissoluta (USA 2013)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261230150500 +0000" stop="20261230172000 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261230150000 +0000" stop="20261230171500 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Confidenza</title>
     <desc lang="it">Successo in sala per la pellicola di Daniele Luchetti con Elio Germano, Federica Rosellini e Vittoria Puccini. Un segreto mai rivelato cambiera' la vita di uno stimato professore di liceo (ITA 2024)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261230172000 +0000" stop="20261230201500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261230171500 +0000" stop="20261230201500 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">La Grande Bellezza - Versione Integrale</title>
     <desc lang="it">La grande bellezza (ITA/FRA 2013)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261230201500 +0000" stop="20261230223000 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261230201500 +0000" stop="20261230222500 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Il filo nascosto</title>
     <desc lang="it">Oscar ai costumi per la pellicola di Paul Thomas Anderson con un formidabile Daniel Day-Lewis. Londra, anni 50: la vita di un rinomato stilista viene turbata dall'infatuazione per una donna (USA 2017)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261230223000 +0000" stop="20261231004500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261230222500 +0000" stop="20261231004500 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Diamanti</title>
     <desc lang="it">Ferzan Ozpetek firma il suo maggior successo con un maestoso cast al femminile. Un regista convoca le sue attrici preferite: vuole fare un film sulle donne ma non svela altro (ITA 2024)</desc>
     <category lang="en">Movies</category>
@@ -45281,37 +45281,37 @@ Réalisateur(s) : Myriam Bou-Saha</desc>
     <desc lang="it">S1 Ep253 Il Signore degli Anelli - Francesco Castelnuovo e Gianni Canova ci portano alla scoperta dell'epica trilogia di Peter Jackson, disponibile su Sky Cinema e Sky On Demand.</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261231052500 +0000" stop="20261231074000 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261231052500 +0000" stop="20261231074500 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Chopin - Notturno A Parigi</title>
     <desc lang="it">Parigi, 1835. Il 25enne Chopin e' all'apice del successo. Tra notti sfrenate e lezioni private, cela pero' una grave malattia, diviso tra musica e desiderio di vivere intensamente (POL 2025)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261231074000 +0000" stop="20261231095500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261231074500 +0000" stop="20261231095500 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Il filo nascosto</title>
     <desc lang="it">Oscar ai costumi per la pellicola di Paul Thomas Anderson con un formidabile Daniel Day-Lewis. Londra, anni 50: la vita di un rinomato stilista viene turbata dall'infatuazione per una donna (USA 2017)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261231095500 +0000" stop="20261231120500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261231095500 +0000" stop="20261231120000 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Maria Regina di Scozia</title>
     <desc lang="it">Saoirse Ronan e Margot Robbie in un biopic alla corte d'Inghilterra. Maria Stuarda lascia la corona di Francia e torna in patria per rivendicare il trono su cui siede Elisabetta I (USA/GBR 2018)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261231120500 +0000" stop="20261231135000 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261231120000 +0000" stop="20261231134500 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">La promessa dell'assassino</title>
     <desc lang="it">Thriller di David Cronenberg con Viggo Mortensen, Naomi Watts e Vincent Cassel. Londra: dopo il ritrovamento di un diario, una giovane ostetrica finisce nella rete della mafia russa (USA/CAN 2007)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261231135000 +0000" stop="20261231155500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261231134500 +0000" stop="20261231154500 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">The Untouchables - Gli intoccabili</title>
     <desc lang="it">Oscar e Golden Globe a Sean Connery, nel capolavoro di Brian De Palma con Kevin Costner e Robert De Niro. Chicago, 1930: una squadra speciale viene incaricata di incastrare Al Capone (USA 1987)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261231155500 +0000" stop="20261231180500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261231154500 +0000" stop="20261231175000 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Will Hunting - Genio ribelle</title>
     <desc lang="it">Oscar a Robin Williams e alla sceneggiatura per il capolavoro di Gus Van Sant con Matt Damon e Ben Affleck. Un genio allo sbando incontra uno psicologo. La sua vita cambiera' per sempre (USA 1997)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261231180500 +0000" stop="20261231201500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20261231175000 +0000" stop="20261231201500 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">The History of Sound: Sulle note di un amore</title>
     <desc lang="it">... un amore. - Paul Mescal e Josh O'Connor nel film presentato a Cannes. USA, 1917: quando al conservatorio Lionel incontra David, nasce un'amicizia grazie all'amore condiviso per la musica folk (ITA/USA 2025)</desc>
     <category lang="en">Movies</category>
