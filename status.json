@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-30T10:08:52+00:00",
+ "built_utc": "2026-12-30T13:24:28+00:00",
  "channels": 108,
  "programmes": 9526,
- "bytes": 3786229,
- "body_sha256": "75c5ac20518a38fd98027b7bacda1de9a168ce8b24752a755208b89cf5893faf",
+ "bytes": 3786223,
+ "body_sha256": "a25fb9c12dd703d6d8c003073162eebe3361510bd7051d879c9c7cc89ec51df2",
  "unknown_teams": [],
  "missing_known_teams": [],
  "teams_with_no_upcoming": [],

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261230100852 +0000">
+<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261230132428 +0000">
   <channel id="Calcio_Atalanta.custom">
     <display-name lang="it">IT| DAZN : SERIE A 8 Atalanta</display-name>
     <display-name lang="en">Atalanta (Serie A)</display-name>
@@ -45134,7 +45134,7 @@ Réalisateur(s) : Sandrine Mörch</desc>
     <category lang="en">Movie</category>
   </programme>
   <programme start="20261230065000 +0000" stop="20261230091500 +0000" channel="La7Cinema.custom">
-    <title lang="it">L'arte Di Vincere</title>
+    <title lang="it">Voglia Di Tenerezza</title>
     <category lang="en">Movie</category>
   </programme>
   <programme start="20261230091500 +0000" stop="20261230111500 +0000" channel="La7Cinema.custom">
@@ -47764,12 +47764,12 @@ Réalisateur(s) : Sandrine Mörch</desc>
     <title lang="it">Tg Veneto News</title>
     <category lang="en">General</category>
   </programme>
-  <programme start="20261231073000 +0000" stop="20261231083500 +0000" channel="TVAVicenza.custom">
+  <programme start="20261231073000 +0000" stop="20261231083000 +0000" channel="TVAVicenza.custom">
     <title lang="it">Ginnastica per la Terza Età</title>
     <category lang="en">General</category>
   </programme>
-  <programme start="20261231083500 +0000" stop="20261231100000 +0000" channel="TVAVicenza.custom">
-    <title lang="it">Film: Driven - Il Casso Delorean</title>
+  <programme start="20261231083000 +0000" stop="20261231100000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Film: Only - Minaccia Letale</title>
     <category lang="en">General</category>
   </programme>
   <programme start="20261231100000 +0000" stop="20261231110000 +0000" channel="TVAVicenza.custom">
@@ -47801,7 +47801,7 @@ Réalisateur(s) : Sandrine Mörch</desc>
     <category lang="en">General</category>
   </programme>
   <programme start="20261231151000 +0000" stop="20261231170000 +0000" channel="TVAVicenza.custom">
-    <title lang="it">Film: Il Condominio</title>
+    <title lang="it">Film: Il Concorso</title>
     <category lang="en">General</category>
   </programme>
   <programme start="20261231170000 +0000" stop="20261231173500 +0000" channel="TVAVicenza.custom">
@@ -47829,15 +47829,15 @@ Réalisateur(s) : Sandrine Mörch</desc>
     <category lang="en">General</category>
   </programme>
   <programme start="20261231201500 +0000" stop="20261231223000 +0000" channel="TVAVicenza.custom">
-    <title lang="it">Film: Criminali Come Noi</title>
+    <title lang="it">Film: 12 Anni Schiavo</title>
     <category lang="en">General</category>
   </programme>
-  <programme start="20261231223000 +0000" stop="20261231224000 +0000" channel="TVAVicenza.custom">
+  <programme start="20261231223000 +0000" stop="20261231231000 +0000" channel="TVAVicenza.custom">
     <title lang="it">TvA Notizie</title>
     <category lang="en">General</category>
   </programme>
-  <programme start="20261231224000 +0000" stop="20270101003000 +0000" channel="TVAVicenza.custom">
-    <title lang="it">Film: Collider</title>
+  <programme start="20261231231000 +0000" stop="20270101003000 +0000" channel="TVAVicenza.custom">
+    <title lang="it">Film: Ciliegine</title>
     <category lang="en">General</category>
   </programme>
   <programme start="20270101003000 +0000" stop="20270101005000 +0000" channel="TVAVicenza.custom">
