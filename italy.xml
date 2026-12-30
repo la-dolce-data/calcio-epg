@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261230160944 +0000">
+<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261230220021 +0000">
   <channel id="Calcio_Atalanta.custom">
     <display-name lang="it">IT| DAZN : SERIE A 8 Atalanta</display-name>
     <display-name lang="en">Atalanta (Serie A)</display-name>
@@ -45865,22 +45865,22 @@ Réalisateur(s) : Sandrine Mörch</desc>
     <desc lang="it">Il ragionier Ugo Fantozzi, perennemente inseguito dalla mala sorte, cerca di sopravvivere alla vita di impiegato per una grande azienda (IT 1975)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270101071000 +0000" stop="20270101072500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20270101071000 +0000" stop="20270101073000 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Bud Spencer &amp; Terence Hill</title>
     <desc lang="it">Francesco Castelnuovo e Gianni Canova si confrontano a colpi di film iconici del leggendario duo, disponibili su Sky Cinema e Sky On Demand.</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270101072500 +0000" stop="20270101100000 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20270101073000 +0000" stop="20270101100000 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Ray</title>
     <desc lang="it">2 Oscar al biopic su Ray Charles con Jamie Foxx. Dall'infanzia al successo, passando per i suoi controversi lati oscuri, la vita del leggendario "The Genius" della musica black (USA 2004)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270101100000 +0000" stop="20270101115500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20270101100000 +0000" stop="20270101120000 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Amarga Navidad</title>
     <desc lang="it">Il ritorno di Pedro Almodovar alla cultura spagnola in una pellicola presentata a Cannes. La vita di Elsa si intreccia a quella del regista Raul in un gioco tra realta' e finzione (ES 2026)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270101115500 +0000" stop="20270101140500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20270101120000 +0000" stop="20270101140500 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Non così vicino</title>
     <desc lang="it">Marc Forster dirige Tom Hanks in una pellicola dolceamara. Dopo la morte della moglie, Otto e' un uomo rigido e solo. Ma la sua vita sara' sconvolta dall'arrivo di una nuova vicina (USA/SWE 2022)</desc>
     <category lang="en">Movies</category>
@@ -45900,12 +45900,12 @@ Réalisateur(s) : Sandrine Mörch</desc>
     <desc lang="it">Il ragionier Ugo Fantozzi, perennemente inseguito dalla mala sorte, cerca di sopravvivere alla vita di impiegato per una grande azienda (IT 1975)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270101201500 +0000" stop="20270101230000 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20270101201500 +0000" stop="20270101225500 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Napoleon</title>
     <desc lang="it">Joaquin Phoenix e' al centro di uno sguardo personale al condottiero francese, dalle origini alla rapida, spietata ascesa come imperatore (USA/GBR 2023)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270101230000 +0000" stop="20270102010000 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20270101225500 +0000" stop="20270102010000 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">1917</title>
     <desc lang="it">3 Oscar al capolavoro bellico di Sam Mendes con George MacKay e un grande cast. Due soldati inglesi sono incaricati di portare in territorio nemico un messaggio che salverebbe molte vite (USA/CAN 2019)</desc>
     <category lang="en">Movies</category>
@@ -45930,42 +45930,42 @@ Réalisateur(s) : Sandrine Mörch</desc>
     <desc lang="it">... nuove storie. - Una giornata sul set con il cast tra prove, risate, aneddoti e retroscena che raccontano il mondo del Barlume e i nuovi misteri da risolvere</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270102074000 +0000" stop="20270102100000 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20270102074000 +0000" stop="20270102095500 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Piccole donne</title>
     <desc lang="it">Rilettura di un classico diretto da Greta Gerwig con Saoirse Ronan, Emma Watson, Laura Dern e Meryl Streep. La storia delle sorelle March nell'America della Guerra Civile. Oscar ai costumi (USA 2019)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270102100000 +0000" stop="20270102115000 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20270102095500 +0000" stop="20270102115000 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Fantozzi</title>
     <desc lang="it">Il ragionier Ugo Fantozzi, perennemente inseguito dalla mala sorte, cerca di sopravvivere alla vita di impiegato per una grande azienda (IT 1975)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270102115000 +0000" stop="20270102140500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20270102115000 +0000" stop="20270102140000 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Ferrari</title>
     <desc lang="it">Michael Mann firma il film su Enzo Ferrari con Adam Driver e Penelope Cruz. Modena, 1957: tra crisi aziendale e coniugale, l'imprenditore e' ossessionato dalla competitivita' delle sue auto (ITA/USA 2023)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270102140500 +0000" stop="20270102164500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20270102140000 +0000" stop="20270102164500 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Napoleon</title>
     <desc lang="it">Joaquin Phoenix e' al centro di uno sguardo personale al condottiero francese, dalle origini alla rapida, spietata ascesa come imperatore (USA/GBR 2023)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270102164500 +0000" stop="20270102182500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20270102164500 +0000" stop="20270102182000 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Old Man &amp; the Gun</title>
     <desc lang="it">Robert Redford, Casey Affleck e Sissy Spacek nella biografia del criminale 'gentiluomo' Forrest Tucker. Autore di numerose rapine ed evasioni, a 77 anni tenta la fuga da San Quintino (USA 2018)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270102201500 +0000" stop="20270102223000 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20270102201500 +0000" stop="20270102222500 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Il nemico alle porte</title>
     <desc lang="it">War-movie di Jean-Jacques Annaud con Jude Law, Ed Harris e Rachel Weisz. 1942: due cecchini, uno russo e l'altro tedesco, si sfidano nel corso della battaglia di Stalingrado (GBR/IRL 2001)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270102223000 +0000" stop="20270103002000 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20270102222500 +0000" stop="20270103002000 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Il filo del ricatto: Dead Man's Wire</title>
     <desc lang="it">Bill Skarsgard e Al Pacino nell'intenso film di Gus Van Sant ispirato a una storia vera. Per vendicarsi dei soprusi subiti, un uomo disperato prende un ostaggio in diretta TV (US 2025)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270103002000 +0000" stop="20270103021500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20270103002000 +0000" stop="20270103022000 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Striptease</title>
     <desc lang="it">Demi Moore senza veli in un grande successo degli anni 90. Una spogliarellista entra nel mirino di un politico corrotto (Burt Reynolds) e rimane coinvolta in un pericoloso intrigo (USA 1996)</desc>
     <category lang="en">Movies</category>
