@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="bein-epg" source-info-name="xmltvfr.fr (beIN SPORTS France, Ligue 1+, Arte, franceinfo), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove, Rai Premium, Rai Storia, Rai 2, Rai 5, Rai Movie, Sky TG24, Class CNBC, Rai News 24, Sky Sport Golf), Plex via epgshare01 and i.mjh.nz (Movieitaly Channel), Salem News Channel program guide, Schwab Network schedule" date="20261230012948 +0000">
+<tv generator-info-name="bein-epg" source-info-name="xmltvfr.fr (beIN SPORTS France, Ligue 1+, Arte, franceinfo), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove, Rai Premium, Rai Storia, Rai 2, Rai 5, Rai Movie, Sky TG24, Class CNBC, Rai News 24, Sky Sport Golf), Plex via epgshare01 and i.mjh.nz (Movieitaly Channel), Salem News Channel program guide, Schwab Network schedule" date="20261230041826 +0000">
   <channel id="beIN_SPORTS_1_FR.custom">
     <display-name lang="en">beIN SPORTS 1 (France)</display-name>
   </channel>
@@ -34254,11 +34254,6 @@ Réalisateur(s) : Myriam Bou-Saha</desc>
     <title lang="it">Una Nuova Vita</title>
     <desc lang="it">Umberto è stato arrestato con l'accusa di omicidio: ma è davvero lui l'assassino? Un testimone lo incastra e Marco è certo della sua colpevolezza, mentre Vittoria non è convinta che quella sia la verità. Quando Asia ha alcune visioni di un luogo nel bosco, forse legato al ricordo della sua vera madre, Vittoria decide di aiutarla a cercare quel posto. Ancora non lo sanno, ma arriveranno molto vicine alla soluzione del mistero sulle origini delle ragazza.</desc>
     <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20261228230031 +0000" stop="20261229005400 +0000" channel="MovieItaly.custom">
-    <title lang="it">The Island of the Fishmen</title>
-    <desc lang="it">Shipwrecked prisoners uncover a mad scientist mutating islanders into amphibious creatures for gold.</desc>
-    <category lang="en">Movie</category>
   </programme>
   <programme start="20261229005400 +0000" stop="20261229025000 +0000" channel="MovieItaly.custom">
     <title lang="it">Mallory must not die!</title>
