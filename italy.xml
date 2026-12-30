@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261230073631 +0000">
+<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20261230100852 +0000">
   <channel id="Calcio_Atalanta.custom">
     <display-name lang="it">IT| DAZN : SERIE A 8 Atalanta</display-name>
     <display-name lang="en">Atalanta (Serie A)</display-name>
@@ -45229,36 +45229,36 @@ Réalisateur(s) : Sandrine Mörch</desc>
     <title lang="it">Bella, Bionda... E Dice Sempre Sì</title>
     <category lang="en">Movie</category>
   </programme>
-  <programme start="20270101050000 +0000" stop="20270101051000 +0000" channel="La7Cinema.custom">
+  <programme start="20270101050000 +0000" stop="20270101050500 +0000" channel="La7Cinema.custom">
     <title lang="it">Meteo - Oroscopo</title>
     <category lang="en">Movie</category>
   </programme>
-  <programme start="20270101051000 +0000" stop="20270101054500 +0000" channel="La7Cinema.custom">
-    <title lang="it">Uozzap Cinema</title>
+  <programme start="20270101050500 +0000" stop="20270101061000 +0000" channel="La7Cinema.custom">
+    <title lang="it">The Hollywood Collection</title>
     <category lang="en">Movie</category>
   </programme>
-  <programme start="20270101054500 +0000" stop="20270101081500 +0000" channel="La7Cinema.custom">
-    <title lang="it">Voglia Di Tenerezza</title>
-    <category lang="en">Movie</category>
-  </programme>
-  <programme start="20270101081500 +0000" stop="20270101102500 +0000" channel="La7Cinema.custom">
+  <programme start="20270101061000 +0000" stop="20270101080500 +0000" channel="La7Cinema.custom">
     <title lang="it">Io, Me &amp; Irene</title>
     <category lang="en">Movie</category>
   </programme>
-  <programme start="20270101102500 +0000" stop="20270101122000 +0000" channel="La7Cinema.custom">
-    <title lang="it">The Greatest Showman</title>
-    <category lang="en">Movie</category>
-  </programme>
-  <programme start="20270101122000 +0000" stop="20270101143000 +0000" channel="La7Cinema.custom">
-    <title lang="it">Hollywood Homicide</title>
-    <category lang="en">Movie</category>
-  </programme>
-  <programme start="20270101143000 +0000" stop="20270101162500 +0000" channel="La7Cinema.custom">
+  <programme start="20270101080500 +0000" stop="20270101100000 +0000" channel="La7Cinema.custom">
     <title lang="it">Crazy Night - Festa Col Morto</title>
     <category lang="en">Movie</category>
   </programme>
-  <programme start="20270101162500 +0000" stop="20270101180500 +0000" channel="La7Cinema.custom">
+  <programme start="20270101100000 +0000" stop="20270101114000 +0000" channel="La7Cinema.custom">
     <title lang="it">Notte Folle A Manhattan</title>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20270101114000 +0000" stop="20270101134500 +0000" channel="La7Cinema.custom">
+    <title lang="it">Magic Mike</title>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20270101134500 +0000" stop="20270101161000 +0000" channel="La7Cinema.custom">
+    <title lang="it">L'arte Di Vincere</title>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20270101161000 +0000" stop="20270101180500 +0000" channel="La7Cinema.custom">
+    <title lang="it">The Greatest Showman</title>
     <category lang="en">Movie</category>
   </programme>
   <programme start="20270101180500 +0000" stop="20270101181000 +0000" channel="La7Cinema.custom">
@@ -45266,7 +45266,7 @@ Réalisateur(s) : Sandrine Mörch</desc>
     <category lang="en">Movie</category>
   </programme>
   <programme start="20270101181000 +0000" stop="20270101201500 +0000" channel="La7Cinema.custom">
-    <title lang="it">Magic Mike</title>
+    <title lang="it">Hollywood Homicide</title>
     <category lang="en">Movie</category>
   </programme>
   <programme start="20270101201500 +0000" stop="20270101222000 +0000" channel="La7Cinema.custom">
