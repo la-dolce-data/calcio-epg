@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="bein-epg" source-info-name="xmltvfr.fr (beIN SPORTS France, Ligue 1+, Arte, franceinfo), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove, Rai Premium, Rai Storia, Rai 2, Rai 5, Rai Movie, Sky TG24, Class CNBC, Rai News 24, Sky Sport Golf), Plex via epgshare01 and i.mjh.nz (Movieitaly Channel), Salem News Channel program guide, Schwab Network schedule" date="20261231160805 +0000">
+<tv generator-info-name="bein-epg" source-info-name="xmltvfr.fr (beIN SPORTS France, Ligue 1+, Arte, franceinfo), ESPN fixtures, MYmovies (La7 Cinema), epgshare01 (Nove, Rai Premium, Rai Storia, Rai 2, Rai 5, Rai Movie, Sky TG24, Class CNBC, Rai News 24, Sky Sport Golf), Plex via epgshare01 and i.mjh.nz (Movieitaly Channel), Salem News Channel program guide, Schwab Network schedule" date="20261231191123 +0000">
   <channel id="beIN_SPORTS_1_FR.custom">
     <display-name lang="en">beIN SPORTS 1 (France)</display-name>
   </channel>
@@ -36037,12 +36037,12 @@ Réalisateur(s) : Agnès Pizzini</desc>
     <desc lang="it">Demi Moore senza veli in un grande successo degli anni 90. Una spogliarellista entra nel mirino di un politico corrotto (Burt Reynolds) e rimane coinvolta in un pericoloso intrigo (USA 1996)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270103021500 +0000" stop="20270103041500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20270103022000 +0000" stop="20270103042000 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">The Alto Knights - I due volti del crimine</title>
     <desc lang="it">... crimine. - Barry Levinson dirige Robert De Niro in un doppio ruolo nel gangster movie ispirato a una storia vera. New York, anni 50: Frank Costello e Vito Genovese si contendono il potere (USA 2025)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270103041500 +0000" stop="20270103060000 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20270103042000 +0000" stop="20270103060000 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Cattiverie a domicilio</title>
     <desc lang="it">Commedia pungente di Thea Sharrock con Olivia Coleman e Jessie Buckley. Littlehampton, 1922: una serie di lettere anonime oscene sconvolge la routine del piccolo borgo (GBR 2023)</desc>
     <category lang="en">Movies</category>
@@ -36057,7 +36057,7 @@ Réalisateur(s) : Agnès Pizzini</desc>
     <desc lang="it">Commedia di e con Franck Dubosc. Sopravvissuto a un infarto, Tony riprende in mano la sua vita e decide di rintracciare la figlia, ormai adulta, che non ha mai conosciuto (FRA 2022)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270103114500 +0000" stop="20270103132000 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20270103115000 +0000" stop="20270103132000 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Educazione fisica</title>
     <desc lang="it">Giovanna Mezzogiorno, Claudio Santamaria e Sergio Rubini in un film sceneggiato dai fratelli D'Innocenzo. Una preside convoca un gruppo di genitori con una notizia choc sui loro figli (ITA/POL 2022)</desc>
     <category lang="en">Movies</category>
@@ -36087,12 +36087,12 @@ Réalisateur(s) : Agnès Pizzini</desc>
     <desc lang="it">Claire Foy e Richard E. Grant in un'audace pellicola ambientata nel Settecento inglese. Sir Chauncey e Lady Savage cercano disperatamente di ridare lustro alla loro casata (GB 2026)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270104000000 +0000" stop="20270104015000 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20270104000000 +0000" stop="20270104014500 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Civil War</title>
     <desc lang="it">Kirsten Dunst, Wagner Moura e Cailee Spaeny nel potente film distopico di Alex Garland. In un'America sull'orlo del collasso, un gruppo di reporter cerca di immortalare la verita' (USA/GBR 2024)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270104015000 +0000" stop="20270104033500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20270104014500 +0000" stop="20270104033500 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">The Independent: Complotto per la Casa Bianca</title>
     <desc lang="it">... Casa Bianca. - John Cena e Brian Cox nella pellicola targata Sky Original. Una giovane giornalista scopre una cospirazione che coinvolge un candidato alla Presidenza degli Stati Uniti (USA 2021)</desc>
     <category lang="en">Movies</category>
@@ -36102,22 +36102,22 @@ Réalisateur(s) : Agnès Pizzini</desc>
     <desc lang="it">War-dramedy di Gianni Zanasi con Edoardo Leo, Miriam Leone, Giuseppe Battiston. La guerra tra Italia e Spagna unisce le vite di un allevatore di vongole e della figlia di un politico (ITA/FRA 2022)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270104054500 +0000" stop="20270104080500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20270104054500 +0000" stop="20270104081000 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">No Other Choice - Non c'è altra scelta</title>
     <desc lang="it">Le contraddizioni della societa' coreana nel successo di Park Chan-wook presentato a Venezia. Licenziato dopo 25 anni, un uomo rischia di vedere sgretolata la sua vita "perfetta" (KOR 2025)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270104080500 +0000" stop="20270104100000 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20270104081000 +0000" stop="20270104100500 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Il mio posto è qui</title>
     <desc lang="it">Toccante pellicola di emancipazione e amicizia. Nella Calabria del secondo dopoguerra, l'incontro con il sacrestano Lorenzo spinge Marta a sfidare i pregiudizi del tempo (ITA 2024)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270104100000 +0000" stop="20270104115000 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20270104100500 +0000" stop="20270104115500 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Mediterraneo</title>
     <desc lang="it">Gabriele Salvatores firma una storia sulla fuga e la ribellione premiata con l'Oscar per il miglior film straniero, con Diego Abatantuono e Claudio Bisio. 1941, un gruppo di soldati italiani viene incaricato di presidiare un'isola greca. Presto la guerra si dimentichera' di loro (ITA 1991)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270104115000 +0000" stop="20270104140500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20270104115500 +0000" stop="20270104140500 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Challengers</title>
     <desc lang="it">Luca Guadagnino dirige Zendaya in un film ambientato nel mondo del tennis. Rivalita' sportiva e un tormentato triangolo amoroso si intrecciano sul campo, tra passato e presente (ITA/USA 2024)</desc>
     <category lang="en">Movies</category>
@@ -36127,32 +36127,32 @@ Réalisateur(s) : Agnès Pizzini</desc>
     <desc lang="it">Commedia pungente di Thea Sharrock con Olivia Coleman e Jessie Buckley. Littlehampton, 1922: una serie di lettere anonime oscene sconvolge la routine del piccolo borgo (GBR 2023)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270104155000 +0000" stop="20270104181500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20270104155000 +0000" stop="20270104182000 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Le ali della libertà</title>
     <desc lang="it">Tim Robbins e Morgan Freeman nel dramma carcerario tratto da Stephen King. Mentre sogna la fuga, un bancario condannato per omicidio stringe una grande amicizia con un altro detenuto (USA 1994)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270104181500 +0000" stop="20270104201500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20270104182000 +0000" stop="20270104201500 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Quasi amici</title>
     <desc lang="it">Omar Sy e Francois Cluzet nella commedia campione d'incassi. Un miliardario paralizzato stringe una grande amicizia con il suo badante: un ragazzo senegalese appena uscito dal carcere (FRA 2011)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270104201500 +0000" stop="20270104210500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20270104201500 +0000" stop="20270104210000 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Ep.01</title>
     <desc lang="it">S1 Ep1 - Dopo un'imboscata nel suo appartamento, Jackie scopre che i Sette Demoni, un gruppo di sicari scelti, sono stati assoldati per ucciderla. Decide cosi' di eliminarli uno per uno.</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270104210500 +0000" stop="20270104215500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20270104210000 +0000" stop="20270104220000 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Ep.02</title>
     <desc lang="it">S1 Ep2 - Il Cubano, il primo dei Sette Demoni, da' la caccia a Jackie che cerca di anticiparlo. Scoperto il mandante della sua morte, Jackie affronta la spietata ferocia dei Demoni.</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270104215500 +0000" stop="20270105004500 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20270104220000 +0000" stop="20270105004500 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Django Unchained</title>
     <desc lang="it">2 Oscar e 2 Golden Globe al western di Quentin Tarantino con Christoph Waltz, Jamie Foxx e Leonardo DiCaprio. Uno schiavo nero riacquista la liberta' e corre a salvare anche sua moglie (USA 2012)</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20270105004500 +0000" stop="20270105024000 +0000" channel="SkyCinemaStories.custom">
+  <programme start="20270105004500 +0000" stop="20270105024500 +0000" channel="SkyCinemaStories.custom">
     <title lang="it">Jeanne du Barry - La favorita del Re</title>
     <desc lang="it">Johnny Depp nel film ispirato alla vita dell'ultima amante di Luigi XV. Una ragazza di umili origini usa la sua bellezza per introdursi nei salotti mondani fino alla corte di Versailles (GBR/FRA 2023)</desc>
     <category lang="en">Movies</category>
