@@ -1,10 +1,10 @@
 {
- "built_utc": "2026-12-31T10:09:21+00:00",
+ "built_utc": "2026-12-31T16:08:05+00:00",
  "channels": 68,
  "programmes": 7595,
- "bytes": 2957837,
- "body_sha256": "76698495ab3a4462de13e69d899f20d61d858a3c3cf08a6e60cd7687aeb71c22",
- "espn_games": 360,
+ "bytes": 2957821,
+ "body_sha256": "3823a536fb207ac28f18c9f502e2057d8492f6c38a82a6023df7beba8d6045bb",
+ "espn_games": 361,
  "live_games_titled": 8,
  "divider_channel": "Divider.custom",
  "filler_channels": [
@@ -63,7 +63,7 @@
   "MovieItaly.custom": {
    "programmes": 48,
    "hole_blocks": 1,
-   "hours_ahead": 86.9,
+   "hours_ahead": 81.0,
    "from_each_source": [
     47,
     20
