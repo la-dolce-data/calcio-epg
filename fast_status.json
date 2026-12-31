@@ -1,15 +1,15 @@
 {
- "built_utc": "2026-12-30T07:37:19+00:00",
- "bytes": 96365,
- "body_sha256": "38890141524e5c67732033b8f15c7159e427f22785f8c8f3644de7fa2c872298",
+ "built_utc": "2026-12-31T01:27:38+00:00",
+ "bytes": 97024,
+ "body_sha256": "ef6a36395b6c973df4dee361903f1ce1eb032f4374d66858f5e4779004c825f2",
  "channels": [
   {
    "guide_id": "RiffTrax_PrimeVideo.custom",
    "station": "185837",
-   "programmes": 211,
-   "first_utc": "2026-12-29T23:37:00+00:00",
-   "last_utc": "2027-01-13T00:26:00+00:00",
-   "hours_ahead": 329,
+   "programmes": 213,
+   "first_utc": "2026-12-30T22:58:00+00:00",
+   "last_utc": "2027-01-14T01:03:00+00:00",
+   "hours_ahead": 336,
    "gaps_over_30_min": []
   }
  ]
