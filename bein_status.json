@@ -1,9 +1,9 @@
 {
- "built_utc": "2027-01-01T01:36:12+00:00",
+ "built_utc": "2027-01-01T04:19:56+00:00",
  "channels": 68,
- "programmes": 7650,
- "bytes": 2998809,
- "body_sha256": "f26bbb1623ba54a7faf1cb67e99a09fd21857bd789fe51412f374476c23b05ca",
+ "programmes": 7649,
+ "bytes": 2998485,
+ "body_sha256": "5d4f503fbdf434632c082da093361e2eb13a3dc00789afe0f5859a5656aa3745",
  "espn_games": 357,
  "live_games_titled": 8,
  "divider_channel": "Divider.custom",
@@ -61,12 +61,12 @@
  },
  "merged_channels": {
   "MovieItaly.custom": {
-   "programmes": 48,
+   "programmes": 47,
    "hole_blocks": 1,
-   "hours_ahead": 71.5,
+   "hours_ahead": 68.8,
    "from_each_source": [
     47,
-    20
+    10
    ]
   }
  },
