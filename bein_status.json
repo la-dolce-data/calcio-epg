@@ -1,10 +1,10 @@
 {
- "built_utc": "2026-12-31T19:11:23+00:00",
+ "built_utc": "2027-01-01T01:36:12+00:00",
  "channels": 68,
- "programmes": 7595,
- "bytes": 2957821,
- "body_sha256": "01957f378e240ba47015fb76af0caac292c2c01c8054c7398fb54768cf66a021",
- "espn_games": 361,
+ "programmes": 7650,
+ "bytes": 2998809,
+ "body_sha256": "f26bbb1623ba54a7faf1cb67e99a09fd21857bd789fe51412f374476c23b05ca",
+ "espn_games": 357,
  "live_games_titled": 8,
  "divider_channel": "Divider.custom",
  "filler_channels": [
@@ -31,39 +31,39 @@
   "today_from_schedule": true
  },
  "web_channels": {
-  "La7Cinema.custom": 53,
-  "La7Cinema.custom (with backup)": 53
+  "La7Cinema.custom": 55,
+  "La7Cinema.custom (with backup)": 56
  },
  "copied_channels": {
-  "Nove.custom": 73,
+  "Nove.custom": 76,
   "RaiPremium.custom": 77,
-  "RaiStoria.custom": 134,
-  "Sky.TG24.it": 230,
-  "Class.CNBC.it": 163,
-  "Rai2.custom": 133,
-  "Rai5.custom": 99,
-  "RaiMovie.custom": 53,
-  "SkyCinemaComedy.custom": 56,
+  "RaiStoria.custom": 146,
+  "Sky.TG24.it": 232,
+  "Class.CNBC.it": 190,
+  "Rai2.custom": 136,
+  "Rai5.custom": 105,
+  "RaiMovie.custom": 56,
+  "SkyCinemaComedy.custom": 55,
   "SkyCinemaCollection.custom": 49,
-  "SkySportUno.custom": 104,
-  "SkySportMax.custom": 99,
+  "SkySportUno.custom": 99,
+  "SkySportMax.custom": 100,
   "SkySportArena.custom": 102,
-  "Mediaset20.custom": 107,
-  "Rai1.custom": 115,
-  "Rai4.custom": 88,
-  "Tgcom24.custom": 149,
-  "TV8Italy.custom": 99,
-  "Iris.custom": 48,
-  "RaiNews24.custom": 277,
+  "Mediaset20.custom": 105,
+  "Rai1.custom": 119,
+  "Rai4.custom": 92,
+  "Tgcom24.custom": 142,
+  "TV8Italy.custom": 98,
+  "Iris.custom": 50,
+  "RaiNews24.custom": 283,
   "SkySportGolf.custom": 47,
-  "MediasetItaliaEU.custom": 98,
-  "MediasetItaliaUS.custom": 98
+  "MediasetItaliaEU.custom": 102,
+  "MediasetItaliaUS.custom": 101
  },
  "merged_channels": {
   "MovieItaly.custom": {
    "programmes": 48,
    "hole_blocks": 1,
-   "hours_ahead": 77.9,
+   "hours_ahead": 71.5,
    "from_each_source": [
     47,
     20
