@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20270101013557 +0000">
+<tv generator-info-name="italy-epg" source-info-name="ESPN ita.1 ita.2" date="20270101041950 +0000">
   <channel id="Calcio_Atalanta.custom">
     <display-name lang="it">IT| DAZN : SERIE A 8 Atalanta</display-name>
     <display-name lang="en">Atalanta (Serie A)</display-name>
@@ -45825,11 +45825,6 @@ Réalisateur(s) : Agnès Pizzini</desc>
     <title lang="it">Chi Ha Incastrato Babbo Natale?</title>
     <desc lang="it">Chi mai tradirebbe un datore di lavoro come Babbo Natale? Solo un elfo molto preoccupato per il futuro della sua famiglia. Romeo infatti vede che gli affari in Lapponia non vanno bene. Quindi, in cambio di denaro dalla Wonderfast, azienda concorrente di consegne online, ingaggia il truffatore Genny per far fallire Babbo Natale. Ma con Babbo Natale e la Befana, tutto è possibile.</desc>
     <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20261230225208 +0000" stop="20261231010900 +0000" channel="MovieItaly.custom">
-    <title lang="it">Man of the year</title>
-    <desc lang="it">Lando Buzzanca stars as a gifted migrant whose exceptional vigor drives high-society women wild.</desc>
-    <category lang="en">Movie</category>
   </programme>
   <programme start="20261231010900 +0000" stop="20261231031800 +0000" channel="MovieItaly.custom">
     <title lang="it">Ben and Charlie</title>
