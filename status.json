@@ -1,9 +1,9 @@
 {
- "built_utc": "2027-01-01T04:19:50+00:00",
+ "built_utc": "2027-01-01T07:39:52+00:00",
  "channels": 108,
- "programmes": 9698,
- "bytes": 3876161,
- "body_sha256": "d10d2d1a91b775ab04b7111452d3c0da326a5e34f984b73b658299d42ae6f625",
+ "programmes": 9651,
+ "bytes": 3839755,
+ "body_sha256": "1dbc9e37ed465507ca2d21e4d4f76a0b71726d408316d0abb80cc231fb641858",
  "unknown_teams": [],
  "missing_known_teams": [],
  "teams_with_no_upcoming": [],
@@ -32,7 +32,7 @@
    "league": "ita.1",
    "name": "Cagliari",
    "known": true,
-   "games_in_window": 2,
+   "games_in_window": 3,
    "upcoming_in_season": 22
   },
   {
@@ -131,7 +131,7 @@
    "league": "ita.1",
    "name": "Napoli",
    "known": true,
-   "games_in_window": 2,
+   "games_in_window": 3,
    "upcoming_in_season": 22
   },
   {
@@ -158,7 +158,7 @@
    "league": "ita.1",
    "name": "Sassuolo",
    "known": true,
-   "games_in_window": 2,
+   "games_in_window": 3,
    "upcoming_in_season": 22
   },
   {
@@ -176,7 +176,7 @@
    "league": "ita.1",
    "name": "Udinese",
    "known": true,
-   "games_in_window": 2,
+   "games_in_window": 3,
    "upcoming_in_season": 22
   },
   {
@@ -373,6 +373,6 @@
   "file": "bein.xml",
   "from_this_run": true,
   "channels": 68,
-  "programmes": 7649
+  "programmes": 7597
  }
 }
