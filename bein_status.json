@@ -1,10 +1,10 @@
 {
- "built_utc": "2027-01-01T07:40:06+00:00",
+ "built_utc": "2027-01-02T01:27:29+00:00",
  "channels": 68,
- "programmes": 7597,
- "bytes": 2966539,
- "body_sha256": "8e4dc3ea61f17269d88a780eec8b74e2ab63c69c880aa7ef29b2bad4e2e7a6a4",
- "espn_games": 485,
+ "programmes": 7407,
+ "bytes": 2932663,
+ "body_sha256": "f07faa0c23b0a64975cd139ea174f89bfae268b5bca689f62941ac5ef45731fc",
+ "espn_games": 477,
  "live_games_titled": 7,
  "divider_channel": "Divider.custom",
  "filler_channels": [
@@ -31,42 +31,42 @@
   "today_from_schedule": true
  },
  "web_channels": {
-  "La7Cinema.custom": 55,
+  "La7Cinema.custom": 54,
   "La7Cinema.custom (with backup)": 55
  },
  "copied_channels": {
-  "Nove.custom": 69,
-  "RaiPremium.custom": 73,
-  "RaiStoria.custom": 137,
-  "Sky.TG24.it": 229,
-  "Class.CNBC.it": 190,
-  "Rai2.custom": 127,
-  "Rai5.custom": 97,
-  "RaiMovie.custom": 53,
-  "SkyCinemaComedy.custom": 55,
-  "SkyCinemaCollection.custom": 49,
-  "SkySportUno.custom": 99,
+  "Nove.custom": 71,
+  "RaiPremium.custom": 79,
+  "RaiStoria.custom": 149,
+  "Sky.TG24.it": 236,
+  "Class.CNBC.it": 169,
+  "Rai2.custom": 131,
+  "Rai5.custom": 106,
+  "RaiMovie.custom": 56,
+  "SkyCinemaComedy.custom": 56,
+  "SkyCinemaCollection.custom": 50,
+  "SkySportUno.custom": 92,
   "SkySportMax.custom": 99,
-  "SkySportArena.custom": 101,
+  "SkySportArena.custom": 93,
   "Mediaset20.custom": 104,
-  "Rai1.custom": 117,
-  "Rai4.custom": 87,
-  "Tgcom24.custom": 142,
-  "TV8Italy.custom": 95,
-  "Iris.custom": 49,
-  "RaiNews24.custom": 278,
-  "SkySportGolf.custom": 47,
-  "MediasetItaliaEU.custom": 101,
+  "Rai1.custom": 124,
+  "Rai4.custom": 92,
+  "Tgcom24.custom": 137,
+  "TV8Italy.custom": 99,
+  "Iris.custom": 51,
+  "RaiNews24.custom": 281,
+  "SkySportGolf.custom": 48,
+  "MediasetItaliaEU.custom": 100,
   "MediasetItaliaUS.custom": 100
  },
  "merged_channels": {
   "MovieItaly.custom": {
-   "programmes": 48,
+   "programmes": 47,
    "hole_blocks": 1,
-   "hours_ahead": 89.5,
+   "hours_ahead": 71.7,
    "from_each_source": [
     47,
-    20
+    10
    ]
   }
  },
